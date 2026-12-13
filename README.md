@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-03-03: Model discovery and machine-readable metadata
+
+ModelLedger v0.1.0 serves a validated, operator-owned registry with authenticated model listing, exact-ID lookup, and filters for input modalities and protocols. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/1c0f8b98542f640f78484190d41bbbba3dd50b66/releases/modelledger/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1c0f8b98542f640f78484190d41bbbba3dd50b66/releases/modelledger/DeepThan0sSnap-modelledger-v0.1.0.zip)
+
 ## DS-CAP-05-05: Speech-to-text and text-to-speech APIs
 
 VoiceBridge v0.1.0 gives desktop tools and accessibility workflows a local API and CLI for US English transcription and text-to-speech. It reads PCM WAV, returns text with word timestamps, and produces playable WAV in three voices. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/eb74bdcced81835ada7ad2df1601e3db3987d4df/releases/voicebridge/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/eb74bdcced81835ada7ad2df1601e3db3987d4df/releases/voicebridge/DeepThan0sSnap-voicebridge-v0.1.0.zip)
