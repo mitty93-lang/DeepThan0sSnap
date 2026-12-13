@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CachePair v0.1.0.** Compare saved cache measurements for aligned requests. [Quick start](releases/cachepair/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1fc88faa84020268ce98b46e2d5ab5580b2d00ca/releases/cachepair/DeepThan0sSnap-cachepair-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.46.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ThreadPocket v0.1.0.** Make a portable reading copy of a supplied chat transcript. [Quick start](releases/threadpocket/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/96e568572be75efd84251c37c8eafce465ce7c23/releases/threadpocket/DeepThan0sSnap-threadpocket-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.47.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-02-01: Save a clean reading copy of a conversation
+
+ThreadPocket exports a supplied conversation as plain text or responsive HTML. Omit selected exchanges before sharing and retain original exchange numbers in the copy. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/96e568572be75efd84251c37c8eafce465ce7c23/releases/threadpocket/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/96e568572be75efd84251c37c8eafce465ce7c23/releases/threadpocket/DeepThan0sSnap-threadpocket-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.47.json)
 
 ## DS-CAP-08-01: Compare saved cache measurements
 
