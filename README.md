@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: QuotaWindow v0.1.0.** Review Foundry Fireworks quota allocations and hypothetical token demand offline. [Quick start](releases/quotawindow/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7a39aeafc233976c8045f7d28273f26eeb3c5385/releases/quotawindow/DeepThan0sSnap-quotawindow-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.37.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ImportLayers v0.1.0.** See which local Python modules depend on one another without running them. [Quick start](releases/importlayers/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4a13ac3478ec6b8ce353cf31bb74247acf1047b4/releases/importlayers/DeepThan0sSnap-importlayers-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.38.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-01-01: Reasoning, coding and agent tasks
+
+ImportLayers reads selected Python files as syntax. It shows which modules to review first, which depend on each other in a cycle, and which come after those cycles. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4a13ac3478ec6b8ce353cf31bb74247acf1047b4/releases/importlayers/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4a13ac3478ec6b8ce353cf31bb74247acf1047b4/releases/importlayers/DeepThan0sSnap-importlayers-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.38.json)
 
 ## DS-CAP-06-02: Microsoft Foundry Fireworks route
 

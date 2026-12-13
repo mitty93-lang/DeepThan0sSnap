@@ -473,6 +473,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7a39aeafc233976c8045f7d28273f26eeb3c5385/releases/quotawindow/DeepThan0sSnap-quotawindow-v0.1.0.zip",
       "sha256": "b61eb302a6ccebf2c0a540304cd8319a41ec089d2b9889eebd56807bad7dfc02",
       "tests_passed": 6
+    },
+    {
+      "id": "importlayers",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-01",
+      "catalogue_title": "Reasoning, coding and agent tasks",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "4a13ac3478ec6b8ce353cf31bb74247acf1047b4",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4a13ac3478ec6b8ce353cf31bb74247acf1047b4/releases/importlayers/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4a13ac3478ec6b8ce353cf31bb74247acf1047b4/releases/importlayers/DeepThan0sSnap-importlayers-v0.1.0.zip",
+      "sha256": "9adeb8e9253ff94788465722ec31b5c9bd5414f723bbdcd619f5e17c9226b830",
+      "tests_passed": 6
     }
   ]
 }
