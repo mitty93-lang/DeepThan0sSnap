@@ -1,0 +1,43 @@
+{
+  "deployment_modeled_input_tpm": {
+    "text": 80
+  },
+  "input_sha256": "11ff912ee175334a7e087809790cfcba94e316852b18e5a706257b2d06288963",
+  "pools": {
+    "data_zone_standard": {
+      "headroom": 200,
+      "limit": 200,
+      "total_allocated": 0
+    },
+    "global_standard": {
+      "headroom": -10,
+      "limit": 100,
+      "total_allocated": 110
+    }
+  },
+  "rejected": 1,
+  "requests": [
+    {
+      "at_second": 0,
+      "available_before": 80,
+      "deployment": "text",
+      "request": 1,
+      "status": "fits_model"
+    },
+    {
+      "at_second": 59,
+      "available_before": 30,
+      "deployment": "text",
+      "request": 2,
+      "status": "over_model_limit"
+    },
+    {
+      "at_second": 60,
+      "available_before": 80,
+      "deployment": "text",
+      "request": 3,
+      "status": "fits_model"
+    }
+  ],
+  "schema": "deepthan0ssnap.quota-window.v1"
+}

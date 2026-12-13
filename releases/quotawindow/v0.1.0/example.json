@@ -1,0 +1,1 @@
+{"pools":{"global_standard":100,"data_zone_standard":200},"deployments":{"text":{"pool":"global_standard","allocated_tpm":110,"model_ceiling_tpm":150,"declared_active_tpm":80}},"requests":[{"at_second":0,"deployment":"text","input_tokens":50},{"at_second":59,"deployment":"text","input_tokens":40},{"at_second":60,"deployment":"text","input_tokens":65}]}
