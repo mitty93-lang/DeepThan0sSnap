@@ -485,6 +485,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4a13ac3478ec6b8ce353cf31bb74247acf1047b4/releases/importlayers/DeepThan0sSnap-importlayers-v0.1.0.zip",
       "sha256": "9adeb8e9253ff94788465722ec31b5c9bd5414f723bbdcd619f5e17c9226b830",
       "tests_passed": 6
+    },
+    {
+      "id": "layoutnote",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4aba859baae516fdd5d367e14bea07ada844a679",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4aba859baae516fdd5d367e14bea07ada844a679/releases/layoutnote/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4aba859baae516fdd5d367e14bea07ada844a679/releases/layoutnote/DeepThan0sSnap-layoutnote-v0.1.0.zip",
+      "sha256": "9bfeeccc1c29a95c34deffd4d2f664d847c4d2081b6248f9a003e908076fd868",
+      "tests_passed": 6
     }
   ]
 }

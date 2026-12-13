@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ImportLayers v0.1.0.** See which local Python modules depend on one another without running them. [Quick start](releases/importlayers/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4a13ac3478ec6b8ce353cf31bb74247acf1047b4/releases/importlayers/DeepThan0sSnap-importlayers-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.38.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: LayoutNote v0.1.0.** Review OCR words with line text, confidence and exact pixel locations. [Quick start](releases/layoutnote/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4aba859baae516fdd5d367e14bea07ada844a679/releases/layoutnote/DeepThan0sSnap-layoutnote-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.39.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-03: OCR layout and confidence
+
+LayoutNote turns Tesseract TSV from a local scan into a line and word review report, with positions and confidence beside the recognized text. It complements the existing Document Text and OCR release. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4aba859baae516fdd5d367e14bea07ada844a679/releases/layoutnote/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4aba859baae516fdd5d367e14bea07ada844a679/releases/layoutnote/DeepThan0sSnap-layoutnote-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.39.json)
 
 ## DS-CAP-01-01: Reasoning, coding and agent tasks
 

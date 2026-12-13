@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-01-01, Reasoning, coding and agent tasks** (ImportLayers: static Python dependency order).
+Latest capability: **DS-CAP-05-03, File parsing and OCR** (LayoutNote: word boxes and confidence review, complementary to existing document extraction).
 
-Next candidate: revisit **DS-CAP-05-03, File parsing and OCR** after live reconciliation; target a distinct user-facing document access gap and preserve the original objective's evidence.
+Next candidate: reconcile catalogue and existing initial coverage; select a distinct offline gap not already verified.
 
 ## Repeatable release loop
 
