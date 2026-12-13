@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-02-01, Consumer chat across web and mobile**. Verified real end-to-end browser chat at 1220-pixel desktop and 390-pixel touch widths, with history reload and clear.
+Latest capability: **DS-CAP-08-04, Provider-specific processing region and data terms**. E.
 
-Next candidate: **DS-CAP-08-04, Provider-specific processing region and data terms**. Build an operational local preflight that applies a user-approved region and data-use contract to exact endpoint records; do not turn the release into a provider comparison.
+Next candidate: **DS-CAP-04-02, Desktop and local-file agent workflows**. Build a reviewed text-file edit workflow using a local model.
 
 ## Repeatable release loop
 

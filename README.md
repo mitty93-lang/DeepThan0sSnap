@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-08-04: Provider-specific processing region and data terms
+
+RegionClasp is an offline deployment gate that matches an exact endpoint to approved region and data-use terms before deployment. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/808c33adeca7c778de38e62d897201a97c6410ed/releases/region-clasp/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/808c33adeca7c778de38e62d897201a97c6410ed/releases/region-clasp/DeepThan0sSnap-region-clasp-v0.1.0.zip)
+
 ## DS-CAP-02-01: Consumer chat across web and mobile
 
 ThreadHarbor offers a responsive local browser chat with reloadable per-browser history and small UTF-8 text attachments. It was replayed against the pinned open model at desktop and narrow touch viewports. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e82c9892b480dadb67f3e30e7936662fa9fa0b93/releases/threadharbor/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e82c9892b480dadb67f3e30e7936662fa9fa0b93/releases/threadharbor/DeepThan0sSnap-threadharbor-v0.1.0.zip)

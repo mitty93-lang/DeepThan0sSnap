@@ -233,6 +233,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e82c9892b480dadb67f3e30e7936662fa9fa0b93/releases/threadharbor/DeepThan0sSnap-threadharbor-v0.1.0.zip",
       "sha256": "ed45f6b7f332d6de3b134ed5bea54c3d2b27bc66ee44294d6f6793a1982998db",
       "tests_passed": 5
+    },
+    {
+      "id": "region-clasp",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-04",
+      "catalogue_title": "Provider-specific processing region and data terms",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "808c33adeca7c778de38e62d897201a97c6410ed",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/808c33adeca7c778de38e62d897201a97c6410ed/releases/region-clasp/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/808c33adeca7c778de38e62d897201a97c6410ed/releases/region-clasp/DeepThan0sSnap-region-clasp-v0.1.0.zip",
+      "sha256": "d9d07e766d4729419fc5eee76dbca0006a11fae1761b68d78116d65c7e8db4d4",
+      "tests_passed": 13
     }
   ]
 }
