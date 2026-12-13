@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: FilterReceipt v0.1.0.** Distinguish saved Foundry content-filter outcomes without repeating text. [Quick start](releases/filterreceipt/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8661ad5a3229978ae3e8147aed116a4fa2c119bd/releases/filterreceipt/DeepThan0sSnap-filterreceipt-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.36.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: QuotaWindow v0.1.0.** Review Foundry Fireworks quota allocations and hypothetical token demand offline. [Quick start](releases/quotawindow/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7a39aeafc233976c8045f7d28273f26eeb3c5385/releases/quotawindow/DeepThan0sSnap-quotawindow-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.37.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-02: Microsoft Foundry Fireworks route
+
+QuotaWindow checks two declared subscription pools separately and shows which hypothetical requests fit a deployment's stated rolling input-token budget, without sending traffic. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/7a39aeafc233976c8045f7d28273f26eeb3c5385/releases/quotawindow/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7a39aeafc233976c8045f7d28273f26eeb3c5385/releases/quotawindow/DeepThan0sSnap-quotawindow-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.37.json)
 
 ## DS-CAP-06-01: Microsoft Foundry Direct from Azure
 

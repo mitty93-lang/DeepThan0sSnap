@@ -461,6 +461,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8661ad5a3229978ae3e8147aed116a4fa2c119bd/releases/filterreceipt/DeepThan0sSnap-filterreceipt-v0.1.0.zip",
       "sha256": "4fe056139926748325d138a4522ff1bf9a8daa22c3d3d372c0a7c31bf1b53a9a",
       "tests_passed": 6
+    },
+    {
+      "id": "quotawindow",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-02",
+      "catalogue_title": "Microsoft Foundry Fireworks route",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "7a39aeafc233976c8045f7d28273f26eeb3c5385",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/7a39aeafc233976c8045f7d28273f26eeb3c5385/releases/quotawindow/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7a39aeafc233976c8045f7d28273f26eeb3c5385/releases/quotawindow/DeepThan0sSnap-quotawindow-v0.1.0.zip",
+      "sha256": "b61eb302a6ccebf2c0a540304cd8319a41ec089d2b9889eebd56807bad7dfc02",
+      "tests_passed": 6
     }
   ]
 }
