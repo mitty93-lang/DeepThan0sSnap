@@ -341,6 +341,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0a3ee70e8d7150800a1151f390bcca0d1e0bffe3/releases/drafttrace/DeepThan0sSnap-drafttrace-v0.1.0.zip",
       "sha256": "f1da8ff5c0510735e4dac35a01aadf55291c4f0882c1cb9760a3373fe0b534a1",
       "tests_passed": 11
+    },
+    {
+      "id": "commandloom",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-09",
+      "catalogue_title": "Named coding-product integrations",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "e0d61d93fb8e7639b6a5742f0eb333990acb3a66",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e0d61d93fb8e7639b6a5742f0eb333990acb3a66/releases/commandloom/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e0d61d93fb8e7639b6a5742f0eb333990acb3a66/releases/commandloom/DeepThan0sSnap-commandloom-v0.1.0.zip",
+      "sha256": "543dff815e608e3b5e2e9084965797c429dd57268aefcf5acab77ec6673a91fa",
+      "tests_passed": 7
     }
   ]
 }

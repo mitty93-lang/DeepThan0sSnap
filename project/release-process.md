@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-04-03, Research, coding and agent-loop workflows** (DraftTrace: pinned citation checks and a human-review sheet).
+Latest capability: **DS-CAP-06-09, Named coding-product integrations** (CommandLoom: OpenCode native static Markdown command packs).
 
-Next candidate: **DS-CAP-06-09, Named coding-product integrations**. Qualify a distinct offline OpenCode configuration or local review integration against current first-party documentation and exact catalogue scope.
+Next candidate: **DS-CAP-07-02, vLLM serving support**. Check exact catalogue and choose a distinct offline serving configuration or model compatibility workflow with a verified executable test.
 
 ## Repeatable release loop
 

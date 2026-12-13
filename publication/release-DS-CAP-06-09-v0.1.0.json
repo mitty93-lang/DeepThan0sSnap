@@ -1,0 +1,21 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "commandloom",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-06-09",
+  "catalogue_title": "Named coding-product integrations",
+  "coverage_state": "initial_functional_coverage",
+  "artifact_commit": "e0d61d93fb8e7639b6a5742f0eb333990acb3a66",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e0d61d93fb8e7639b6a5742f0eb333990acb3a66/releases/commandloom/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e0d61d93fb8e7639b6a5742f0eb333990acb3a66/releases/commandloom/DeepThan0sSnap-commandloom-v0.1.0.zip",
+  "sha256": "543dff815e608e3b5e2e9084965797c429dd57268aefcf5acab77ec6673a91fa",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Generate OpenCode native staged Markdown command packs in .opencode/commands.",
+    "Compile static prompt text and single-scalar YAML metadata; no runtime expansions or changes to existing projects."
+  ],
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "reproducible_zip": true,
+  "verified_artifact_paths": 10,
+  "outside_this_increment": "Other named coding products, OpenCode runtime, model routing or execution."
+}

@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: DraftTrace v0.1.0.** Review a research draft with pinned source text, exact quote locations, and a clear list of evidence gaps. [Quick start](releases/drafttrace/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0a3ee70e8d7150800a1151f390bcca0d1e0bffe3/releases/drafttrace/DeepThan0sSnap-drafttrace-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.26.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: CommandLoom v0.1.0.** Build a reusable OpenCode command pack for human review, without changing an existing project. [Quick start](releases/commandloom/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e0d61d93fb8e7639b6a5742f0eb333990acb3a66/releases/commandloom/DeepThan0sSnap-commandloom-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.27.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-09: Named coding-product integrations
+
+CommandLoom compiles reusable static prompts into native OpenCode project Markdown. It stages the pack separately for inspection and leaves the existing project unchanged. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e0d61d93fb8e7639b6a5742f0eb333990acb3a66/releases/commandloom/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e0d61d93fb8e7639b6a5742f0eb333990acb3a66/releases/commandloom/DeepThan0sSnap-commandloom-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.27.json)
 
 ## DS-CAP-04-03: Research, coding and agent-loop workflows
 
