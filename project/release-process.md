@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-07-04, Prompt encoding and model-specific runtime recipes** (PromptParity: offline paired prompt encoding comparison).
+Latest capability: **DS-CAP-01-02, Native text and image input** (PanelMap: local labeled comparison images and coordinate map).
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 

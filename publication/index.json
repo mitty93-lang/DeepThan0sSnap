@@ -669,6 +669,22 @@
         "Validate RecipeCheck-style capture integrity and compare declared tokenizer revision and budgets.",
         "Locate the exact differing token span and preserve private prompt/token contents in the output."
       ]
+    },
+    {
+      "id": "panelmap",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f3989f71d5f9b15ecffbf9768b29ba6408da6151",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f3989f71d5f9b15ecffbf9768b29ba6408da6151/releases/panelmap/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3989f71d5f9b15ecffbf9768b29ba6408da6151/releases/panelmap/DeepThan0sSnap-panelmap-v0.1.0.zip",
+      "sha256": "0edb4b8bf053fdbafec80ee964cef7d8c130b4022e3918776afcda7d0a4595f6",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Compose up to four local images into labeled comparison panels, honoring orientation and aspect ratio.",
+        "Report exact panel coordinates and source/output hashes; independently decode rendered output pixels."
+      ]
     }
   ]
 }

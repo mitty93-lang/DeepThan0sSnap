@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: PromptParity v0.1.0.** Check whether saved prompt encodings changed before a release. [Quick start](releases/promptparity/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bfda5f8fab857d83b1ddf258febc1a78c437775d/releases/promptparity/DeepThan0sSnap-promptparity-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.50.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: PanelMap v0.1.0.** Turn local comparison images into one labeled attachment. [Quick start](releases/panelmap/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3989f71d5f9b15ecffbf9768b29ba6408da6151/releases/panelmap/DeepThan0sSnap-panelmap-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.51.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-01-02: Make a labeled comparison image
+
+PanelMap combines up to four local images into one attachment with lettered panels, a coordinate map and input hashes. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f3989f71d5f9b15ecffbf9768b29ba6408da6151/releases/panelmap/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3989f71d5f9b15ecffbf9768b29ba6408da6151/releases/panelmap/DeepThan0sSnap-panelmap-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.51.json)
 
 ## DS-CAP-07-04: Detect prompt encoding regressions
 
