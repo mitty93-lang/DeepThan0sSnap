@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: FleetMargin v0.1.0.** Check if overlapping old and new SageMaker fleets fit an entered capacity budget. [Quick start](releases/fleetmargin/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc08e726e5bfe11d6e4b71da9c59bbfe2018f3c6/releases/fleetmargin/DeepThan0sSnap-fleetmargin-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.32.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: DeltaReceipt v0.1.0.** Verify a saved Model Studio text stream and capture receipt locally without repeating the answer. [Quick start](releases/deltareceipt/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/85a07c7aa21ca039c060534ef65ebe532af74942/releases/deltareceipt/DeepThan0sSnap-deltareceipt-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.33.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-04: Alibaba Cloud Model Studio regional inference
+
+DeltaReceipt checks the completion and reported token totals of a saved text stream. Its receipt records output digest, byte count and the region supplied by the operator, without repeating the generated text. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/85a07c7aa21ca039c060534ef65ebe532af74942/releases/deltareceipt/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/85a07c7aa21ca039c060534ef65ebe532af74942/releases/deltareceipt/DeepThan0sSnap-deltareceipt-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.33.json)
 
 ## DS-CAP-06-10: Amazon SageMaker JumpStart deployment
 
