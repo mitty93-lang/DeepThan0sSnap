@@ -1,0 +1,21 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "jobtrace",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-06-07",
+  "catalogue_title": "Hugging Face model distribution and managed jobs",
+  "coverage_state": "initial_functional_coverage",
+  "artifact_commit": "852c2d219c2e45ebfe5988e9a005130fa0b6b56c",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/852c2d219c2e45ebfe5988e9a005130fa0b6b56c/releases/jobtrace/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/852c2d219c2e45ebfe5988e9a005130fa0b6b56c/releases/jobtrace/DeepThan0sSnap-jobtrace-v0.1.0.zip",
+  "sha256": "272d2bb571bfd793a5341aaf7b4bed306ed5589782617ce1c5d13c83967cde85",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Summarize local JSON job inspection snapshots without echoing commands, secrets, environment, owners, URLs or raw job IDs.",
+    "Compare snapshots and calculate exact elapsed queue and running microseconds where timestamps exist."
+  ],
+  "reproducible_zip": true,
+  "verified_artifact_paths": 12,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "outside_this_increment": "Live Hub access and management, execution, model artifact distribution or billing."
+}

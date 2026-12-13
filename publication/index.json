@@ -365,6 +365,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/40e0a43dd72ef3d6b7638928810a418f56c21a00/releases/pagebudget/DeepThan0sSnap-pagebudget-v0.1.0.zip",
       "sha256": "614905d5dfa5baa1ba18d15f92dd926ce846b2e55d2705d16bb6666c7c6cb377",
       "tests_passed": 7
+    },
+    {
+      "id": "jobtrace",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-07",
+      "catalogue_title": "Hugging Face model distribution and managed jobs",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "852c2d219c2e45ebfe5988e9a005130fa0b6b56c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/852c2d219c2e45ebfe5988e9a005130fa0b6b56c/releases/jobtrace/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/852c2d219c2e45ebfe5988e9a005130fa0b6b56c/releases/jobtrace/DeepThan0sSnap-jobtrace-v0.1.0.zip",
+      "sha256": "272d2bb571bfd793a5341aaf7b4bed306ed5589782617ce1c5d13c83967cde85",
+      "tests_passed": 7
     }
   ]
 }
