@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-01-05, Model identifier and lifecycle mapping**. Offline provider-and-deployment-scoped alias and retirement checks.
+Latest capability: **DS-CAP-07-04, Prompt encoding and model-specific runtime recipes**. Local text-only prompt encoding for a pinned tokenizer.
 
-Next candidate: **DS-CAP-07-04, Prompt encoding and model-specific runtime recipes**. Verify an exact versioned chat template and build a local message-to-token qualification tool without invoking arbitrary model code.
+Next candidate: **DS-CAP-01-04, Open-weight model distribution**. Qualify a fully open, versioned checkpoint with exact files and a clean local load; use only redistributable components and document the verification.
 
 ## Repeatable release loop
 

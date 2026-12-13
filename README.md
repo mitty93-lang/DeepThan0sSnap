@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-07-04: Prompt encoding and model-specific runtime recipes
+
+RecipeCheck matches ordinary text prompts to a pinned DeepSeek tokenizer, checks an explicit inference budget and parses a completed plain-text reply. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/7e4eac4191d5eb58fba52dad05780fb96637bcdf/releases/recipe-check/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7e4eac4191d5eb58fba52dad05780fb96637bcdf/releases/recipe-check/DeepThan0sSnap-recipe-check-v0.1.0.zip)
+
 ## DS-CAP-01-05: Model identifier and lifecycle mapping
 
 VersionRoute resolves dated model names to pinned snapshots, distinguishes retired or unrecorded routes, and checks selected protocols and features against an approved catalogue. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f163eddb9199b3a09b41a394d72976c16ad68de4/releases/version-route/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f163eddb9199b3a09b41a394d72976c16ad68de4/releases/version-route/DeepThan0sSnap-version-route-v0.1.0.zip)

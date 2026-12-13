@@ -113,6 +113,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f163eddb9199b3a09b41a394d72976c16ad68de4/releases/version-route/DeepThan0sSnap-version-route-v0.1.0.zip",
       "sha256": "095751b9fd600bd3b2f4b5d5c5f25bcc95283d8bf85b13126bc67cee04c52b06",
       "tests_passed": 13
+    },
+    {
+      "id": "recipe-check",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-04",
+      "catalogue_title": "Prompt encoding and model-specific runtime recipes",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "7e4eac4191d5eb58fba52dad05780fb96637bcdf",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/7e4eac4191d5eb58fba52dad05780fb96637bcdf/releases/recipe-check/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7e4eac4191d5eb58fba52dad05780fb96637bcdf/releases/recipe-check/DeepThan0sSnap-recipe-check-v0.1.0.zip",
+      "sha256": "6dbc5053cc7230671899d3dcf4bd2a3394609a79a73612fef39037bfc418f722",
+      "tests_passed": 13
     }
   ]
 }
