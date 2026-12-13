@@ -1,5 +1,7 @@
 # Release process
 
-Start from the live catalogue and release ledger. Select a distinct, useful research workflow, verify important facts with primary sources, and ship tested end-to-end software. Explain the tool in a plain-language About section and give a tested Quick start. Publish the original source and a reproducible ZIP, verify immutable Git blobs and archive SHA-256, and retain an exact release receipt. Preserve source attribution and third-party rights. Treat catalogue listings as citations rather than guarantees of a provider's current behavior.
+Use the catalogue as an open-source build queue. Select a materially distinct listed capability and ship original, working software people can run. Cite provider documentation to understand the intended task, preserve stable catalogue IDs and upstream rights, and retain the catalogue as project evidence. A provider directory, pricing comparison, or catalogue refresh does not count as delivering a capability.
 
-Next candidate: compare dated public provider model-route references and represent conflicting model IDs without claiming authenticated routing.
+Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
+
+First intended capability: **DS-CAP-05-03, file parsing and OCR**. Build an offline document-to-structured-text workflow with page-level output and a local OCR fallback. Preserve older releases and the intake snapshot as historical groundwork.
