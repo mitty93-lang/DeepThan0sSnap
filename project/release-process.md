@@ -7,3 +7,13 @@ Publish runnable source and a reproducible ZIP, with a plain-language About, tes
 Latest capability: **DS-CAP-05-03, File parsing and OCR**. The release ledger records initial local coverage.
 
 Next candidate: **DS-CAP-05-05, Speech-to-text and text-to-speech APIs**. Refresh the exact entry and its linked requirements before choosing an independently usable local implementation.
+
+## Repeatable release loop
+
+1. Recover the live configuration, catalogue, release ledger and any tested candidate awaiting publication. Select an exact uncovered or partially covered catalogue ID and name what this release will implement.
+2. Research the relevant primary sources, design and build usable software, then run its real entry point on representative inputs. Repair defects and repeat the applicable positive, negative, regression and integration tests.
+3. Package versioned source, plain-language documentation, dependency and rights records, executable examples, test evidence and SHA-256 checksums. Rerun the quick start from a clean extract.
+4. Publish source and package to the canonical repository without force. Verify immutable file and package readback, record coverage and remaining work, and update the README, catalogue, release ledger and discovery index.
+5. Start the next distinct in-catalogue objective while enough time remains to finish and verify it. If a run is interrupted, preserve the tested candidate and exact next action. Resume from that checkpoint without repeating work or claiming an unverified release.
+
+Methodology: RIVERS records scope and evidence; KAIROS guides research and design; ATHOS handles build and recovery; ALETHEIA verifies behavior and publication. Optional external indexing does not delay a finished release.

@@ -20,3 +20,5 @@ python intake.py export snapshot-v1.0.0.json --kind offering --with-sources
 The intake package lets you inspect the source catalogue. It is groundwork for the build queue, not an implementation of the listed AI capabilities. The project now records initial functional coverage for local file parsing and OCR. [Release source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cb7e2a01c5058713061235a58f32df38bf599bcf/releases/intake/v0.1.0) · [Release ledger](publication/index.json) · [Attribution and rights](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cb7e2a01c5058713061235a58f32df38bf599bcf/releases/intake/v0.1.0/NOTICE)
 
 Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.**
+
+[Release workflow](project/release-process.md) · [Discovery index](llms.txt)

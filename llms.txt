@@ -1,0 +1,11 @@
+# DeepThan0sSnap
+
+Working open-source software built from the project's supplied AI capability catalogue. Each release is mapped to an exact catalogue ID.
+
+- [Project and quick start](README.md)
+- [Release workflow](project/release-process.md)
+- [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
+- [Coverage record](publication/coverage-v0.1.0.json)
+- [Release ledger and SHA-256](publication/index.json)
+- [DS-CAP-05-03: File parsing and OCR source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/v0.1.0)
+- [DS-CAP-05-03: File parsing and OCR ZIP](https://github.com/mitty93-lang/DeepThan0sSnap/blob/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/DeepThan0sSnap-document-ocr-v0.1.0.zip)
