@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TierCompare v0.1.0.** Compare paired Fireworks inference timing records without making provider calls. [Quick start](releases/tiercompare/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/12bcba1b6a881df7db81964804c301fa8c06c865/releases/tiercompare/DeepThan0sSnap-tiercompare-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.35.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: FilterReceipt v0.1.0.** Distinguish saved Foundry content-filter outcomes without repeating text. [Quick start](releases/filterreceipt/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8661ad5a3229978ae3e8147aed116a4fa2c119bd/releases/filterreceipt/DeepThan0sSnap-filterreceipt-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.36.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-01: Microsoft Foundry Direct from Azure
+
+FilterReceipt reviews saved non-streaming responses for prompt blocks, interrupted completions and missing filter information without repeating message or error text. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/8661ad5a3229978ae3e8147aed116a4fa2c119bd/releases/filterreceipt/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8661ad5a3229978ae3e8147aed116a4fa2c119bd/releases/filterreceipt/DeepThan0sSnap-filterreceipt-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.36.json)
 
 ## DS-CAP-06-05: Fireworks serverless and dedicated inference
 

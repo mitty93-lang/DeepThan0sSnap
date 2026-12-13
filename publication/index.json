@@ -449,6 +449,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/12bcba1b6a881df7db81964804c301fa8c06c865/releases/tiercompare/DeepThan0sSnap-tiercompare-v0.1.0.zip",
       "sha256": "83d2dbedb98a1ded3b39294dcd299bbb96c199e0786f53f6bb1fe6aec3ee1aaf",
       "tests_passed": 6
+    },
+    {
+      "id": "filterreceipt",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-01",
+      "catalogue_title": "Microsoft Foundry Direct from Azure",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "8661ad5a3229978ae3e8147aed116a4fa2c119bd",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/8661ad5a3229978ae3e8147aed116a4fa2c119bd/releases/filterreceipt/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8661ad5a3229978ae3e8147aed116a4fa2c119bd/releases/filterreceipt/DeepThan0sSnap-filterreceipt-v0.1.0.zip",
+      "sha256": "4fe056139926748325d138a4522ff1bf9a8daa22c3d3d372c0a7c31bf1b53a9a",
+      "tests_passed": 6
     }
   ]
 }
