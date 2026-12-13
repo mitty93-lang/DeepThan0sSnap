@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-03-02: Anthropic Messages API compatibility
+
+ReplyLoom provides a local text Messages endpoint and an exact input-token counter. The official Anthropic Python SDK ran both endpoints against the pinned open model. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/edb19161999584077962c7bb65420387ad372cf3/releases/replyloom/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/edb19161999584077962c7bb65420387ad372cf3/releases/replyloom/DeepThan0sSnap-replyloom-v0.1.0.zip)
+
 ## DS-CAP-01-02: Native text and image input
 
 ChromaLens answers questions about local PNG and JPEG files in batches with a pinned, open SmolVLM checkpoint. Each response includes its image hash and runtime revision. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/657e6f3348f030e61fe79f09d6eeffabb25a5c02/releases/chromalens/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/657e6f3348f030e61fe79f09d6eeffabb25a5c02/releases/chromalens/DeepThan0sSnap-chromalens-v0.1.0.zip)

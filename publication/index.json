@@ -197,6 +197,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/657e6f3348f030e61fe79f09d6eeffabb25a5c02/releases/chromalens/DeepThan0sSnap-chromalens-v0.1.0.zip",
       "sha256": "95a2bbc7cbd1f0150074916add3dfaaead19581fe866f9c7f0798b1e363bac3a",
       "tests_passed": 9
+    },
+    {
+      "id": "replyloom",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-02",
+      "catalogue_title": "Anthropic Messages API compatibility",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "edb19161999584077962c7bb65420387ad372cf3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/edb19161999584077962c7bb65420387ad372cf3/releases/replyloom/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/edb19161999584077962c7bb65420387ad372cf3/releases/replyloom/DeepThan0sSnap-replyloom-v0.1.0.zip",
+      "sha256": "7c64b9345004bcd172d4d32d6cadb2f8c0eb15a7d0ef8a28a1dc066380bdbd86",
+      "tests_passed": 11
     }
   ]
 }

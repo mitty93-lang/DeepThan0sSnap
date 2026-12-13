@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-01-02, Native text and image input**. Verified actual local visual question answering across PNG and JPEG using the complete pinned SmolVLM and vision projector.
+Latest capability: **DS-CAP-03-02, Anthropic Messages API compatibility**. Verified the Anthropic Python SDK on local Messages creation and token counting with the same real tokenizer.
 
-Next candidate: **DS-CAP-03-02, Anthropic Messages API compatibility**. Build and verify a local text Messages endpoint using a pinned open checkpoint; do not contact a hosted endpoint.
+Next candidate: **DS-CAP-05-02, Multi-step search, page fetch and URL reading**. Implement and verify bounded public Wikimedia research and revision-linked reading without hosted inference.
 
 ## Repeatable release loop
 
