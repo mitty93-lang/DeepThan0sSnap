@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: JobTrace v0.1.0.** Review saved Hugging Face Jobs snapshots for status and elapsed time without connecting to the service. [Quick start](releases/jobtrace/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/852c2d219c2e45ebfe5988e9a005130fa0b6b56c/releases/jobtrace/DeepThan0sSnap-jobtrace-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.29.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ArchMatch v0.1.0.** See whether a local model names an architecture recorded in the supplied SGLang release evidence. [Quick start](releases/archmatch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/243f1ac5b4f41f9d36f143329e9ac9b4754a8acf/releases/archmatch/DeepThan0sSnap-archmatch-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.30.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-07-03: SGLang serving compatibility status
+
+ArchMatch checks a model's declared architectures against selected native SGLang release sources. Its report links matches and flags configuration details that still need review; no model is loaded. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/243f1ac5b4f41f9d36f143329e9ac9b4754a8acf/releases/archmatch/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/243f1ac5b4f41f9d36f143329e9ac9b4754a8acf/releases/archmatch/DeepThan0sSnap-archmatch-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.30.json)
 
 ## DS-CAP-06-07: Hugging Face model distribution and managed jobs
 

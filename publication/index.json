@@ -377,6 +377,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/852c2d219c2e45ebfe5988e9a005130fa0b6b56c/releases/jobtrace/DeepThan0sSnap-jobtrace-v0.1.0.zip",
       "sha256": "272d2bb571bfd793a5341aaf7b4bed306ed5589782617ce1c5d13c83967cde85",
       "tests_passed": 7
+    },
+    {
+      "id": "archmatch",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-03",
+      "catalogue_title": "SGLang serving compatibility status",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "243f1ac5b4f41f9d36f143329e9ac9b4754a8acf",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/243f1ac5b4f41f9d36f143329e9ac9b4754a8acf/releases/archmatch/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/243f1ac5b4f41f9d36f143329e9ac9b4754a8acf/releases/archmatch/DeepThan0sSnap-archmatch-v0.1.0.zip",
+      "sha256": "756b6f655dce1581f9a06e7a811901bcae378f34a88dfeed30a9ede6d6bb594d",
+      "tests_passed": 6
     }
   ]
 }

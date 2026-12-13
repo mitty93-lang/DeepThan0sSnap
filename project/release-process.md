@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-06-07, Hugging Face model distribution and managed jobs** (JobTrace: offline inspection snapshots and comparison).
+Latest capability: **DS-CAP-07-03, SGLang serving compatibility status** (ArchMatch: exact architecture evidence from local configuration).
 
-Next candidate: **DS-CAP-07-03, SGLang serving compatibility status**. Reconcile the exact catalogue and official version evidence; choose a distinct, executable offline compatibility workflow.
+Next candidate: **DS-CAP-06-06, OpenRouter multi-provider aggregation**. Confirm exact live state and choose a distinct, useful offline capability; authenticate or make no provider calls in an offline qualification.
 
 ## Repeatable release loop
 
