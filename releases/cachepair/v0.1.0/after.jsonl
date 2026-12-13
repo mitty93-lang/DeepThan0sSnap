@@ -1,0 +1,2 @@
+{"id":"long","route":"demo","model":"demo-model","revision":"r1","status":"complete","usage":{"prompt_tokens":900,"prompt_cache_hit_tokens":600,"prompt_cache_miss_tokens":300}}
+{"id":"short","route":"demo","model":"demo-model","revision":"r1","status":"complete","usage":{"prompt_tokens":100,"prompt_cache_hit_tokens":100,"prompt_cache_miss_tokens":0}}
