@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-06-06, OpenRouter multi-provider aggregation** (RouteProof: offline reviewed provider preferences).
+Latest capability: **DS-CAP-06-10, Amazon SageMaker JumpStart deployment** (FleetMargin: local blue/green capacity check).
 
-Next candidate: **DS-CAP-06-10, Amazon SageMaker JumpStart deployment**. Reconcile the live state and choose a distinct offline workflow using first-party documentation, without cloud credentials or provisioning.
+Next candidate: **DS-CAP-06-04, Alibaba Cloud Model Studio regional inference**. Reconcile the exact catalogue and qualify a distinct offline compatibility or artifact workflow based on first-party evidence.
 
 ## Repeatable release loop
 

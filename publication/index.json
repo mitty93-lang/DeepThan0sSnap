@@ -401,6 +401,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/659c59ae7d1288702939c9e19b0c5f6ed7ee9067/releases/routeproof/DeepThan0sSnap-routeproof-v0.1.0.zip",
       "sha256": "f7b750054283aaee0abe94d05e652de91f72ade99cd7ed1f9c6f9b9a76ae2220",
       "tests_passed": 6
+    },
+    {
+      "id": "fleetmargin",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-10",
+      "catalogue_title": "Amazon SageMaker JumpStart deployment",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "fc08e726e5bfe11d6e4b71da9c59bbfe2018f3c6",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/fc08e726e5bfe11d6e4b71da9c59bbfe2018f3c6/releases/fleetmargin/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc08e726e5bfe11d6e4b71da9c59bbfe2018f3c6/releases/fleetmargin/DeepThan0sSnap-fleetmargin-v0.1.0.zip",
+      "sha256": "b9960c8144a4d5af54c5787f54cac82e1d02a8e687b16bcda71b17918931886d",
+      "tests_passed": 6
     }
   ]
 }

@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: RouteProof v0.1.0.** Draft a provider shortlist from reviewed capability data without sending a prompt. [Quick start](releases/routeproof/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/659c59ae7d1288702939c9e19b0c5f6ed7ee9067/releases/routeproof/DeepThan0sSnap-routeproof-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.31.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: FleetMargin v0.1.0.** Check if overlapping old and new SageMaker fleets fit an entered capacity budget. [Quick start](releases/fleetmargin/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc08e726e5bfe11d6e4b71da9c59bbfe2018f3c6/releases/fleetmargin/DeepThan0sSnap-fleetmargin-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.32.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-10: Amazon SageMaker JumpStart deployment
+
+FleetMargin compares the instance counts before, during and after a planned blue/green update and distinguishes a quota shortfall from an unknown limit. It runs without contacting AWS. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fc08e726e5bfe11d6e4b71da9c59bbfe2018f3c6/releases/fleetmargin/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc08e726e5bfe11d6e4b71da9c59bbfe2018f3c6/releases/fleetmargin/DeepThan0sSnap-fleetmargin-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.32.json)
 
 ## DS-CAP-06-06: OpenRouter multi-provider aggregation
 
