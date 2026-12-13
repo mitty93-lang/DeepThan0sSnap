@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ThreadPocket v0.1.0.** Make a portable reading copy of a supplied chat transcript. [Quick start](releases/threadpocket/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/96e568572be75efd84251c37c8eafce465ce7c23/releases/threadpocket/DeepThan0sSnap-threadpocket-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.47.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ReviewWindow v0.1.0.** Plan the highest-priority nonoverlapping human reviews before booking. [Quick start](releases/reviewwindow/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e/releases/reviewwindow/DeepThan0sSnap-reviewwindow-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.48.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-04-04: Compare candidate human review windows
+
+ReviewWindow proposes the highest-priority fixed time slots within supplied reviewer availability and explains conflicts. It never books or approves appointments. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e/releases/reviewwindow/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e/releases/reviewwindow/DeepThan0sSnap-reviewwindow-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.48.json)
 
 ## DS-CAP-02-01: Save a clean reading copy of a conversation
 

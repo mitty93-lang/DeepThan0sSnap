@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-02-01, Consumer chat across web and mobile** (ThreadPocket: export a portable local transcript reading copy).
+Latest capability: **DS-CAP-04-04, Experimental scheduling, teams, voice and approval** (ReviewWindow: offline human review time-slot proposal).
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 

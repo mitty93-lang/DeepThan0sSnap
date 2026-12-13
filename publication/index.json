@@ -621,6 +621,22 @@
         "Export operator-supplied consumer-chat records as inert readable HTML or plain text.",
         "Omit explicit exchanges, retain their original numbering in the included remainder, and encode markup-looking text literally."
       ]
+    },
+    {
+      "id": "reviewwindow",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-04",
+      "catalogue_title": "Experimental scheduling, teams, voice and approval",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e/releases/reviewwindow/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e/releases/reviewwindow/DeepThan0sSnap-reviewwindow-v0.1.0.zip",
+      "sha256": "9f2ee0c27eb439fe06efd85af3db6b5c8f8c17c7fe4acf58182a6282c29a32b3",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Select maximum-priority fixed review candidates inside declared reviewer availability.",
+        "Report excluded windows, their conflicts and lack of available time without booking anything."
+      ]
     }
   ]
 }
