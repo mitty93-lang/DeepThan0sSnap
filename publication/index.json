@@ -209,6 +209,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/edb19161999584077962c7bb65420387ad372cf3/releases/replyloom/DeepThan0sSnap-replyloom-v0.1.0.zip",
       "sha256": "7c64b9345004bcd172d4d32d6cadb2f8c0eb15a7d0ef8a28a1dc066380bdbd86",
       "tests_passed": 11
+    },
+    {
+      "id": "citespindle",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-02",
+      "catalogue_title": "Multi-step search, page fetch and URL reading",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "a9805e82c1b9d50a34dc6057fc490941b527c22d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a9805e82c1b9d50a34dc6057fc490941b527c22d/releases/citespindle/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a9805e82c1b9d50a34dc6057fc490941b527c22d/releases/citespindle/DeepThan0sSnap-citespindle-v0.1.0.zip",
+      "sha256": "4dbef7e0a3600e8bc693a30b9130f10a90ba6d409b8497baa87c41b7155fa673",
+      "tests_passed": 8
     }
   ]
 }

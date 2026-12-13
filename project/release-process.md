@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-03-02, Anthropic Messages API compatibility**. Verified the Anthropic Python SDK on local Messages creation and token counting with the same real tokenizer.
+Latest capability: **DS-CAP-05-02, Multi-step search, page fetch and URL reading**. Verified real MediaWiki REST search, direct URL reading and a linked second hop with immutable citation and attribution.
 
-Next candidate: **DS-CAP-05-02, Multi-step search, page fetch and URL reading**. Implement and verify bounded public Wikimedia research and revision-linked reading without hosted inference.
+Next candidate: **DS-CAP-02-01, Consumer chat across web and mobile**. Qualify a responsive, private conversation UI and real local inference across desktop and narrow mobile viewports.
 
 ## Repeatable release loop
 
