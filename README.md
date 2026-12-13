@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: DeltaReceipt v0.1.0.** Verify a saved Model Studio text stream and capture receipt locally without repeating the answer. [Quick start](releases/deltareceipt/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/85a07c7aa21ca039c060534ef65ebe532af74942/releases/deltareceipt/DeepThan0sSnap-deltareceipt-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.33.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: BatchJoin v0.1.0.** Check whether a saved Vertex AI batch output accounts for every input row. [Quick start](releases/batchjoin/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/24fe4e60ace6fee1bcf91f55bbdee1c10e5cc231/releases/batchjoin/DeepThan0sSnap-batchjoin-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.34.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-03: Google Cloud managed and self-deployment routes
+
+BatchJoin matches saved Vertex AI outputs to their original request keys. It finds failed or missing results, repeated output and unexpected keys without printing the underlying features or predictions. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/24fe4e60ace6fee1bcf91f55bbdee1c10e5cc231/releases/batchjoin/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/24fe4e60ace6fee1bcf91f55bbdee1c10e5cc231/releases/batchjoin/DeepThan0sSnap-batchjoin-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.34.json)
 
 ## DS-CAP-06-04: Alibaba Cloud Model Studio regional inference
 
