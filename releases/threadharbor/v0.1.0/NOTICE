@@ -1,0 +1,4 @@
+DeepThan0sSnap ThreadHarbor v0.1.0. Catalogue DS-CAP-02-01, Consumer chat across web and mobile.
+Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Original engineering assistance: Clue (ChatGPT).
+Local runtime lifecycle adapted from DeepThan0sSnap ChromaLens and ReplyLoom (MIT). Uses separately distributed llama.cpp b12977 (MIT) and SmolLM2-135M-Instruct (Apache-2.0; Hugging Face TB and GGUF quantization by bartowski). Playwright and Google Chrome for Testing are optional test dependencies. The release does not include model weights, browser binaries or credentials.
