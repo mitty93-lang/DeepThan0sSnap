@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-01-02: Native text and image input
+
+ChromaLens answers questions about local PNG and JPEG files in batches with a pinned, open SmolVLM checkpoint. Each response includes its image hash and runtime revision. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/657e6f3348f030e61fe79f09d6eeffabb25a5c02/releases/chromalens/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/657e6f3348f030e61fe79f09d6eeffabb25a5c02/releases/chromalens/DeepThan0sSnap-chromalens-v0.1.0.zip)
+
 ## DS-CAP-03-01: OpenAI-format chat and Responses APIs
 
 TextDock serves two synchronous local HTTP text protocols using a verified SmolLM2 CPU checkpoint. It distinguishes completed and token-limited responses without hosted credentials. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/58075beaa047e4db3c042481b26d9c3078e273ad/releases/textdock/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/58075beaa047e4db3c042481b26d9c3078e273ad/releases/textdock/DeepThan0sSnap-textdock-v0.1.0.zip)

@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-03-01, OpenAI-format chat and Responses APIs**. Verified actual local text inference through Chat Completions and Responses request and output shapes.
+Latest capability: **DS-CAP-01-02, Native text and image input**. Verified actual local visual question answering across PNG and JPEG using the complete pinned SmolVLM and vision projector.
 
-Next candidate: **DS-CAP-01-02, Native text and image input**. Read the exact selected catalogue requirements, qualify a version-pinned open multimodal runtime and verify local image-plus-text input without contacting hosted inference.
+Next candidate: **DS-CAP-03-02, Anthropic Messages API compatibility**. Build and verify a local text Messages endpoint using a pinned open checkpoint; do not contact a hosted endpoint.
 
 ## Repeatable release loop
 

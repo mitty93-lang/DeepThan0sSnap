@@ -1,0 +1,16 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "chromalens",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "initial_functional_coverage",
+  "artifact_commit": "657e6f3348f030e61fe79f09d6eeffabb25a5c02",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/657e6f3348f030e61fe79f09d6eeffabb25a5c02/releases/chromalens/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/657e6f3348f030e61fe79f09d6eeffabb25a5c02/releases/chromalens/DeepThan0sSnap-chromalens-v0.1.0.zip",
+  "sha256": "95a2bbc7cbd1f0150074916add3dfaaead19581fe866f9c7f0798b1e363bac3a",
+  "tests_passed": 9,
+  "cycle": "2026-12-13T06:25:00Z",
+  "verified_artifact_paths": 14,
+  "reproducible_zip": true
+}
