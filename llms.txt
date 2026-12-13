@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.23.json)
+- [Coverage record](publication/coverage-v0.1.24.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: File parsing and OCR source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/v0.1.0)
 - [DS-CAP-05-03: File parsing and OCR ZIP](https://github.com/mitty93-lang/DeepThan0sSnap/blob/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/DeepThan0sSnap-document-ocr-v0.1.0.zip)
@@ -55,3 +55,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **PanelQuilt v0.1.0 (DS-CAP-04-01, Plugin-based agent harness)**: Reviewed data-only plugin manifests and approved, bounded built-in actions over local document text. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/DeepThan0sSnap-panelquilt-v0.1.0.zip) · 10 tests passed.
 - [DS-CAP-06-08: ShardLoom source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c/releases/shardloom/v0.1.0)
 - [DS-CAP-06-08: ShardLoom ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c/releases/shardloom/DeepThan0sSnap-shardloom-v0.1.0.zip)
+- [DS-CAP-04-04: RosterGate source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/v0.1.0)
+- [DS-CAP-04-04: RosterGate ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/DeepThan0sSnap-rostergate-v0.1.0.zip)

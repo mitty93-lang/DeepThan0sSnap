@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-04-04: Experimental scheduling, teams, voice and approval
+
+RosterGate shows recurring local team work, prerequisites, and scoped approvals. It produces a read-only queue for people to use. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/DeepThan0sSnap-rostergate-v0.1.0.zip)
+
 ## DS-CAP-06-08: ModelScope checkpoint distribution
 
 ShardLoom plans and stages public ModelScope checkpoints as data, checks exact file sizes and SHA-256 digests, and validates the weight index before completing a snapshot. Qualification covered live metadata and complete local weight fixtures. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c/releases/shardloom/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c/releases/shardloom/DeepThan0sSnap-shardloom-v0.1.0.zip)

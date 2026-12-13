@@ -305,6 +305,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c/releases/shardloom/DeepThan0sSnap-shardloom-v0.1.0.zip",
       "sha256": "d718ceb00a20c0c7c05314cd492d1f15904c4a4e282c5019211b118bee6746df",
       "tests_passed": 12
+    },
+    {
+      "id": "rostergate",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-04",
+      "catalogue_title": "Experimental scheduling, teams, voice and approval",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "b97d8d110baadc5c40ca8a77d1ed33cca02f234c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/DeepThan0sSnap-rostergate-v0.1.0.zip",
+      "sha256": "dad744775d834f24896eae33932f8c710b0a9e5efb7433af50187fe668a4e0a8",
+      "tests_passed": 10
     }
   ]
 }
