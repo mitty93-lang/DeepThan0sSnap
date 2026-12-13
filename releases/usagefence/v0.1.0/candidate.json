@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "id": "rec-a",
+      "subject": "unit-1",
+      "content_sha256": "55f6f7055733f181dfb175dbb63bc510ff802b99b6fd56c50687c9c727f99c59",
+      "split": "train"
+    },
+    {
+      "id": "rec-b",
+      "subject": "unit-1",
+      "content_sha256": "13702ba5bde70d277d1fb05c7ca9c1d346ace33c702e8ed27204e33ee18e8f09",
+      "split": "validation"
+    },
+    {
+      "id": "rec-c",
+      "subject": "unit-2",
+      "content_sha256": "13702ba5bde70d277d1fb05c7ca9c1d346ace33c702e8ed27204e33ee18e8f09",
+      "split": "train"
+    },
+    {
+      "id": "rec-z",
+      "subject": "unit-3",
+      "content_sha256": "3d244a4c61ab398c4a04099f07c6ffbb65554634e2d88587cd7ec51c804656d6",
+      "split": "test"
+    }
+  ]
+}
