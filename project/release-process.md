@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-03-05, Thinking mode and reasoning-effort control**. Verified actual pinned Qwen3 modes: off, 32-token brief and 128-token extended settings.
+Latest capability: **DS-CAP-01-03, Long-context inference**. Verified evaluation of all 5,986 input tokens under an 8,192-token context, rejecting the same input at 4,096 instead of truncating it.
 
-Next candidate: **DS-CAP-01-03, Long-context inference**. Verify full document token accounting and a reserved output budget on a tested local model.
+Next candidate: **DS-CAP-04-01, Plugin-based agent harness**. Check the precise plugin boundary and implement independent bounded data-only extensions; no arbitrary execution.
 
 ## Repeatable release loop
 

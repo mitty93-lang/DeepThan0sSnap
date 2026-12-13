@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-01-03: Long-context inference
+
+ContextSpindle verifies that every token in a long text prompt reaches the local model, reserves output space, and rejects inputs that would be truncated. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/471833783a19076f8025f9b4bc5dfe67751597a0/releases/context-spindle/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/471833783a19076f8025f9b4bc5dfe67751597a0/releases/context-spindle/DeepThan0sSnap-context-spindle-v0.1.0.zip)
+
 ## DS-CAP-03-05: Thinking mode and reasoning-effort control
 
 ThoughtDial runs the same prompt with explicit local reasoning budgets and reports the final answers, usage, and re-tokenized thinking counts. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cf7e50d3ff4e69fb911d714d7db18059e6637b62/releases/thought-dial/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cf7e50d3ff4e69fb911d714d7db18059e6637b62/releases/thought-dial/DeepThan0sSnap-thought-dial-v0.1.0.zip)

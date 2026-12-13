@@ -269,6 +269,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cf7e50d3ff4e69fb911d714d7db18059e6637b62/releases/thought-dial/DeepThan0sSnap-thought-dial-v0.1.0.zip",
       "sha256": "7322a5f743badd9d31f0f2944aa01b2da9ccb6a16ba240bffe3233b88230e947",
       "tests_passed": 4
+    },
+    {
+      "id": "context-spindle",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-03",
+      "catalogue_title": "Long-context inference",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "471833783a19076f8025f9b4bc5dfe67751597a0",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/471833783a19076f8025f9b4bc5dfe67751597a0/releases/context-spindle/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/471833783a19076f8025f9b4bc5dfe67751597a0/releases/context-spindle/DeepThan0sSnap-context-spindle-v0.1.0.zip",
+      "sha256": "dbd919b151ac008924e5163dab9e02e7fa7844bb277c8f77b5024cf086c34a74",
+      "tests_passed": 4
     }
   ]
 }
