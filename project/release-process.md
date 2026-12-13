@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-01-04, Open-weight model distribution**. Local verification, packaging and CPU load of a pinned open reference checkpoint.
+Latest capability: **DS-CAP-03-06, Fill-in-the-middle completion**. Verified local non-thinking fill-in-the-middle generation on benign Python and plain text.
 
-Next candidate: **DS-CAP-03-06, Fill-in-the-middle completion**. Qualify a pinned licensed runtime and a bounded offline text-editing workflow; use only benign fixtures and tested capabilities.
+Next candidate: **DS-CAP-08-03, Consumer-service data collection and model-improvement use**. Build a local consent and purpose gate for app data proposed for model-improvement use; test withdrawal and export boundaries using public rules and benign fixtures.
 
 ## Repeatable release loop
 

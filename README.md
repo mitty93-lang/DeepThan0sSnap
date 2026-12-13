@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-03-06: Fill-in-the-middle completion
+
+GapFill uses a pinned local CPU model to fill a missing expression or text between two specified fragments. It preserves the original surroundings and writes candidate output only to a new file. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/865e31a2cf473ba348cb11f55022eff69b12aac1/releases/gapfill/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/865e31a2cf473ba348cb11f55022eff69b12aac1/releases/gapfill/DeepThan0sSnap-gapfill-v0.1.0.zip)
+
 ## DS-CAP-01-04: Open-weight model distribution
 
 CheckpointCrate lets operators verify and install a complete offline open-weight checkpoint package and reproduce a CPU inference check. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e0045adcb9c165f1fb676dddbce699d94de0e6ff/releases/checkpoint-crate/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e0045adcb9c165f1fb676dddbce699d94de0e6ff/releases/checkpoint-crate/DeepThan0sSnap-checkpoint-crate-v0.1.0.zip)

@@ -137,6 +137,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e0045adcb9c165f1fb676dddbce699d94de0e6ff/releases/checkpoint-crate/DeepThan0sSnap-checkpoint-crate-v0.1.0.zip",
       "sha256": "c6f3b187654874febeecd08432e81b49edcfef7bb4410b5e8345a4b2aaf48023",
       "tests_passed": 11
+    },
+    {
+      "id": "gapfill",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-06",
+      "catalogue_title": "Fill-in-the-middle completion",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "865e31a2cf473ba348cb11f55022eff69b12aac1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/865e31a2cf473ba348cb11f55022eff69b12aac1/releases/gapfill/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/865e31a2cf473ba348cb11f55022eff69b12aac1/releases/gapfill/DeepThan0sSnap-gapfill-v0.1.0.zip",
+      "sha256": "2d369232e9c82234148573bc07496a2f55c54a22a00faff34c41773c8c198a70",
+      "tests_passed": 12
     }
   ]
 }
