@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-08-03: Consumer-service data collection and model-improvement use
+
+ConsentLane applies recorded app consent, withdrawal, product scope and retention rules before creating a local model-improvement export. Its decision report omits user text and subject IDs. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/487488250154da5bb97a42e2a87c00acdaf1effd/releases/consent-lane/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/487488250154da5bb97a42e2a87c00acdaf1effd/releases/consent-lane/DeepThan0sSnap-consent-lane-v0.1.0.zip)
+
 ## DS-CAP-03-06: Fill-in-the-middle completion
 
 GapFill uses a pinned local CPU model to fill a missing expression or text between two specified fragments. It preserves the original surroundings and writes candidate output only to a new file. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/865e31a2cf473ba348cb11f55022eff69b12aac1/releases/gapfill/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/865e31a2cf473ba348cb11f55022eff69b12aac1/releases/gapfill/DeepThan0sSnap-gapfill-v0.1.0.zip)

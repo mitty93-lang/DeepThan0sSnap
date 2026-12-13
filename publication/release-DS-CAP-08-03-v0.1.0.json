@@ -1,0 +1,16 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "consent-lane",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-08-03",
+  "catalogue_title": "Consumer-service data collection and model-improvement use",
+  "coverage_state": "initial_functional_coverage",
+  "artifact_commit": "487488250154da5bb97a42e2a87c00acdaf1effd",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/487488250154da5bb97a42e2a87c00acdaf1effd/releases/consent-lane/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/487488250154da5bb97a42e2a87c00acdaf1effd/releases/consent-lane/DeepThan0sSnap-consent-lane-v0.1.0.zip",
+  "sha256": "c6f4a40b5a9498ba2ae0462625b043e3b36b46fe9c4602b8e334043fb7996b9a",
+  "tests_passed": 12,
+  "cycle": "2026-12-13T05:55:00Z",
+  "verified_artifact_paths": 14,
+  "reproducible_zip": true
+}
