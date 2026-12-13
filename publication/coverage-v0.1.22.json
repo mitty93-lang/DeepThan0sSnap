@@ -366,33 +366,20 @@
       ]
     },
     {
-      "id": "shardloom",
+      "id": "panelquilt",
       "version": "0.1.0",
-      "catalogue_id": "DS-CAP-06-08",
-      "catalogue_title": "ModelScope checkpoint distribution",
+      "catalogue_id": "DS-CAP-04-01",
+      "catalogue_title": "Plugin-based agent harness",
       "coverage_state": "initial_functional_coverage",
-      "artifact_commit": "9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c",
-      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c/releases/shardloom/v0.1.0",
-      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c/releases/shardloom/DeepThan0sSnap-shardloom-v0.1.0.zip",
-      "sha256": "d718ceb00a20c0c7c05314cd492d1f15904c4a4e282c5019211b118bee6746df",
-      "tests_passed": 12,
+      "artifact_commit": "706b814e74c0f8250dbcf8ebdfe7ae872899bf7a",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/DeepThan0sSnap-panelquilt-v0.1.0.zip",
+      "sha256": "38912ce7c32968345c8db97e13d529fa1a914a448e560095dd94577d203b8e75",
+      "tests_passed": 10,
       "verified_workflows": [
-        "Enumerate live public ModelScope manifest, calculate exact staging size, and verify metadata downloads",
-        "Stage local weight fixtures with byte-count, SHA-256, and complete index checks; no live weight download or inference verified"
-      ],
-      "qualification": {
-        "modelscope_repository": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "observed_revision": "master",
-        "public_manifest_files": 56,
-        "manifest_weight_shards": 48,
-        "manifest_bytes": 510310573038,
-        "verified_live_metadata_files": 8,
-        "verified_live_metadata_bytes": 13864726,
-        "full_fixture_transfer": "passed",
-        "live_weight_download": "not performed",
-        "inference": "not performed",
-        "upstream_assets_bundled": false
-      }
+        "Reviewed data-only plugin manifests and approved, bounded built-in actions over local document text.",
+        "Local task-text matching and explicit operator-selected actions; no executable plugins or model inference."
+      ]
     }
   ]
 }
