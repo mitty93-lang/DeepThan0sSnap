@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "access-note": {
+      "title": "Harbor workshop access notes",
+      "sha256": "5e43269e05dba30c7fe569568974dce9a190e2b871ae1bb66a4173381da1471e"
+    }
+  },
+  "claims": [
+    {
+      "id": "opening",
+      "claim": "West entrance access begins at 09:00.",
+      "citations": [
+        {
+          "source": "access-note",
+          "exact": "The west entrance opens at 09:00."
+        }
+      ]
+    },
+    {
+      "id": "volunteers",
+      "claim": "Volunteers handle the check on Saturday.",
+      "citations": [
+        {
+          "source": "access-note",
+          "exact": "Saturday volunteers verify the equipment checklist."
+        }
+      ]
+    },
+    {
+      "id": "sunday",
+      "claim": "The workshop has Sunday parking passes.",
+      "citations": [
+        {
+          "source": "access-note",
+          "exact": "Sunday parking passes are available."
+        }
+      ]
+    }
+  ]
+}

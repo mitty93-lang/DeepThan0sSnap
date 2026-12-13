@@ -1,0 +1,59 @@
+{
+  "schema": "deepthan0ssnap.drafttrace.v1",
+  "summary": {
+    "ready_for_human_review": 2,
+    "evidence_gap": 1
+  },
+  "claims": [
+    {
+      "id": "opening",
+      "claim": "West entrance access begins at 09:00.",
+      "status": "ready_for_human_review",
+      "citations": [
+        {
+          "source": "access-note",
+          "title": "Harbor workshop access notes",
+          "status": "located",
+          "source_sha256": "5e43269e05dba30c7fe569568974dce9a190e2b871ae1bb66a4173381da1471e",
+          "quote": "The west entrance opens at 09:00.",
+          "start_char": 31,
+          "end_char": 64,
+          "start_line": 2,
+          "end_line": 2
+        }
+      ]
+    },
+    {
+      "id": "volunteers",
+      "claim": "Volunteers handle the check on Saturday.",
+      "status": "ready_for_human_review",
+      "citations": [
+        {
+          "source": "access-note",
+          "title": "Harbor workshop access notes",
+          "status": "located",
+          "source_sha256": "5e43269e05dba30c7fe569568974dce9a190e2b871ae1bb66a4173381da1471e",
+          "quote": "Saturday volunteers verify the equipment checklist.",
+          "start_char": 65,
+          "end_char": 116,
+          "start_line": 3,
+          "end_line": 3
+        }
+      ]
+    },
+    {
+      "id": "sunday",
+      "claim": "The workshop has Sunday parking passes.",
+      "status": "evidence_gap",
+      "citations": [
+        {
+          "source": "access-note",
+          "title": "Harbor workshop access notes",
+          "status": "quote_not_found",
+          "source_sha256": "5e43269e05dba30c7fe569568974dce9a190e2b871ae1bb66a4173381da1471e",
+          "quote": "Sunday parking passes are available."
+        }
+      ]
+    }
+  ]
+}
