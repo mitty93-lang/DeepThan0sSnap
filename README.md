@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-07-01: Customer-operated open-weight inference
+
+LocalEmber runs an open-weight text model on your own CPU, from the command line or a loopback JSON API. It checks pinned model files before loading and reports output length and stop reason for each prompt. On the qualification host, two warmed prompts took 1.475 s median, with results matching separate calls. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/08e58207ac7f35009a5e18581602d7c098bcad01/releases/localember/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/08e58207ac7f35009a5e18581602d7c098bcad01/releases/localember/DeepThan0sSnap-localember-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.25.json)
+
 ## DS-CAP-04-04: Experimental scheduling, teams, voice and approval
 
 RosterGate shows recurring local team work, prerequisites, and scoped approvals. It produces a read-only queue for people to use. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/DeepThan0sSnap-rostergate-v0.1.0.zip)
@@ -109,7 +113,7 @@ Download the [complete intake ZIP](https://github.com/mitty93-lang/DeepThan0sSna
 python intake.py export snapshot-v1.0.0.json --kind offering --with-sources
 ```
 
-The intake package lets you inspect the source catalogue. It is groundwork for the build queue, not an implementation of the listed AI capabilities. The project now records initial functional coverage for local file parsing and OCR. [Release source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cb7e2a01c5058713061235a58f32df38bf599bcf/releases/intake/v0.1.0) · [Release ledger](publication/index.json) · [Attribution and rights](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cb7e2a01c5058713061235a58f32df38bf599bcf/releases/intake/v0.1.0/NOTICE)
+The intake package lets you inspect the source catalogue. It is groundwork for the build queue, not an implementation of the listed AI capabilities. The [coverage ledger](publication/coverage-v0.1.25.json) records initial functional coverage for 26 of 39 exact catalogue capabilities. [Release source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cb7e2a01c5058713061235a58f32df38bf599bcf/releases/intake/v0.1.0) · [Release ledger](publication/index.json) · [Attribution and rights](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cb7e2a01c5058713061235a58f32df38bf599bcf/releases/intake/v0.1.0/NOTICE)
 
 Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.**
 

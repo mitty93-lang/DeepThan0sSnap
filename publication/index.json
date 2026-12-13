@@ -317,6 +317,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/DeepThan0sSnap-rostergate-v0.1.0.zip",
       "sha256": "dad744775d834f24896eae33932f8c710b0a9e5efb7433af50187fe668a4e0a8",
       "tests_passed": 10
+    },
+    {
+      "id": "localember",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-01",
+      "catalogue_title": "Customer-operated open-weight inference",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "08e58207ac7f35009a5e18581602d7c098bcad01",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/08e58207ac7f35009a5e18581602d7c098bcad01/releases/localember/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/08e58207ac7f35009a5e18581602d7c098bcad01/releases/localember/DeepThan0sSnap-localember-v0.1.0.zip",
+      "sha256": "c7732790e57890b0815f5211fc9b6ee6ba04bd6f6ceb1e2b6d459f4fcd86298a",
+      "tests_passed": 11
     }
   ]
 }
