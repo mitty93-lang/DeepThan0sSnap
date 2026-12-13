@@ -1,0 +1,22 @@
+test_cli_batch_has_no_partial_output (test_docparse.DocumentTests.test_cli_batch_has_no_partial_output) ... ok
+test_cli_jsonl (test_docparse.DocumentTests.test_cli_jsonl) ... ok
+test_docx_pipeline (test_docparse.DocumentTests.test_docx_pipeline) ... ok
+test_force_ocr (test_docparse.DocumentTests.test_force_ocr) ... ok
+test_invalid_language_is_rejected (test_docparse.DocumentTests.test_invalid_language_is_rejected) ... ok
+test_mismatched_image_format (test_docparse.DocumentTests.test_mismatched_image_format) ... ok
+test_native_only_skips_ocr (test_docparse.DocumentTests.test_native_only_skips_ocr) ... ok
+test_native_pdf_preserves_page (test_docparse.DocumentTests.test_native_pdf_preserves_page) ... ok
+test_png_jpeg (test_docparse.DocumentTests.test_png_jpeg) ... ok
+test_refuses_symlink (test_docparse.DocumentTests.test_refuses_symlink) ... ok
+test_reject_office_dtd (test_docparse.DocumentTests.test_reject_office_dtd) ... ok
+test_scanned_pdf_uses_ocr (test_docparse.DocumentTests.test_scanned_pdf_uses_ocr) ... ok
+test_slides_document_order (test_docparse.DocumentTests.test_slides_document_order) ... ok
+test_spreadsheet_values_without_expression_execution (test_docparse.DocumentTests.test_spreadsheet_values_without_expression_execution) ... ok
+test_tiff_frame_bound (test_docparse.DocumentTests.test_tiff_frame_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.280s
+
+OK
+
+Independent Office integration: DOCX (python-docx), PPTX (python-pptx), XLSX (openpyxl) all extracted expected text.

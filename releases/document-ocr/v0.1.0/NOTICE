@@ -1,0 +1,5 @@
+DeepThan0sSnap Document Text and OCR v0.1.0
+Catalogue: DS-CAP-05-03 — File parsing and OCR.
+Framework and project direction: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Original release engineering: Clue (ChatGPT).
+Separate dependencies: Pillow (HPND); Poppler utilities (GPL-2.0-or-later); Tesseract OCR (Apache-2.0). No dependency binaries or trained data are distributed here.
