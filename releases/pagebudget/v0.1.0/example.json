@@ -1,0 +1,10 @@
+{
+  "layout": {"layers": 8, "kv_heads": 4, "head_size": 64, "head_size_v": 64, "dtype": "bfloat16",
+             "block_size": 16, "context_limit": 128, "cache_bytes": 524288},
+  "requests": [
+    {"id": "first", "prompt_tokens": 32, "output_tokens": 16},
+    {"id": "second", "prompt_tokens": 33, "output_tokens": 0},
+    {"id": "third", "prompt_tokens": 129, "output_tokens": 0},
+    {"id": "fourth", "prompt_tokens": 4, "output_tokens": 12}
+  ]
+}
