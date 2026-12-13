@@ -4,4 +4,6 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-First intended capability: **DS-CAP-05-03, file parsing and OCR**. Build an offline document-to-structured-text workflow with page-level output and a local OCR fallback. Preserve older releases and the intake snapshot as historical groundwork.
+Latest capability: **DS-CAP-05-03, File parsing and OCR**. The release ledger records initial local coverage.
+
+Next candidate: **DS-CAP-05-05, Speech-to-text and text-to-speech APIs**. Refresh the exact entry and its linked requirements before choosing an independently usable local implementation.
