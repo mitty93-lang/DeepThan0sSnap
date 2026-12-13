@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: LocalEmber v0.1.0.** Run an open-weight text model on your own CPU through the CLI or a loopback JSON API. [Quick start](releases/localember/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/08e58207ac7f35009a5e18581602d7c098bcad01/releases/localember/DeepThan0sSnap-localember-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.25.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: DraftTrace v0.1.0.** Review a research draft with pinned source text, exact quote locations, and a clear list of evidence gaps. [Quick start](releases/drafttrace/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0a3ee70e8d7150800a1151f390bcca0d1e0bffe3/releases/drafttrace/DeepThan0sSnap-drafttrace-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.26.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-04-03: Research, coding and agent-loop workflows
+
+DraftTrace matches exact citations in local research drafts against SHA-256-pinned source texts. Its review page shows the located lines and flags ambiguous, changed or missing evidence for a human reviewer. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/0a3ee70e8d7150800a1151f390bcca0d1e0bffe3/releases/drafttrace/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0a3ee70e8d7150800a1151f390bcca0d1e0bffe3/releases/drafttrace/DeepThan0sSnap-drafttrace-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.26.json)
 
 ## DS-CAP-07-01: Customer-operated open-weight inference
 

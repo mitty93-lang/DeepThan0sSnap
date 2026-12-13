@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-07-01, Customer-operated open-weight inference** (pinned CPU model, CLI and loopback API, measured startup and batch).
+Latest capability: **DS-CAP-04-03, Research, coding and agent-loop workflows** (DraftTrace: pinned citation checks and a human-review sheet).
 
-Next candidate: **DS-CAP-04-03, Research, coding and agent-loop workflows**. Choose a distinct local research workflow such as evidence-linked draft review from operator-supplied sources.
+Next candidate: **DS-CAP-06-09, Named coding-product integrations**. Qualify a distinct offline OpenCode configuration or local review integration against current first-party documentation and exact catalogue scope.
 
 ## Repeatable release loop
 

@@ -329,6 +329,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/08e58207ac7f35009a5e18581602d7c098bcad01/releases/localember/DeepThan0sSnap-localember-v0.1.0.zip",
       "sha256": "c7732790e57890b0815f5211fc9b6ee6ba04bd6f6ceb1e2b6d459f4fcd86298a",
       "tests_passed": 11
+    },
+    {
+      "id": "drafttrace",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-03",
+      "catalogue_title": "Research, coding and agent-loop workflows",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "0a3ee70e8d7150800a1151f390bcca0d1e0bffe3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0a3ee70e8d7150800a1151f390bcca0d1e0bffe3/releases/drafttrace/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0a3ee70e8d7150800a1151f390bcca0d1e0bffe3/releases/drafttrace/DeepThan0sSnap-drafttrace-v0.1.0.zip",
+      "sha256": "f1da8ff5c0510735e4dac35a01aadf55291c4f0882c1cb9760a3373fe0b534a1",
+      "tests_passed": 11
     }
   ]
 }
