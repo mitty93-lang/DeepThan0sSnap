@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-08-01, Token, cache and time-of-day pricing** (local reconciliation from supplied records).
+Latest capability: **DS-CAP-08-02, Ancillary tool and speech pricing**. Offline standalone charge reconciliation against a supplied statement.
 
-Next candidate: **DS-CAP-08-02, Ancillary tool and speech pricing**. Use separately sourced meter units and policies to compute standalone ancillary charges from usage records without replacing token rates.
+Next candidate: **DS-CAP-05-04, Model safety checks**. Build model-facing content labeling and user-defined sensitive-data handling for inputs and outputs, without executing model or external API calls.
 
 ## Repeatable release loop
 

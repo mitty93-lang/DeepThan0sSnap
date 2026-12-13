@@ -77,6 +77,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cfccbe5452b0ea4229e9837cbcf2b80797ac32e3/releases/token-meter/DeepThan0sSnap-token-meter-v0.1.0.zip",
       "sha256": "3446abd32adaf3aa0b39401eab56ee9c89f53fc565a8e15964dee8fcaa4bf861",
       "tests_passed": 13
+    },
+    {
+      "id": "service-receipt",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-02",
+      "catalogue_title": "Ancillary tool and speech pricing",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "57ea78ac42e8f42eede5845c83e86716e6c2d121",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/57ea78ac42e8f42eede5845c83e86716e6c2d121/releases/service-receipt/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/57ea78ac42e8f42eede5845c83e86716e6c2d121/releases/service-receipt/DeepThan0sSnap-service-receipt-v0.1.0.zip",
+      "sha256": "22d1eaa82bab59419120f34219e36c90d52c4ebde991fb32033de221bc5c4b92",
+      "tests_passed": 13
     }
   ]
 }

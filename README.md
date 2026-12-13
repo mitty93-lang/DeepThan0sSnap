@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-08-02: Ancillary tool and speech pricing
+
+ServiceReceipt reconciles standalone Search, Fetch, OCR, text-to-speech, and transcription charges against a supplied statement. It applies dated tariffs and reports exact usage and charge differences per service. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/57ea78ac42e8f42eede5845c83e86716e6c2d121/releases/service-receipt/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/57ea78ac42e8f42eede5845c83e86716e6c2d121/releases/service-receipt/DeepThan0sSnap-service-receipt-v0.1.0.zip)
+
 ## DS-CAP-08-01: Token, cache and time-of-day pricing
 
 TokenMeter estimates token charges from usage counts and fixed-point rates the operator supplies. It applies exact route and rate revisions, cache categories, time bands and declared holidays. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cfccbe5452b0ea4229e9837cbcf2b80797ac32e3/releases/token-meter/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cfccbe5452b0ea4229e9837cbcf2b80797ac32e3/releases/token-meter/DeepThan0sSnap-token-meter-v0.1.0.zip)
