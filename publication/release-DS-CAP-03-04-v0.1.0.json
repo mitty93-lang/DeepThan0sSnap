@@ -1,0 +1,15 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "shapegate",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-03-04",
+  "catalogue_title": "Structured output and function/tool calling",
+  "coverage_state": "initial_functional_coverage",
+  "artifact_commit": "042efbfa60e37e4ddf3d095516a5540995de60d3",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/042efbfa60e37e4ddf3d095516a5540995de60d3/releases/shapegate/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/042efbfa60e37e4ddf3d095516a5540995de60d3/releases/shapegate/DeepThan0sSnap-shapegate-v0.1.0.zip",
+  "sha256": "3ac63bbec9006b0cfc1e7d0c8bd29a8e8f81835afcdfaab9d013ddc89bac4d5e",
+  "tests_passed": 14,
+  "verified_artifact_paths": 15,
+  "reproducible_zip": true
+}

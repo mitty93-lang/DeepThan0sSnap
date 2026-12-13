@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-03-04: Structured output and function/tool calling
+
+ShapeGate v0.1.0 validates structured model responses against local JSON Schema contracts and reports which field and rule failed. It accepts JSON or JSONL and integrates into command-line pipelines. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/042efbfa60e37e4ddf3d095516a5540995de60d3/releases/shapegate/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/042efbfa60e37e4ddf3d095516a5540995de60d3/releases/shapegate/DeepThan0sSnap-shapegate-v0.1.0.zip)
+
 ## DS-CAP-03-03: Model discovery and machine-readable metadata
 
 ModelLedger v0.1.0 serves a validated, operator-owned registry with authenticated model listing, exact-ID lookup, and filters for input modalities and protocols. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/1c0f8b98542f640f78484190d41bbbba3dd50b66/releases/modelledger/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1c0f8b98542f640f78484190d41bbbba3dd50b66/releases/modelledger/DeepThan0sSnap-modelledger-v0.1.0.zip)

@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-03-03, Model discovery and machine-readable metadata**. The release ledger records initial local coverage.
+Latest capability: **DS-CAP-03-04, Structured output and function/tool calling** (application-side data validation).
 
-Next candidate: **DS-CAP-03-04, Structured output and function/tool calling**. Refresh the exact entry and its linked requirements before building a local validator for structured model output. This candidate validates data and does not execute tool calls.
+Next candidate: **DS-CAP-08-01, Token, cache and time-of-day pricing**. Use provider-documented meter categories and effective times to build a local usage ledger that reconciles costs from supplied records.
 
 ## Repeatable release loop
 
