@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ContractDiff v0.1.0.** Compare model argument contracts before shipping an update or rolling it back. [Quick start](releases/contractdiff/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/548442537405db9e2276de80cbf7e2c3fb8137d1/releases/contractdiff/DeepThan0sSnap-contractdiff-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.41.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: CueForge v0.1.0.** Turn timestamped words into captions for video. [Quick start](releases/cueforge/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/132f9d6e32f68b20c4e617b94b2a3fcb6ad682e7/releases/cueforge/DeepThan0sSnap-cueforge-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.42.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-05: Captions from timestamped words
+
+CueForge exports VoiceBridge-style word timings as WebVTT captions, with readable line breaks and cue splits at long pauses. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/132f9d6e32f68b20c4e617b94b2a3fcb6ad682e7/releases/cueforge/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/132f9d6e32f68b20c4e617b94b2a3fcb6ad682e7/releases/cueforge/DeepThan0sSnap-cueforge-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.42.json)
 
 ## DS-CAP-03-04: Argument contract changes
 

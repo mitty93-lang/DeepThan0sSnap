@@ -525,6 +525,22 @@
         "Report acceptance compatibility in both directions for closed JSON Schema contracts.",
         "Locate nested property, item cardinality, enum and type changes without executing tools."
       ]
+    },
+    {
+      "id": "cueforge",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "132f9d6e32f68b20c4e617b94b2a3fcb6ad682e7",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/132f9d6e32f68b20c4e617b94b2a3fcb6ad682e7/releases/cueforge/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/132f9d6e32f68b20c4e617b94b2a3fcb6ad682e7/releases/cueforge/DeepThan0sSnap-cueforge-v0.1.0.zip",
+      "sha256": "6c00c2fafc5c8fb1a070476101331fa8747b9e8b09f2f3fba84fbdfb5713fa4e",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Render VoiceBridge-compatible word timing records as WebVTT, with exact millisecond rounding and escaped caption text.",
+        "Group words into time-bounded captions with balanced lines and silence breaks; confirm output parsing through independent FFmpeg SRT conversion."
+      ]
     }
   ]
 }
