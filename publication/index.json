@@ -437,6 +437,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/24fe4e60ace6fee1bcf91f55bbdee1c10e5cc231/releases/batchjoin/DeepThan0sSnap-batchjoin-v0.1.0.zip",
       "sha256": "3c75a6b1094a7223588a98148d27bbf89e634618168808abac0a6f812d0a2f22",
       "tests_passed": 6
+    },
+    {
+      "id": "tiercompare",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-05",
+      "catalogue_title": "Fireworks serverless and dedicated inference",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "12bcba1b6a881df7db81964804c301fa8c06c865",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/12bcba1b6a881df7db81964804c301fa8c06c865/releases/tiercompare/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/12bcba1b6a881df7db81964804c301fa8c06c865/releases/tiercompare/DeepThan0sSnap-tiercompare-v0.1.0.zip",
+      "sha256": "83d2dbedb98a1ded3b39294dcd299bbb96c199e0786f53f6bb1fe6aec3ee1aaf",
+      "tests_passed": 6
     }
   ]
 }

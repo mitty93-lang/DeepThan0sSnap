@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-06-03, Google Cloud managed and self-deployment routes** (BatchJoin: local Vertex AI keyed output reconciliation).
+Latest capability: **DS-CAP-06-05, Fireworks serverless and dedicated inference** (TierCompare: offline matched-workload comparison).
 
-Next candidate: **DS-CAP-06-05, Fireworks serverless and dedicated inference**. Reconcile the exact catalogue and choose a distinct offline workflow based on first-party evidence.
+Next candidate: **DS-CAP-06-01, Microsoft Foundry Direct from Azure**. Reconcile live status and choose a distinct offline validation workflow.
 
 ## Repeatable release loop
 
