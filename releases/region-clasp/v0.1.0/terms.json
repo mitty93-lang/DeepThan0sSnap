@@ -1,0 +1,19 @@
+{
+  "provider": "example-cloud",
+  "product": "model-flash",
+  "deployment": "service-docs-07",
+  "endpoint": "https://tenant.example.invalid/models/service-docs-07",
+  "selected_region": "eu-example-1",
+  "hosting_region": "eu-example-1",
+  "processing_regions": [
+    "eu-example-1",
+    "eu-example-2"
+  ],
+  "retention_days": 7,
+  "training_use": false,
+  "lifecycle": "general",
+  "reviewed_on": "2026-12-01",
+  "expires_on": "2026-12-31",
+  "contract_reference": "TEST-CONTRACT-r4",
+  "source_url": "https://docs.example.invalid/residency/model-flash"
+}

@@ -1,0 +1,18 @@
+test_approved_endpoint (test_region.RegionClaspChecks.test_approved_endpoint) ... ok
+test_credentials_not_echoed (test_region.RegionClaspChecks.test_credentials_not_echoed) ... ok
+test_duplicate_json_keys_fail (test_region.RegionClaspChecks.test_duplicate_json_keys_fail) ... ok
+test_exact_full_endpoint (test_region.RegionClaspChecks.test_exact_full_endpoint) ... ok
+test_expiration_boundary (test_region.RegionClaspChecks.test_expiration_boundary) ... ok
+test_hosting_and_processing_are_independent (test_region.RegionClaspChecks.test_hosting_and_processing_are_independent) ... ok
+test_no_transferring_provider_claims (test_region.RegionClaspChecks.test_no_transferring_provider_claims) ... ok
+test_rejects_global_or_unknown_scope (test_region.RegionClaspChecks.test_rejects_global_or_unknown_scope) ... ok
+test_rejects_unknown_fields (test_region.RegionClaspChecks.test_rejects_unknown_fields) ... ok
+test_rerouted_region (test_region.RegionClaspChecks.test_rerouted_region) ... ok
+test_retention_training_lifecycle (test_region.RegionClaspChecks.test_retention_training_lifecycle) ... ok
+test_stale_review_and_future (test_region.RegionClaspChecks.test_stale_review_and_future) ... ok
+test_terms_bytes_changed (test_region.RegionClaspChecks.test_terms_bytes_changed) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.655s
+
+OK
