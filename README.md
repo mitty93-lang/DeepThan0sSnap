@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-02-01: Consumer chat across web and mobile
+
+ThreadHarbor offers a responsive local browser chat with reloadable per-browser history and small UTF-8 text attachments. It was replayed against the pinned open model at desktop and narrow touch viewports. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e82c9892b480dadb67f3e30e7936662fa9fa0b93/releases/threadharbor/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e82c9892b480dadb67f3e30e7936662fa9fa0b93/releases/threadharbor/DeepThan0sSnap-threadharbor-v0.1.0.zip)
+
 ## DS-CAP-05-02: Multi-step search, page fetch and URL reading
 
 CiteSpindle pairs public English Wikipedia search and direct article URLs with one round of relevant link following. Every excerpt carries its exact revision, ancestry and attribution. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a9805e82c1b9d50a34dc6057fc490941b527c22d/releases/citespindle/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a9805e82c1b9d50a34dc6057fc490941b527c22d/releases/citespindle/DeepThan0sSnap-citespindle-v0.1.0.zip)

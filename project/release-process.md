@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-05-02, Multi-step search, page fetch and URL reading**. Verified real MediaWiki REST search, direct URL reading and a linked second hop with immutable citation and attribution.
+Latest capability: **DS-CAP-02-01, Consumer chat across web and mobile**. Verified real end-to-end browser chat at 1220-pixel desktop and 390-pixel touch widths, with history reload and clear.
 
-Next candidate: **DS-CAP-02-01, Consumer chat across web and mobile**. Qualify a responsive, private conversation UI and real local inference across desktop and narrow mobile viewports.
+Next candidate: **DS-CAP-08-04, Provider-specific processing region and data terms**. Build an operational local preflight that applies a user-approved region and data-use contract to exact endpoint records; do not turn the release into a provider comparison.
 
 ## Repeatable release loop
 
