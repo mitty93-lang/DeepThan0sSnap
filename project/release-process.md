@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-05-04, Model safety checks**. Local application-side rules for privacy and text handling.
+Latest capability: **DS-CAP-01-05, Model identifier and lifecycle mapping**. Offline provider-and-deployment-scoped alias and retirement checks.
 
-Next candidate: **DS-CAP-01-05, Model identifier and lifecycle mapping**. Qualify dated operator-owned alias resolution, approved fallback handling and explicit retirement states.
+Next candidate: **DS-CAP-07-04, Prompt encoding and model-specific runtime recipes**. Verify an exact versioned chat template and build a local message-to-token qualification tool without invoking arbitrary model code.
 
 ## Repeatable release loop
 
