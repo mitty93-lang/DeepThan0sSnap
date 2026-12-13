@@ -353,6 +353,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e0d61d93fb8e7639b6a5742f0eb333990acb3a66/releases/commandloom/DeepThan0sSnap-commandloom-v0.1.0.zip",
       "sha256": "543dff815e608e3b5e2e9084965797c429dd57268aefcf5acab77ec6673a91fa",
       "tests_passed": 7
+    },
+    {
+      "id": "pagebudget",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-02",
+      "catalogue_title": "vLLM serving support",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "40e0a43dd72ef3d6b7638928810a418f56c21a00",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/40e0a43dd72ef3d6b7638928810a418f56c21a00/releases/pagebudget/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/40e0a43dd72ef3d6b7638928810a418f56c21a00/releases/pagebudget/DeepThan0sSnap-pagebudget-v0.1.0.zip",
+      "sha256": "614905d5dfa5baa1ba18d15f92dd926ce846b2e55d2705d16bb6666c7c6cb377",
+      "tests_passed": 7
     }
   ]
 }

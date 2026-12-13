@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CommandLoom v0.1.0.** Build a reusable OpenCode command pack for human review, without changing an existing project. [Quick start](releases/commandloom/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e0d61d93fb8e7639b6a5742f0eb333990acb3a66/releases/commandloom/DeepThan0sSnap-commandloom-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.27.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: PageBudget v0.1.0.** Check whether a set of text requests fits a stated vLLM memory budget before launch. [Quick start](releases/pagebudget/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/40e0a43dd72ef3d6b7638928810a418f56c21a00/releases/pagebudget/DeepThan0sSnap-pagebudget-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.28.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-07-02: vLLM serving support
+
+PageBudget models how much dense key/value cache each planned text request would reserve. It shows which requests fit the stated cache and context limits without loading a model or running a server. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/40e0a43dd72ef3d6b7638928810a418f56c21a00/releases/pagebudget/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/40e0a43dd72ef3d6b7638928810a418f56c21a00/releases/pagebudget/DeepThan0sSnap-pagebudget-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.28.json)
 
 ## DS-CAP-06-09: Named coding-product integrations
 
