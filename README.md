@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: MessageSpool v0.1.0.** Verify completed text blocks and cumulative usage in a saved Messages stream. [Quick start](releases/messagespool/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a443bfd1e97b804e2faa0b7ff756c16c46667092/releases/messagespool/DeepThan0sSnap-messagespool-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.49.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: PromptParity v0.1.0.** Check whether saved prompt encodings changed before a release. [Quick start](releases/promptparity/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bfda5f8fab857d83b1ddf258febc1a78c437775d/releases/promptparity/DeepThan0sSnap-promptparity-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.50.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-07-04: Detect prompt encoding regressions
+
+PromptParity compares stored model and tokenizer identifiers, prompt encodings and token budgets. It reports the changed token span without exposing prompt text or token IDs. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/bfda5f8fab857d83b1ddf258febc1a78c437775d/releases/promptparity/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bfda5f8fab857d83b1ddf258febc1a78c437775d/releases/promptparity/DeepThan0sSnap-promptparity-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.50.json)
 
 ## DS-CAP-03-02: Verify saved text streams
 
