@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: QuoteTrace v0.1.0.** Check selected citations against a saved research packet without re-fetching pages. [Quick start](releases/quotetrace/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a9cd86f5e1991ea6e6ada5a99a49db64f9534fa8/releases/quotetrace/DeepThan0sSnap-quotetrace-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.44.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: TensorManifest v0.1.0.** Check a SafeTensors handoff's shapes, byte ranges and shard index before loading weights. [Quick start](releases/tensormanifest/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de/releases/tensormanifest/DeepThan0sSnap-tensormanifest-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.45.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-01-04: Checkpoint structure before handoff
+
+TensorManifest verifies local SafeTensors file structure and compares tensor counts, byte totals and the optional shard index without loading a model. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de/releases/tensormanifest/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de/releases/tensormanifest/DeepThan0sSnap-tensormanifest-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.45.json)
 
 ## DS-CAP-05-02: Verify excerpts in a saved research packet
 
