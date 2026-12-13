@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-05-05: Speech-to-text and text-to-speech APIs
+
+VoiceBridge v0.1.0 gives desktop tools and accessibility workflows a local API and CLI for US English transcription and text-to-speech. It reads PCM WAV, returns text with word timestamps, and produces playable WAV in three voices. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/eb74bdcced81835ada7ad2df1601e3db3987d4df/releases/voicebridge/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/eb74bdcced81835ada7ad2df1601e3db3987d4df/releases/voicebridge/DeepThan0sSnap-voicebridge-v0.1.0.zip)
+
 ## DS-CAP-05-03: File parsing and OCR
 
 Document Text and OCR v0.1.0 extracts text locally from PDFs, PNG/JPEG/TIFF images and Office files. It outputs structured JSON or JSONL with page, sheet or slide provenance. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/v0.1.0) · [Complete ZIP](https://github.com/mitty93-lang/DeepThan0sSnap/blob/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/DeepThan0sSnap-document-ocr-v0.1.0.zip) · [Coverage](https://github.com/mitty93-lang/DeepThan0sSnap/blob/main/publication/coverage-v0.1.0.json)
