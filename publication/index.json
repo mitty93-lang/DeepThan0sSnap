@@ -257,6 +257,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8c2bff5cd6402e78fd017bf20ac7949715cc16e0/releases/draft-anchor/DeepThan0sSnap-draft-anchor-v0.1.0.zip",
       "sha256": "d1fe2dbfc091062478f5d19036f2e4dfe22de6502157110ae8e5c131b65b2496",
       "tests_passed": 5
+    },
+    {
+      "id": "thought-dial",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-05",
+      "catalogue_title": "Thinking mode and reasoning-effort control",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "cf7e50d3ff4e69fb911d714d7db18059e6637b62",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/cf7e50d3ff4e69fb911d714d7db18059e6637b62/releases/thought-dial/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cf7e50d3ff4e69fb911d714d7db18059e6637b62/releases/thought-dial/DeepThan0sSnap-thought-dial-v0.1.0.zip",
+      "sha256": "7322a5f743badd9d31f0f2944aa01b2da9ccb6a16ba240bffe3233b88230e947",
+      "tests_passed": 4
     }
   ]
 }
