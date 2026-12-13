@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ready",
+    "provider": "example",
+    "scope": "direct-api",
+    "model": "preferred",
+    "at": "2026-12-13T12:00:00Z",
+    "protocol": "responses",
+    "features": [
+      "vision"
+    ],
+    "allow_replacement": false
+  },
+  {
+    "id": "redirect",
+    "provider": "example",
+    "scope": "direct-api",
+    "model": "legacy-chat",
+    "at": "2026-12-13T12:00:00Z",
+    "protocol": "responses",
+    "features": [
+      "vision"
+    ],
+    "allow_replacement": true
+  },
+  {
+    "id": "retired",
+    "provider": "example",
+    "scope": "direct-api",
+    "model": "legacy-chat",
+    "at": "2026-12-13T12:00:00Z",
+    "protocol": "responses",
+    "features": [
+      "vision"
+    ],
+    "allow_replacement": false
+  },
+  {
+    "id": "wrong-scope",
+    "provider": "example",
+    "scope": "managed-api",
+    "model": "preferred",
+    "at": "2026-12-13T12:00:00Z",
+    "protocol": "responses",
+    "features": [
+      "vision"
+    ],
+    "allow_replacement": false
+  }
+]
