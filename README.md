@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-04-02: Desktop and local-file agent workflows
+
+DraftAnchor edits a selected text excerpt with a local model, shows the result for review, and saves an edited copy without writing the original. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/8c2bff5cd6402e78fd017bf20ac7949715cc16e0/releases/draft-anchor/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8c2bff5cd6402e78fd017bf20ac7949715cc16e0/releases/draft-anchor/DeepThan0sSnap-draft-anchor-v0.1.0.zip)
+
 ## DS-CAP-08-04: Provider-specific processing region and data terms
 
 RegionClasp is an offline deployment gate that matches an exact endpoint to approved region and data-use terms before deployment. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/808c33adeca7c778de38e62d897201a97c6410ed/releases/region-clasp/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/808c33adeca7c778de38e62d897201a97c6410ed/releases/region-clasp/DeepThan0sSnap-region-clasp-v0.1.0.zip)
