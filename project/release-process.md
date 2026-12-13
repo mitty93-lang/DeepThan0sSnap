@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-08-02, Ancillary tool and speech pricing**. Offline standalone charge reconciliation against a supplied statement.
+Latest capability: **DS-CAP-05-04, Model safety checks**. Local application-side rules for privacy and text handling.
 
-Next candidate: **DS-CAP-05-04, Model safety checks**. Build model-facing content labeling and user-defined sensitive-data handling for inputs and outputs, without executing model or external API calls.
+Next candidate: **DS-CAP-01-05, Model identifier and lifecycle mapping**. Qualify dated operator-owned alias resolution, approved fallback handling and explicit retirement states.
 
 ## Repeatable release loop
 

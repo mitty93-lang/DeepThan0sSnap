@@ -89,6 +89,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/57ea78ac42e8f42eede5845c83e86716e6c2d121/releases/service-receipt/DeepThan0sSnap-service-receipt-v0.1.0.zip",
       "sha256": "22d1eaa82bab59419120f34219e36c90d52c4ebde991fb32033de221bc5c4b92",
       "tests_passed": 13
+    },
+    {
+      "id": "prompt-privacy",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-04",
+      "catalogue_title": "Model safety checks",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "c34d52584cc24c776720330db1ecce897adf5f15",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c34d52584cc24c776720330db1ecce897adf5f15/releases/prompt-privacy/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c34d52584cc24c776720330db1ecce897adf5f15/releases/prompt-privacy/DeepThan0sSnap-prompt-privacy-v0.1.0.zip",
+      "sha256": "5cb9ef2c8f4ed012bd39765e905587026b2a8df15970c6ccd21c3c593e63b29d",
+      "tests_passed": 13
     }
   ]
 }

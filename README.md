@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-05-04: Model safety checks
+
+PromptPrivacy checks model input and output against local rules. It redacts supported sensitive fields, holds configured phrases for review, and supplies machine-readable decisions without logging original text by default. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c34d52584cc24c776720330db1ecce897adf5f15/releases/prompt-privacy/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c34d52584cc24c776720330db1ecce897adf5f15/releases/prompt-privacy/DeepThan0sSnap-prompt-privacy-v0.1.0.zip)
+
 ## DS-CAP-08-02: Ancillary tool and speech pricing
 
 ServiceReceipt reconciles standalone Search, Fetch, OCR, text-to-speech, and transcription charges against a supplied statement. It applies dated tariffs and reports exact usage and charge differences per service. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/57ea78ac42e8f42eede5845c83e86716e6c2d121/releases/service-receipt/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/57ea78ac42e8f42eede5845c83e86716e6c2d121/releases/service-receipt/DeepThan0sSnap-service-receipt-v0.1.0.zip)
