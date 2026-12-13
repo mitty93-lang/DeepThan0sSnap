@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-05-01, Web and image search**. Live standalone web and image search over Wikimedia surfaces.
+Latest capability: **DS-CAP-03-01, OpenAI-format chat and Responses APIs**. Verified actual local text inference through Chat Completions and Responses request and output shapes.
 
-Next candidate: **DS-CAP-03-01, OpenAI-format chat and Responses APIs**. Qualify a complete bounded local text inference backend and separately test supported Chat and Responses request/response shapes.
+Next candidate: **DS-CAP-01-02, Native text and image input**. Read the exact selected catalogue requirements, qualify a version-pinned open multimodal runtime and verify local image-plus-text input without contacting hosted inference.
 
 ## Repeatable release loop
 

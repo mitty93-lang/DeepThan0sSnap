@@ -1,0 +1,16 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "textdock",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-03-01",
+  "catalogue_title": "OpenAI-format chat and Responses APIs",
+  "coverage_state": "initial_functional_coverage",
+  "artifact_commit": "58075beaa047e4db3c042481b26d9c3078e273ad",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/58075beaa047e4db3c042481b26d9c3078e273ad/releases/textdock/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/58075beaa047e4db3c042481b26d9c3078e273ad/releases/textdock/DeepThan0sSnap-textdock-v0.1.0.zip",
+  "sha256": "0ae25aeb1879e851176d5cb85d00de7d85fd04d8c88da4addf2d4f2707550b4b",
+  "tests_passed": 8,
+  "cycle": "2026-12-13T05:55:00Z",
+  "verified_artifact_paths": 12,
+  "reproducible_zip": true
+}

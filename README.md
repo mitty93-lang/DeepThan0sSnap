@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-03-01: OpenAI-format chat and Responses APIs
+
+TextDock serves two synchronous local HTTP text protocols using a verified SmolLM2 CPU checkpoint. It distinguishes completed and token-limited responses without hosted credentials. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/58075beaa047e4db3c042481b26d9c3078e273ad/releases/textdock/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/58075beaa047e4db3c042481b26d9c3078e273ad/releases/textdock/DeepThan0sSnap-textdock-v0.1.0.zip)
+
 ## DS-CAP-05-01: Web and image search
 
 SourceSift searches English Wikipedia pages and Wikimedia Commons images from a standalone query. Results retain precise source URLs and image attribution and license metadata. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/21e15de1df0e8d9aff363928722246e3d18439b2/releases/source-sift/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/21e15de1df0e8d9aff363928722246e3d18439b2/releases/source-sift/DeepThan0sSnap-source-sift-v0.1.0.zip)
