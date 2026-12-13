@@ -557,6 +557,22 @@
         "Compute a minimum model portfolio over up to ten declared workloads in a ModelLedger registry.",
         "Check modalities, protocol capabilities, and combined context and output token limits while distinguishing missing evidence."
       ]
+    },
+    {
+      "id": "quotetrace",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-02",
+      "catalogue_title": "Multi-step search, page fetch and URL reading",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a9cd86f5e1991ea6e6ada5a99a49db64f9534fa8",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a9cd86f5e1991ea6e6ada5a99a49db64f9534fa8/releases/quotetrace/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a9cd86f5e1991ea6e6ada5a99a49db64f9534fa8/releases/quotetrace/DeepThan0sSnap-quotetrace-v0.1.0.zip",
+      "sha256": "6815c2a1896ac0963cc15d824c7caef47fa271b4340bd7309cd0930b0d16d26b",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Pin saved research packet bytes, exact UTF-8 quote ranges and recorded parent revisions.",
+        "Verify quote, parent and packet integrity without repeating excerpt text or fetching URLs."
+      ]
     }
   ]
 }
