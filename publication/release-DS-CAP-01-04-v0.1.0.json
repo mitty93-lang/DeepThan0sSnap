@@ -1,0 +1,16 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "checkpoint-crate",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-04",
+  "catalogue_title": "Open-weight model distribution",
+  "coverage_state": "initial_functional_coverage",
+  "artifact_commit": "e0045adcb9c165f1fb676dddbce699d94de0e6ff",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e0045adcb9c165f1fb676dddbce699d94de0e6ff/releases/checkpoint-crate/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e0045adcb9c165f1fb676dddbce699d94de0e6ff/releases/checkpoint-crate/DeepThan0sSnap-checkpoint-crate-v0.1.0.zip",
+  "sha256": "c6f3b187654874febeecd08432e81b49edcfef7bb4410b5e8345a4b2aaf48023",
+  "tests_passed": 11,
+  "cycle": "2026-12-13T05:25:00Z",
+  "verified_artifact_paths": 11,
+  "reproducible_zip": true
+}

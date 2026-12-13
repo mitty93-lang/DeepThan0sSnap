@@ -125,6 +125,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7e4eac4191d5eb58fba52dad05780fb96637bcdf/releases/recipe-check/DeepThan0sSnap-recipe-check-v0.1.0.zip",
       "sha256": "6dbc5053cc7230671899d3dcf4bd2a3394609a79a73612fef39037bfc418f722",
       "tests_passed": 13
+    },
+    {
+      "id": "checkpoint-crate",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-04",
+      "catalogue_title": "Open-weight model distribution",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "e0045adcb9c165f1fb676dddbce699d94de0e6ff",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e0045adcb9c165f1fb676dddbce699d94de0e6ff/releases/checkpoint-crate/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e0045adcb9c165f1fb676dddbce699d94de0e6ff/releases/checkpoint-crate/DeepThan0sSnap-checkpoint-crate-v0.1.0.zip",
+      "sha256": "c6f3b187654874febeecd08432e81b49edcfef7bb4410b5e8345a4b2aaf48023",
+      "tests_passed": 11
     }
   ]
 }

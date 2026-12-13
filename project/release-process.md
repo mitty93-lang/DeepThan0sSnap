@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-07-04, Prompt encoding and model-specific runtime recipes**. Local text-only prompt encoding for a pinned tokenizer.
+Latest capability: **DS-CAP-01-04, Open-weight model distribution**. Local verification, packaging and CPU load of a pinned open reference checkpoint.
 
-Next candidate: **DS-CAP-01-04, Open-weight model distribution**. Qualify a fully open, versioned checkpoint with exact files and a clean local load; use only redistributable components and document the verification.
+Next candidate: **DS-CAP-03-06, Fill-in-the-middle completion**. Qualify a pinned licensed runtime and a bounded offline text-editing workflow; use only benign fixtures and tested capabilities.
 
 ## Repeatable release loop
 
