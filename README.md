@@ -3,6 +3,11 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 [Public failure and correction ledger](FAILURE-LEDGER.md)
 
+## Start here
+
+- **Latest release: LocalEmber v0.1.0.** Run an open-weight text model on your own CPU through the CLI or a loopback JSON API. [Quick start](releases/localember/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/08e58207ac7f35009a5e18581602d7c098bcad01/releases/localember/DeepThan0sSnap-localember-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.25.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
