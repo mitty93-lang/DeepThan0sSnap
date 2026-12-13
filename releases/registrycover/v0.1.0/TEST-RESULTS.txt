@@ -1,0 +1,11 @@
+test_actual_cli (test_registrycover.Tests.test_actual_cli) ... ok
+test_combined_limit_and_faults (test_registrycover.Tests.test_combined_limit_and_faults) ... ok
+test_exhaustive_minimum_and_order (test_registrycover.Tests.test_exhaustive_minimum_and_order) ... ok
+test_greedy_counterexample (test_registrycover.Tests.test_greedy_counterexample) ... ok
+test_missing_budget_and_partial_plan (test_registrycover.Tests.test_missing_budget_and_partial_plan) ... ok
+test_voice_fixture_and_export (test_registrycover.Tests.test_voice_fixture_and_export) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.078s
+
+OK
