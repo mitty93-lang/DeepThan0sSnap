@@ -1,0 +1,6 @@
+ChromaLens v0.1.0: actual pinned CPU multimodal runtime; identical question distinguished red PNG, blue JPEG and green PNG. The verified batch continued after a missing image, and one-token output was marked truncated.
+
+----------------------------------------------------------------------
+Ran 9 tests in 11.040s
+
+OK
