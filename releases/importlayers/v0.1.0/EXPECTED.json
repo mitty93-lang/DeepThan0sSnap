@@ -1,0 +1,28 @@
+{
+  "blocked_by_cycles": [],
+  "cyclic_components": [],
+  "dependency_first_layers": [
+    [
+      "readings"
+    ],
+    [
+      "dashboard"
+    ]
+  ],
+  "manifest_sha256": "0690985d3fe6286fbb558cec53b8cc9fad634054663db445fee3fb5d5b229c2a",
+  "schema": "deepthan0ssnap.import-layers.v1",
+  "sources": {
+    "dashboard": {
+      "depends_on": [
+        "readings"
+      ],
+      "path": "dashboard.py",
+      "sha256": "f1cc09aa7393af1519cc245d1c6cd03a987f680c1b140c5cb5db8ef5430ddfea"
+    },
+    "readings": {
+      "depends_on": [],
+      "path": "readings.py",
+      "sha256": "436cf62a1e5e4cf1ff8c6bd25eafec3b7c988f58261b74963c4f6407ae96d143"
+    }
+  }
+}
