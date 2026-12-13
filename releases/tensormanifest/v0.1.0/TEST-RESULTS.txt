@@ -1,0 +1,11 @@
+test_duplicate_tensor (test_tensormanifest.Tests.test_duplicate_tensor) ... ok
+test_exact_cli (test_tensormanifest.Tests.test_exact_cli) ... ok
+test_independent_reference (test_tensormanifest.Tests.test_independent_reference) ... ok
+test_index_disagreement (test_tensormanifest.Tests.test_index_disagreement) ... ok
+test_truncation (test_tensormanifest.Tests.test_truncation) ... ok
+test_unindexed_payload (test_tensormanifest.Tests.test_unindexed_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.062s
+
+OK
