@@ -1,0 +1,16 @@
+{
+  "completion_sha256": "a88515b903254e617b7a0c1e90d016726808af36d8637ce5ebeda2aeeb60814f",
+  "completion_utf8_bytes": 12,
+  "data_events": 4,
+  "declared_model": "deepseek-v4.1-flash",
+  "declared_region": "us-east-1",
+  "finish_reason": "stop",
+  "metadata_sha256": "0c8d7a2337036dc90bbd4fc642ce8f8c3875877783385db753697dc3ffb0eee3",
+  "schema": "deepthan0ssnap.delta-receipt.v1",
+  "sse_sha256": "8ecbb7858d1e03aa6bfa15d1b849f162d27fb1420a676f5e99efbd1066cfdb69",
+  "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 5,
+    "total_tokens": 7
+  }
+}
