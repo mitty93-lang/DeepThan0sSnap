@@ -161,6 +161,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/487488250154da5bb97a42e2a87c00acdaf1effd/releases/consent-lane/DeepThan0sSnap-consent-lane-v0.1.0.zip",
       "sha256": "c6f4a40b5a9498ba2ae0462625b043e3b36b46fe9c4602b8e334043fb7996b9a",
       "tests_passed": 12
+    },
+    {
+      "id": "source-sift",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-01",
+      "catalogue_title": "Web and image search",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "21e15de1df0e8d9aff363928722246e3d18439b2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/21e15de1df0e8d9aff363928722246e3d18439b2/releases/source-sift/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/21e15de1df0e8d9aff363928722246e3d18439b2/releases/source-sift/DeepThan0sSnap-source-sift-v0.1.0.zip",
+      "sha256": "d798bb53bb3206a44e0199b3641df1e3d2b4013b31a63ceb9a9f0a669424d7ce",
+      "tests_passed": 11
     }
   ]
 }

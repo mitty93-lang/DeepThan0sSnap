@@ -4,9 +4,9 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-08-03, Consumer-service data collection and model-improvement use**. Local purpose-specific eligibility and current authorized export.
+Latest capability: **DS-CAP-05-01, Web and image search**. Live standalone web and image search over Wikimedia surfaces.
 
-Next candidate: **DS-CAP-05-01, Web and image search**. Build standalone user-facing text and openly licensed image discovery using authorized public search endpoints and source attribution.
+Next candidate: **DS-CAP-03-01, OpenAI-format chat and Responses APIs**. Qualify a complete bounded local text inference backend and separately test supported Chat and Responses request/response shapes.
 
 ## Repeatable release loop
 

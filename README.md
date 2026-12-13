@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-05-01: Web and image search
+
+SourceSift searches English Wikipedia pages and Wikimedia Commons images from a standalone query. Results retain precise source URLs and image attribution and license metadata. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/21e15de1df0e8d9aff363928722246e3d18439b2/releases/source-sift/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/21e15de1df0e8d9aff363928722246e3d18439b2/releases/source-sift/DeepThan0sSnap-source-sift-v0.1.0.zip)
+
 ## DS-CAP-08-03: Consumer-service data collection and model-improvement use
 
 ConsentLane applies recorded app consent, withdrawal, product scope and retention rules before creating a local model-improvement export. Its decision report omits user text and subject IDs. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/487488250154da5bb97a42e2a87c00acdaf1effd/releases/consent-lane/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/487488250154da5bb97a42e2a87c00acdaf1effd/releases/consent-lane/DeepThan0sSnap-consent-lane-v0.1.0.zip)
