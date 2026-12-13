@@ -1,0 +1,62 @@
+{
+  "coordinate_format": "left, top, right-exclusive, bottom-exclusive",
+  "output_sha256": "b163fe5c32d4b98d6751511c2a42a503a6659945f21e2af5bf0d50d4fe08fcbd",
+  "panels": [
+    {
+      "content_rect": [
+        70,
+        105,
+        82,
+        111
+      ],
+      "encoded_size": [
+        12,
+        6
+      ],
+      "orientation_applied": 1,
+      "oriented_size": [
+        12,
+        6
+      ],
+      "panel": "A",
+      "panel_rect": [
+        12,
+        12,
+        140,
+        172
+      ],
+      "source_bytes": 79,
+      "source_sha256": "b3e6d6a8dfdfeaba737fe3e0d68ca8d20f5bc7f0568af65dbb140571fd18b97a"
+    },
+    {
+      "content_rect": [
+        213,
+        102,
+        219,
+        114
+      ],
+      "encoded_size": [
+        6,
+        12
+      ],
+      "orientation_applied": 1,
+      "oriented_size": [
+        6,
+        12
+      ],
+      "panel": "B",
+      "panel_rect": [
+        152,
+        12,
+        280,
+        172
+      ],
+      "source_bytes": 78,
+      "source_sha256": "1f5d280ca886d311aa29640928d64c0cefaffff0763162b288df57dfd550addb"
+    }
+  ],
+  "size": [
+    292,
+    184
+  ]
+}

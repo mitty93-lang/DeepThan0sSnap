@@ -1,0 +1,11 @@
+test_actually_write_and_guard_existing (test_panelmap.Tests.test_actually_write_and_guard_existing) ... ok
+test_independent_coordinates_and_color (test_panelmap.Tests.test_independent_coordinates_and_color) ... ok
+test_independent_magick_decoder (test_panelmap.Tests.test_independent_magick_decoder) ... ok
+test_invalid_or_oversize (test_panelmap.Tests.test_invalid_or_oversize) ... ok
+test_orientation_and_metadata_stripping (test_panelmap.Tests.test_orientation_and_metadata_stripping) ... ok
+test_transparency_and_no_upscale (test_panelmap.Tests.test_transparency_and_no_upscale) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.260s
+
+OK
