@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TensorManifest v0.1.0.** Check a SafeTensors handoff's shapes, byte ranges and shard index before loading weights. [Quick start](releases/tensormanifest/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de/releases/tensormanifest/DeepThan0sSnap-tensormanifest-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.45.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: CachePair v0.1.0.** Compare saved cache measurements for aligned requests. [Quick start](releases/cachepair/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1fc88faa84020268ce98b46e2d5ab5580b2d00ca/releases/cachepair/DeepThan0sSnap-cachepair-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.46.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-08-01: Compare saved cache measurements
+
+CachePair pairs request logs by exact model, revision and route; it checks token accounting and shows whether compared requests used more or fewer cache hits. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/1fc88faa84020268ce98b46e2d5ab5580b2d00ca/releases/cachepair/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1fc88faa84020268ce98b46e2d5ab5580b2d00ca/releases/cachepair/DeepThan0sSnap-cachepair-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.46.json)
 
 ## DS-CAP-01-04: Checkpoint structure before handoff
 

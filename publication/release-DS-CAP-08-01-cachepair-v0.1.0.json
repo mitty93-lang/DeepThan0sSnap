@@ -1,0 +1,22 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "cachepair",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-08-01",
+  "catalogue_title": "Token, cache and time-of-day pricing",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "1fc88faa84020268ce98b46e2d5ab5580b2d00ca",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1fc88faa84020268ce98b46e2d5ab5580b2d00ca/releases/cachepair/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1fc88faa84020268ce98b46e2d5ab5580b2d00ca/releases/cachepair/DeepThan0sSnap-cachepair-v0.1.0.zip",
+  "sha256": "9ca5087a647379d9dd66c0df4627d3fe0c094262ef84d585acdfe055dbf1d2b4",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Pair recorded DeepSeek-format cache meters by declared request and exact model, revision and route.",
+    "Compare weighted cache hit rates and disclose missing, incomplete and inconsistent pairs without printing prompt content."
+  ],
+  "archive_bytes": 7644,
+  "reproducible_zip": true,
+  "verified_artifact_paths": 12,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "outside_this_increment": "Charging, predicting live cache hit rates, running benchmarks or establishing equal prompt content from counts alone."
+}
