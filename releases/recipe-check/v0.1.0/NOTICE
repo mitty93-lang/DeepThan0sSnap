@@ -1,0 +1,5 @@
+DeepThan0sSnap RecipeCheck v0.1.0
+Catalogue: DS-CAP-07-04, Prompt encoding and model-specific runtime recipes.
+Framework and direction: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Original release engineering: Clue (ChatGPT).
+Upstream tokenizer and official encoder are supplied separately by DeepSeek-AI at revision 08c8657f02291e11b6f6b63e0e16014f8e748518 under upstream terms. They are not redistributed here.

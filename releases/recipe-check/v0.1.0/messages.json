@@ -1,0 +1,6 @@
+[
+  {"role":"system","content":"Use the supplied information."},
+  {"role":"user","content":"What is a rain gauge?"},
+  {"role":"assistant","content":"A tool for measuring rainfall."},
+  {"role":"user","content":"Give a plain-language example in one sentence."}
+]

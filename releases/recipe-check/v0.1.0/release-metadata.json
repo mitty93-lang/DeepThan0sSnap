@@ -1,0 +1,9 @@
+{
+  "id": "recipe-check",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-07-04",
+  "catalogue_title": "Prompt encoding and model-specific runtime recipes",
+  "license": "MIT",
+  "runtime": "Python 3.11+ with tokenizers 0.22.2",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC"
+}

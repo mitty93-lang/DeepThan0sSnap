@@ -1,0 +1,12 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "context_tokens": 256,
+  "excess_tokens": 0,
+  "fits": true,
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "prompt_sha256": "1df5ca008a0de169a4ac57b99588f32d06d24993718858b71212d3fb746b6aa4",
+  "prompt_tokens": 35,
+  "reserved_output_tokens": 32,
+  "revision": "08c8657f02291e11b6f6b63e0e16014f8e748518",
+  "tokenizer_sha256": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b"
+}
