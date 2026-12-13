@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ArchMatch v0.1.0.** See whether a local model names an architecture recorded in the supplied SGLang release evidence. [Quick start](releases/archmatch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/243f1ac5b4f41f9d36f143329e9ac9b4754a8acf/releases/archmatch/DeepThan0sSnap-archmatch-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.30.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: RouteProof v0.1.0.** Draft a provider shortlist from reviewed capability data without sending a prompt. [Quick start](releases/routeproof/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/659c59ae7d1288702939c9e19b0c5f6ed7ee9067/releases/routeproof/DeepThan0sSnap-routeproof-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.31.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-06: OpenRouter multi-provider aggregation
+
+RouteProof checks a proposed OpenRouter provider list against locally supplied parameter support. It shows which shortlisted providers match and why other entries were excluded, then emits a preference fragment for review. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/659c59ae7d1288702939c9e19b0c5f6ed7ee9067/releases/routeproof/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/659c59ae7d1288702939c9e19b0c5f6ed7ee9067/releases/routeproof/DeepThan0sSnap-routeproof-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.31.json)
 
 ## DS-CAP-07-03: SGLang serving compatibility status
 

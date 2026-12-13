@@ -389,6 +389,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/243f1ac5b4f41f9d36f143329e9ac9b4754a8acf/releases/archmatch/DeepThan0sSnap-archmatch-v0.1.0.zip",
       "sha256": "756b6f655dce1581f9a06e7a811901bcae378f34a88dfeed30a9ede6d6bb594d",
       "tests_passed": 6
+    },
+    {
+      "id": "routeproof",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-06",
+      "catalogue_title": "OpenRouter multi-provider aggregation",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "659c59ae7d1288702939c9e19b0c5f6ed7ee9067",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/659c59ae7d1288702939c9e19b0c5f6ed7ee9067/releases/routeproof/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/659c59ae7d1288702939c9e19b0c5f6ed7ee9067/releases/routeproof/DeepThan0sSnap-routeproof-v0.1.0.zip",
+      "sha256": "f7b750054283aaee0abe94d05e652de91f72ade99cd7ed1f9c6f9b9a76ae2220",
+      "tests_passed": 6
     }
   ]
 }
