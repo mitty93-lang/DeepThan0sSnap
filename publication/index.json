@@ -1,0 +1,17 @@
+{
+  "schema": "deepthan0ssnap.publication.v1",
+  "releases": [
+    {
+      "id": "intake",
+      "version": "0.1.0",
+      "artifact_commit": "cb7e2a01c5058713061235a58f32df38bf599bcf",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/cb7e2a01c5058713061235a58f32df38bf599bcf/releases/intake/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/DeepThan0sSnap/blob/cb7e2a01c5058713061235a58f32df38bf599bcf/releases/intake/DeepThan0sSnap-intake-v0.1.0.zip",
+      "sha256": "87e8e6d455db85f9291081e000cdfcb102e920765a79767205ae216374ba73ee",
+      "tests_passed": 8,
+      "snapshot_records": 101,
+      "snapshot_offerings": 19,
+      "snapshot_sources": 21
+    }
+  ]
+}
