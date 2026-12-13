@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CueForge v0.1.0.** Turn timestamped words into captions for video. [Quick start](releases/cueforge/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/132f9d6e32f68b20c4e617b94b2a3fcb6ad682e7/releases/cueforge/DeepThan0sSnap-cueforge-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.42.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: RegistryCover v0.1.0.** Choose the smallest model portfolio for your declared workloads. [Quick start](releases/registrycover/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d8a382c8eb7594d15360d07b09819914de57c27f/releases/registrycover/DeepThan0sSnap-registrycover-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.43.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-03-03: Minimum model set for a workload portfolio
+
+RegistryCover reads ModelLedger metadata and picks the fewest models that fit the specified workloads. It keeps unmet workload IDs and reason counts visible without calling a provider. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d8a382c8eb7594d15360d07b09819914de57c27f/releases/registrycover/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d8a382c8eb7594d15360d07b09819914de57c27f/releases/registrycover/DeepThan0sSnap-registrycover-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.43.json)
 
 ## DS-CAP-05-05: Captions from timestamped words
 
