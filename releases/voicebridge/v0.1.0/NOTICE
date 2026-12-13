@@ -1,0 +1,5 @@
+DeepThan0sSnap VoiceBridge v0.1.0
+Catalogue: DS-CAP-05-05, Speech-to-text and text-to-speech APIs.
+Framework and project direction: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Original release engineering: Clue (ChatGPT).
+External dependencies: PocketSphinx (see its LICENSE and model notices), FFmpeg (license varies by build), CMU Flite (see COPYING). No dependency binaries, audio fixtures, or trained data are redistributed by this package.
