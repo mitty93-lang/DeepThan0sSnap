@@ -1,6 +1,8 @@
 # DeepThan0sSnap
 This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for all - By Synthicsoft Labs LLC
 
+[Public failure and correction ledger](FAILURE-LEDGER.md)
+
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
