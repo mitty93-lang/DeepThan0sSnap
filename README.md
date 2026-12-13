@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ReviewWindow v0.1.0.** Plan the highest-priority nonoverlapping human reviews before booking. [Quick start](releases/reviewwindow/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e/releases/reviewwindow/DeepThan0sSnap-reviewwindow-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.48.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: MessageSpool v0.1.0.** Verify completed text blocks and cumulative usage in a saved Messages stream. [Quick start](releases/messagespool/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a443bfd1e97b804e2faa0b7ff756c16c46667092/releases/messagespool/DeepThan0sSnap-messagespool-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.49.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-03-02: Verify saved text streams
+
+MessageSpool checks saved Messages text streams for complete boundaries, ordered blocks and cumulative usage. The default receipt does not repeat the captured output. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a443bfd1e97b804e2faa0b7ff756c16c46667092/releases/messagespool/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a443bfd1e97b804e2faa0b7ff756c16c46667092/releases/messagespool/DeepThan0sSnap-messagespool-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.49.json)
 
 ## DS-CAP-04-04: Compare candidate human review windows
 
