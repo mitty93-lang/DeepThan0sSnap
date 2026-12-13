@@ -497,6 +497,18 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4aba859baae516fdd5d367e14bea07ada844a679/releases/layoutnote/DeepThan0sSnap-layoutnote-v0.1.0.zip",
       "sha256": "9bfeeccc1c29a95c34deffd4d2f664d847c4d2081b6248f9a003e908076fd868",
       "tests_passed": 6
+    },
+    {
+      "id": "usagefence",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-03",
+      "catalogue_title": "Consumer-service data collection and model-improvement use",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e5fcee2c94d1c391d50fb1d4c4a8af459cdca0ef",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e5fcee2c94d1c391d50fb1d4c4a8af459cdca0ef/releases/usagefence/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e5fcee2c94d1c391d50fb1d4c4a8af459cdca0ef/releases/usagefence/DeepThan0sSnap-usagefence-v0.1.0.zip",
+      "sha256": "d269bbc78163667733853079b7920ee4266898629212e10fe53a44e8677b6e5a",
+      "tests_passed": 6
     }
   ]
 }

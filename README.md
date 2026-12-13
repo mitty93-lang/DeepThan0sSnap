@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: LayoutNote v0.1.0.** Review OCR words with line text, confidence and exact pixel locations. [Quick start](releases/layoutnote/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4aba859baae516fdd5d367e14bea07ada844a679/releases/layoutnote/DeepThan0sSnap-layoutnote-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.39.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: UsageFence v0.1.0.** Check a proposed model-improvement manifest against reviewed eligibility without opening training text. [Quick start](releases/usagefence/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e5fcee2c94d1c391d50fb1d4c4a8af459cdca0ef/releases/usagefence/DeepThan0sSnap-usagefence-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.40.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-08-03: Downstream eligibility review
+
+UsageFence checks candidate IDs, content digests and split assignments against a pinned eligibility file. It complements ConsentLane's earlier consent-history review. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e5fcee2c94d1c391d50fb1d4c4a8af459cdca0ef/releases/usagefence/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e5fcee2c94d1c391d50fb1d4c4a8af459cdca0ef/releases/usagefence/DeepThan0sSnap-usagefence-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.40.json)
 
 ## DS-CAP-05-03: OCR layout and confidence
 
