@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-06-08: ModelScope checkpoint distribution
+
+ShardLoom plans and stages public ModelScope checkpoints as data, checks exact file sizes and SHA-256 digests, and validates the weight index before completing a snapshot. Qualification covered live metadata and complete local weight fixtures. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c/releases/shardloom/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c/releases/shardloom/DeepThan0sSnap-shardloom-v0.1.0.zip)
+
 ## DS-CAP-01-03: Long-context inference
 
 ContextSpindle verifies that every token in a long text prompt reaches the local model, reserves output space, and rejects inputs that would be truncated. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/471833783a19076f8025f9b4bc5dfe67751597a0/releases/context-spindle/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/471833783a19076f8025f9b4bc5dfe67751597a0/releases/context-spindle/DeepThan0sSnap-context-spindle-v0.1.0.zip)
