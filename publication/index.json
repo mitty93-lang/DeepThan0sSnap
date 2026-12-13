@@ -509,6 +509,22 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e5fcee2c94d1c391d50fb1d4c4a8af459cdca0ef/releases/usagefence/DeepThan0sSnap-usagefence-v0.1.0.zip",
       "sha256": "d269bbc78163667733853079b7920ee4266898629212e10fe53a44e8677b6e5a",
       "tests_passed": 6
+    },
+    {
+      "id": "contractdiff",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-04",
+      "catalogue_title": "Structured output and function/tool calling",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "548442537405db9e2276de80cbf7e2c3fb8137d1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/548442537405db9e2276de80cbf7e2c3fb8137d1/releases/contractdiff/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/548442537405db9e2276de80cbf7e2c3fb8137d1/releases/contractdiff/DeepThan0sSnap-contractdiff-v0.1.0.zip",
+      "sha256": "d6ee017b7b5202cd7d7846f2185b311b010dba535b413fb6a5ea8c20145ca48c",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Report acceptance compatibility in both directions for closed JSON Schema contracts.",
+        "Locate nested property, item cardinality, enum and type changes without executing tools."
+      ]
     }
   ]
 }

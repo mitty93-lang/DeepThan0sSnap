@@ -1,0 +1,22 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "contractdiff",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-03-04",
+  "catalogue_title": "Structured output and function/tool calling",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "548442537405db9e2276de80cbf7e2c3fb8137d1",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/548442537405db9e2276de80cbf7e2c3fb8137d1/releases/contractdiff/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/548442537405db9e2276de80cbf7e2c3fb8137d1/releases/contractdiff/DeepThan0sSnap-contractdiff-v0.1.0.zip",
+  "sha256": "d6ee017b7b5202cd7d7846f2185b311b010dba535b413fb6a5ea8c20145ca48c",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Report acceptance compatibility in both directions for closed JSON Schema contracts.",
+    "Locate nested property, item cardinality, enum and type changes without executing tools."
+  ],
+  "archive_bytes": 7689,
+  "reproducible_zip": true,
+  "verified_artifact_paths": 12,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "outside_this_increment": "General JSON Schema inclusion, external references, actual request dispatch, and tool execution."
+}
