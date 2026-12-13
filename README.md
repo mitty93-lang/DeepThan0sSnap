@@ -5,6 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
 
+## DS-CAP-08-01: Token, cache and time-of-day pricing
+
+TokenMeter estimates token charges from usage counts and fixed-point rates the operator supplies. It applies exact route and rate revisions, cache categories, time bands and declared holidays. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cfccbe5452b0ea4229e9837cbcf2b80797ac32e3/releases/token-meter/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cfccbe5452b0ea4229e9837cbcf2b80797ac32e3/releases/token-meter/DeepThan0sSnap-token-meter-v0.1.0.zip)
+
 ## DS-CAP-03-04: Structured output and function/tool calling
 
 ShapeGate v0.1.0 validates structured model responses against local JSON Schema contracts and reports which field and rule failed. It accepts JSON or JSONL and integrates into command-line pipelines. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/042efbfa60e37e4ddf3d095516a5540995de60d3/releases/shapegate/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/042efbfa60e37e4ddf3d095516a5540995de60d3/releases/shapegate/DeepThan0sSnap-shapegate-v0.1.0.zip)
