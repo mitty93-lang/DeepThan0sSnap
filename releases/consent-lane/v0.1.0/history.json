@@ -1,0 +1,5 @@
+[
+  {"subject":"A","route":"chat-app","action":"grant","at":"2026-12-12T00:00:00Z"},
+  {"subject":"B","route":"chat-app","action":"grant","at":"2026-12-08T00:00:00Z"},
+  {"subject":"B","route":"chat-app","action":"withdraw","at":"2026-12-13T00:00:00Z"}
+]
