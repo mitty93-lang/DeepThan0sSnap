@@ -106,3 +106,5 @@ The intake package lets you inspect the source catalogue. It is groundwork for t
 Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.**
 
 [Release workflow](project/release-process.md) · [Discovery index](llms.txt)
+
+- **PanelQuilt v0.1.0 (DS-CAP-04-01, Plugin-based agent harness)**: Reviewed data-only plugin manifests and approved, bounded built-in actions over local document text. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/DeepThan0sSnap-panelquilt-v0.1.0.zip) · 10 tests passed.

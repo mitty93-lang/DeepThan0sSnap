@@ -1,0 +1,16 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "panelquilt",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-04-01",
+  "catalogue_title": "Plugin-based agent harness",
+  "coverage_state": "initial_functional_coverage",
+  "artifact_commit": "706b814e74c0f8250dbcf8ebdfe7ae872899bf7a",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/DeepThan0sSnap-panelquilt-v0.1.0.zip",
+  "sha256": "38912ce7c32968345c8db97e13d529fa1a914a448e560095dd94577d203b8e75",
+  "tests_passed": 10,
+  "cycle": "2026-12-13T08:25:00Z",
+  "verified_artifact_paths": 13,
+  "reproducible_zip": true
+}

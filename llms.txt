@@ -51,3 +51,5 @@ Working open-source software built from the project's supplied AI capability cat
 - [DS-CAP-03-05: ThoughtDial ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cf7e50d3ff4e69fb911d714d7db18059e6637b62/releases/thought-dial/DeepThan0sSnap-thought-dial-v0.1.0.zip)
 - [DS-CAP-01-03: ContextSpindle source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/471833783a19076f8025f9b4bc5dfe67751597a0/releases/context-spindle/v0.1.0)
 - [DS-CAP-01-03: ContextSpindle ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/471833783a19076f8025f9b4bc5dfe67751597a0/releases/context-spindle/DeepThan0sSnap-context-spindle-v0.1.0.zip)
+
+- **PanelQuilt v0.1.0 (DS-CAP-04-01, Plugin-based agent harness)**: Reviewed data-only plugin manifests and approved, bounded built-in actions over local document text. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/DeepThan0sSnap-panelquilt-v0.1.0.zip) · 10 tests passed.
