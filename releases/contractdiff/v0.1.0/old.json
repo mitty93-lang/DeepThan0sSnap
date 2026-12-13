@@ -1,0 +1,1 @@
+{"type":"object","additionalProperties":false,"required":["labels"],"properties":{"labels":{"type":"array","items":{"type":"string","enum":["paper","glass"]},"maxItems":4},"notes":{"type":"string"}}}
