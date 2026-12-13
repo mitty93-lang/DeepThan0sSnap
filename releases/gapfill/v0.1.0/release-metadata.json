@@ -1,0 +1,9 @@
+{
+  "id":"gapfill",
+  "version":"0.1.0",
+  "catalogue_id":"DS-CAP-03-06",
+  "catalogue_title":"Fill-in-the-middle completion",
+  "attribution":"Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "runtime":"Pinned Linux x86-64 llama.cpp CPU distribution b12977 and Qwen2.5-Coder 0.5B Q3_K_M, supplied separately",
+  "license":"MIT"
+}

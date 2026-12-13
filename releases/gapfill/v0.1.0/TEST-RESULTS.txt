@@ -1,0 +1,2 @@
+12 tests passed with the pinned b12977 llama.cpp CPU distribution and open Qwen2.5-Coder-0.5B Q3_K_M checkpoint. Verified real FIM for arithmetic-only Python and geography text, byte-preserved outside the gap, parser-only syntax check, exact runtime digest, truncated-output rejection, and non-overwrite behavior.
+During qualification the runtime log-disable switch also hid generated text; fixed by retaining the standard runtime output, capturing diagnostics separately, and consuming only its verified completion framing.
