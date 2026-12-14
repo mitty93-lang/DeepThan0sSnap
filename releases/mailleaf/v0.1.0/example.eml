@@ -1,0 +1,26 @@
+From: desk@example.invalid
+To: studio@example.invalid
+Subject: =?UTF-8?Q?Caf=C3=A9_archive_notice?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary=outer
+
+--outer
+Content-Type: multipart/alternative; boundary=alternative
+
+--alternative
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+The caf=C3=A9 opens <draft> on Monday.
+Reference as text: https://example.invalid/archive
+--alternative
+Content-Type: text/html; charset=UTF-8
+
+<img src="https://example.invalid/tracker">ALTERNATIVE_NOT_EXPORTED
+--alternative--
+--outer
+Content-Type: text/plain; name="private.txt"
+Content-Disposition: attachment; filename="private.txt"
+
+ATTACHMENT_NOT_EXPORTED
+--outer--

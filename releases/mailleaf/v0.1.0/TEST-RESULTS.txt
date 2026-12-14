@@ -1,0 +1,12 @@
+test_ambiguous (test_mailleaf.Mail.test_ambiguous) ... ok
+test_cli (test_mailleaf.Mail.test_cli) ... ok
+test_decoded_and_escaped (test_mailleaf.Mail.test_decoded_and_escaped) ... ok
+test_missing_plain (test_mailleaf.Mail.test_missing_plain) ... ok
+test_no_remote_tags (test_mailleaf.Mail.test_no_remote_tags) ... ok
+test_no_subject (test_mailleaf.Mail.test_no_subject) ... ok
+test_privacy_inclusion (test_mailleaf.Mail.test_privacy_inclusion) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.056s
+
+OK
