@@ -1258,6 +1258,22 @@
         "Calculate exact intervals and durations from the pinned, preserved VersionRoute fixture.",
         "Distinguish aliases, retirements and undocumented gaps; report contiguous active snapshot handoffs."
       ]
+    },
+    {
+      "id": "redactwitness",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-04",
+      "catalogue_title": "Model safety checks",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "b835a576895ed42436bdcb860f68ac5ea453477f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b835a576895ed42436bdcb860f68ac5ea453477f/releases/redactwitness/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b835a576895ed42436bdcb860f68ac5ea453477f/releases/redactwitness/DeepThan0sSnap-redactwitness-v0.1.0.zip",
+      "sha256": "70e57ecfeaf88725a7347c866e3e3110e7b9a5e0dd9697b181a2953f665992e9",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Bind the reviewed source to exact UTF-8 bytes and verify non-overlapping authorized redaction spans.",
+        "Hold any different output without exposing original or candidate text in the decision."
+      ]
     }
   ]
 }

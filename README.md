@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: LifecycleSpan v0.1.0.** Review release-horizon continuity and identify exact gaps in dated model lifecycle records. [Quick start](releases/lifecyclespan/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/232aa70dac4430c0d529656b4edb041b817f21c2/releases/lifecyclespan/DeepThan0sSnap-lifecyclespan-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.87.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: RedactWitness v0.1.0.** Verify that a saved copy matches the approved redaction spans and has no extra edits. [Quick start](releases/redactwitness/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b835a576895ed42436bdcb860f68ac5ea453477f/releases/redactwitness/DeepThan0sSnap-redactwitness-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.88.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-04: RedactWitness verifies exact approved redactions
+
+RedactWitness checks a frozen original and prepared candidate against reviewed spans. It reports exact-copy status and counts without echoing text or calling a model. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b835a576895ed42436bdcb860f68ac5ea453477f/releases/redactwitness/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b835a576895ed42436bdcb860f68ac5ea453477f/releases/redactwitness/DeepThan0sSnap-redactwitness-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.88.json).
 
 ## DS-CAP-01-05: LifecycleSpan whole-horizon model availability audit
 
