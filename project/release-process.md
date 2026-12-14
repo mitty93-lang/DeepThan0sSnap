@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-06-07, Hugging Face model distribution and managed jobs** (Qualified exact thresholds, invalid future/empty evidence, separate active versus completed times and report redaction.).
+Latest capability: **DS-CAP-04-04, Experimental scheduling, teams, voice and approval** (Qualified one expired-before-finish example, exact expiry boundary, stale pins/approval and missing prerequisites, seven tests.).
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 

@@ -1,0 +1,19 @@
+{
+  "id": "approvalforecast",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-04-04",
+  "catalogue_title": "Experimental scheduling, teams, voice and approval",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "c8ad7bffce58174f3364cc4a404f6fe7f52f72bd",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c8ad7bffce58174f3364cc4a404f6fe7f52f72bd/releases/approvalforecast/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c8ad7bffce58174f3364cc4a404f6fe7f52f72bd/releases/approvalforecast/DeepThan0sSnap-approvalforecast-v0.1.0.zip",
+  "sha256": "3d52aac4df60dc4a54faff06b57ee0d30fd02dd35ae7b025e9322575eabd53a0",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Existing saved review approval ends five minutes before a declared review would finish; later tasks have missing approvals",
+    "Exact deadline equality verified without changing a plan, approval, or automation"
+  ],
+  "zip_bytes": 10922,
+  "original_scheduled_slot": "2026-12-14T15:25:00Z",
+  "embedded_checksums": 13
+}
