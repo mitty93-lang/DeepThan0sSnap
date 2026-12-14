@@ -1,0 +1,11 @@
+test_all_words (test_captionrank.Test.test_all_words) ... ok
+test_cli (test_captionrank.Test.test_cli) ... ok
+test_punctuation (test_captionrank.Test.test_punctuation) ... ok
+test_rejections (test_captionrank.Test.test_rejections) ... ok
+test_tie (test_captionrank.Test.test_tie) ... ok
+test_weighted_first (test_captionrank.Test.test_weighted_first) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.047s
+
+OK

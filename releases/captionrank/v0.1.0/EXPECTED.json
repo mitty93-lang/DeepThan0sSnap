@@ -1,0 +1,22 @@
+{
+  "metadata_sha256": "993984026a0aa3ce2dd4d7d35df7d38668522904f8b6ade9846798806748105c",
+  "records": 3,
+  "terms": [
+    "botanical",
+    "maple"
+  ],
+  "results": [
+    {
+      "id": "canopy",
+      "title": "Botanical canopy",
+      "caption": "Maple branches seen from below.",
+      "credit": "Illustrative catalogue entry"
+    },
+    {
+      "id": "leaf",
+      "title": "Autumn maple study",
+      "caption": "Yellow botanical sample on a white sheet.",
+      "credit": "Illustrative catalogue entry"
+    }
+  ]
+}
