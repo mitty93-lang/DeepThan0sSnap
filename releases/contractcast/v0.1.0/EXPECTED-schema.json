@@ -1,0 +1,27 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "count": {
+      "type": "integer"
+    },
+    "item": {
+      "type": "string"
+    },
+    "labelled": {
+      "type": "boolean"
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "item",
+    "count",
+    "labelled",
+    "note"
+  ],
+  "type": "object"
+}

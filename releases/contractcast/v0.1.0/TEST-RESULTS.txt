@@ -1,0 +1,12 @@
+test_cli (test_contractcast.Cast.test_cli) ... ok
+test_duplicate_contract_json (test_contractcast.Cast.test_duplicate_contract_json) ... ok
+test_header_order (test_contractcast.Cast.test_header_order) ... ok
+test_integer_not_truncated (test_contractcast.Cast.test_integer_not_truncated) ... ok
+test_invalid_boolean (test_contractcast.Cast.test_invalid_boolean) ... ok
+test_real_quoted_and_nullable (test_contractcast.Cast.test_real_quoted_and_nullable) ... ok
+test_schema_exact_properties (test_contractcast.Cast.test_schema_exact_properties) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.038s
+
+OK

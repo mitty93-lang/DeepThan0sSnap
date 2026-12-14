@@ -1,0 +1,1 @@
+{"columns":[{"name":"item","type":"string"},{"name":"count","type":"integer"},{"name":"labelled","type":"boolean"},{"name":"note","type":"string","nullable":true}]}
