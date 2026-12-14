@@ -5,16 +5,12 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: DraftMerge v0.1.0.** Combine separately edited text copies without replacing either original. [Quick start](releases/draftmerge/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0ecf63932092c1a025863fca90bfbf889be7b07b/releases/draftmerge/DeepThan0sSnap-draftmerge-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.52.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: PanelMap v0.1.0.** Turn local comparison images into one labeled attachment. [Quick start](releases/panelmap/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3989f71d5f9b15ecffbf9768b29ba6408da6151/releases/panelmap/DeepThan0sSnap-panelmap-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.51.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
-
-## DS-CAP-04-02: Carry reviewed wording into a separately edited copy
-
-DraftMerge writes a separate text copy when reviewed and parallel edits fit together. It reports overlapping changes and repeated context for human review. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/0ecf63932092c1a025863fca90bfbf889be7b07b/releases/draftmerge/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0ecf63932092c1a025863fca90bfbf889be7b07b/releases/draftmerge/DeepThan0sSnap-draftmerge-v0.1.0.zip) · [Coverage ledger](publication/coverage-v0.1.52.json)
 
 ## DS-CAP-01-02: Make a labeled comparison image
 

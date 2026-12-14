@@ -685,22 +685,6 @@
         "Compose up to four local images into labeled comparison panels, honoring orientation and aspect ratio.",
         "Report exact panel coordinates and source/output hashes; independently decode rendered output pixels."
       ]
-    },
-    {
-      "id": "draftmerge",
-      "version": "0.1.0",
-      "catalogue_id": "DS-CAP-04-02",
-      "catalogue_title": "Desktop and local-file agent workflows",
-      "coverage_state": "additional_functional_coverage",
-      "artifact_commit": "0ecf63932092c1a025863fca90bfbf889be7b07b",
-      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0ecf63932092c1a025863fca90bfbf889be7b07b/releases/draftmerge/v0.1.0",
-      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0ecf63932092c1a025863fca90bfbf889be7b07b/releases/draftmerge/DeepThan0sSnap-draftmerge-v0.1.0.zip",
-      "sha256": "729ddde36a784e871c0608fcec7484678b442cf82066448f321c70bd3652fc49",
-      "tests_passed": 6,
-      "verified_workflows": [
-        "Merge disjoint reviewed and parallel local line edits into a separate text copy.",
-        "Surface competing changes and repeated context without overwriting prior documents or disclosing text in the receipt."
-      ]
     }
   ]
 }
