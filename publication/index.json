@@ -1380,6 +1380,21 @@
       "verified_workflows": [
         "Read an eligible saved EML as inert HTML without importing its attachments, remote resources or original HTML."
       ]
+    },
+    {
+      "id": "imagenear",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-01",
+      "catalogue_title": "Web and image search",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d41dd11516cc4e2862a43ec6ed57ad78a5d60dfb",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d41dd11516cc4e2862a43ec6ed57ad78a5d60dfb/releases/imagenear/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d41dd11516cc4e2862a43ec6ed57ad78a5d60dfb/releases/imagenear/DeepThan0sSnap-imagenear-v0.1.0.zip",
+      "sha256": "c2907c7cb5ff9cae0eed1905a5a6383883416deec93bf3017e737a91a6ea10fd",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Search a local collection by picture layout, distinguishing byte-exact copies from visual candidates."
+      ]
     }
   ]
 }

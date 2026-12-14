@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: MailLeaf v0.1.0.** Read an eligible saved EML as inert HTML without importing its attachments, remote resources or original HTML. [Quick start](releases/mailleaf/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c3333001ca86bf783644e80ae628bbc873e97ec2/releases/mailleaf/DeepThan0sSnap-mailleaf-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.95.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ImageNear v0.1.0.** Search a local collection by picture layout, distinguishing byte-exact copies from visual candidates. [Quick start](releases/imagenear/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d41dd11516cc4e2862a43ec6ed57ad78a5d60dfb/releases/imagenear/DeepThan0sSnap-imagenear-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.96.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-01: ImageNear
+
+Search a local collection by picture layout, distinguishing byte-exact copies from visual candidates. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d41dd11516cc4e2862a43ec6ed57ad78a5d60dfb/releases/imagenear/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d41dd11516cc4e2862a43ec6ed57ad78a5d60dfb/releases/imagenear/DeepThan0sSnap-imagenear-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.96.json).
 
 ## DS-CAP-05-03: MailLeaf
 

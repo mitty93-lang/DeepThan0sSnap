@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: MailLeaf. Read an eligible saved EML as inert HTML without importing its attachments, remote resources or original HTML.
+Latest capability: ImageNear. Search a local collection by picture layout, distinguishing byte-exact copies from visual candidates.
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 
