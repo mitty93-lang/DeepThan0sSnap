@@ -1425,6 +1425,21 @@
       "verified_workflows": [
         "Prepare byte-budgeted long-document context chunks with exact text, offsets and reconstruction digests."
       ]
+    },
+    {
+      "id": "gridweave",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3cd8a13bc61ae52f94d53b8a584f737a1bfd3179",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3cd8a13bc61ae52f94d53b8a584f737a1bfd3179/releases/gridweave/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3cd8a13bc61ae52f94d53b8a584f737a1bfd3179/releases/gridweave/DeepThan0sSnap-gridweave-v0.1.0.zip",
+      "sha256": "36670a1a747f6c434f9a96ed2f61c09c23805e885a7c36965d143dfb44f07bab",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Export a selected XLSX range as standalone HTML while retaining merges, explicit header relationships and exact formula omission."
+      ]
     }
   ]
 }
