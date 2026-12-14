@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ArchRoll v0.1.0.** Compare pinned saved native architecture snapshots and block metadata gaps or unresolved advanced settings. [Quick start](releases/archroll/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/84a0243b9a8a51db01609aaceab7506b27b59935/releases/archroll/DeepThan0sSnap-archroll-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.76.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: QuoteCarry v0.1.0.** Verify previously reviewed byte ranges and propose a replacement lock only for unique matches. [Quick start](releases/quotecarry/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a73789a54619f16a22f257d82a4afe3b9ae68539/releases/quotecarry/DeepThan0sSnap-quotecarry-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.77.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-02: QuoteCarry checks exact quotation matches after a saved revision changes
+
+Preserves a verified prior QuoteTrace lock, evaluates explicitly mapped saved revisions and withholds a new candidate for missing or ambiguous matches. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a73789a54619f16a22f257d82a4afe3b9ae68539/releases/quotecarry/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a73789a54619f16a22f257d82a4afe3b9ae68539/releases/quotecarry/DeepThan0sSnap-quotecarry-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.77.json).
 
 ## DS-CAP-07-03: ArchRoll checks required model architecture evidence before a SGLang change
 
