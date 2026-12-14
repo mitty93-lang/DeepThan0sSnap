@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: RankWitness v0.1.0.** Compare two saved search rankings against explicit human relevance judgments. [Quick start](releases/rankwitness/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aec2c7b1bdd0d6fdb248bcaf3b444697bf275821/releases/rankwitness/DeepThan0sSnap-rankwitness-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.84.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: EffortGuard v0.1.0.** Check saved reasoning budgets against exact declared model revisions and modes. [Quick start](releases/effortguard/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1f3c88bbab30534e726762fbaeb44815491c3538/releases/effortguard/DeepThan0sSnap-effortguard-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.85.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-03-05: EffortGuard reasoning-budget preflight
+
+EffortGuard verifies each request against the exact policy for its model revision and detects budgets that leave insufficient final-answer headroom. It reads budget declarations, not prompts. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/1f3c88bbab30534e726762fbaeb44815491c3538/releases/effortguard/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1f3c88bbab30534e726762fbaeb44815491c3538/releases/effortguard/DeepThan0sSnap-effortguard-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.85.json).
 
 ## DS-CAP-05-01: RankWitness offline search result qualification
 

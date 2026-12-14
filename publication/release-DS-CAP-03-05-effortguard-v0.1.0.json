@@ -1,0 +1,19 @@
+{
+  "id": "effortguard",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-03-05",
+  "catalogue_title": "Thinking mode and reasoning-effort control",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "1f3c88bbab30534e726762fbaeb44815491c3538",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1f3c88bbab30534e726762fbaeb44815491c3538/releases/effortguard/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1f3c88bbab30534e726762fbaeb44815491c3538/releases/effortguard/DeepThan0sSnap-effortguard-v0.1.0.zip",
+  "sha256": "85b011206a7658f0f13e6c18b27403a07edb81281b554fa991cbf1ffd0cda926",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Verify exact policies, declared reasoning ranges and output caps without a model or provider.",
+    "Hold missing revisions and insufficient final-answer headroom; validate exact policy SHA-256."
+  ],
+  "zip_bytes": 7009,
+  "original_scheduled_slot": "2026-12-14T16:55:00Z",
+  "embedded_checksums": 10
+}
