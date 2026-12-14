@@ -1,0 +1,8 @@
+# CitationDesk v0.1.0
+CitationDesk gives editors a final reference check before handing off a research draft. It verifies previously reviewed QuoteTrace locks against saved source packets, joins draft claim IDs to their declared citations, marks missing or duplicated references and renders a readable HTML or JSON review report. It builds on the saved-source workflow from CiteSpindle and QuoteTrace without fetching internet pages or printing the captured quotes.
+
+**DS-CAP-05-02: Multi-step search, page fetch and URL reading**, downstream saved-source editorial handoff. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT original source, including the bundled QuoteTrace checker.
+
+Use Python 3.11+ and run `python citationdesk.py manifest.json`, or add `--html` for a reader-facing report. The sample contains an original illustrative source snapshot and two draft claim IDs; the museum-label entry has two valid revision links, while the second entry is held for an unverified quote reference. The fixture's revision URLs are illustrative, not statements about live Wikipedia revisions.
+
+Use independently maintained previously reviewed locks, map each claim ID to packet and quote IDs, and set your minimum distinct revision count. Counts refer to distinct recorded revision links, not independent publications. It checks local identity and coverage, not whether an excerpt logically supports the claim or whether the original service attested to a snapshot. No browsing, source website invocation, arbitrary code or third-party dependencies. Exit 1 means review is required; exit 2 invalid inputs.

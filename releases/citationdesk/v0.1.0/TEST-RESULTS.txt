@@ -1,0 +1,11 @@
+test_batch (test_citationdesk.Tests.test_batch) ... ok
+test_cli (test_citationdesk.Tests.test_cli) ... ok
+test_duplicates_do_not_boost_coverage (test_citationdesk.Tests.test_duplicates_do_not_boost_coverage) ... ok
+test_html (test_citationdesk.Tests.test_html) ... ok
+test_packet_tamper (test_citationdesk.Tests.test_packet_tamper) ... ok
+test_path (test_citationdesk.Tests.test_path) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.053s
+
+OK

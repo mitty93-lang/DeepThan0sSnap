@@ -1,0 +1,3 @@
+{"packets":[{"id":"archive","packet":"example-packet.json","lock":"example-manifest.json"}],
+ "claims":[{"id":"museum-label","citations":[["archive","parent-phrase"],["archive","child-phrase"]]},{"id":"missing-citation-item","citations":[["archive","missing-quote"]]}],
+ "minimum_distinct_revisions":1,"reject_captures_with_failures":true}

@@ -1,0 +1,56 @@
+{
+  "manifest_sha256": "db9e36b66a626039073c91e107d9264bda2b810f46fb66fa83e4b197dfc0ab91",
+  "ready": false,
+  "packets": [
+    {
+      "id": "archive",
+      "usable": true,
+      "packet_sha256": "13a0c49ccc5f32ad305592b1b8aebbfd7a5adab196c1857ef22da9e761f1a961",
+      "lock_sha256": "2c1c1721c6d34226e844b12a2ebee24610438a275d72b7cc4d0d96df81e75c6d",
+      "capture_failures": 0,
+      "problem": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "museum-label",
+      "ready": true,
+      "verified_sources": [
+        {
+          "ref": [
+            "archive",
+            "parent-phrase"
+          ],
+          "revision_url": "https://en.wikipedia.org/w/index.php?oldid=12345"
+        },
+        {
+          "ref": [
+            "archive",
+            "child-phrase"
+          ],
+          "revision_url": "https://en.wikipedia.org/w/index.php?oldid=12346"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "missing-citation-item",
+      "ready": false,
+      "verified_sources": [],
+      "issues": [
+        {
+          "ref": [
+            "archive",
+            "missing-quote"
+          ],
+          "reason": "unverified_reference"
+        },
+        {
+          "reason": "below_distinct_revision_requirement",
+          "required": 1,
+          "actual": 0
+        }
+      ]
+    }
+  ]
+}
