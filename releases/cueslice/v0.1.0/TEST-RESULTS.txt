@@ -1,0 +1,12 @@
+test_bad_cue (test_cueslice.Slice.test_bad_cue) ... ok
+test_cue_clipping (test_cueslice.Slice.test_cue_clipping) ... ok
+test_empty_excerpt_cues (test_cueslice.Slice.test_empty_excerpt_cues) ... ok
+test_exact_frame_slice (test_cueslice.Slice.test_exact_frame_slice) ... ok
+test_outside_audio (test_cueslice.Slice.test_outside_audio) ... ok
+test_overlap (test_cueslice.Slice.test_overlap) ... ok
+test_roundtrip_time (test_cueslice.Slice.test_roundtrip_time) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.014s
+
+OK
