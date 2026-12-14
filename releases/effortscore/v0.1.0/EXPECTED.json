@@ -1,0 +1,35 @@
+{
+  "input_sha256": "6b7f2f21e3125049f27c977972af269fca3539dc3b3f9cf68456771c146dfbd2",
+  "recommended_profile": "brief",
+  "profiles": [
+    {
+      "profile": "brief",
+      "cases": 4,
+      "passed": 4,
+      "p95_ms": 980,
+      "mean_output_tokens_exact": "80",
+      "reasons": []
+    },
+    {
+      "profile": "extended",
+      "cases": 4,
+      "passed": 4,
+      "p95_ms": 1520,
+      "mean_output_tokens_exact": "303/2",
+      "reasons": [
+        "above_latency_threshold",
+        "above_mean_output_threshold"
+      ]
+    },
+    {
+      "profile": "off",
+      "cases": 4,
+      "passed": 2,
+      "p95_ms": 250,
+      "mean_output_tokens_exact": "20",
+      "reasons": [
+        "below_quality_threshold"
+      ]
+    }
+  ]
+}

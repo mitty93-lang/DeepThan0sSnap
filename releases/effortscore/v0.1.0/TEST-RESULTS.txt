@@ -1,0 +1,11 @@
+test_choice (test_effortscore.Checks.test_choice) ... ok
+test_cli (test_effortscore.Checks.test_cli) ... ok
+test_exact_threshold (test_effortscore.Checks.test_exact_threshold) ... ok
+test_matching (test_effortscore.Checks.test_matching) ... ok
+test_no_profile (test_effortscore.Checks.test_no_profile) ... ok
+test_percentile_independent (test_effortscore.Checks.test_percentile_independent) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.040s
+
+OK

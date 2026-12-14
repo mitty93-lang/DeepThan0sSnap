@@ -1,0 +1,14 @@
+{"minimum_pass_basis_points":7500,"maximum_p95_ms":1500,"maximum_mean_output_tokens":130,"profiles":["off","brief","extended"],"measures":[
+{"profile":"off","case":"one","latency_ms":200,"output_tokens":18,"passed":true},
+{"profile":"off","case":"two","latency_ms":250,"output_tokens":24,"passed":false},
+{"profile":"off","case":"three","latency_ms":220,"output_tokens":21,"passed":false},
+{"profile":"off","case":"four","latency_ms":190,"output_tokens":17,"passed":true},
+{"profile":"brief","case":"one","latency_ms":900,"output_tokens":75,"passed":true},
+{"profile":"brief","case":"two","latency_ms":910,"output_tokens":89,"passed":true},
+{"profile":"brief","case":"three","latency_ms":905,"output_tokens":73,"passed":true},
+{"profile":"brief","case":"four","latency_ms":980,"output_tokens":83,"passed":true},
+{"profile":"extended","case":"one","latency_ms":1280,"output_tokens":142,"passed":true},
+{"profile":"extended","case":"two","latency_ms":1510,"output_tokens":158,"passed":true},
+{"profile":"extended","case":"three","latency_ms":1520,"output_tokens":161,"passed":true},
+{"profile":"extended","case":"four","latency_ms":1400,"output_tokens":145,"passed":true}
+]}
