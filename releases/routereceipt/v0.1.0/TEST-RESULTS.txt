@@ -1,0 +1,12 @@
+test_cli (test_routereceipt.Receipt.test_cli) ... ok
+test_duplicate_id_and_key (test_routereceipt.Receipt.test_duplicate_id_and_key) ... ok
+test_exact_model_only (test_routereceipt.Receipt.test_exact_model_only) ... ok
+test_failed_claiming_service (test_routereceipt.Receipt.test_failed_claiming_service) ... ok
+test_independent_count_map (test_routereceipt.Receipt.test_independent_count_map) ... ok
+test_missing_differs_from_disallowed (test_routereceipt.Receipt.test_missing_differs_from_disallowed) ... ok
+test_wrong_pin (test_routereceipt.Receipt.test_wrong_pin) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.103s
+
+OK

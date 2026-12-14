@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "hold": 2,
+    "no_success": 1,
+    "permitted_alternative": 1,
+    "preferred": 1
+  },
+  "findings": {
+    "a": {
+      "classification": "preferred",
+      "findings": []
+    },
+    "b": {
+      "classification": "permitted_alternative",
+      "findings": []
+    },
+    "c": {
+      "classification": "hold",
+      "findings": [
+        "provider_outside_declared_list"
+      ]
+    },
+    "d": {
+      "classification": "hold",
+      "findings": [
+        "served_identity_missing"
+      ]
+    },
+    "e": {
+      "classification": "no_success",
+      "findings": []
+    }
+  },
+  "status": "hold"
+}
