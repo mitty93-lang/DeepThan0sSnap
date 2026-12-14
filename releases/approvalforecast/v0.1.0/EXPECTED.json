@@ -1,0 +1,58 @@
+{
+  "as_of": "2026-12-13T13:20:00Z",
+  "future_rows_outside_horizon": 0,
+  "horizon": "2026-12-13T14:10:00Z",
+  "occurrences": [
+    {
+      "occurrence": 1,
+      "reasons": [],
+      "status": "completed",
+      "task": "collect"
+    },
+    {
+      "minutes": 45,
+      "occurrence": 1,
+      "reasons": [
+        "approval_expires_before_finish"
+      ],
+      "status": "review",
+      "task": "review",
+      "window": [
+        "2026-12-13T13:20:00Z",
+        "2026-12-13T14:05:00Z"
+      ]
+    },
+    {
+      "minutes": 10,
+      "occurrence": 2,
+      "reasons": [
+        "approval_absent"
+      ],
+      "status": "review",
+      "task": "collect",
+      "window": [
+        "2026-12-13T14:00:00Z",
+        "2026-12-13T14:10:00Z"
+      ]
+    },
+    {
+      "minutes": 45,
+      "occurrence": 2,
+      "reasons": [
+        "approval_absent",
+        "dependencies_not_completed_as_of"
+      ],
+      "status": "review",
+      "task": "review",
+      "window": [
+        "2026-12-13T14:10:00Z",
+        "2026-12-13T14:55:00Z"
+      ]
+    }
+  ],
+  "review_policy_sha256": "b67fb4c77f2ff9414bb19f499d88214abf06a229c8c44b622d39875bb7cca7df",
+  "review_rows": 3,
+  "saved_plan_sha256": "7b1445a33a7f5f344894f5bb1941ce2de646d865c3eb5488493a118df1e172bf",
+  "saved_state_sha256": "ae5df6e6996905f0ff169775150cba280b3978c595d33a77ac80e106391d679d",
+  "schema": "deepthan0ssnap.approval-forecast.v1"
+}

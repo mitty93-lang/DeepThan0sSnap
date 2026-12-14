@@ -1,0 +1,12 @@
+test_actual_cli (test_approvalforecast.Tests.test_actual_cli) ... ok
+test_exact_pins (test_approvalforecast.Tests.test_exact_pins) ... ok
+test_finish_equals_expiry_is_covered (test_approvalforecast.Tests.test_finish_equals_expiry_is_covered) ... ok
+test_observation_horizon_and_scope (test_approvalforecast.Tests.test_observation_horizon_and_scope) ... ok
+test_original_state_and_review_window (test_approvalforecast.Tests.test_original_state_and_review_window) ... ok
+test_pending_dependency_distinct (test_approvalforecast.Tests.test_pending_dependency_distinct) ... ok
+test_stale_approval (test_approvalforecast.Tests.test_stale_approval) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.056s
+
+OK

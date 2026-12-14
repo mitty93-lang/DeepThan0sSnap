@@ -1,0 +1,29 @@
+{
+  "approvals": [
+    {
+      "task": "collect",
+      "occurrence": 1,
+      "reviewer": "pat",
+      "granted": "2026-12-13T12:00:00Z",
+      "expires": "2026-12-13T14:00:00Z",
+      "fingerprint": "c26859eaf4cd2c4fa8b626523f3607828b31b331954ed53cb47098be4b7e5afd"
+    },
+    {
+      "task": "review",
+      "occurrence": 1,
+      "reviewer": "pat",
+      "granted": "2026-12-13T12:00:00Z",
+      "expires": "2026-12-13T14:00:00Z",
+      "fingerprint": "ca67fd838c9b162abeb41d63cda820a86a834c4dc0d89b7a4ec2746852898e19"
+    }
+  ],
+  "completions": [
+    {
+      "task": "collect",
+      "occurrence": 1,
+      "operator": "casey",
+      "completed_at": "2026-12-13T13:03:00Z",
+      "fingerprint": "c26859eaf4cd2c4fa8b626523f3607828b31b331954ed53cb47098be4b7e5afd"
+    }
+  ]
+}
