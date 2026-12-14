@@ -1,0 +1,20 @@
+{
+  "id": "cellframe",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-03",
+  "catalogue_title": "File parsing and OCR",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "cf7433e07cd5c9038708bb6d8499dbd921d4f013",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/cf7433e07cd5c9038708bb6d8499dbd921d4f013/releases/cellframe/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cf7433e07cd5c9038708bb6d8499dbd921d4f013/releases/cellframe/DeepThan0sSnap-cellframe-v0.1.0.zip",
+  "sha256": "c205ec7cbc15f6023af6b4f9b03f34966fbec066ad436d055c98611871534211",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Map native OCR word boxes to declared cells without re-opening the source scan.",
+    "Trace low-confidence and crossed-cell words to input TSV rows.",
+    "Recreate archive OCR transcription exactly with Tesseract 5.5.0."
+  ],
+  "zip_bytes": 11376,
+  "original_scheduled_slot": "2026-12-14T02:25:00Z",
+  "embedded_checksums": 12
+}

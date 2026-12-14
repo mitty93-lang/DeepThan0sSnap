@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CaptionRank v0.1.0.** Find images in a local catalogue by title, caption or tag. [Quick start](releases/captionrank/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3e46003916f19c8c88a6971fba1f172f78e2040c/releases/captionrank/DeepThan0sSnap-captionrank-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.55.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: CellFrame v0.1.0.** Recover a known table from saved OCR coordinates. [Quick start](releases/cellframe/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cf7433e07cd5c9038708bb6d8499dbd921d4f013/releases/cellframe/DeepThan0sSnap-cellframe-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.56.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-03: Read a table from OCR coordinates
+
+CellFrame reconstructs a table in a known grid and exposes words that need manual review. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cf7433e07cd5c9038708bb6d8499dbd921d4f013/releases/cellframe/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cf7433e07cd5c9038708bb6d8499dbd921d4f013/releases/cellframe/DeepThan0sSnap-cellframe-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.56.json).
 
 ## DS-CAP-05-01: Find images in a local catalogue
 

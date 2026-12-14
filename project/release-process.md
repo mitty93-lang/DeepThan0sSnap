@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-05-01, Web and image search** (local caption and tag retrieval).
+Latest capability: **DS-CAP-05-03, File parsing and OCR** (table reconstruction from native OCR coordinates).
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 
