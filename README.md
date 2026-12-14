@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ShardAudit v0.1.0.** Find modified, missing or extra files and compare a declared shard index with verified files. [Quick start](releases/shardaudit/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4974b7339dfb24e0658ccb3c2abcfccea5933f04/releases/shardaudit/DeepThan0sSnap-shardaudit-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.83.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: RankWitness v0.1.0.** Compare two saved search rankings against explicit human relevance judgments. [Quick start](releases/rankwitness/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aec2c7b1bdd0d6fdb248bcaf3b444697bf275821/releases/rankwitness/DeepThan0sSnap-rankwitness-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.84.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-01: RankWitness offline search result qualification
+
+RankWitness reports normalized relevance, recall and reciprocal rank from two saved rankings. Missing judgments are held for review, and duplicate results earn no additional credit. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/aec2c7b1bdd0d6fdb248bcaf3b444697bf275821/releases/rankwitness/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aec2c7b1bdd0d6fdb248bcaf3b444697bf275821/releases/rankwitness/DeepThan0sSnap-rankwitness-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.84.json).
 
 ## DS-CAP-06-08: ShardAudit verifies local shard handoff files against a separately held receipt
 

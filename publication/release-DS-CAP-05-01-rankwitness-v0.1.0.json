@@ -1,0 +1,19 @@
+{
+  "id": "rankwitness",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-01",
+  "catalogue_title": "Web and image search",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "aec2c7b1bdd0d6fdb248bcaf3b444697bf275821",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/aec2c7b1bdd0d6fdb248bcaf3b444697bf275821/releases/rankwitness/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aec2c7b1bdd0d6fdb248bcaf3b444697bf275821/releases/rankwitness/DeepThan0sSnap-rankwitness-v0.1.0.zip",
+  "sha256": "48f62a7692dd8afde00c7dd84586281c24e72b4d86edcf2f4200d20f9acfe32a",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Compare two saved ranked result lists against declared graded judgments.",
+    "Report rank change only for fully judged pairs, retaining missing judgments and duplicate positions."
+  ],
+  "zip_bytes": 6944,
+  "original_scheduled_slot": "2026-12-14T16:25:00Z",
+  "embedded_checksums": 9
+}
