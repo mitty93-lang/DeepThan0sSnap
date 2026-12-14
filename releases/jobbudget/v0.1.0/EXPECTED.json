@@ -1,0 +1,77 @@
+{
+  "as_of": "2026-12-14T10:40:00+00:00",
+  "capture_sha256": "8315baa369294ecdccab6d1591331fd95407d3ba6a6c621eb2402e055295caba",
+  "jobs": [
+    {
+      "job_key": "31ed665b73ca3de4964098013238f8742600de512c17744e91177321987d09fb",
+      "queue": {
+        "kind": "unknown",
+        "microseconds": null,
+        "state": "insufficient_evidence"
+      },
+      "record_flags": [
+        "started_at_unavailable"
+      ],
+      "review_needed": true,
+      "run": {
+        "kind": "unknown",
+        "microseconds": null,
+        "state": "insufficient_evidence"
+      },
+      "stage": "RUNNING"
+    },
+    {
+      "job_key": "78cfd99bf30ea750a66d763a2b117b3538d8f728dac8422f234bb56e6b46921d",
+      "queue": {
+        "kind": "measured",
+        "microseconds": 2000000,
+        "state": "within_limit"
+      },
+      "record_flags": [],
+      "review_needed": false,
+      "run": {
+        "kind": "measured",
+        "microseconds": 8000000,
+        "state": "within_limit"
+      },
+      "stage": "COMPLETED"
+    },
+    {
+      "job_key": "7d5d44ddee704c967c6d9c137b6ac171d1cda1826d851dba391162faf46d5313",
+      "queue": {
+        "kind": "measured",
+        "microseconds": 2000000,
+        "state": "within_limit"
+      },
+      "record_flags": [],
+      "review_needed": true,
+      "run": {
+        "kind": "observed_elapsed",
+        "microseconds": 10000000,
+        "state": "over_limit"
+      },
+      "stage": "RUNNING"
+    },
+    {
+      "job_key": "baa8723f81237f58840cf236d64f826a07e998afbcd255960ab1b316987d162c",
+      "queue": {
+        "kind": "observed_elapsed",
+        "microseconds": 2000000,
+        "state": "within_limit"
+      },
+      "record_flags": [],
+      "review_needed": false,
+      "run": {
+        "kind": "not_started",
+        "microseconds": null,
+        "state": "not_applicable"
+      },
+      "stage": "SCHEDULING"
+    }
+  ],
+  "policy_sha256": "09fbaeff0c5fd81170f242a094c2e61d24bd0a66444dc134ba8c0009906674cb",
+  "queue_limit_us": 2000000,
+  "review_jobs": 2,
+  "run_limit_us": 9000000,
+  "schema": "deepthan0ssnap.job-budget.v1"
+}

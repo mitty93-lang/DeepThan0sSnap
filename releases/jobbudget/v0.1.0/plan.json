@@ -1,0 +1,6 @@
+{
+  "capture_sha256": "8315baa369294ecdccab6d1591331fd95407d3ba6a6c621eb2402e055295caba",
+  "as_of": "2026-12-14T10:40:00Z",
+  "max_queue_ms": 2000,
+  "max_run_ms": 9000
+}

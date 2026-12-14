@@ -1,0 +1,13 @@
+test_actual_cli (test_jobbudget.Checks.test_actual_cli) ... ok
+test_changed_capture_rejected (test_jobbudget.Checks.test_changed_capture_rejected) ... ok
+test_current_times_and_missing_start (test_jobbudget.Checks.test_current_times_and_missing_start) ... ok
+test_empty_export_rejected (test_jobbudget.Checks.test_empty_export_rejected) ... ok
+test_exact_hand_timing (test_jobbudget.Checks.test_exact_hand_timing) ... ok
+test_future_event_abort (test_jobbudget.Checks.test_future_event_abort) ... ok
+test_secret_fields_not_in_report (test_jobbudget.Checks.test_secret_fields_not_in_report) ... ok
+test_undergoing_wait_fails_on_earlier_policy (test_jobbudget.Checks.test_undergoing_wait_fails_on_earlier_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.057s
+
+OK
