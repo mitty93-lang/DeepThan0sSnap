@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: EffortGuard v0.1.0.** Check saved reasoning budgets against exact declared model revisions and modes. [Quick start](releases/effortguard/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1f3c88bbab30534e726762fbaeb44815491c3538/releases/effortguard/DeepThan0sSnap-effortguard-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.85.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: CanaryTally v0.1.0.** Review saved canary request counts, error rates, traffic and p95 against declared deployment limits. [Quick start](releases/canarytally/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0634e2d3af1fca40a0ab89e26c78933c3b590241/releases/canarytally/DeepThan0sSnap-canarytally-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.86.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-10: CanaryTally saved rollout evidence review
+
+CanaryTally compares saved rollout observations with declared windows and separates missing evidence, unsuitable exposure, error breaches and latency breaches. It makes no deployment changes. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/0634e2d3af1fca40a0ab89e26c78933c3b590241/releases/canarytally/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0634e2d3af1fca40a0ab89e26c78933c3b590241/releases/canarytally/DeepThan0sSnap-canarytally-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.86.json).
 
 ## DS-CAP-03-05: EffortGuard reasoning-budget preflight
 

@@ -1,0 +1,19 @@
+{
+  "id": "canarytally",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-06-10",
+  "catalogue_title": "Amazon SageMaker JumpStart deployment",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "0634e2d3af1fca40a0ab89e26c78933c3b590241",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0634e2d3af1fca40a0ab89e26c78933c3b590241/releases/canarytally/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0634e2d3af1fca40a0ab89e26c78933c3b590241/releases/canarytally/DeepThan0sSnap-canarytally-v0.1.0.zip",
+  "sha256": "6d3329d105bc432ffabcfaf06388f7765f3004dcd33b722ee8650ba3e199b70c",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Compare declared canary shares and thresholds with exact aggregate rates.",
+    "Differentiate missing or extra observations from measured breaches without taking deployment action."
+  ],
+  "zip_bytes": 6788,
+  "original_scheduled_slot": "2026-12-14T17:25:00Z",
+  "embedded_checksums": 9
+}
