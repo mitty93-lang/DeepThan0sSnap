@@ -1,0 +1,19 @@
+{
+  "id": "cachewaves",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-07-02",
+  "catalogue_title": "vLLM serving support",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "95dc24ff1c2b10bb9de9f6693c89db926ec71287",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/95dc24ff1c2b10bb9de9f6693c89db926ec71287/releases/cachewaves/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/95dc24ff1c2b10bb9de9f6693c89db926ec71287/releases/cachewaves/DeepThan0sSnap-cachewaves-v0.1.0.zip",
+  "sha256": "2a3b607aa37da37f371550f372609773df6ad8f2a62a782187a8c99c45635d77",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Group in-context requests by available computed KV pages and explicit parallel request ceiling, checking every emitted group against the original PageBudget calculator.",
+    "Reproduce three modeled waves, four planned requests and one context-length reject; validate 100 separately computed reservation batches."
+  ],
+  "zip_bytes": 8560,
+  "original_scheduled_slot": "2026-12-14T07:25:00Z",
+  "embedded_checksums": 10
+}

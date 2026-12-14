@@ -906,6 +906,22 @@
         "Validate upward and optional rollback schema compatibility without resolving external references or executing tool requests.",
         "Detect independently witnessed old-only, new-only and invalid control fixtures, plus expectation or accepted-coverage gaps."
       ]
+    },
+    {
+      "id": "cachewaves",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-02",
+      "catalogue_title": "vLLM serving support",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "95dc24ff1c2b10bb9de9f6693c89db926ec71287",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/95dc24ff1c2b10bb9de9f6693c89db926ec71287/releases/cachewaves/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/95dc24ff1c2b10bb9de9f6693c89db926ec71287/releases/cachewaves/DeepThan0sSnap-cachewaves-v0.1.0.zip",
+      "sha256": "2a3b607aa37da37f371550f372609773df6ad8f2a62a782187a8c99c45635d77",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Group in-context requests by available computed KV pages and explicit parallel request ceiling, checking every emitted group against the original PageBudget calculator.",
+        "Reproduce three modeled waves, four planned requests and one context-length reject; validate 100 separately computed reservation batches."
+      ]
     }
   ]
 }
