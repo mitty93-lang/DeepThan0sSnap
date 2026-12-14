@@ -1365,6 +1365,21 @@
       "verified_workflows": [
         "Convert saved CSV into typed JSONL plus a matching schema, without partial output on invalid input."
       ]
+    },
+    {
+      "id": "mailleaf",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "c3333001ca86bf783644e80ae628bbc873e97ec2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c3333001ca86bf783644e80ae628bbc873e97ec2/releases/mailleaf/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c3333001ca86bf783644e80ae628bbc873e97ec2/releases/mailleaf/DeepThan0sSnap-mailleaf-v0.1.0.zip",
+      "sha256": "f10d95127794084acbb795c482c863191171b444969d554682f563231fe8a01a",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Read an eligible saved EML as inert HTML without importing its attachments, remote resources or original HTML."
+      ]
     }
   ]
 }

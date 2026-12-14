@@ -1,0 +1,27 @@
+{
+  "id": "mailleaf",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-03",
+  "catalogue_title": "File parsing and OCR",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "c3333001ca86bf783644e80ae628bbc873e97ec2",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c3333001ca86bf783644e80ae628bbc873e97ec2/releases/mailleaf/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c3333001ca86bf783644e80ae628bbc873e97ec2/releases/mailleaf/DeepThan0sSnap-mailleaf-v0.1.0.zip",
+  "sha256": "f10d95127794084acbb795c482c863191171b444969d554682f563231fe8a01a",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Read an eligible saved EML as inert HTML without importing its attachments, remote resources or original HTML."
+  ],
+  "original_scheduled_slot": "2026-12-14T21:55:00Z",
+  "zip_bytes": 7466,
+  "embedded_checksums": 11,
+  "isolated_acceptance": {
+    "fixture": "Original illustrative multipart MIME message, no mailbox access.",
+    "result": "Decoded subject and body; omitted remote HTML, addresses and one attachment.",
+    "negative": "HTML-only input exited 2 with no partial HTML.",
+    "output_sha256": {
+      "actual.html": "e63b6a4c965758273a71023c588f159a82eeb8bf8bebd0d6c98845ed1f30e1d7",
+      "negative.txt": "d296df41af0b3b5aa64cc69cdebe14f03531c159fe3feeb11860bbbc7330060e"
+    }
+  }
+}

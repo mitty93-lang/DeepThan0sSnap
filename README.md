@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ContractCast v0.1.0.** Convert saved CSV into typed JSONL plus a matching schema, without partial output on invalid input. [Quick start](releases/contractcast/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ff19c0ff19443a819399a8ddcf675a65ba08a032/releases/contractcast/DeepThan0sSnap-contractcast-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.94.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: MailLeaf v0.1.0.** Read an eligible saved EML as inert HTML without importing its attachments, remote resources or original HTML. [Quick start](releases/mailleaf/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c3333001ca86bf783644e80ae628bbc873e97ec2/releases/mailleaf/DeepThan0sSnap-mailleaf-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.95.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-03: MailLeaf
+
+Read an eligible saved EML as inert HTML without importing its attachments, remote resources or original HTML. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c3333001ca86bf783644e80ae628bbc873e97ec2/releases/mailleaf/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c3333001ca86bf783644e80ae628bbc873e97ec2/releases/mailleaf/DeepThan0sSnap-mailleaf-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.95.json).
 
 ## DS-CAP-03-04: ContractCast
 
