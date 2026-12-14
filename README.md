@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: StreamCompare v0.1.0.** Run an offline cross-client streaming regression check before rollout. [Quick start](releases/streamcompare/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23/releases/streamcompare/DeepThan0sSnap-streamcompare-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.59.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ModelIntake v0.1.0.** Check checkpoint structure and verify that transferred model files match an approved digest lock. [Quick start](releases/modelintake/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cc8bb1a666c294c9efcbefe435cb5fc47d78c27a/releases/modelintake/DeepThan0sSnap-modelintake-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.60.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-01-04: Verify a model checkpoint at handoff
+
+ModelIntake integrates the native-architecture and structural checkpoint checks, hashes approved files, and compares an independent origin lock on arrival. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cc8bb1a666c294c9efcbefe435cb5fc47d78c27a/releases/modelintake/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cc8bb1a666c294c9efcbefe435cb5fc47d78c27a/releases/modelintake/DeepThan0sSnap-modelintake-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.60.json).
 
 ## DS-CAP-03-01: Compare saved client streaming fixtures
 

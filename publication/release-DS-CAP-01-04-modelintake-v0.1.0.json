@@ -1,0 +1,19 @@
+{
+  "id": "modelintake",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-04",
+  "catalogue_title": "Open-weight model distribution",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "cc8bb1a666c294c9efcbefe435cb5fc47d78c27a",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/cc8bb1a666c294c9efcbefe435cb5fc47d78c27a/releases/modelintake/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cc8bb1a666c294c9efcbefe435cb5fc47d78c27a/releases/modelintake/DeepThan0sSnap-modelintake-v0.1.0.zip",
+  "sha256": "ecc118e9c222a444e56549631ab92979d9c120c0abe325ca2e9eb349021b1b88",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Validate an indexed two-shard fixture and native architecture evidence without loading tensor values or executing code.",
+    "Verify exact original files with a locally approved digest lock; reject a one-byte payload change, missing checks, and unexpected shards."
+  ],
+  "zip_bytes": 12730,
+  "original_scheduled_slot": "2026-12-14T03:55:00Z",
+  "embedded_checksums": 13
+}
