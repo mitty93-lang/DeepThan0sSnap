@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ScanPack v0.1.0.** Turn a batch of saved OCR tables into accepted rows and a review report. [Quick start](releases/scanpack/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6cce320b63185b70867d958faf7238fc379d4555/releases/scanpack/DeepThan0sSnap-scanpack-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.58.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: StreamCompare v0.1.0.** Run an offline cross-client streaming regression check before rollout. [Quick start](releases/streamcompare/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23/releases/streamcompare/DeepThan0sSnap-streamcompare-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.59.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-03-01: Compare saved client streaming fixtures
+
+StreamCompare brings together the validated OpenAI-format and Messages-compatible decoders, verifies expected text digests, and checks cross-client parity without printing text. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23/releases/streamcompare/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23/releases/streamcompare/DeepThan0sSnap-streamcompare-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.59.json).
 
 ## DS-CAP-05-03: Review and export a batch of OCR tables
 

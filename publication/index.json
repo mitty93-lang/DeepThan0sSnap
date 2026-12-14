@@ -794,6 +794,22 @@
         "Replay both native Tesseract 5.5.0 sample pages, yielding three accepted output records and an explicit one-row hold.",
         "Validate exact headers, typed or required columns, traceable holds, CSV formula-escaping and safe HTML output."
       ]
+    },
+    {
+      "id": "streamcompare",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-01",
+      "catalogue_title": "OpenAI-format chat and Responses APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23/releases/streamcompare/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23/releases/streamcompare/DeepThan0sSnap-streamcompare-v0.1.0.zip",
+      "sha256": "2d4cb5eb4ab747f3f7ddbd772cbf7fb8db16a8445a243c7d09455b70636633cf",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Reconstruct three saved protocol formats and independently verify an exact common UTF-8 digest.",
+        "Run positive, drift, truncation, path and non-disclosure tests against actual CLI fixtures."
+      ]
     }
   ]
 }
