@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: RetentionClock v0.1.0.** Calculate review dates from declared retention periods. [Quick start](releases/retentionclock/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/59bae7c3b1961915d08a0633cae7a158b7cbadcf/releases/retentionclock/DeepThan0sSnap-retentionclock-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.53.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: StreamReceipt v0.1.0.** Check saved AI streaming text and identify incomplete captures. [Quick start](releases/streamreceipt/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a4054cdf36fdc05353851275eb6d4f71d7bbebd1/releases/streamreceipt/DeepThan0sSnap-streamreceipt-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.54.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-03-01: Audit saved streaming text responses
+
+StreamReceipt checks saved Chat Completions and Responses captures for missing finishes and inconsistent text checkpoints. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a4054cdf36fdc05353851275eb6d4f71d7bbebd1/releases/streamreceipt/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a4054cdf36fdc05353851275eb6d4f71d7bbebd1/releases/streamreceipt/DeepThan0sSnap-streamreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.54.json).
 
 ## DS-CAP-08-04: Calculate retention review dates
 

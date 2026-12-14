@@ -713,6 +713,22 @@
       "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/59bae7c3b1961915d08a0633cae7a158b7cbadcf/releases/retentionclock/DeepThan0sSnap-retentionclock-v0.1.0.zip",
       "sha256": "465f4a17e28abf498dbd9dc59b98ca3d7d751054a1801dbc5f6d59537497b602",
       "tests_passed": 6
+    },
+    {
+      "id": "streamreceipt",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-01",
+      "catalogue_title": "OpenAI-format chat and Responses APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a4054cdf36fdc05353851275eb6d4f71d7bbebd1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a4054cdf36fdc05353851275eb6d4f71d7bbebd1/releases/streamreceipt/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a4054cdf36fdc05353851275eb6d4f71d7bbebd1/releases/streamreceipt/DeepThan0sSnap-streamreceipt-v0.1.0.zip",
+      "sha256": "a474500d1ccf962a461afdf8109cc84fe7fcf07431c08ba4c1a78016e20bf584",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Assemble saved OpenAI-format SSE text and distinguish incomplete captures.",
+        "Verify Responses text checkpoints and omit captured text from default output."
+      ]
     }
   ]
 }
