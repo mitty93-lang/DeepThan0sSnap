@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ApprovalForecast v0.1.0.** Check the whole planned work window without activating a task or messaging anyone. [Quick start](releases/approvalforecast/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c8ad7bffce58174f3364cc4a404f6fe7f52f72bd/releases/approvalforecast/DeepThan0sSnap-approvalforecast-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.82.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ShardAudit v0.1.0.** Find modified, missing or extra files and compare a declared shard index with verified files. [Quick start](releases/shardaudit/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4974b7339dfb24e0658ccb3c2abcfccea5933f04/releases/shardaudit/DeepThan0sSnap-shardaudit-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.83.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-08: ShardAudit verifies local shard handoff files against a separately held receipt
+
+Offline file and index integrity review for a fixed saved ShardLoom handoff; actual recurrent provider transfers and inference are not undertaken. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4974b7339dfb24e0658ccb3c2abcfccea5933f04/releases/shardaudit/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4974b7339dfb24e0658ccb3c2abcfccea5933f04/releases/shardaudit/DeepThan0sSnap-shardaudit-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.83.json).
 
 ## DS-CAP-04-04: ApprovalForecast catches saved approvals that expire before planned work finishes
 

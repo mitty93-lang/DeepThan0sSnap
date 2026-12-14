@@ -1178,6 +1178,22 @@
         "Existing saved review approval ends five minutes before a declared review would finish; later tasks have missing approvals",
         "Exact deadline equality verified without changing a plan, approval, or automation"
       ]
+    },
+    {
+      "id": "shardaudit",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-08",
+      "catalogue_title": "ModelScope checkpoint distribution",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4974b7339dfb24e0658ccb3c2abcfccea5933f04",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4974b7339dfb24e0658ccb3c2abcfccea5933f04/releases/shardaudit/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4974b7339dfb24e0658ccb3c2abcfccea5933f04/releases/shardaudit/DeepThan0sSnap-shardaudit-v0.1.0.zip",
+      "sha256": "71dc9d8e148eaa92b03b59ecbdae8d1169adf8269657546eb8771849ce082a71",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Original inert four-file fixture passed size, digest and index-to-shard mapping checks",
+        "Bad receipt digests, missing or changed files, unlisted entries and nonregular paths do not pass offline verification"
+      ]
     }
   ]
 }
