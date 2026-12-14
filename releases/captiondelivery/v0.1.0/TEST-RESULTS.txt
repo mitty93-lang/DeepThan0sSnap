@@ -1,0 +1,12 @@
+test_actual_cli (test_captiondelivery.Checks.test_actual_cli) ... ok
+test_analytic_timing_density_and_redaction (test_captiondelivery.Checks.test_analytic_timing_density_and_redaction) ... ok
+test_exact_audio_end (test_captiondelivery.Checks.test_exact_audio_end) ... ok
+test_metadata_cannot_override_wave (test_captiondelivery.Checks.test_metadata_cannot_override_wave) ... ok
+test_overlaps_short_and_upstream (test_captiondelivery.Checks.test_overlaps_short_and_upstream) ... ok
+test_pinned_receipt_and_pair (test_captiondelivery.Checks.test_pinned_receipt_and_pair) ... ok
+test_unknown_format_rejected (test_captiondelivery.Checks.test_unknown_format_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.060s
+
+OK

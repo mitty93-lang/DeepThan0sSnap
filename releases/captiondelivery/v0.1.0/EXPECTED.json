@@ -1,0 +1,29 @@
+{
+  "cues": [
+    {
+      "characters": 5,
+      "end_ms": 1000,
+      "flags": [],
+      "index": 1,
+      "start_ms": 0
+    },
+    {
+      "characters": 24,
+      "end_ms": 2200,
+      "flags": [
+        "past_audio_end",
+        "reading_rate",
+        "line_length"
+      ],
+      "index": 2,
+      "start_ms": 1300
+    }
+  ],
+  "policy_sha256": "2d4a2478fa1f725e643a1538e650fb9bedb0d0c4b69202e185f2a54a206c22b1",
+  "ready": false,
+  "receipt_sha256": "e8489794e0f7f80cd9c54554166a150c144b1b34d122ca6278e0822df049cc09",
+  "schema": "deepthan0ssnap.caption-delivery.v1",
+  "warnings": [],
+  "wav_frames": 16000,
+  "wav_rate": 8000
+}
