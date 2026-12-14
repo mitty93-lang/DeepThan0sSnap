@@ -1130,6 +1130,22 @@
         "Demo has one newly held row, one cleared hold and two continuing holds with additional reasons",
         "Both snapshots and the unchanged manifest are checked; no training, dataset changes or consent decision"
       ]
+    },
+    {
+      "id": "visionreview",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e9ebd2b5d1daeb540a13bcd38d7725618af51fa3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e9ebd2b5d1daeb540a13bcd38d7725618af51fa3/releases/visionreview/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e9ebd2b5d1daeb540a13bcd38d7725618af51fa3/releases/visionreview/DeepThan0sSnap-visionreview-v0.1.0.zip",
+      "sha256": "875887aba123867c22574f1e260d82f8da0e358f46453693abf1f040ff86ccea",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Historical baseline agrees on 3/3 reviewed color labels; edited candidate retains 1/3 with changed and truncated holds",
+        "Invalid image or capture pins, missing replies, duplicate cases and substring-only matches are exposed offline"
+      ]
     }
   ]
 }
