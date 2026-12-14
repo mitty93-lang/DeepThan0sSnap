@@ -1,0 +1,19 @@
+{
+  "id": "lifecyclespan",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-05",
+  "catalogue_title": "Model identifier and lifecycle mapping",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "232aa70dac4430c0d529656b4edb041b817f21c2",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/232aa70dac4430c0d529656b4edb041b817f21c2/releases/lifecyclespan/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/232aa70dac4430c0d529656b4edb041b817f21c2/releases/lifecyclespan/DeepThan0sSnap-lifecyclespan-v0.1.0.zip",
+  "sha256": "43d0e1d63aa96af0f8dcb68a3c5c016f23a6ee76d5c3e73ff83d682550b58106",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Calculate exact intervals and durations from the pinned, preserved VersionRoute fixture.",
+    "Distinguish aliases, retirements and undocumented gaps; report contiguous active snapshot handoffs."
+  ],
+  "zip_bytes": 7813,
+  "original_scheduled_slot": "2026-12-14T17:55:00Z",
+  "embedded_checksums": 10
+}

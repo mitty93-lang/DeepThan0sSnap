@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CanaryTally v0.1.0.** Review saved canary request counts, error rates, traffic and p95 against declared deployment limits. [Quick start](releases/canarytally/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0634e2d3af1fca40a0ab89e26c78933c3b590241/releases/canarytally/DeepThan0sSnap-canarytally-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.86.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: LifecycleSpan v0.1.0.** Review release-horizon continuity and identify exact gaps in dated model lifecycle records. [Quick start](releases/lifecyclespan/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/232aa70dac4430c0d529656b4edb041b817f21c2/releases/lifecyclespan/DeepThan0sSnap-lifecyclespan-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.87.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-01-05: LifecycleSpan whole-horizon model availability audit
+
+LifecycleSpan compares a pinned lifecycle ledger with a release horizon and reports direct active coverage, documented aliases or retirements, gaps and active snapshot handoffs. It never selects or calls models. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/232aa70dac4430c0d529656b4edb041b817f21c2/releases/lifecyclespan/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/232aa70dac4430c0d529656b4edb041b817f21c2/releases/lifecyclespan/DeepThan0sSnap-lifecyclespan-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.87.json).
 
 ## DS-CAP-06-10: CanaryTally saved rollout evidence review
 
