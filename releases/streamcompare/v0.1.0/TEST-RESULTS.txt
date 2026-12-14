@@ -1,0 +1,11 @@
+test_changed_text (test_streamcompare.Tests.test_changed_text) ... ok
+test_cli (test_streamcompare.Tests.test_cli) ... ok
+test_cross_dialect (test_streamcompare.Tests.test_cross_dialect) ... ok
+test_path_and_duplicate (test_streamcompare.Tests.test_path_and_duplicate) ... ok
+test_private_output (test_streamcompare.Tests.test_private_output) ... ok
+test_truncation (test_streamcompare.Tests.test_truncation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.038s
+
+OK

@@ -1,0 +1,52 @@
+{
+  "manifest_sha256": "9dc2205e92540802fa28915930a0f044f198c0e9999bd756928196bc8cd8eaef",
+  "passed": true,
+  "cases": [
+    {
+      "id": "chat",
+      "dialect": "chat",
+      "capture_sha256": "100b05d3789d5e59d9be6cd599a2ed5f5fc3771d706f0495f5958ad544def776",
+      "status": "match",
+      "text_sha256": "c9d83a21f98f3dcaa3855f35706cf8603f1b2e3169b174642d3d7ac05adcb8c5",
+      "bytes": 43,
+      "parts": 1,
+      "events": 3
+    },
+    {
+      "id": "responses",
+      "dialect": "responses",
+      "capture_sha256": "d7d197d43124a1a1f02b6c5bca7fc8e38e36e05f66f52f7439b994db77f237b5",
+      "status": "match",
+      "text_sha256": "c9d83a21f98f3dcaa3855f35706cf8603f1b2e3169b174642d3d7ac05adcb8c5",
+      "bytes": 43,
+      "parts": 1,
+      "events": 4
+    },
+    {
+      "id": "messages",
+      "dialect": "messages",
+      "capture_sha256": "326cdbc0f19c0abe1762d54e54d1639db6e673c4317672e880a354f7f2f7e72e",
+      "status": "match",
+      "text_sha256": "c9d83a21f98f3dcaa3855f35706cf8603f1b2e3169b174642d3d7ac05adcb8c5",
+      "bytes": 43,
+      "parts": 2,
+      "events": 10
+    }
+  ],
+  "comparisons": [
+    {
+      "cases": [
+        "chat",
+        "responses"
+      ],
+      "result": "same_text"
+    },
+    {
+      "cases": [
+        "responses",
+        "messages"
+      ],
+      "result": "same_text"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+data: {"type": "response.created", "sequence_number": 0}
+
+data: {"type": "response.output_text.delta", "sequence_number": 1, "delta": "Check the café display.The label is ready.", "item_id": "item-sample", "output_index": 0, "content_index": 0}
+
+data: {"type": "response.output_text.done", "sequence_number": 2, "text": "Check the café display.The label is ready.", "item_id": "item-sample", "output_index": 0, "content_index": 0}
+
+data: {"type": "response.completed", "sequence_number": 3}
+

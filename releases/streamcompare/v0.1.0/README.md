@@ -1,0 +1,9 @@
+# StreamCompare v0.1.0
+StreamCompare is a regression gate for client teams moving streaming text integrations between API formats. It uses existing StreamReceipt and MessageSpool decoders to validate saved Chat Completions, Responses and Anthropic Messages-compatible captures. It compares the reconstructed response against known exact text digests and checks that chosen formats deliver identical text. It can run in CI without provider credentials, model inference or replaying prompts.
+
+**DS-CAP-03-01: OpenAI-format chat and Responses APIs**, cross-format saved-stream qualification. Created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT original code, including the shared decoders.
+
+## Quick start
+Use Python 3.11 or later and run `python streamcompare.py manifest.json`. The bundled captured-format fixtures model three ways of delivering the same text over SSE; all three match the expected hash, and both protocol comparisons pass. Start with the manifest and replace sample filenames and expected SHA-256 digests with your locally approved fixtures. Files live beside the manifest, without symlinks. To generate a baseline digest, hash the exact expected text as UTF-8 without adding a newline. Each comparison uses concatenated text parts with no inserted separators; leading whitespace, Unicode, punctuation and order matter.
+
+The report includes hashes, counts, transport status and compare decisions. It does not print the captured text. Missing ends, malformed events and drift give exit 1; malformed manifests or inaccessible input give exit 2. Supports 40 captures of at most 2 MiB each and 16 MiB total. This text-only workflow does not parse tool calls, images or instructions. Related references: [OpenAI streaming](https://platform.openai.com/docs/guides/streaming-responses), [Anthropic Messages streaming](https://platform.claude.com/docs/en/build-with-claude/streaming).

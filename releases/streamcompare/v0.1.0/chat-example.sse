@@ -1,0 +1,6 @@
+data: {"object": "chat.completion.chunk", "id": "fixture-1", "choices": [{"index": 0, "delta": {"content": "Check the café "}, "finish_reason": null}]}
+
+data: {"object": "chat.completion.chunk", "id": "fixture-1", "choices": [{"index": 0, "delta": {"content": "display.The label is ready."}, "finish_reason": "stop"}]}
+
+data: [DONE]
+
