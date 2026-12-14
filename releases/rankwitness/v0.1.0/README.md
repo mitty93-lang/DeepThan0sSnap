@@ -1,0 +1,10 @@
+# RankWitness v0.1.0
+Compare two saved web or image result rankings against an explicitly judged set. Search QA teams can see whether a relevance change improved ordering and where human judgments are missing. The utility opens only the supplied JSON and neither fetches results, sends queries, calls a model nor reranks production search.
+
+**Catalogue:** DS-CAP-05-01, Web and image search. This is offline ranking qualification, not full search implementation. Created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+
+Run `python rankwitness.py example.json` with Python 3.10 or newer. Copy the example as a template: each query supplies unique document IDs for judgments, baseline and candidate lists, and relevance grades 0 (irrelevant) through 3 (strongly relevant). Set k to the number of top ranks to compare. Exit 0 means all pairs were evaluable, 1 means one or more requires judgment or positive references, 2 means invalid input. A negative delta is a review result, not an automatic decision.
+
+Metrics: nDCG uses gain 2^grade minus 1, divided by log2(rank+1), normalized to the best ranking over all supplied judgments. Recall is relevant returned documents divided by the number of positive judgments in that supplied set. Reciprocal rank is 1 over the rank of the first positive result. Duplicates retain their position but receive no additional credit; ranks beyond k are excluded. An unjudged distinct result inside k suppresses that ranking's metrics. Queries with no positive judgments are not evaluable. Mean change is calculated over evaluated pairs only, with paired and total counts displayed together. An incomplete judgment pool is not a claim of whole-corpus recall.
+
+Example: the reordered maps list reaches nDCG 1.0; the second query is held until its new result is judged. Tests include independent numeric ranking, no double-credit and incomplete-judgment behavior. Rebuild with `python package.py ../rebuilt.zip`; run `sha256sum -c SHA256SUMS` and `python -B -m unittest -v`.

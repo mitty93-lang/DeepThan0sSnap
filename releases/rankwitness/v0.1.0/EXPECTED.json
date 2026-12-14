@@ -1,0 +1,49 @@
+{
+  "disposition": "hold",
+  "k": 3,
+  "mean_paired_ndcg_delta": 0.41311733,
+  "paired_queries": 1,
+  "queries": {
+    "archival-maps": {
+      "baseline": {
+        "duplicate_positions": [],
+        "ndcg": 0.58688267,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "returned": 3,
+        "unjudged_positions": []
+      },
+      "candidate": {
+        "duplicate_positions": [],
+        "ndcg": 1.0,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "returned": 3,
+        "unjudged_positions": []
+      },
+      "ndcg_delta": 0.41311733
+    },
+    "licensed-poster-assets": {
+      "baseline": {
+        "duplicate_positions": [],
+        "ndcg": 0.63092975,
+        "recall": 1.0,
+        "reciprocal_rank": 0.5,
+        "returned": 2,
+        "unjudged_positions": []
+      },
+      "candidate": {
+        "duplicate_positions": [],
+        "ndcg": null,
+        "recall": null,
+        "reciprocal_rank": null,
+        "returned": 2,
+        "unjudged_positions": [
+          2
+        ]
+      },
+      "ndcg_delta": null
+    }
+  },
+  "total_queries": 2
+}

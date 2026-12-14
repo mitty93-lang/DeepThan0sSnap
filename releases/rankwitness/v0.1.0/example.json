@@ -1,0 +1,1 @@
+{"k":3,"queries":[{"id":"archival-maps","judgments":{"atlas":2,"guide":1,"catalog":0},"baseline":["catalog","guide","atlas"],"candidate":["atlas","guide","catalog"]},{"id":"licensed-poster-assets","judgments":{"artist-sheet":1,"index":0},"baseline":["index","artist-sheet"],"candidate":["artist-sheet","awaiting-review"]}]}

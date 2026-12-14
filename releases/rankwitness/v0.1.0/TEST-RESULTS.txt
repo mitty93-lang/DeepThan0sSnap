@@ -1,0 +1,12 @@
+test_bad_grades_and_duplicate_keys (test_rankwitness.Ranking.test_bad_grades_and_duplicate_keys) ... ok
+test_cli (test_rankwitness.Ranking.test_cli) ... ok
+test_duplicate_cannot_inflate_recall_or_ndcg (test_rankwitness.Ranking.test_duplicate_cannot_inflate_recall_or_ndcg) ... ok
+test_independent_known_order (test_rankwitness.Ranking.test_independent_known_order) ... ok
+test_no_positives (test_rankwitness.Ranking.test_no_positives) ... ok
+test_top_k_only (test_rankwitness.Ranking.test_top_k_only) ... ok
+test_unjudged_is_not_irrelevant (test_rankwitness.Ranking.test_unjudged_is_not_irrelevant) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.050s
+
+OK
