@@ -1,0 +1,89 @@
+{
+  "phases": [
+    {
+      "approved_alternatives": 1,
+      "id": "precheck",
+      "minimum_alternatives": 1,
+      "passed": true,
+      "primary": "primary",
+      "routes": {
+        "fallback": {
+          "approved_all_days": true,
+          "endpoint_day_checks": [
+            {
+              "day": "2026-12-14",
+              "reason_codes": []
+            },
+            {
+              "day": "2026-12-16",
+              "reason_codes": []
+            }
+          ]
+        },
+        "primary": {
+          "approved_all_days": true,
+          "endpoint_day_checks": [
+            {
+              "day": "2026-12-14",
+              "reason_codes": []
+            },
+            {
+              "day": "2026-12-16",
+              "reason_codes": []
+            }
+          ]
+        }
+      },
+      "starts": "2026-12-14",
+      "through": "2026-12-16"
+    },
+    {
+      "approved_alternatives": 0,
+      "id": "handoff",
+      "minimum_alternatives": 1,
+      "passed": false,
+      "primary": "primary",
+      "routes": {
+        "fallback": {
+          "approved_all_days": false,
+          "endpoint_day_checks": [
+            {
+              "day": "2026-12-17",
+              "reason_codes": [
+                "terms_not_in_effect"
+              ]
+            },
+            {
+              "day": "2026-12-18",
+              "reason_codes": [
+                "terms_not_in_effect"
+              ]
+            }
+          ]
+        },
+        "primary": {
+          "approved_all_days": true,
+          "endpoint_day_checks": [
+            {
+              "day": "2026-12-17",
+              "reason_codes": []
+            },
+            {
+              "day": "2026-12-18",
+              "reason_codes": []
+            }
+          ]
+        }
+      },
+      "starts": "2026-12-17",
+      "through": "2026-12-18"
+    }
+  ],
+  "pinned_routes": {
+    "fallback": "4aea7a77d8f0dd1cceeccb35de683f9240630d4e1f72bd60298972b44689ab67",
+    "primary": "fcb6c10a7c8f81fb19b918cd6136f77a73c626f31c4e1d14d3a481ee708abbc1"
+  },
+  "plan_sha256": "0d52af289f263b99ac1a0616004d5545d856040c46c42c8f6b0d94dcf14b3998",
+  "ready": false,
+  "schema": "deepthan0ssnap.region-handoff.v1"
+}

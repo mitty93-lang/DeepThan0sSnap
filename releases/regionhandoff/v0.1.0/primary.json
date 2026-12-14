@@ -1,0 +1,26 @@
+{
+  "deployment": {
+    "provider": "example-cloud",
+    "product": "model-flash",
+    "deployment": "primary",
+    "endpoint": "https://tenant.example.invalid/models/primary",
+    "selected_region": "eu-example-1"
+  },
+  "policy": {
+    "approved_terms_sha256": "29a242c61216ec6fcd410d0581d89caf02b4e85260db96cad0b378ee3c5b44d4",
+    "hosting_regions": [
+      "eu-example-1"
+    ],
+    "processing_regions": [
+      "eu-example-1",
+      "eu-example-2"
+    ],
+    "max_retention_days": 7,
+    "allow_training_use": false,
+    "allowed_lifecycles": [
+      "general"
+    ],
+    "max_review_age_days": 45
+  },
+  "terms_json": "{\n  \"provider\": \"example-cloud\",\n  \"product\": \"model-flash\",\n  \"deployment\": \"primary\",\n  \"endpoint\": \"https://tenant.example.invalid/models/primary\",\n  \"selected_region\": \"eu-example-1\",\n  \"hosting_region\": \"eu-example-1\",\n  \"processing_regions\": [\n    \"eu-example-1\",\n    \"eu-example-2\"\n  ],\n  \"retention_days\": 7,\n  \"training_use\": false,\n  \"lifecycle\": \"general\",\n  \"reviewed_on\": \"2026-12-13\",\n  \"expires_on\": \"2027-02-01\",\n  \"contract_reference\": \"TEST-CONTRACT-r4\",\n  \"source_url\": \"https://docs.example.invalid/residency/model-flash\"\n}\n"
+}

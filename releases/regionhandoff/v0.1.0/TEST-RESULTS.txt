@@ -1,0 +1,12 @@
+test_actual_cli (test_regionhandoff.Handoff.test_actual_cli) ... ok
+test_approved_renewal (test_regionhandoff.Handoff.test_approved_renewal) ... ok
+test_digest_hold (test_regionhandoff.Handoff.test_digest_hold) ... ok
+test_duplicate_same_route_identity_fails (test_regionhandoff.Handoff.test_duplicate_same_route_identity_fails) ... ok
+test_expiry_after_first_day_still_holds (test_regionhandoff.Handoff.test_expiry_after_first_day_still_holds) ... ok
+test_gap_fails (test_regionhandoff.Handoff.test_gap_fails) ... ok
+test_inclusive_expiry_and_transition (test_regionhandoff.Handoff.test_inclusive_expiry_and_transition) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.037s
+
+OK

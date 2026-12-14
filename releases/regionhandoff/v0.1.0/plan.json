@@ -1,0 +1,30 @@
+{
+  "start": "2026-12-14",
+  "end": "2026-12-18",
+  "route_pins": {
+    "primary": "fcb6c10a7c8f81fb19b918cd6136f77a73c626f31c4e1d14d3a481ee708abbc1",
+    "fallback": "4aea7a77d8f0dd1cceeccb35de683f9240630d4e1f72bd60298972b44689ab67"
+  },
+  "phases": [
+    {
+      "id": "precheck",
+      "from": "2026-12-14",
+      "through": "2026-12-16",
+      "primary": "primary",
+      "alternatives": [
+        "fallback"
+      ],
+      "min_alternatives": 1
+    },
+    {
+      "id": "handoff",
+      "from": "2026-12-17",
+      "through": "2026-12-18",
+      "primary": "primary",
+      "alternatives": [
+        "fallback"
+      ],
+      "min_alternatives": 1
+    }
+  ]
+}
