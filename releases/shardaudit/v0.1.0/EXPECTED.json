@@ -1,0 +1,11 @@
+{
+  "declared_bytes": 115,
+  "declared_files": 4,
+  "index_state": "verified_mapping",
+  "issues": [],
+  "mode": "checkpoint",
+  "ready": true,
+  "receipt_sha256": "87107301a0647c53ddd02a11828a13babcacef1ab932a632af36ec606da2b88f",
+  "schema": "deepthan0ssnap.shard-audit.v1",
+  "verified_files": 4
+}

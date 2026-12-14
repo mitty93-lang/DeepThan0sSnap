@@ -1,0 +1,12 @@
+test_actual_entrypoint (test_shardaudit.Checks.test_actual_entrypoint) ... ok
+test_additional_and_symlink_not_read (test_shardaudit.Checks.test_additional_and_symlink_not_read) ... ok
+test_bad_pin_and_reserved_name (test_shardaudit.Checks.test_bad_pin_and_reserved_name) ... ok
+test_exact_full_pair (test_shardaudit.Checks.test_exact_full_pair) ... ok
+test_index_reference_invalid_even_with_valid_hash (test_shardaudit.Checks.test_index_reference_invalid_even_with_valid_hash) ... ok
+test_metadata_claim_remains_bounded (test_shardaudit.Checks.test_metadata_claim_remains_bounded) ... ok
+test_same_size_corruption_and_missing (test_shardaudit.Checks.test_same_size_corruption_and_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.080s
+
+OK
