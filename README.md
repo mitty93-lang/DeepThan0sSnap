@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CacheWaves v0.1.0.** Group requests against an explicit cache budget and see which requests must wait. [Quick start](releases/cachewaves/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/95dc24ff1c2b10bb9de9f6693c89db926ec71287/releases/cachewaves/DeepThan0sSnap-cachewaves-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.66.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: GapGate v0.1.0.** Review saved completion evidence and emit only an approved reconstruction. [Quick start](releases/gapgate/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d77f4dff9a66d58c06269c5a706fcf29ea32fdb5/releases/gapgate/DeepThan0sSnap-gapgate-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.67.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-03-06: Verify and hand off saved fill-in-the-middle results
+
+GapGate checks exact source context, declared model, reconstructed candidates and Python syntax without running anything. An independently reviewed receipt locks the local export. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d77f4dff9a66d58c06269c5a706fcf29ea32fdb5/releases/gapgate/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d77f4dff9a66d58c06269c5a706fcf29ea32fdb5/releases/gapgate/DeepThan0sSnap-gapgate-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.67.json).
 
 ## DS-CAP-07-02: Plan inference requests against a fixed KV cache
 
