@@ -1,0 +1,108 @@
+{
+  "after_source_sha256": {
+    "consumer": "e305cfd9f427672f8bc5ea2b15b079c958f69296fb7cef20e4278f285883cd62",
+    "dashboard": "8074c3a5a0fdf5ebb9b8ef7429b40b5848d8da1484ba4a2a61b16106edee4d40",
+    "note": "d628f1a633c3a7d1e723145cbfbf80f951942ca665701922715b7b5c43d17389",
+    "readings": "d3e3571d68a1d60d852b4ee4a9cc49f54d7f7b299e7f07e37c35df73a198dfbf"
+  },
+  "before_source_sha256": {
+    "consumer": "e305cfd9f427672f8bc5ea2b15b079c958f69296fb7cef20e4278f285883cd62",
+    "dashboard": "8074c3a5a0fdf5ebb9b8ef7429b40b5848d8da1484ba4a2a61b16106edee4d40",
+    "note": "ebdb6c603f66b954438a2c515f880309f91b6d166fcb23d936ba99d1c37bf168",
+    "readings": "74a26c965f08e492bcc26d61fe24878c36a1cfe5f19d1f7a4883a719479e64a4",
+    "retired": "e7faa5ee5d11631d710fae733219ade28305ad5beb5d5ee607fc586792f744bf"
+  },
+  "changed_modules": [
+    "note",
+    "readings",
+    "retired"
+  ],
+  "existing_static_cycles": [],
+  "impact": [
+    {
+      "direct_change": [],
+      "drivers": [
+        "readings"
+      ],
+      "module": "consumer",
+      "present_after": true,
+      "tests": [
+        "test.handoff"
+      ]
+    },
+    {
+      "direct_change": [],
+      "drivers": [
+        "readings"
+      ],
+      "module": "dashboard",
+      "present_after": true,
+      "tests": [
+        "test.screen"
+      ]
+    },
+    {
+      "direct_change": [
+        "file_bytes",
+        "certain_imports"
+      ],
+      "drivers": [
+        "note",
+        "retired"
+      ],
+      "module": "note",
+      "present_after": true,
+      "tests": [
+        "test.notes"
+      ]
+    },
+    {
+      "direct_change": [
+        "file_bytes"
+      ],
+      "drivers": [
+        "readings"
+      ],
+      "module": "readings",
+      "present_after": true,
+      "tests": [
+        "test.reading"
+      ]
+    },
+    {
+      "direct_change": [
+        "removed"
+      ],
+      "drivers": [
+        "retired"
+      ],
+      "module": "retired",
+      "present_after": false,
+      "tests": [
+        "test.old-path"
+      ]
+    }
+  ],
+  "new_static_cycles": [],
+  "plan_sha256": "9a9c0cbba4bc1559546f3cbec49ce89ce008c8bbad290ae28baf43d35116b531",
+  "review_ready": true,
+  "schema": "deepthan0ssnap.change-scope.v1",
+  "tests": {
+    "test.handoff": [
+      "consumer"
+    ],
+    "test.notes": [
+      "note"
+    ],
+    "test.old-path": [
+      "retired"
+    ],
+    "test.reading": [
+      "readings"
+    ],
+    "test.screen": [
+      "dashboard"
+    ]
+  },
+  "unmapped_present_modules": []
+}

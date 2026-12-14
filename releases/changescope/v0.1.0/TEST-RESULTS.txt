@@ -1,0 +1,12 @@
+test_actual_cli (test_changescope.Tests.test_actual_cli) ... ok
+test_cycle_regression_holds (test_changescope.Tests.test_cycle_regression_holds) ... ok
+test_does_not_execute_source (test_changescope.Tests.test_does_not_execute_source) ... ok
+test_expected_closure (test_changescope.Tests.test_expected_closure) ... ok
+test_invalid_manifest (test_changescope.Tests.test_invalid_manifest) ... ok
+test_review_unmapped_present_module (test_changescope.Tests.test_review_unmapped_present_module) ... ok
+test_unchanged_sources_have_empty_scope (test_changescope.Tests.test_unchanged_sources_have_empty_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.049s
+
+OK
