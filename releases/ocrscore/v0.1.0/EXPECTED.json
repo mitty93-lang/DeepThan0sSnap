@@ -1,0 +1,19 @@
+{
+  "deletions": 0,
+  "edits": 0,
+  "insertions": 0,
+  "pages": {
+    "1": {
+      "deletions": 0,
+      "edits": 0,
+      "insertions": 0,
+      "reference_words": 4,
+      "status": "compared",
+      "substitutions": 0
+    }
+  },
+  "paired_word_error_rate": 0.0,
+  "reference_words": 4,
+  "status": "pass",
+  "substitutions": 0
+}

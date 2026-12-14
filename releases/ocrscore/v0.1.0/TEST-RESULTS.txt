@@ -1,0 +1,12 @@
+test_cli (test_ocrscore.Accuracy.test_cli) ... ok
+test_control_insertion_deletion (test_ocrscore.Accuracy.test_control_insertion_deletion) ... ok
+test_control_substitution (test_ocrscore.Accuracy.test_control_substitution) ... ok
+test_duplicate_native (test_ocrscore.Accuracy.test_duplicate_native) ... ok
+test_duplicate_reference (test_ocrscore.Accuracy.test_duplicate_reference) ... ok
+test_frozen_native_oracle (test_ocrscore.Accuracy.test_frozen_native_oracle) ... ok
+test_missing_page (test_ocrscore.Accuracy.test_missing_page) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.107s
+
+OK
