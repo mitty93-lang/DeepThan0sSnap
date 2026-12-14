@@ -1,0 +1,12 @@
+test_actual_cli (test_usagedelta.Cases.test_actual_cli) ... ok
+test_current_clean (test_usagedelta.Cases.test_current_clean) ... ok
+test_demo_transitions_and_clearance (test_usagedelta.Cases.test_demo_transitions_and_clearance) ... ok
+test_either_eligibility_pin (test_usagedelta.Cases.test_either_eligibility_pin) ... ok
+test_input_repeat_keys (test_usagedelta.Cases.test_input_repeat_keys) ... ok
+test_manifest_pin (test_usagedelta.Cases.test_manifest_pin) ... ok
+test_row_locations_not_identifiers (test_usagedelta.Cases.test_row_locations_not_identifiers) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.036s
+
+OK

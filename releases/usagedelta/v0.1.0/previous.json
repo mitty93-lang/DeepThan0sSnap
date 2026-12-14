@@ -1,0 +1,16 @@
+{
+  "eligible": {
+    "internal-removed": {
+      "subject": "subject-a",
+      "content_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "internal-changed": {
+      "subject": "subject-c",
+      "content_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    },
+    "internal-clean": {
+      "subject": "subject-d",
+      "content_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    }
+  }
+}

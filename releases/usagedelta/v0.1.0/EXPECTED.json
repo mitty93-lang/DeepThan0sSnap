@@ -1,0 +1,86 @@
+{
+  "current_held_rows": 3,
+  "input_sha256": {
+    "before_sha256": "67f3fc7a34993bec1cc53e5bb310d3d6757d3a59f45a5811fd93c6155f9b551b",
+    "current_sha256": "bb7a364696d0e8c6208a7b70b337b991739eee68ac1482da40fd4ce453116f35",
+    "manifest_sha256": "1f603dcec2e5d2abc158e9936e6b660a040bba2e92b263b106771f05f2f39348"
+  },
+  "policy_sha256": "6603e26cfa9efd45b588336489f7422dd2ffff71b974779d40841fc06939819d",
+  "previous_held_rows": 3,
+  "ready_under_current_snapshot": false,
+  "review": [
+    {
+      "category": "newly_held",
+      "current_reasons": [
+        "no_current_eligibility"
+      ],
+      "reasons_added": [
+        "no_current_eligibility"
+      ],
+      "reasons_cleared": [],
+      "row": 1,
+      "split": "train"
+    },
+    {
+      "category": "finding_cleared",
+      "current_reasons": [],
+      "reasons_added": [],
+      "reasons_cleared": [
+        "no_current_eligibility"
+      ],
+      "row": 2,
+      "split": "train"
+    },
+    {
+      "category": "still_held",
+      "current_reasons": [
+        "content_cross_split",
+        "content_digest_mismatch",
+        "duplicate_record",
+        "subject_cross_split"
+      ],
+      "reasons_added": [
+        "content_digest_mismatch"
+      ],
+      "reasons_cleared": [],
+      "row": 3,
+      "split": "validation"
+    },
+    {
+      "category": "still_held",
+      "current_reasons": [
+        "content_cross_split",
+        "content_digest_mismatch",
+        "duplicate_record",
+        "subject_cross_split"
+      ],
+      "reasons_added": [
+        "content_digest_mismatch"
+      ],
+      "reasons_cleared": [],
+      "row": 4,
+      "split": "test"
+    }
+  ],
+  "schema": "deepthan0ssnap.usage-delta.v1",
+  "split_summary": {
+    "test": {
+      "finding_cleared": 0,
+      "newly_held": 0,
+      "still_held": 1,
+      "unchanged_clear": 1
+    },
+    "train": {
+      "finding_cleared": 1,
+      "newly_held": 1,
+      "still_held": 0,
+      "unchanged_clear": 0
+    },
+    "validation": {
+      "finding_cleared": 0,
+      "newly_held": 0,
+      "still_held": 1,
+      "unchanged_clear": 0
+    }
+  }
+}
