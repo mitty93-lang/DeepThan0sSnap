@@ -1,0 +1,12 @@
+test_actual_cli (test_registryguard.Guard.test_actual_cli) ... ok
+test_complete_demo (test_registryguard.Guard.test_complete_demo) ... ok
+test_impossible_retained_baseline_fails (test_registryguard.Guard.test_impossible_retained_baseline_fails) ... ok
+test_incomplete_policies_fail (test_registryguard.Guard.test_incomplete_policies_fail) ... ok
+test_removed_model_not_protocol_change (test_registryguard.Guard.test_removed_model_not_protocol_change) ... ok
+test_restoring_protocol_passes (test_registryguard.Guard.test_restoring_protocol_passes) ... ok
+test_wrong_snapshot_pin (test_registryguard.Guard.test_wrong_snapshot_pin) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.065s
+
+OK

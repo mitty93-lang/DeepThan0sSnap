@@ -1,0 +1,19 @@
+{
+  "before_sha256": "b0ef4eb848333bb1949a5cfbe186ec03f341096775f6f3eff9607f3fe9fa5045",
+  "candidate_sha256": "5fad5be48a8c20e44bcad32681fe277dc60e9cf55e1d4221eceeb0bca2acb7f5",
+  "workloads_sha256": "3bc7ae9378e74cf3cd8986fb4f6345cb48781135961ef8b5155330a30aaad2d5",
+  "requirements": {
+    "read-aloud": {
+      "minimum": 2,
+      "retain": [
+        "cmu-flite-slt"
+      ]
+    },
+    "transcribe": {
+      "minimum": 1,
+      "retain": [
+        "pocketsphinx-en-us"
+      ]
+    }
+  }
+}

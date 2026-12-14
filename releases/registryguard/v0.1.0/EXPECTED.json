@@ -1,0 +1,61 @@
+{
+  "added_models": [
+    "demo-voice-backup"
+  ],
+  "inputs": {
+    "before_sha256": "b0ef4eb848333bb1949a5cfbe186ec03f341096775f6f3eff9607f3fe9fa5045",
+    "candidate_sha256": "5fad5be48a8c20e44bcad32681fe277dc60e9cf55e1d4221eceeb0bca2acb7f5",
+    "workloads_sha256": "3bc7ae9378e74cf3cd8986fb4f6345cb48781135961ef8b5155330a30aaad2d5"
+  },
+  "policy_sha256": "2b3e8f2a8aaee8ee5c968be1c7e3510248a2b535956261c2fc04f0284ded7659",
+  "ready": false,
+  "removed_models": [],
+  "schema": "deepthan0ssnap.registry-guard.v1",
+  "workloads": [
+    {
+      "baseline": [
+        "cmu-flite-slt"
+      ],
+      "baseline_meets_minimum": false,
+      "candidate": [
+        "cmu-flite-slt",
+        "demo-voice-backup"
+      ],
+      "flags": [],
+      "gained": [
+        "demo-voice-backup"
+      ],
+      "lost": [],
+      "minimum": 2,
+      "retained": [
+        "cmu-flite-slt"
+      ],
+      "workload": "read-aloud"
+    },
+    {
+      "baseline": [
+        "pocketsphinx-en-us"
+      ],
+      "baseline_meets_minimum": true,
+      "candidate": [],
+      "flags": [
+        "minimum_unmet",
+        "retained_models_missing"
+      ],
+      "gained": [],
+      "lost": [
+        {
+          "model": "pocketsphinx-en-us",
+          "reasons": [
+            "missing_protocol"
+          ]
+        }
+      ],
+      "minimum": 1,
+      "retained": [
+        "pocketsphinx-en-us"
+      ],
+      "workload": "transcribe"
+    }
+  ]
+}

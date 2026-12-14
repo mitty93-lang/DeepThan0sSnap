@@ -1,0 +1,4 @@
+{"workloads":[
+ {"id":"read-aloud","input_modalities":["text"],"output_modalities":["audio"],"protocol":"local","capabilities":["generate"],"input_tokens":0,"output_tokens":0},
+ {"id":"transcribe","input_modalities":["audio"],"output_modalities":["text"],"protocol":"local","capabilities":["generate"],"input_tokens":0,"output_tokens":0}
+]}
