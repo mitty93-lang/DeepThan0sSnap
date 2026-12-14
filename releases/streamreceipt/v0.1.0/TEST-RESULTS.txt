@@ -1,0 +1,11 @@
+test_chat_choices (test_streamreceipt.Tests.test_chat_choices) ... ok
+test_cli (test_streamreceipt.Tests.test_cli) ... ok
+test_corruption (test_streamreceipt.Tests.test_corruption) ... ok
+test_incomplete (test_streamreceipt.Tests.test_incomplete) ... ok
+test_responses_exact (test_streamreceipt.Tests.test_responses_exact) ... ok
+test_sse (test_streamreceipt.Tests.test_sse) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.063s
+
+OK

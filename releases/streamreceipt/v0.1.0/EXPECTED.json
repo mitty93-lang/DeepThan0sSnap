@@ -1,0 +1,14 @@
+{
+  "mode": "responses",
+  "frames": 5,
+  "status": "completed",
+  "input_sha256": "deb335b458247970734c5675345ea3fc3e314d2181d9741538b6f8997ce89556",
+  "output": [
+    {
+      "output_index": 0,
+      "content_index": 0,
+      "item_id": "item-demo",
+      "characters": 5
+    }
+  ]
+}
