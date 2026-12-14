@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CacheCost v0.1.0.** Separate benchmark cost changes into cache, output, and timing effects. [Quick start](releases/cachecost/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/44f72d954ef0f7969531e32638a146e105b8189d/releases/cachecost/DeepThan0sSnap-cachecost-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.62.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: BatchRetry v0.1.0.** Prepare a scoped offline retry file without resubmitting successful requests. [Quick start](releases/batchretry/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b580187b49bfadb2cb6b1f17d3db30c94e8f0f33/releases/batchretry/DeepThan0sSnap-batchretry-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.63.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-03: Prepare a reviewed retry for a managed batch
+
+BatchRetry connects saved batch reconciliation to a digest-locked local handoff that only copies approved original rows and blocks ambiguous results. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b580187b49bfadb2cb6b1f17d3db30c94e8f0f33/releases/batchretry/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b580187b49bfadb2cb6b1f17d3db30c94e8f0f33/releases/batchretry/DeepThan0sSnap-batchretry-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.63.json).
 
 ## DS-CAP-08-01: Explain the cost difference between matched requests
 

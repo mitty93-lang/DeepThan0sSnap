@@ -858,6 +858,22 @@
         "Validate matching saved request IDs, route, model and input-token count before comparing prices.",
         "Explain the exact sample as –0.01325 cache, +0.00400 output, +0.01675 time or rate, totaling +0.00750 illustrative USD."
       ]
+    },
+    {
+      "id": "batchretry",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-03",
+      "catalogue_title": "Google Cloud managed and self-deployment routes",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "b580187b49bfadb2cb6b1f17d3db30c94e8f0f33",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b580187b49bfadb2cb6b1f17d3db30c94e8f0f33/releases/batchretry/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b580187b49bfadb2cb6b1f17d3db30c94e8f0f33/releases/batchretry/DeepThan0sSnap-batchretry-v0.1.0.zip",
+      "sha256": "25f2b9df883930e013e943783dc84d8631ac2a6f00949e9c9c2397cc21beace7",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Verify original input and result digests and identify only operator-eligible failed or missing rows.",
+        "Export the exact reviewed request lines, proving original-byte identity, input drift rejection, and failure on foreign, conflicting or excessive rows."
+      ]
     }
   ]
 }
