@@ -1,0 +1,11 @@
+test_approved_pin (test_pageledger.Tests.test_approved_pin) ... ok
+test_cli_digests_only (test_pageledger.Tests.test_cli_digests_only) ... ok
+test_live_sample_capture (test_pageledger.Tests.test_live_sample_capture) ... ok
+test_missing_approved_change (test_pageledger.Tests.test_missing_approved_change) ... ok
+test_repeat_detection (test_pageledger.Tests.test_repeat_detection) ... ok
+test_unit_removal_review (test_pageledger.Tests.test_unit_removal_review) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.036s
+
+OK

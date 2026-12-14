@@ -1,0 +1,13 @@
+{
+  "before": "before.jsonl",
+  "after": "after.jsonl",
+  "approved_before_sha256": "f7b3b52890517e22e3b0b2b3ef65c9f0f1ea9363a92916dcea2a69dc381c0a5e",
+  "expected_changes": [
+    {
+      "document": "word.docx",
+      "kind": "document",
+      "number": 1,
+      "change": "changed"
+    }
+  ]
+}

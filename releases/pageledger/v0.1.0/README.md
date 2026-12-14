@@ -1,0 +1,8 @@
+# PageLedger v0.1.0
+PageLedger checks whether re-running a document extraction pipeline changed precisely the pages or document units an editor approved. It joins saved DocumentOCR exports by file and numbered unit, records source and text digests, and shows surprising additions, omissions, altered extraction methods and missing intended changes. It does not expose document text in the report.
+
+**DS-CAP-05-03: File parsing and OCR**, saved extraction revision handoff. Created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT original software.
+
+With Python 3.11+, run `python pageledger.py manifest.json`. The example verifies an approved replacement of Word body text while preserving two PDF pages (one text layer, one OCR), two presentation slides, and one worksheet. Both included captures were generated with the prior project's actual local DocumentOCR pipeline on original, non-sensitive PDF and Office fixtures. Supply DocumentOCR v1 JSONL as before and after, an independently approved SHA-256 for the before copy, and explicit expected unit actions. Names are regular basenames; use different names for different input documents. Blank pages with a valid no_text marker are preserved. A matching report checks coverage identity and reviewed changes, not a proof of OCR accuracy. No parser, model, network or code execution occurs in PageLedger. Exit 1 means a change needs review, 2 malformed input or bad approval.
+
+Upstream formats: [Tesseract documentation](https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html), [ECMA-376](https://ecma-international.org/publications-and-standards/standards/ecma-376/). No third-party source or inputs are redistributed.

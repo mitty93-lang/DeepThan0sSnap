@@ -1,0 +1,127 @@
+{
+  "schema": "deepthan0ssnap.pageledger.v1",
+  "ready": true,
+  "unapproved_or_missing_changes": 0,
+  "manifest_sha256": "bc99b50b7d3b0a5f9d4c8b4c2fe512d7a16108ca7ccbcb4717090f56cfcc519d",
+  "approved_before_sha256": "f7b3b52890517e22e3b0b2b3ef65c9f0f1ea9363a92916dcea2a69dc381c0a5e",
+  "after_sha256": "b1f0bc85f4a0dcc1a4fba2ee816a4cf3aa8a9c997137ab1e0930b16e423208f1",
+  "changed_source_documents": [
+    "word.docx"
+  ],
+  "units": [
+    {
+      "document": "native.pdf",
+      "kind": "page",
+      "number": 1,
+      "change": "unchanged",
+      "matches_plan": true,
+      "before": {
+        "text_sha256": "f679a84523012ce848e070e84b27b6ee79ccf32595b80e8e39160ef1003abc81",
+        "text_bytes": 18,
+        "method": "pdf_text_layer",
+        "status": "text"
+      },
+      "after": {
+        "text_sha256": "f679a84523012ce848e070e84b27b6ee79ccf32595b80e8e39160ef1003abc81",
+        "text_bytes": 18,
+        "method": "pdf_text_layer",
+        "status": "text"
+      }
+    },
+    {
+      "document": "scan.pdf",
+      "kind": "page",
+      "number": 1,
+      "change": "unchanged",
+      "matches_plan": true,
+      "before": {
+        "text_sha256": "a350899174121581dc03f6751281dc670212493ae9f564fa4846c4f759abea8b",
+        "text_bytes": 16,
+        "method": "tesseract",
+        "status": "text"
+      },
+      "after": {
+        "text_sha256": "a350899174121581dc03f6751281dc670212493ae9f564fa4846c4f759abea8b",
+        "text_bytes": 16,
+        "method": "tesseract",
+        "status": "text"
+      }
+    },
+    {
+      "document": "sheet.xlsx",
+      "kind": "worksheet",
+      "number": 1,
+      "change": "unchanged",
+      "matches_plan": true,
+      "before": {
+        "text_sha256": "e0f821f07f1098954d3656da01e7850759a35b119113a529f4e4b4acf87a290f",
+        "text_bytes": 46,
+        "method": "office_xml",
+        "status": "text"
+      },
+      "after": {
+        "text_sha256": "e0f821f07f1098954d3656da01e7850759a35b119113a529f4e4b4acf87a290f",
+        "text_bytes": 46,
+        "method": "office_xml",
+        "status": "text"
+      }
+    },
+    {
+      "document": "slides.pptx",
+      "kind": "slide",
+      "number": 1,
+      "change": "unchanged",
+      "matches_plan": true,
+      "before": {
+        "text_sha256": "1210eb5de6500891f79deaacf3fb66142319f811a9ccbe581545d277e5ea98a0",
+        "text_bytes": 16,
+        "method": "office_xml",
+        "status": "text"
+      },
+      "after": {
+        "text_sha256": "1210eb5de6500891f79deaacf3fb66142319f811a9ccbe581545d277e5ea98a0",
+        "text_bytes": 16,
+        "method": "office_xml",
+        "status": "text"
+      }
+    },
+    {
+      "document": "slides.pptx",
+      "kind": "slide",
+      "number": 2,
+      "change": "unchanged",
+      "matches_plan": true,
+      "before": {
+        "text_sha256": "eaed2ff3baa194f47d5e105abf1139f23bf96cfeb25345b8190d9e68fcbcf809",
+        "text_bytes": 16,
+        "method": "office_xml",
+        "status": "text"
+      },
+      "after": {
+        "text_sha256": "eaed2ff3baa194f47d5e105abf1139f23bf96cfeb25345b8190d9e68fcbcf809",
+        "text_bytes": 16,
+        "method": "office_xml",
+        "status": "text"
+      }
+    },
+    {
+      "document": "word.docx",
+      "kind": "document",
+      "number": 1,
+      "change": "changed",
+      "matches_plan": true,
+      "before": {
+        "text_sha256": "4ffa1a2ef58a855ef87b3d47419685c94caf3f6456bb29f00d19e9504b6892a4",
+        "text_bytes": 20,
+        "method": "office_xml",
+        "status": "text"
+      },
+      "after": {
+        "text_sha256": "d5c4f458d1c5b331dbf8ef53b5cfa95ba5e450b7221ad29e9be7316c5a9703cd",
+        "text_bytes": 28,
+        "method": "office_xml",
+        "status": "text"
+      }
+    }
+  ]
+}
