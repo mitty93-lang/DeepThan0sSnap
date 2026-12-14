@@ -762,6 +762,22 @@
         "Trace low-confidence and crossed-cell words to input TSV rows.",
         "Recreate archive OCR transcription exactly with Tesseract 5.5.0."
       ]
+    },
+    {
+      "id": "effortscore",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-05",
+      "catalogue_title": "Thinking mode and reasoning-effort control",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4dc1f08a8287a605a74aa07a45d7ffaa9001f9c6",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4dc1f08a8287a605a74aa07a45d7ffaa9001f9c6/releases/effortscore/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4dc1f08a8287a605a74aa07a45d7ffaa9001f9c6/releases/effortscore/DeepThan0sSnap-effortscore-v0.1.0.zip",
+      "sha256": "cda90194ae59b9989dc0331deee7fabb25382cb95b356811aa88c8fe6ca3b5ae",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Select a configuration from operator-scored paired measurements without using prompts or a model runtime.",
+        "Catch duplicate or unpaired cases and apply exact quality, p95 latency, and mean token limits."
+      ]
     }
   ]
 }
