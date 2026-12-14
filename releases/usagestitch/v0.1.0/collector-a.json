@@ -1,0 +1,38 @@
+[
+  {
+    "id": "search-01",
+    "provider": "example",
+    "service": "search",
+    "at": "2026-12-13T12:00:00Z",
+    "endpoint": "standalone",
+    "quantity": 1,
+    "successful": true
+  },
+  {
+    "id": "fetch-01",
+    "provider": "example",
+    "service": "fetch",
+    "at": "2026-12-13T12:00:00Z",
+    "endpoint": "standalone",
+    "quantity": 1,
+    "successful": true
+  },
+  {
+    "id": "ocr-01",
+    "provider": "example",
+    "service": "ocr",
+    "at": "2026-12-13T12:00:00Z",
+    "endpoint": "standalone",
+    "quantity": 100,
+    "successful": true
+  },
+  {
+    "id": "tts-01",
+    "provider": "example",
+    "service": "tts",
+    "at": "2026-12-13T12:00:00Z",
+    "endpoint": "standalone",
+    "quantity": 1000,
+    "successful": true
+  }
+]

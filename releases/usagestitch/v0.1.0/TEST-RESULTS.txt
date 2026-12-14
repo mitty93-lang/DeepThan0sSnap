@@ -1,0 +1,12 @@
+test_conflicting_event_fails (test_usagestitch.UsageStitch.test_conflicting_event_fails) ... ok
+test_independent_amounts (test_usagestitch.UsageStitch.test_independent_amounts) ... ok
+test_missing_segment_fails (test_usagestitch.UsageStitch.test_missing_segment_fails) ... ok
+test_plan_pin_mismatch (test_usagestitch.UsageStitch.test_plan_pin_mismatch) ... ok
+test_real_cli_and_order_invariant (test_usagestitch.UsageStitch.test_real_cli_and_order_invariant) ... ok
+test_tts_defect_visible (test_usagestitch.UsageStitch.test_tts_defect_visible) ... ok
+test_within_segment_replay_fails (test_usagestitch.UsageStitch.test_within_segment_replay_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.089s
+
+OK

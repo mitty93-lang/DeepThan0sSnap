@@ -1,0 +1,14 @@
+{
+  "provider": "example",
+  "currency": "USD",
+  "period_start": "2026-12-13T00:00:00Z",
+  "period_end": "2026-12-14T00:00:00Z",
+  "rounding_places": 6,
+  "totals": {
+    "search": "0.000750",
+    "fetch": "0.000750",
+    "ocr": "0.022500",
+    "tts": "0.045000",
+    "asr": "0.029000"
+  }
+}

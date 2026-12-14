@@ -1,0 +1,12 @@
+{
+  "segments": [
+    {
+      "label": "collector-a",
+      "sha256": "e82eff58624a683ea2021f5032f92276fa1e20d24cb6c8d51981eeb80c43cbe9"
+    },
+    {
+      "label": "collector-b",
+      "sha256": "27efec7bbef3c170806a3ff1d7abbb9021eaf30380f946c917d0c4abe241c809"
+    }
+  ]
+}
