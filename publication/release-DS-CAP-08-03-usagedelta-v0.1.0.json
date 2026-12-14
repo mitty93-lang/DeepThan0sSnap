@@ -1,0 +1,19 @@
+{
+  "id": "usagedelta",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-08-03",
+  "catalogue_title": "Consumer-service data collection and model-improvement use",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "a8d30d42d854ddd9e1ff085fa8269cb57564a6c2",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a8d30d42d854ddd9e1ff085fa8269cb57564a6c2/releases/usagedelta/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8d30d42d854ddd9e1ff085fa8269cb57564a6c2/releases/usagedelta/DeepThan0sSnap-usagedelta-v0.1.0.zip",
+  "sha256": "7bb5140b5efadd6192c57258eea555542daa87a080ee54955a39ec2b2a22ef2f",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Demo has one newly held row, one cleared hold and two continuing holds with additional reasons",
+    "Both snapshots and the unchanged manifest are checked; no training, dataset changes or consent decision"
+  ],
+  "zip_bytes": 9441,
+  "original_scheduled_slot": "2026-12-14T13:55:00Z",
+  "embedded_checksums": 14
+}

@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ThreadSeal v0.1.0.** Pin transcript, selection and output bytes before writing a local portable reading copy. [Quick start](releases/threadseal/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2b838aed9a4bbad0c81212f63c4ee777c9619f2c/releases/threadseal/DeepThan0sSnap-threadseal-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.78.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: UsageDelta v0.1.0.** Review new, continuing and cleared findings without exposing record identifiers or reading training data. [Quick start](releases/usagedelta/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8d30d42d854ddd9e1ff085fa8269cb57564a6c2/releases/usagedelta/DeepThan0sSnap-usagedelta-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.79.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-08-03: UsageDelta shows which eligibility findings changed between saved snapshots
+
+Runs the existing UsageFence verifier against two pinned snapshots, with one fixed candidate manifest and split-level differences. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a8d30d42d854ddd9e1ff085fa8269cb57564a6c2/releases/usagedelta/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8d30d42d854ddd9e1ff085fa8269cb57564a6c2/releases/usagedelta/DeepThan0sSnap-usagedelta-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.79.json).
 
 ## DS-CAP-02-01: ThreadSeal exports only the reviewed exchanges from a saved conversation
 
