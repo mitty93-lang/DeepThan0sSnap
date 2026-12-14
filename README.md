@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: VisionReview v0.1.0.** Distinguish changed, missing and truncated outputs while binding each result to an expected image. [Quick start](releases/visionreview/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e9ebd2b5d1daeb540a13bcd38d7725618af51fa3/releases/visionreview/DeepThan0sSnap-visionreview-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.80.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: JobBudget v0.1.0.** Compare recorded and active times separately and flag missing timestamps without contacting a service. [Quick start](releases/jobbudget/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e85ac9457cd76571de1d1b62890b8fb808467f0b/releases/jobbudget/DeepThan0sSnap-jobbudget-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.81.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-07: JobBudget checks elapsed queue and run time from saved job evidence
+
+Uses pinned local job exports and the existing JobTrace checker to apply explicit queue/run thresholds at the recorded observation time. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e85ac9457cd76571de1d1b62890b8fb808467f0b/releases/jobbudget/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e85ac9457cd76571de1d1b62890b8fb808467f0b/releases/jobbudget/DeepThan0sSnap-jobbudget-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.81.json).
 
 ## DS-CAP-01-02: VisionReview checks saved image answers against a reviewed label set
 
