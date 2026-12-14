@@ -1,0 +1,12 @@
+test_bad_file (test_imagenear.Images.test_bad_file) ... ok
+test_bad_threshold (test_imagenear.Images.test_bad_threshold) ... ok
+test_exact_match (test_imagenear.Images.test_exact_match) ... ok
+test_not_a_png_name (test_imagenear.Images.test_not_a_png_name) ... ok
+test_transparent_is_white (test_imagenear.Images.test_transparent_is_white) ... ok
+test_traversal_rejected (test_imagenear.Images.test_traversal_rejected) ... ok
+test_uniform_hash (test_imagenear.Images.test_uniform_hash) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.013s
+
+OK
