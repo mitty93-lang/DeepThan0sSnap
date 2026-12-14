@@ -1305,6 +1305,21 @@
       "verified_workflows": [
         "Audit saved served-model and provider evidence against an exact reviewed RouteProof plan without contacting any provider."
       ]
+    },
+    {
+      "id": "cueslice",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "fc0f80128f0606b504c88988f29d84d617393111",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/fc0f80128f0606b504c88988f29d84d617393111/releases/cueslice/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc0f80128f0606b504c88988f29d84d617393111/releases/cueslice/DeepThan0sSnap-cueslice-v0.1.0.zip",
+      "sha256": "b31fea84fed7d8ee884d245c32bea96e47c5ab371351eb85ab27c7ead1b2b7fc",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Create a playable WAV excerpt and matching clipped WebVTT from saved local speech, with an exact receipt."
+      ]
     }
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "id": "cueslice",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-05",
+  "catalogue_title": "Speech-to-text and text-to-speech APIs",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "fc0f80128f0606b504c88988f29d84d617393111",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/fc0f80128f0606b504c88988f29d84d617393111/releases/cueslice/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc0f80128f0606b504c88988f29d84d617393111/releases/cueslice/DeepThan0sSnap-cueslice-v0.1.0.zip",
+  "sha256": "b31fea84fed7d8ee884d245c32bea96e47c5ab371351eb85ab27c7ead1b2b7fc",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Create a playable WAV excerpt and matching clipped WebVTT from saved local speech, with an exact receipt."
+  ],
+  "original_scheduled_slot": "2026-12-14T19:55:00Z",
+  "zip_bytes": 7371,
+  "embedded_checksums": 9,
+  "isolated_acceptance": {
+    "fixture": "Two spoken phrases from local FFmpeg Flite, no provider",
+    "result": {
+      "cues": 2,
+      "end_ms": 4500,
+      "frames": 64000,
+      "sample_rate": 16000,
+      "start_ms": 500,
+      "vtt_sha256": "d9cc781afed51270b1eb35feb7d6db68f07826cb22195d3fc63bc2759f2c80a5",
+      "wav_sha256": "70737e711dc9f0684191e48c02d47a7f142078eece6b278ac71bb506311d9e76"
+    },
+    "negative": "Out-of-audio cue rejected with exit 2 and no output directory",
+    "oracle": "Exact source-frame slice, independent expected VTT and both artifact digests verified"
+  }
+}
