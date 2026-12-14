@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: RedactWitness v0.1.0.** Verify that a saved copy matches the approved redaction spans and has no extra edits. [Quick start](releases/redactwitness/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b835a576895ed42436bdcb860f68ac5ea453477f/releases/redactwitness/DeepThan0sSnap-redactwitness-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.88.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: OCRScore v0.1.0.** Measure word errors from saved native OCR and a reviewed transcription. [Quick start](releases/ocrscore/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9d8d8027c04ac1d974565d7112aeb881f24f9378/releases/ocrscore/DeepThan0sSnap-ocrscore-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.89.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-03: OCRScore word-error review
+
+Compare native TSV to an independent reference without echoing text. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/9d8d8027c04ac1d974565d7112aeb881f24f9378/releases/ocrscore/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9d8d8027c04ac1d974565d7112aeb881f24f9378/releases/ocrscore/DeepThan0sSnap-ocrscore-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.89.json).
 
 ## DS-CAP-05-04: RedactWitness verifies exact approved redactions
 

@@ -1274,6 +1274,22 @@
         "Bind the reviewed source to exact UTF-8 bytes and verify non-overlapping authorized redaction spans.",
         "Hold any different output without exposing original or candidate text in the decision."
       ]
+    },
+    {
+      "id": "ocrscore",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "9d8d8027c04ac1d974565d7112aeb881f24f9378",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9d8d8027c04ac1d974565d7112aeb881f24f9378/releases/ocrscore/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9d8d8027c04ac1d974565d7112aeb881f24f9378/releases/ocrscore/DeepThan0sSnap-ocrscore-v0.1.0.zip",
+      "sha256": "db1dc7a525131543ee69f13cbeaf3930eafbf36cb4b5d4773a6d2c6462b2f908",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Compare saved native OCR to an independent keyed reference.",
+        "Report numeric word-error components and unpaired pages without text."
+      ]
     }
   ]
 }
