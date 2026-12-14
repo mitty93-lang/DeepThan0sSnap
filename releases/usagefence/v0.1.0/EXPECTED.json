@@ -1,0 +1,39 @@
+{
+  "candidate_sha256": "de4e516553392ea55c95ecb77ee01b4def922f7f2a07a8170305d9c85e239adf",
+  "declared_rows": 4,
+  "eligibility_sha256": "dc4a3ef99bceb01276186f97a1e5cd2876d2e4b7ae253a996702421b9e227516",
+  "findings": [
+    {
+      "candidate_row": 1,
+      "codes": [
+        "subject_cross_split"
+      ]
+    },
+    {
+      "candidate_row": 2,
+      "codes": [
+        "content_cross_split",
+        "subject_cross_split"
+      ]
+    },
+    {
+      "candidate_row": 3,
+      "codes": [
+        "content_cross_split"
+      ]
+    },
+    {
+      "candidate_row": 4,
+      "codes": [
+        "no_current_eligibility"
+      ]
+    }
+  ],
+  "review_rows": 4,
+  "schema": "deepthan0ssnap.usage-fence.v1",
+  "split_counts": {
+    "test": 1,
+    "train": 2,
+    "validation": 1
+  }
+}

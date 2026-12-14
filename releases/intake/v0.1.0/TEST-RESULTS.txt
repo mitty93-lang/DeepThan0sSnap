@@ -1,0 +1,13 @@
+test_allowlisted_fields (test_intake.IntakeTests.test_allowlisted_fields) ... ok
+test_bundled_counts (test_intake.IntakeTests.test_bundled_counts) ... ok
+test_cli_and_duplicates (test_intake.IntakeTests.test_cli_and_duplicates) ... ok
+test_dangling_reference (test_intake.IntakeTests.test_dangling_reference) ... ok
+test_duplicate_record (test_intake.IntakeTests.test_duplicate_record) ... ok
+test_link_validation (test_intake.IntakeTests.test_link_validation) ... ok
+test_order_and_provider (test_intake.IntakeTests.test_order_and_provider) ... ok
+test_version_mismatch (test_intake.IntakeTests.test_version_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.106s
+
+OK

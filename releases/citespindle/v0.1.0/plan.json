@@ -1,0 +1,8 @@
+{
+  "queries": ["Greenwich Mean Time"],
+  "urls": ["https://en.wikipedia.org/wiki/Greenwich_Mean_Time"],
+  "results_per_query": 1,
+  "follow_terms": ["Royal Observatory"],
+  "max_pages": 2,
+  "excerpt_chars": 130
+}

@@ -1,0 +1,33 @@
+{
+  "all_workloads_covered": true,
+  "minimum_models_for_coverable_workloads": 2,
+  "missing_workloads": [],
+  "selected_models": [
+    "cmu-flite-slt",
+    "pocketsphinx-en-us"
+  ],
+  "workloads": [
+    {
+      "assigned_model": "cmu-flite-slt",
+      "eligible_models": [
+        "cmu-flite-slt"
+      ],
+      "exclusion_counts": {
+        "input_modality": 1,
+        "output_modality": 1
+      },
+      "id": "read-aloud"
+    },
+    {
+      "assigned_model": "pocketsphinx-en-us",
+      "eligible_models": [
+        "pocketsphinx-en-us"
+      ],
+      "exclusion_counts": {
+        "input_modality": 1,
+        "output_modality": 1
+      },
+      "id": "transcribe"
+    }
+  ]
+}

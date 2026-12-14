@@ -1,0 +1,16 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "version-route",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-05",
+  "catalogue_title": "Model identifier and lifecycle mapping",
+  "coverage_state": "initial_functional_coverage",
+  "artifact_commit": "f163eddb9199b3a09b41a394d72976c16ad68de4",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f163eddb9199b3a09b41a394d72976c16ad68de4/releases/version-route/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f163eddb9199b3a09b41a394d72976c16ad68de4/releases/version-route/DeepThan0sSnap-version-route-v0.1.0.zip",
+  "sha256": "095751b9fd600bd3b2f4b5d5c5f25bcc95283d8bf85b13126bc67cee04c52b06",
+  "tests_passed": 13,
+  "cycle": "2026-12-13T05:25:00Z",
+  "verified_artifact_paths": 13,
+  "reproducible_zip": true
+}

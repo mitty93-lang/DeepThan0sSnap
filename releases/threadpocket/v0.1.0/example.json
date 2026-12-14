@@ -1,0 +1,8 @@
+[
+ {"role":"user","content":"What should go in the exhibit?"},
+ {"role":"assistant","content":"Use the glass panel and the dated notebook.\nLabel both in plain language."},
+ {"role":"user","content":"Private draft: keep this exchange out of any handout."},
+ {"role":"assistant","content":"Omit this private exchange."},
+ {"role":"user","content":"Show literal <section> in the caption."},
+ {"role":"assistant","content":"Sample: <section> & </section>."}
+]

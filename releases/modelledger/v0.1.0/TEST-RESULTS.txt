@@ -1,0 +1,6 @@
+ModelLedger v0.1.0 qualification.
+Python 3.12 on Linux, Python standard library only.
+13 live HTTP, process and validation tests passed.
+Verified real local server startup, successful authorized listing and retrieval,
+combined filters, deterministic output, conditional cache responses after auth,
+rejection of invalid auth and metadata, and output matching from the CLI.

@@ -1,0 +1,28 @@
+{
+  "counts": [
+    {
+      "after": 1,
+      "before": 0,
+      "declared_limit": null,
+      "finding": "no_quota_input",
+      "instance_type": "ml.g5.12xlarge",
+      "margin_at_overlap": null,
+      "overlap": 1
+    },
+    {
+      "after": 4,
+      "before": 3,
+      "declared_limit": 5,
+      "finding": "over_limit",
+      "instance_type": "ml.g5.8xlarge",
+      "margin_at_overlap": -1,
+      "overlap": 6
+    }
+  ],
+  "decision": "needs_review",
+  "input_sha256": "2d678621738d0ddfe3470bff65bccae2292f04a7f40296533c4b2fb631767bbf",
+  "model_id": "deepseek-llm-r1-distill-qwen-1-5b",
+  "model_version": "1.0",
+  "region": "us-east-1",
+  "schema": "deepthan0ssnap.fleetmargin.v1"
+}

@@ -1,0 +1,9 @@
+{
+  "id":"source-sift",
+  "version":"0.1.0",
+  "catalogue_id":"DS-CAP-05-01",
+  "catalogue_title":"Web and image search",
+  "attribution":"Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "runtime":"Python 3.11+ standard library; requires public Wikimedia API access",
+  "license":"MIT"
+}

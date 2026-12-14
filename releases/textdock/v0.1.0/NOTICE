@@ -1,0 +1,5 @@
+DeepThan0sSnap TextDock v0.1.0
+Catalogue: DS-CAP-03-01, OpenAI-format chat and Responses APIs.
+Framework and direction: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Original release engineering: Clue (ChatGPT).
+llama.cpp is MIT; the pinned SmolLM2 model is Apache-2.0 (Hugging Face, GGUF quantization by bartowski). No third-party runtime, provider code, credentials, or model weights redistributed here.

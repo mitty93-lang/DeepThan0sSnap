@@ -1,0 +1,16 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "threadharbor",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-02-01",
+  "catalogue_title": "Consumer chat across web and mobile",
+  "coverage_state": "initial_functional_coverage",
+  "artifact_commit": "e82c9892b480dadb67f3e30e7936662fa9fa0b93",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e82c9892b480dadb67f3e30e7936662fa9fa0b93/releases/threadharbor/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e82c9892b480dadb67f3e30e7936662fa9fa0b93/releases/threadharbor/DeepThan0sSnap-threadharbor-v0.1.0.zip",
+  "sha256": "ed45f6b7f332d6de3b134ed5bea54c3d2b27bc66ee44294d6f6793a1982998db",
+  "tests_passed": 5,
+  "cycle": "2026-12-13T06:25:00Z",
+  "verified_artifact_paths": 14,
+  "reproducible_zip": true
+}

@@ -1,0 +1,11 @@
+test_byte_tampering (test_quotetrace.Tests.test_byte_tampering) ... ok
+test_duplicate_revision_and_spoof (test_quotetrace.Tests.test_duplicate_revision_and_spoof) ... ok
+test_independent_bytes (test_quotetrace.Tests.test_independent_bytes) ... ok
+test_live_cli_and_no_quote_disclosure (test_quotetrace.Tests.test_live_cli_and_no_quote_disclosure) ... ok
+test_parent_digest_and_reassigned_revision (test_quotetrace.Tests.test_parent_digest_and_reassigned_revision) ... ok
+test_utf8_boundary_and_overrun (test_quotetrace.Tests.test_utf8_boundary_and_overrun) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.110s
+
+OK

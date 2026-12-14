@@ -1,0 +1,10 @@
+{
+  "id": "shapegate",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-03-04",
+  "catalogue_title": "Structured output and function/tool calling",
+  "coverage_state": "initial_functional_coverage",
+  "delivered_workflow": "Application-side JSON and JSONL validation",
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC"
+}

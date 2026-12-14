@@ -1,0 +1,10 @@
+DeepThan0sSnap ChromaLens v0.1.0
+Catalogue: DS-CAP-01-02, Native text and image input.
+Framework and direction: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Original release engineering: Clue (ChatGPT).
+
+ChromaLens implements DS-CAP-01-02, Native text and image input.
+- llama.cpp contributors, Linux x86-64 CPU b12977 (MIT), https://github.com/ggml-org/llama.cpp.
+- Hugging Face TB, SmolVLM-256M-Instruct, and GGML's paired GGUF quantization (Apache-2.0), https://huggingface.co/ggml-org/SmolVLM-256M-Instruct-GGUF.
+- DeepSeek catalogue sources define the capability; no hosted provider access or DeepSeek weights are used.
+- The demo images are original generated test fixtures, not third-party content.

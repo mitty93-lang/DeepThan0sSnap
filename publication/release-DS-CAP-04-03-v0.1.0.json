@@ -1,0 +1,22 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "drafttrace",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-04-03",
+  "catalogue_title": "Research, coding and agent-loop workflows",
+  "coverage_state": "initial_functional_coverage",
+  "artifact_commit": "0a3ee70e8d7150800a1151f390bcca0d1e0bffe3",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0a3ee70e8d7150800a1151f390bcca0d1e0bffe3/releases/drafttrace/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0a3ee70e8d7150800a1151f390bcca0d1e0bffe3/releases/drafttrace/DeepThan0sSnap-drafttrace-v0.1.0.zip",
+  "sha256": "f1da8ff5c0510735e4dac35a01aadf55291c4f0882c1cb9760a3373fe0b534a1",
+  "tests_passed": 11,
+  "verified_workflows": [
+    "Pin UTF-8 source snapshots with SHA-256 and locate literal quotes with optional adjacent context.",
+    "Report ambiguous, missing, changed and uncited claims; output JSON or static escaped HTML with source lines.",
+    "Executable fixture: two claims ready for human review, one evidence gap; strict mode exits 1."
+  ],
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "reproducible_zip": true,
+  "verified_artifact_paths": 13,
+  "outside_this_increment": "Human relevance assessment, source authenticity, model-driven research, code generation and agent-loop execution."
+}

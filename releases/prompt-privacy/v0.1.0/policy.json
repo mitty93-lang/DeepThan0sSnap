@@ -1,0 +1,8 @@
+{
+  "policy_id": "support-example",
+  "rules": [
+    {"id":"contact","scope":"both","action":"redact","kind":"email"},
+    {"id":"payment","scope":"both","action":"refuse","kind":"payment_card"},
+    {"id":"restricted-draft","scope":"output","action":"review","kind":"literal","phrase":"internal draft"}
+  ]
+}

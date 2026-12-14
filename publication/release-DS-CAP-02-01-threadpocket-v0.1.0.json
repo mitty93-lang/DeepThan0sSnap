@@ -1,0 +1,22 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "threadpocket",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-02-01",
+  "catalogue_title": "Consumer chat across web and mobile",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "96e568572be75efd84251c37c8eafce465ce7c23",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/96e568572be75efd84251c37c8eafce465ce7c23/releases/threadpocket/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/96e568572be75efd84251c37c8eafce465ce7c23/releases/threadpocket/DeepThan0sSnap-threadpocket-v0.1.0.zip",
+  "sha256": "8e8602bb920d98002a99c794730cc4bb41e2b89d79512362ac83c90e06367a56",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Export operator-supplied consumer-chat records as inert readable HTML or plain text.",
+    "Omit explicit exchanges, retain their original numbering in the included remainder, and encode markup-looking text literally."
+  ],
+  "archive_bytes": 8740,
+  "reproducible_zip": true,
+  "verified_artifact_paths": 12,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "outside_this_increment": "Accessing browser storage, cloud synchronization, automatic sensitive-content detection or model execution."
+}

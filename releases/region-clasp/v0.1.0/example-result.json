@@ -1,0 +1,9 @@
+{
+  "allowed": true,
+  "as_of": "2026-12-13",
+  "deployment_sha256": "feb6d95575da36901320fadb36e79663a8561a1944d8fd27b8703f8f6a1851f7",
+  "policy_sha256": "80ec208275c9549e0c505d10184af6adbade834322bb8963677204979a0e9e79",
+  "reasons": [],
+  "schema": "region-clasp.decision/v1",
+  "terms_sha256": "b33b03e538257f69759d9437a9a6c576cae2c29311fe3a51b2840c72010215df"
+}

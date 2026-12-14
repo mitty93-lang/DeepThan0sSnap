@@ -1,0 +1,20 @@
+Exhibit reading copy
+
+2 exchanges included; 1 omitted.
+
+Exchange 1
+
+User:
+What should go in the exhibit?
+
+Assistant:
+Use the glass panel and the dated notebook.
+Label both in plain language.
+
+Exchange 3
+
+User:
+Show literal <section> in the caption.
+
+Assistant:
+Sample: <section> & </section>.

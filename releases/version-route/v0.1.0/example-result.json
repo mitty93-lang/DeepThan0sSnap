@@ -1,0 +1,92 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "catalogue_sha256": "8c8afbd2af251a06d583655fd6dd3c63f15a9cc03fd50811be0d8e28464fb1ac",
+  "ready": 2,
+  "requests_sha256": "2cce6ba9cdd5ba722e299a52ce66603221e7364c651f2de1151a05c4826d777c",
+  "results": [
+    {
+      "at": "2026-12-13T12:00:00Z",
+      "id": "ready",
+      "model": "model-fast",
+      "provider": "example",
+      "requested": "preferred",
+      "scope": "direct-api",
+      "snapshot": "fast-202612",
+      "status": "ready",
+      "trail": [
+        {
+          "from": "2026-10-01T00:00:00Z",
+          "model": "preferred",
+          "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "state": "alias",
+          "until": "2027-01-01T00:00:00Z"
+        },
+        {
+          "from": "2026-12-01T00:00:00Z",
+          "model": "model-fast",
+          "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "state": "active",
+          "until": "2027-01-01T00:00:00Z"
+        }
+      ],
+      "uses_approved_replacement": false
+    },
+    {
+      "at": "2026-12-13T12:00:00Z",
+      "id": "redirect",
+      "model": "model-fast",
+      "provider": "example",
+      "requested": "legacy-chat",
+      "scope": "direct-api",
+      "snapshot": "fast-202612",
+      "status": "ready",
+      "trail": [
+        {
+          "from": "2026-12-01T00:00:00Z",
+          "model": "legacy-chat",
+          "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "state": "retired",
+          "until": "2027-01-01T00:00:00Z"
+        },
+        {
+          "from": "2026-12-01T00:00:00Z",
+          "model": "model-fast",
+          "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "state": "active",
+          "until": "2027-01-01T00:00:00Z"
+        }
+      ],
+      "uses_approved_replacement": true
+    },
+    {
+      "approved_replacement": "model-fast",
+      "at": "2026-12-13T12:00:00Z",
+      "id": "retired",
+      "model": "legacy-chat",
+      "provider": "example",
+      "requested": "legacy-chat",
+      "scope": "direct-api",
+      "status": "retired",
+      "trail": [
+        {
+          "from": "2026-12-01T00:00:00Z",
+          "model": "legacy-chat",
+          "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "state": "retired",
+          "until": "2027-01-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-13T12:00:00Z",
+      "id": "wrong-scope",
+      "model": "preferred",
+      "provider": "example",
+      "requested": "preferred",
+      "scope": "managed-api",
+      "status": "not_documented",
+      "trail": []
+    }
+  ],
+  "schema": "deepthan0ssnap.version-route.v1"
+}

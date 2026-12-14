@@ -1,0 +1,22 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "tensormanifest",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-04",
+  "catalogue_title": "Open-weight model distribution",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de/releases/tensormanifest/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de/releases/tensormanifest/DeepThan0sSnap-tensormanifest-v0.1.0.zip",
+  "sha256": "6468bb87e30682ac5eeef0f23a04ebb4c34057011747e106ccb5f33c00164bdb",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Reconcile declared tensor shapes, indexed data ranges and checkpoint shard roster offline.",
+    "Identify unexpected or missing tensors and optional declared byte totals; optionally stream shard SHA-256 without interpreting tensor values."
+  ],
+  "archive_bytes": 8281,
+  "reproducible_zip": true,
+  "verified_artifact_paths": 11,
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "outside_this_increment": "Distribution of upstream weights, running inference, verifying model behavior, and unsupported data types."
+}

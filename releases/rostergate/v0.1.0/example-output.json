@@ -1,0 +1,52 @@
+{
+  "as_of": "2026-12-13T13:20:00Z",
+  "plan_sha256": "3fb28ee201c8f9590e774be2938fb01381f7de4704c84c04f872fe8d0ed3d7bc",
+  "entries": [
+    {
+      "task": "collect",
+      "occurrence": 1,
+      "label": "Collect progress notes",
+      "team": "editorial",
+      "operator": "casey",
+      "due": "2026-12-13T13:00:00Z",
+      "fingerprint": "c26859eaf4cd2c4fa8b626523f3607828b31b331954ed53cb47098be4b7e5afd",
+      "missing_dependencies": [],
+      "status": "completed"
+    },
+    {
+      "task": "review",
+      "occurrence": 1,
+      "label": "Review notes for clarity",
+      "team": "editorial",
+      "operator": "lena",
+      "due": "2026-12-13T13:10:00Z",
+      "fingerprint": "ca67fd838c9b162abeb41d63cda820a86a834c4dc0d89b7a4ec2746852898e19",
+      "missing_dependencies": [],
+      "status": "ready"
+    },
+    {
+      "task": "collect",
+      "occurrence": 2,
+      "label": "Collect progress notes",
+      "team": "editorial",
+      "operator": "casey",
+      "due": "2026-12-13T14:00:00Z",
+      "fingerprint": "c26859eaf4cd2c4fa8b626523f3607828b31b331954ed53cb47098be4b7e5afd",
+      "missing_dependencies": [],
+      "status": "scheduled"
+    },
+    {
+      "task": "review",
+      "occurrence": 2,
+      "label": "Review notes for clarity",
+      "team": "editorial",
+      "operator": "lena",
+      "due": "2026-12-13T14:10:00Z",
+      "fingerprint": "ca67fd838c9b162abeb41d63cda820a86a834c4dc0d89b7a4ec2746852898e19",
+      "missing_dependencies": [
+        "collect/2"
+      ],
+      "status": "scheduled"
+    }
+  ]
+}

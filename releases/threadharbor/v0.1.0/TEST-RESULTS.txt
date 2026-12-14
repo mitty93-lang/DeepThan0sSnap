@@ -1,0 +1,6 @@
+----------------------------------------------------------------------
+Ran 5 tests in 4.322s
+
+OK
+
+Real Chrome conversation and persisted/reload/clear replay at 1220 px and 390 px. Text attachment validation and literal rendering.

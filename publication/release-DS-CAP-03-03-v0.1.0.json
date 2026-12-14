@@ -1,0 +1,15 @@
+{
+  "schema": "deepthan0ssnap.release.v1",
+  "id": "modelledger",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-03-03",
+  "catalogue_title": "Model discovery and machine-readable metadata",
+  "coverage_state": "initial_functional_coverage",
+  "artifact_commit": "1c0f8b98542f640f78484190d41bbbba3dd50b66",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1c0f8b98542f640f78484190d41bbbba3dd50b66/releases/modelledger/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1c0f8b98542f640f78484190d41bbbba3dd50b66/releases/modelledger/DeepThan0sSnap-modelledger-v0.1.0.zip",
+  "sha256": "1019481be33c119fa29708e6ec1735afecd5a1bcfc4790df7692ba5c89b2478e",
+  "tests_passed": 13,
+  "verified_artifact_paths": 12,
+  "reproducible_zip": true
+}

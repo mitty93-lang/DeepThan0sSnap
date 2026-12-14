@@ -1,0 +1,41 @@
+{
+  "model": "Qwen3-0.6B-Q8_0",
+  "observations": [
+    {
+      "schema": "thought-dial.observation/v1",
+      "profile": "off",
+      "configured_thinking_budget": 0,
+      "observed_reasoning_tokens_retokenized": 0,
+      "prompt_sha256": "2db2c6ca9c6e994b6aed686d350dbd96e6b0cb43171144a39e09659dd83a4107",
+      "prompt_tokens": 55,
+      "completion_tokens": 20,
+      "model_latency_ms": 921,
+      "finish_reason": "stop",
+      "answer": "The number received is **larger**. \n\nFinal answer: The number received is larger."
+    },
+    {
+      "schema": "thought-dial.observation/v1",
+      "profile": "brief",
+      "configured_thinking_budget": 32,
+      "observed_reasoning_tokens_retokenized": 31,
+      "prompt_sha256": "2db2c6ca9c6e994b6aed686d350dbd96e6b0cb43171144a39e09659dd83a4107",
+      "prompt_tokens": 51,
+      "completion_tokens": 106,
+      "model_latency_ms": 4188,
+      "finish_reason": "stop",
+      "answer": "The number received is larger. \n\nSo, the library starts with 17 boxes \u00d7 12 books each = 204 books. Then they receive 209 books. Since 209 is larger than 204, the total number of books is larger. \n\nFinal answer: The number received is larger."
+    },
+    {
+      "schema": "thought-dial.observation/v1",
+      "profile": "extended",
+      "configured_thinking_budget": 128,
+      "observed_reasoning_tokens_retokenized": 127,
+      "prompt_sha256": "2db2c6ca9c6e994b6aed686d350dbd96e6b0cb43171144a39e09659dd83a4107",
+      "prompt_tokens": 51,
+      "completion_tokens": 198,
+      "model_latency_ms": 7102,
+      "finish_reason": "stop",
+      "answer": "The library originally had 17 boxes \u00d7 12 books = 204 books. Then, they receive 209 books back. Comparing 204 and 209, 209 is larger. So the number received is larger.\n\nFinal answer: The number received is larger."
+    }
+  ]
+}

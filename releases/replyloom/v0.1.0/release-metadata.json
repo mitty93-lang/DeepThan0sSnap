@@ -1,0 +1,14 @@
+{
+  "id": "replyloom",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-03-02",
+  "catalogue_title": "Anthropic Messages API compatibility",
+  "creator": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "runtime": "llama.cpp b12977 Linux x86-64 CPU, MIT",
+  "runtime_executable_sha256": "fda6b60b616156b6a8c8b1c151de6388121932b241bbd18f47e2fcfdbd9de141",
+  "model": "bartowski/SmolLM2-135M-Instruct-GGUF at 09816acd5d99df7be770d85ea30822623dab342c (Apache-2.0)",
+  "model_sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+  "tests": 11,
+  "sdk_replay": "Anthropic 0.79.0"
+}

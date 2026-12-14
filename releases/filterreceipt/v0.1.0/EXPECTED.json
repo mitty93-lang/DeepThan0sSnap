@@ -1,0 +1,33 @@
+{
+  "choice_filters": [
+    {
+      "categories": [
+        {
+          "category": "violence",
+          "filtered": true,
+          "severity": "medium"
+        }
+      ],
+      "finish_reason": "content_filter",
+      "index": 0,
+      "state": "blocked"
+    }
+  ],
+  "decision": "content_filter_interruption",
+  "http_status": 200,
+  "input_sha256": "54fc1818513008ec787a4ec6d8f81fc8d64d07916052f876ec697b0ec21eaa07",
+  "prompt_filters": [
+    {
+      "categories": [
+        {
+          "category": "violence",
+          "filtered": false,
+          "severity": "safe"
+        }
+      ],
+      "index": 0,
+      "state": "reported_no_block"
+    }
+  ],
+  "schema": "deepthan0ssnap.filter-receipt.v1"
+}

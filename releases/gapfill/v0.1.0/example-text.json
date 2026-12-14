@@ -1,0 +1,5 @@
+{
+  "prefix": "Question: What is the capital of France?\nAnswer: ",
+  "suffix": ".\n\nQuestion: What is the capital of Spain?\nAnswer: Madrid.\n",
+  "format": "text"
+}

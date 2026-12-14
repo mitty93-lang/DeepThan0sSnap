@@ -1,0 +1,14 @@
+{
+  "id": "citespindle",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-02",
+  "catalogue_title": "Multi-step search, page fetch and URL reading",
+  "creator": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "runtime": "Python 3.11+ standard library; English Wikipedia public REST API",
+  "tests": 8,
+  "upstream": [
+    "https://www.mediawiki.org/wiki/API:REST_API/Reference",
+    "https://api-docs.deepseek.com/"
+  ]
+}

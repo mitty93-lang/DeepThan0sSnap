@@ -1,0 +1,38 @@
+[
+  {
+    "id": "evt-1",
+    "timestamp": "2026-12-15T01:00:00Z",
+    "provider": "example",
+    "model": "meter-demo",
+    "model_version": "v1",
+    "route": "api",
+    "prompt_tokens": 30000,
+    "cache_hit_tokens": 20000,
+    "cache_miss_tokens": 10000,
+    "output_tokens": 1000
+  },
+  {
+    "id": "evt-2",
+    "timestamp": "2026-12-15T04:00:00Z",
+    "provider": "example",
+    "model": "meter-demo",
+    "model_version": "v1",
+    "route": "api",
+    "prompt_tokens": 30000,
+    "cache_hit_tokens": 20000,
+    "cache_miss_tokens": 10000,
+    "output_tokens": 1000
+  },
+  {
+    "id": "evt-3",
+    "timestamp": "2026-12-14T06:00:00Z",
+    "provider": "example",
+    "model": "meter-demo",
+    "model_version": "v1",
+    "route": "api",
+    "prompt_tokens": 30000,
+    "cache_hit_tokens": 20000,
+    "cache_miss_tokens": 10000,
+    "output_tokens": 1000
+  }
+]

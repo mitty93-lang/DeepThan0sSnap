@@ -1,0 +1,37 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "threads": 2,
+  "cold_cli": [
+    2754.1,
+    2579.2,
+    1029.0
+  ],
+  "warmed": [
+    1475.4,
+    1502.9,
+    1466.3
+  ],
+  "runtime": {
+    "python": "3.12.16",
+    "onnxruntime": "1.23.2",
+    "numpy": "2.5.5"
+  },
+  "cold_start_median_ms": 2579.2,
+  "warm_two_prompt_median_ms": 1475.4,
+  "outputs": [
+    {
+      "text": "A solar panel is a device that converts sunlight into electricity.",
+      "prompt_tokens": 42,
+      "generated_tokens": 12,
+      "stop_reason": "stop"
+    },
+    {
+      "text": "The planets in our solar system are named after the Greek gods and goddesses, with",
+      "prompt_tokens": 38,
+      "generated_tokens": 16,
+      "stop_reason": "length"
+    }
+  ],
+  "total_generated_tokens": 28,
+  "separate_results_agree": true
+}

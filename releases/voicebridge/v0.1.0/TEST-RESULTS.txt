@@ -1,0 +1,18 @@
+VoiceBridge v0.1.0 qualification
+Python 3.12, FFmpeg 7.1.6 (Flite filter), PocketSphinx 5.0.4.
+
+- Initial suite found that the recognizer emitted "dog" on digital silence.
+  The application now recognizes all-zero PCM before invoking the decoder.
+- Rerun checks both real HTTP endpoints, WAV validation and content bounds,
+  playback-format output for three voices, and command-line overwrite protection.
+- Clean human example: "go forward ten meters" decoded exactly.
+- Synthesized slt example: "go forward ten meters" decoded as "go forward ten years"
+  (1 substitution in 4 words). These examples are integration checks, not a benchmark.
+
+Optional recorded utterance regression (not bundled):
+curl --fail --location https://raw.githubusercontent.com/cmusphinx/pocketsphinx/v5.0.4/test/data/goforward.raw -o goforward.raw
+Expected SHA-256: f15c60ec54059d8b66e410d0064945a0b0a04ea56e1ddca1958e493c0cf70e71
+ffmpeg -f s16le -ar 16000 -ac 1 -i goforward.raw goforward.wav
+VOICEBRIDGE_HUMAN_WAV="$PWD/goforward.wav" python -m unittest -v
+
+Source of the human test audio: CMUSphinx PocketSphinx 5.0.4 upstream test suite.

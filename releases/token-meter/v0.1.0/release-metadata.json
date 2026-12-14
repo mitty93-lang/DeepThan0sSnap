@@ -1,0 +1,9 @@
+{
+  "id": "token-meter",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-08-01",
+  "catalogue_title": "Token, cache and time-of-day pricing",
+  "license": "MIT",
+  "runtime": "Node.js 20+",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC"
+}

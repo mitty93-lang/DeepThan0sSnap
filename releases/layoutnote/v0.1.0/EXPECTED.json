@@ -1,0 +1,88 @@
+{
+  "lines": [
+    {
+      "block": 1,
+      "box": [
+        26,
+        41,
+        404,
+        38
+      ],
+      "line": 1,
+      "page": 1,
+      "paragraph": 1,
+      "text": "LIBRARY ACCESS",
+      "words": [
+        {
+          "box": [
+            26,
+            42,
+            197,
+            36
+          ],
+          "confidence": "96.506897",
+          "review": false,
+          "text": "LIBRARY",
+          "word": 1
+        },
+        {
+          "box": [
+            239,
+            41,
+            191,
+            38
+          ],
+          "confidence": "96.625290",
+          "review": false,
+          "text": "ACCESS",
+          "word": 2
+        }
+      ]
+    },
+    {
+      "block": 1,
+      "box": [
+        26,
+        127,
+        461,
+        38
+      ],
+      "line": 2,
+      "page": 1,
+      "paragraph": 1,
+      "text": "MONDAY MORNING",
+      "words": [
+        {
+          "box": [
+            26,
+            127,
+            209,
+            38
+          ],
+          "confidence": "96.809402",
+          "review": false,
+          "text": "MONDAY",
+          "word": 1
+        },
+        {
+          "box": [
+            256,
+            127,
+            231,
+            38
+          ],
+          "confidence": "96.136864",
+          "review": false,
+          "text": "MORNING",
+          "word": 2
+        }
+      ]
+    }
+  ],
+  "pages": 1,
+  "review_words": 0,
+  "schema": "deepthan0ssnap.layoutnote.v1",
+  "source_tsv_sha256": "f040be5a389320214bbd9cb0e352aafe24e3284f1f4c6cc87c5ac865c2176b76",
+  "threshold": "80",
+  "words": 4
+}

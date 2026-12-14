@@ -1,0 +1,12 @@
+{
+  "name": "DeepThan0sSnap Document Text and OCR",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-03",
+  "catalogue_title": "File parsing and OCR",
+  "coverage_state": "initial_functional_coverage",
+  "supported": ["PDF text", "PDF OCR", "PNG OCR", "JPEG OCR", "TIFF OCR", "DOCX body text", "PPTX slide text", "XLSX cell values", "JSON", "JSONL"],
+  "license": "MIT",
+  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "independent_engineering": "Clue (ChatGPT)",
+  "tests": 15
+}

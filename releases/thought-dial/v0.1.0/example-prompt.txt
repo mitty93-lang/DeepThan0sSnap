@@ -1,0 +1,1 @@
+A library lends 17 boxes of 12 books and receives 209 books back. Is the number received smaller, equal or larger? Give a one-sentence final answer with the two totals.

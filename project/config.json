@@ -1,0 +1,9 @@
+{
+  "name": "DeepThan0sSnap",
+  "branch": "main",
+  "repository": "https://github.com/mitty93-lang/DeepThan0sSnap",
+  "current_snapshot": "releases/intake/v0.1.0/snapshot-v1.0.0.json",
+  "publication_index": "publication/index.json",
+  "documentation_standard": "project/release-process.md",
+  "capability_coverage": "publication/coverage-v0.1.53.json"
+}

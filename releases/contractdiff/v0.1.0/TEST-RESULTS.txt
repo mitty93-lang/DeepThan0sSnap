@@ -1,0 +1,11 @@
+test_arrays_finite_reference (test_contractdiff.Tests.test_arrays_finite_reference) ... ok
+test_cli (test_contractdiff.Tests.test_cli) ... ok
+test_direction_optional_and_numbers (test_contractdiff.Tests.test_direction_optional_and_numbers) ... ok
+test_enum_reference (test_contractdiff.Tests.test_enum_reference) ... ok
+test_nested_closed (test_contractdiff.Tests.test_nested_closed) ... ok
+test_unsupported (test_contractdiff.Tests.test_unsupported) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.057s
+
+OK

@@ -1,0 +1,15 @@
+{
+  "as_of": "2028-03-01",
+  "records": [
+    {
+      "id": "archive-a",
+      "review_on": "2028-03-01",
+      "state": "review_due"
+    },
+    {
+      "id": "archive-b",
+      "review_on": "2028-02-29",
+      "state": "hold"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "0.1.0",
+  "source_snapshot": "releases/intake/v0.1.0/snapshot-v1.0.0.json",
+  "records": [
+    {
+      "id": "document-ocr",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "b078756f9b77bee407c96b19fad07336f459adf7",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/DeepThan0sSnap/blob/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/DeepThan0sSnap-document-ocr-v0.1.0.zip",
+      "sha256": "2fc1fac59185b9984bd58fbb1bd53ebfe4f3eced29543bf0f6dcda68eb49396a",
+      "tests_passed": 15,
+      "independent_office_integration": [
+        "DOCX",
+        "PPTX",
+        "XLSX"
+      ]
+    }
+  ],
+  "uncovered_in_this_release": [
+    "Office embedded-image OCR",
+    "encrypted and legacy formats",
+    "layout reconstruction",
+    "any hosted API parity"
+  ]
+}

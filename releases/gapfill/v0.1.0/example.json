@@ -1,0 +1,5 @@
+{
+  "prefix": "def add(a, b):\n    return a ",
+  "suffix": " b\n\nprint(add(2, 3))\n",
+  "format": "python"
+}

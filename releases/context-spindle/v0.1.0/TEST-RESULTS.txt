@@ -1,0 +1,10 @@
+test_budget_keeps_explicit_output_reserve (test_context.Inputs.test_budget_keeps_explicit_output_reserve) ... ok
+test_input_reading_and_control_tokens (test_context.Inputs.test_input_reading_and_control_tokens) ... ok
+test_real_full_input_and_answer (test_context.LiveLongContext.test_real_full_input_and_answer) ... ok
+test_rejects_instead_of_shortening_document (test_context.LiveLongContext.test_rejects_instead_of_shortening_document) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 60.791s
+
+OK
+{"answer": "amber-cove", "context_limit": 8192, "document_sha256": "de9dc3f8ee95aee109cf35af4d6af4bca86b3bc61199a60bb1d8b019768bf5cb", "finish_reason": "eos", "headroom_tokens": 2142, "input_tokens": 5986, "output_reserved": 64, "output_tokens": 4, "runtime_evaluated_tokens": 5986, "schema": "context-spindle.result/v1"}

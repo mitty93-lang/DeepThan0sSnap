@@ -1,0 +1,11 @@
+{
+  "id": "context-spindle",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-03",
+  "catalogue_title": "Long-context inference",
+  "creator": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "runtime": "Linux x86-64, Python 3.11+, llama.cpp b12977 and official Qwen3-0.6B Q8_0 GGUF",
+  "entrypoint": "python context_spindle.py",
+  "test_count": 4
+}

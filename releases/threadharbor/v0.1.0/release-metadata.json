@@ -1,0 +1,11 @@
+{
+  "id": "threadharbor",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-02-01",
+  "catalogue_title": "Consumer chat across web and mobile",
+  "creator": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
+  "license": "MIT",
+  "runtime": "Python 3.11+, llama.cpp b12977 CPU, pinned Apache-2.0 SmolLM2 weights",
+  "browser_validation": "Chrome for Testing 159.0.8154.59, Playwright 1.62.0",
+  "tests": 5
+}

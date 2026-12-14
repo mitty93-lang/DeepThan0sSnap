@@ -1,0 +1,1 @@
+13 tests passed under Python 3.12. Tests cover exact snapshot resolution, offset-aware revision boundaries, expiry, explicitly allowed retirements, provider/scope separation, capability mismatches, cycles, and real CLI output. Binary search selects the recorded effective window without checking every historical revision.

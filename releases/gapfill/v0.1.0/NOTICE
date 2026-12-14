@@ -1,0 +1,5 @@
+DeepThan0sSnap GapFill v0.1.0
+Catalogue: DS-CAP-03-06, Fill-in-the-middle completion.
+Framework and direction: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+Original release engineering: Clue (ChatGPT).
+Upstream: llama.cpp, ggml-org contributors (MIT); Qwen2.5-Coder-0.5B, Qwen team (Apache-2.0); GGUF quantization metadata by TensorBlock (Apache-2.0). No upstream source, executable, or weights redistributed in this package.
