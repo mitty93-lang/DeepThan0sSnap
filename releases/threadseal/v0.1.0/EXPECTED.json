@@ -1,0 +1,14 @@
+{
+  "format": "html",
+  "included": [
+    1,
+    3
+  ],
+  "omitted": 1,
+  "output_bytes": 1644,
+  "output_sha256": "70021d490df0dcaa0d1a02124ba1636e19d42ea8c76bab731ee66b23ad9ca910",
+  "output_written": false,
+  "plan_sha256": "126a37fd92f9dacf28707ab143751239ed8ee05cc4536aabee98b887a122d42e",
+  "schema": "deepthan0ssnap.thread-seal.v1",
+  "transcript_sha256": "62d81fee66e061b2174385ad6f6180a9a8b414c235a630f52d38eede64e736aa"
+}

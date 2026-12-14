@@ -1,0 +1,12 @@
+test_actual_output_no_overwrite (test_threadseal.Tests.test_actual_output_no_overwrite) ... ok
+test_changed_plan_needs_approval (test_threadseal.Tests.test_changed_plan_needs_approval) ... ok
+test_cli_preview_and_no_content (test_threadseal.Tests.test_cli_preview_and_no_content) ... ok
+test_edited_source_invalid (test_threadseal.Tests.test_edited_source_invalid) ... ok
+test_invalid_indexes (test_threadseal.Tests.test_invalid_indexes) ... ok
+test_only_selected_and_literal (test_threadseal.Tests.test_only_selected_and_literal) ... ok
+test_plain_text (test_threadseal.Tests.test_plain_text) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.236s
+
+OK

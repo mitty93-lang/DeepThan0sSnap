@@ -1,0 +1,9 @@
+{
+  "input_sha256": "62d81fee66e061b2174385ad6f6180a9a8b414c235a630f52d38eede64e736aa",
+  "include": [
+    1,
+    3
+  ],
+  "title": "Gallery handoff",
+  "format": "html"
+}
