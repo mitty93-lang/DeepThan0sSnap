@@ -1,0 +1,29 @@
+{
+  "id": "threadfind",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-02-01",
+  "catalogue_title": "Consumer chat across web and mobile",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "7116ce8a7257437fa0a3f4484c6088c1ba8a0fa7",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/7116ce8a7257437fa0a3f4484c6088c1ba8a0fa7/releases/threadfind/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7116ce8a7257437fa0a3f4484c6088c1ba8a0fa7/releases/threadfind/DeepThan0sSnap-threadfind-v0.1.0.zip",
+  "sha256": "b8bfba0a299a3543ddd198af901b918c0cf0a5fbdbc8d8e5f79c7f198c5248cd",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Search saved conversations across an explicitly selected collection and return stable exchange references."
+  ],
+  "original_scheduled_slot": "2026-12-14T22:55:00Z",
+  "zip_bytes": 7405,
+  "embedded_checksums": 12,
+  "isolated_acceptance": {
+    "fixture": "Original illustrative exhibit and archive desk dialogues.",
+    "result": "Exact matching assistant response and one-based reference; explicitly omitted exchange did not appear.",
+    "negative": "No match exits 1; out-of-range omission exits 2 and no JSON.",
+    "output_sha256": {
+      "actual.json": "9167ab1ef2e43de9f165ebf526ee5d2338a6d87ca9e7fe998fcb67b72a9430ae",
+      "metadata.json": "fea2e84cc7732ffa5d5f0e1df22f7b5faa4c0fac3effc995ee85670d1cd59d72",
+      "no-match.json": "3db957d14d337df9f1e835d07c1028d3210fc301f5cacaf13d9e84549de447f3",
+      "negative.txt": "e3fd2fe07675e9c41051ea0a4bfcd4837827828c59e35ae1feada780f678ee00"
+    }
+  }
+}

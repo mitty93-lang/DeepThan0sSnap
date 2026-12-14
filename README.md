@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ImageNear v0.1.0.** Search a local collection by picture layout, distinguishing byte-exact copies from visual candidates. [Quick start](releases/imagenear/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d41dd11516cc4e2862a43ec6ed57ad78a5d60dfb/releases/imagenear/DeepThan0sSnap-imagenear-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.96.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ThreadFind v0.1.0.** Search saved conversations across an explicitly selected collection and return stable exchange references. [Quick start](releases/threadfind/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7116ce8a7257437fa0a3f4484c6088c1ba8a0fa7/releases/threadfind/DeepThan0sSnap-threadfind-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.97.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-02-01: ThreadFind
+
+Search saved conversations across an explicitly selected collection and return stable exchange references. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/7116ce8a7257437fa0a3f4484c6088c1ba8a0fa7/releases/threadfind/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7116ce8a7257437fa0a3f4484c6088c1ba8a0fa7/releases/threadfind/DeepThan0sSnap-threadfind-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.97.json).
 
 ## DS-CAP-05-01: ImageNear
 

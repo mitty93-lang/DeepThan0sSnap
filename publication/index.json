@@ -1395,6 +1395,21 @@
       "verified_workflows": [
         "Search a local collection by picture layout, distinguishing byte-exact copies from visual candidates."
       ]
+    },
+    {
+      "id": "threadfind",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-02-01",
+      "catalogue_title": "Consumer chat across web and mobile",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "7116ce8a7257437fa0a3f4484c6088c1ba8a0fa7",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/7116ce8a7257437fa0a3f4484c6088c1ba8a0fa7/releases/threadfind/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7116ce8a7257437fa0a3f4484c6088c1ba8a0fa7/releases/threadfind/DeepThan0sSnap-threadfind-v0.1.0.zip",
+      "sha256": "b8bfba0a299a3543ddd198af901b918c0cf0a5fbdbc8d8e5f79c7f198c5248cd",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Search saved conversations across an explicitly selected collection and return stable exchange references."
+      ]
     }
   ]
 }
