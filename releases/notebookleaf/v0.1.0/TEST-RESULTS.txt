@@ -1,0 +1,12 @@
+test_code_and_unselected_excluded (test_notebookleaf.Leaf.test_code_and_unselected_excluded) ... ok
+test_code_selection_denied (test_notebookleaf.Leaf.test_code_selection_denied) ... ok
+test_duplicate_stable_id (test_notebookleaf.Leaf.test_duplicate_stable_id) ... ok
+test_markup_escaped (test_notebookleaf.Leaf.test_markup_escaped) ... ok
+test_missing_denied (test_notebookleaf.Leaf.test_missing_denied) ... ok
+test_run_cli (test_notebookleaf.Leaf.test_run_cli) ... ok
+test_selection_order (test_notebookleaf.Leaf.test_selection_order) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.078s
+
+OK
