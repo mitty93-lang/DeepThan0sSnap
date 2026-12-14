@@ -1,0 +1,28 @@
+{
+  "id": "passagetrail",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-02",
+  "catalogue_title": "Multi-step search, page fetch and URL reading",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "dfc9c890ae668c35d701fc9094a3fe8101677908",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/dfc9c890ae668c35d701fc9094a3fe8101677908/releases/passagetrail/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dfc9c890ae668c35d701fc9094a3fe8101677908/releases/passagetrail/DeepThan0sSnap-passagetrail-v0.1.0.zip",
+  "sha256": "fba73d1ceb1e1e3ba423f90ba90c7f96a10665f7ae98c13c5b2e69fce0c31db3",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Search a saved research packet and follow one annotated local reference hop to produce exact, cited paragraphs."
+  ],
+  "original_scheduled_slot": "2026-12-14T20:25:00Z",
+  "zip_bytes": 8115,
+  "embedded_checksums": 12,
+  "isolated_acceptance": {
+    "fixture": "Original illustrative archive guide sources and revision labels, no external reads.",
+    "result": "Two seed passages; one desk-r4 paragraph with two inbound references; no second-hop annex.",
+    "negative": "No follow-up result exits 1; wrong packet digest exits 2 without JSON.",
+    "output_sha256": {
+      "ready.json": "5aefbf221e1395862d1331257b9554afd8dd1f01921de1f1ae5e8bde53cfcffa",
+      "held.json": "1ca088a94d3af36bd0589d4d2f500996fb7efcc695a0b0453de5e924aa2e3a3e",
+      "invalid-error.txt": "8b3f48df98514e46d3c442490b97aff5bcb64852438554251045f6ab8ea46c50"
+    }
+  }
+}

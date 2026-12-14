@@ -1320,6 +1320,21 @@
       "verified_workflows": [
         "Create a playable WAV excerpt and matching clipped WebVTT from saved local speech, with an exact receipt."
       ]
+    },
+    {
+      "id": "passagetrail",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-02",
+      "catalogue_title": "Multi-step search, page fetch and URL reading",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "dfc9c890ae668c35d701fc9094a3fe8101677908",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/dfc9c890ae668c35d701fc9094a3fe8101677908/releases/passagetrail/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dfc9c890ae668c35d701fc9094a3fe8101677908/releases/passagetrail/DeepThan0sSnap-passagetrail-v0.1.0.zip",
+      "sha256": "fba73d1ceb1e1e3ba423f90ba90c7f96a10665f7ae98c13c5b2e69fce0c31db3",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Search a saved research packet and follow one annotated local reference hop to produce exact, cited paragraphs."
+      ]
     }
   ]
 }

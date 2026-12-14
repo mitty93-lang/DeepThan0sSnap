@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CueSlice v0.1.0.** Create a playable WAV excerpt and matching clipped WebVTT from saved local speech, with an exact receipt. [Quick start](releases/cueslice/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc0f80128f0606b504c88988f29d84d617393111/releases/cueslice/DeepThan0sSnap-cueslice-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.91.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: PassageTrail v0.1.0.** Search a saved research packet and follow one annotated local reference hop to produce exact, cited paragraphs. [Quick start](releases/passagetrail/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dfc9c890ae668c35d701fc9094a3fe8101677908/releases/passagetrail/DeepThan0sSnap-passagetrail-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.92.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-02: PassageTrail
+
+Search a saved research packet and follow one annotated local reference hop to produce exact, cited paragraphs. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/dfc9c890ae668c35d701fc9094a3fe8101677908/releases/passagetrail/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dfc9c890ae668c35d701fc9094a3fe8101677908/releases/passagetrail/DeepThan0sSnap-passagetrail-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.92.json).
 
 ## DS-CAP-05-05: CueSlice
 
