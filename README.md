@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: UsageStitch v0.1.0.** Verify saved collector SHA-256 pins, preserve agreeing overlaps and reconcile charges once per event. [Quick start](releases/usagestitch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8bc6b22ff0ac11466d28867565922a7f798535d/releases/usagestitch/DeepThan0sSnap-usagestitch-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.69.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: DraftBatch v0.1.0.** Pin reviewed and current files, check every merge and export one exact ZIP after approval. [Quick start](releases/draftbatch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8d23af1bc7263f1e78edd3bb6bfa71a94a3129ff/releases/draftbatch/DeepThan0sSnap-draftbatch-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.70.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-04-02: DraftBatch reviews several changes before exporting a separately approved bundle
+
+Offline batch review uses the existing DraftMerge to carry reviewed wording alongside independent edits, accepts only the complete approved output set and stops on any conflict. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/8d23af1bc7263f1e78edd3bb6bfa71a94a3129ff/releases/draftbatch/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8d23af1bc7263f1e78edd3bb6bfa71a94a3129ff/releases/draftbatch/DeepThan0sSnap-draftbatch-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.70.json).
 
 ## DS-CAP-08-02: UsageStitch reconciles standalone tool bills across overlapping saved exports
 

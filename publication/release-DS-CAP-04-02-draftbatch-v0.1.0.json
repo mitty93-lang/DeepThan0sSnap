@@ -1,0 +1,19 @@
+{
+  "id": "draftbatch",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-04-02",
+  "catalogue_title": "Desktop and local-file agent workflows",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "8d23af1bc7263f1e78edd3bb6bfa71a94a3129ff",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/8d23af1bc7263f1e78edd3bb6bfa71a94a3129ff/releases/draftbatch/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8d23af1bc7263f1e78edd3bb6bfa71a94a3129ff/releases/draftbatch/DeepThan0sSnap-draftbatch-v0.1.0.zip",
+  "sha256": "9ae950d107ca563d8dcce7348f5b4c62e12a7d0032ebf76fece53a856c4d8005",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Two separately reviewed documents preserve both the reviewed wording and independent edits",
+    "Whole-batch hold on one conflict; refusal to overwrite a previous export; no model or network access"
+  ],
+  "zip_bytes": 11741,
+  "original_scheduled_slot": "2026-12-14T09:25:00Z",
+  "embedded_checksums": 18
+}
