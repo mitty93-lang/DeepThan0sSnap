@@ -1,0 +1,16 @@
+{
+  "expected_model_sha256": "ba550bff0dffde915a7c591f9ce2dcc502b39a21073dc24c30f9d408c9829cdc",
+  "max_insert_bytes": 128,
+  "cases": [
+    {
+      "id": "python",
+      "request": "example.json",
+      "result": "example-result.json"
+    },
+    {
+      "id": "text",
+      "request": "example-text.json",
+      "result": "example-text-result.json"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "deepthan0ssnap.gapgate.v1",
+  "manifest_sha256": "f86d24aeee0a867ed523df5cc9ef3a744cf69e36b775f0137f3a052ceb95197d",
+  "accepted_count": 2,
+  "cases": [
+    {
+      "id": "python",
+      "format": "python",
+      "request_sha256": "e2b1d1efb146f2f74c56cd815583c84c61dfce3b94afc7880f3e07e719e1cc45",
+      "result_sha256": "dda0bfbb3e7816c65d6ec7e1240ff2afb72ea39528e52bd97e4c7df72e15072e",
+      "candidate_sha256": "0cf6b6cd65d45a68f8d41c25880c0ea738c6b54210d027d3956afa658fb50e2a",
+      "accepted": true,
+      "issues": []
+    },
+    {
+      "id": "text",
+      "format": "text",
+      "request_sha256": "cb201b59bb3566aa18dcc096e614ef5299dcf6f102440fddad73dae434d91c70",
+      "result_sha256": "1bf6a5be4107133fcd687daf2153fedbd458f82dd85c32c5b75dc940bd1df7fd",
+      "candidate_sha256": "4896c039301cd932c4fc558928270ffbd3cdc728c1eb4d8ea92a761715817b43",
+      "accepted": true,
+      "issues": []
+    }
+  ]
+}

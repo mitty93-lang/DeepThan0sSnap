@@ -1,0 +1,11 @@
+test_cli_report_does_not_expose_text (test_gapgate.Checks.test_cli_report_does_not_expose_text) ... ok
+test_existing_receipts (test_gapgate.Checks.test_existing_receipts) ... ok
+test_export_lock_and_drift (test_gapgate.Checks.test_export_lock_and_drift) ... ok
+test_model_and_context (test_gapgate.Checks.test_model_and_context) ... ok
+test_path_rejected (test_gapgate.Checks.test_path_rejected) ... ok
+test_static_syntax (test_gapgate.Checks.test_static_syntax) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.127s
+
+OK

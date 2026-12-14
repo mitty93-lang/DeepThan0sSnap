@@ -1,0 +1,8 @@
+# GapGate v0.1.0
+GapGate checks saved fill-in-the-middle suggestions before they enter an editor or another workflow. It verifies that a proposal belongs to the expected model label and exact original prefix/suffix, reconstructs the candidate locally, checks its declared digest and optionally parses Python syntax without running the code. The default report omits text. A separate operator-approved receipt is required before the tool emits one selected candidate.
+
+**DS-CAP-03-06: Fill-in-the-middle completion**, result verification and approved downstream handoff. Created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT original software. Demonstrations reuse the existing qualified GapFill source/result receipts with original attribution.
+
+With Python 3.11+, run `python gapgate.py manifest.json > review.json`. The example checks saved Python and text results. Review the receipt, keep the approved copy with the reviewer, then use `python gapgate.py manifest.json --approved-receipt review.json --emit-id text` to emit only selected exact bytes. Source files or receipts edited after approval will block export. A declared model SHA is an identity consistency check, not provider attestation. Syntax validity does not establish safe executable code, so never execute untrusted candidates based on this handoff. Input requires local portable basenames and bounded accepted insert/text lengths. Exit 1 reports a held case, 2 invalid input/export refusal. No model runtime, provider, tool execution or rewrite of input files.
+
+See the [DeepSeek fill-in-the-middle API documentation](https://api-docs.deepseek.com/api/create-completion/) for the source workflow, and existing project GapFill for its interoperable receipt shape.
