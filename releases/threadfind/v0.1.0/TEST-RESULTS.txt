@@ -1,0 +1,12 @@
+test_cli (test_threadfind.Search.test_cli) ... ok
+test_filter_role (test_threadfind.Search.test_filter_role) ... ok
+test_independent_match (test_threadfind.Search.test_independent_match) ... ok
+test_metadata_by_default (test_threadfind.Search.test_metadata_by_default) ... ok
+test_omitted_becomes_no_match (test_threadfind.Search.test_omitted_becomes_no_match) ... ok
+test_unapproved_location_rejected (test_threadfind.Search.test_unapproved_location_rejected) ... ok
+test_unicode_tokens (test_threadfind.Search.test_unicode_tokens) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.128s
+
+OK
