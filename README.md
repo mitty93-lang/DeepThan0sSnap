@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CaptionDelivery v0.1.0.** Bind the reviewed receipt and flag captions beyond their actual audio duration or reading limits. [Quick start](releases/captiondelivery/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3ee6e9f9816c8fe21922c6c08a718e48eee4e5d1/releases/captiondelivery/DeepThan0sSnap-captiondelivery-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.74.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ChangeScope v0.1.0.** Follow static import dependencies from both snapshots and propose mapped test labels without executing sources. [Quick start](releases/changescope/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dd09f9c54d4891f1eac267244a9310e939da6ffd/releases/changescope/DeepThan0sSnap-changescope-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.75.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-01-01: ChangeScope maps what to review after Python sources change
+
+Compare exact saved Python source snapshots with ImportLayers; find added, changed and removed modules and explain which declared tests reviewers should consider. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/dd09f9c54d4891f1eac267244a9310e939da6ffd/releases/changescope/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dd09f9c54d4891f1eac267244a9310e939da6ffd/releases/changescope/DeepThan0sSnap-changescope-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.75.json).
 
 ## DS-CAP-05-05: CaptionDelivery checks a saved audio and caption pair before handoff
 

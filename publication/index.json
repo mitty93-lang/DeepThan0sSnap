@@ -1050,6 +1050,22 @@
         "Previously verified CaptionAssembly speech pair passed both cues over 41,360 actual PCM frames at 16 kHz",
         "Analytic negative example held the second cue for audio extent, reading rate and line length"
       ]
+    },
+    {
+      "id": "changescope",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-01",
+      "catalogue_title": "Reasoning, coding and agent tasks",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "dd09f9c54d4891f1eac267244a9310e939da6ffd",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/dd09f9c54d4891f1eac267244a9310e939da6ffd/releases/changescope/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dd09f9c54d4891f1eac267244a9310e939da6ffd/releases/changescope/DeepThan0sSnap-changescope-v0.1.0.zip",
+      "sha256": "943ef719738f5678cb8e3fe02b3729b79aa99573b47890867d0ff572b10608a0",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Demo maps five declared test labels from three changed modules and both old and current dependency relationships",
+        "Malformed inputs, unresolved new static cycles and missing review mappings are reported without executing sources"
+      ]
     }
   ]
 }
