@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: StreamReceipt v0.1.0.** Check saved AI streaming text and identify incomplete captures. [Quick start](releases/streamreceipt/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a4054cdf36fdc05353851275eb6d4f71d7bbebd1/releases/streamreceipt/DeepThan0sSnap-streamreceipt-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.54.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: CaptionRank v0.1.0.** Find images in a local catalogue by title, caption or tag. [Quick start](releases/captionrank/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3e46003916f19c8c88a6971fba1f172f78e2040c/releases/captionrank/DeepThan0sSnap-captionrank-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.55.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-01: Find images in a local catalogue
+
+CaptionRank ranks annotated image records without loading the images and returns the credit recorded for each result. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3e46003916f19c8c88a6971fba1f172f78e2040c/releases/captionrank/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3e46003916f19c8c88a6971fba1f172f78e2040c/releases/captionrank/DeepThan0sSnap-captionrank-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.55.json).
 
 ## DS-CAP-03-01: Audit saved streaming text responses
 

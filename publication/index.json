@@ -729,6 +729,22 @@
         "Assemble saved OpenAI-format SSE text and distinguish incomplete captures.",
         "Verify Responses text checkpoints and omit captured text from default output."
       ]
+    },
+    {
+      "id": "captionrank",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-01",
+      "catalogue_title": "Web and image search",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3e46003916f19c8c88a6971fba1f172f78e2040c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3e46003916f19c8c88a6971fba1f172f78e2040c/releases/captionrank/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3e46003916f19c8c88a6971fba1f172f78e2040c/releases/captionrank/DeepThan0sSnap-captionrank-v0.1.0.zip",
+      "sha256": "0a64c3298b80c796f6a53bb6008e1e2199148eff144929aa1617288568ea08b8",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Rank local image metadata by title, caption and tags with original credits retained.",
+        "Find both matching example records without fetching or opening the referenced images."
+      ]
     }
   ]
 }
