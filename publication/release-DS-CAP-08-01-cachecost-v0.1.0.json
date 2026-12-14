@@ -1,0 +1,19 @@
+{
+  "id": "cachecost",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-08-01",
+  "catalogue_title": "Token, cache and time-of-day pricing",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "44f72d954ef0f7969531e32638a146e105b8189d",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/44f72d954ef0f7969531e32638a146e105b8189d/releases/cachecost/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/44f72d954ef0f7969531e32638a146e105b8189d/releases/cachecost/DeepThan0sSnap-cachecost-v0.1.0.zip",
+  "sha256": "f6486ec2cd7ab28bf0912b3ee3d08b42dbe8dbbf79ce06acadaaac4be77832d7",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Validate matching saved request IDs, route, model and input-token count before comparing prices.",
+    "Explain the exact sample as –0.01325 cache, +0.00400 output, +0.01675 time or rate, totaling +0.00750 illustrative USD."
+  ],
+  "zip_bytes": 11182,
+  "original_scheduled_slot": "2026-12-14T04:55:00Z",
+  "embedded_checksums": 12
+}

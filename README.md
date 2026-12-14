@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CitationDesk v0.1.0.** Review an entire draft’s references against independently pinned saved source packets. [Quick start](releases/citationdesk/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e93308dda91dde78f261c1d71f440a17bd42155a/releases/citationdesk/DeepThan0sSnap-citationdesk-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.61.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: CacheCost v0.1.0.** Separate benchmark cost changes into cache, output, and timing effects. [Quick start](releases/cachecost/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/44f72d954ef0f7969531e32638a146e105b8189d/releases/cachecost/DeepThan0sSnap-cachecost-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.62.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-08-01: Explain the cost difference between matched requests
+
+CacheCost integrates verified tariff analysis with strict saved-run pairing to explain what changed, down to exact decimals, without replaying traffic. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/44f72d954ef0f7969531e32638a146e105b8189d/releases/cachecost/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/44f72d954ef0f7969531e32638a146e105b8189d/releases/cachecost/DeepThan0sSnap-cachecost-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.62.json).
 
 ## DS-CAP-05-02: Verify saved references before handing off a draft
 
