@@ -826,6 +826,22 @@
         "Validate an indexed two-shard fixture and native architecture evidence without loading tensor values or executing code.",
         "Verify exact original files with a locally approved digest lock; reject a one-byte payload change, missing checks, and unexpected shards."
       ]
+    },
+    {
+      "id": "citationdesk",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-02",
+      "catalogue_title": "Multi-step search, page fetch and URL reading",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e93308dda91dde78f261c1d71f440a17bd42155a",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e93308dda91dde78f261c1d71f440a17bd42155a/releases/citationdesk/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e93308dda91dde78f261c1d71f440a17bd42155a/releases/citationdesk/DeepThan0sSnap-citationdesk-v0.1.0.zip",
+      "sha256": "243732cc589e3bb2a20bd2e3400db1ae57e451b8443c4afd1e443d09026ae621",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Verify independently pinned source packets, join claim IDs to validated revisions, and flag unverifiable or duplicate references.",
+        "Show a reader-friendly audit without exposing excerpt text, rejecting path traversal and tampered source packets."
+      ]
     }
   ]
 }
