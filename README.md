@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: PageLedger v0.1.0.** Compare review-locked document extraction snapshots and hold unexpected changes. [Quick start](releases/pageledger/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a57e3ad94a947031d8ef67ff8b307b282cfe2912/releases/pageledger/DeepThan0sSnap-pageledger-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.68.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: UsageStitch v0.1.0.** Verify saved collector SHA-256 pins, preserve agreeing overlaps and reconcile charges once per event. [Quick start](releases/usagestitch/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8bc6b22ff0ac11466d28867565922a7f798535d/releases/usagestitch/DeepThan0sSnap-usagestitch-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.69.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-08-02: UsageStitch reconciles standalone tool bills across overlapping saved exports
+
+Offline billing reconciliation pins multiple captured usage exports, distinguishes identical overlap from conflicting events and uses the existing ServiceReceipt statement verifier. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8bc6b22ff0ac11466d28867565922a7f798535d/releases/usagestitch/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8bc6b22ff0ac11466d28867565922a7f798535d/releases/usagestitch/DeepThan0sSnap-usagestitch-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.69.json).
 
 ## DS-CAP-05-03: Verify approved document re-extraction changes
 

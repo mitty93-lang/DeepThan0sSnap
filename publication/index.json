@@ -954,6 +954,22 @@
         "Read six real units produced by the local DocumentOCR tools from native/scanned PDF, Word, PowerPoint and Excel original fixtures.",
         "Accept one allowed Word unit update, independently reject an omitted OCR page, duplicate extraction rows, wrong baseline or missing approved change."
       ]
+    },
+    {
+      "id": "usagestitch",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-02",
+      "catalogue_title": "Ancillary tool and speech pricing",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f8bc6b22ff0ac11466d28867565922a7f798535d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8bc6b22ff0ac11466d28867565922a7f798535d/releases/usagestitch/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8bc6b22ff0ac11466d28867565922a7f798535d/releases/usagestitch/DeepThan0sSnap-usagestitch-v0.1.0.zip",
+      "sha256": "89897494172e3013590029ee981e00a6ea3bfeeb561c6e48073cfc17fdf18116",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Six distinct verified events from eight observed rows; two cross-collector overlaps counted once",
+        "ServiceReceipt verified the demo OCR subtotal USD 0.022500 and ASR USD 0.029000; no provider access"
+      ]
     }
   ]
 }
