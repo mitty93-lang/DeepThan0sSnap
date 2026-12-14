@@ -1,0 +1,6 @@
+Qualification of exact input/output workflow:
+- Three exact NIST SP 330 values from independent XlsxWriter worksheet.
+- Passive HTML covers 18 occupied positions, 16 anchors, 2 merges, 8 body data cells with referenced headers.
+- Display placeholder rather than expression or cached formula result. Literal annotation characters escaped.
+- A1:B6 cuts a merged header; status 2 and no output file.
+- Seven tests, clean extracted entry point, expected HTML byte match and deterministic ZIP rebuild.
