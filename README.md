@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: OCRScore v0.1.0.** Measure word errors from saved native OCR and a reviewed transcription. [Quick start](releases/ocrscore/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9d8d8027c04ac1d974565d7112aeb881f24f9378/releases/ocrscore/DeepThan0sSnap-ocrscore-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.89.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: RouteReceipt v0.1.0.** Audit saved served-model and provider evidence against an exact reviewed RouteProof plan without contacting any provider. [Quick start](releases/routereceipt/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/42087c36f1ac390f9ae9d80c5ba96d29414f301f/releases/routereceipt/DeepThan0sSnap-routereceipt-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.90.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-06: RouteReceipt
+
+Audit saved served-model and provider evidence against an exact reviewed RouteProof plan without contacting any provider. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/42087c36f1ac390f9ae9d80c5ba96d29414f301f/releases/routereceipt/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/42087c36f1ac390f9ae9d80c5ba96d29414f301f/releases/routereceipt/DeepThan0sSnap-routereceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.90.json).
 
 ## DS-CAP-05-03: OCRScore word-error review
 

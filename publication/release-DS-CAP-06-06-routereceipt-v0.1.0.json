@@ -1,0 +1,18 @@
+{
+  "id": "routereceipt",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-06-06",
+  "catalogue_title": "OpenRouter multi-provider aggregation",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "42087c36f1ac390f9ae9d80c5ba96d29414f301f",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/42087c36f1ac390f9ae9d80c5ba96d29414f301f/releases/routereceipt/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/42087c36f1ac390f9ae9d80c5ba96d29414f301f/releases/routereceipt/DeepThan0sSnap-routereceipt-v0.1.0.zip",
+  "sha256": "a7db338b5c977b05cfeb60055b6e7a71dc28254ccda21a8fc64e9149e5a300f3",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Audit saved served-model and provider evidence against an exact reviewed RouteProof plan without contacting any provider."
+  ],
+  "original_scheduled_slot": "2026-12-14T19:25:00Z",
+  "zip_bytes": 7080,
+  "embedded_checksums": 10
+}
