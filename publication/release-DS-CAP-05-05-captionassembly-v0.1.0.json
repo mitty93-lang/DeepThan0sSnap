@@ -1,0 +1,19 @@
+{
+  "id": "captionassembly",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-05",
+  "catalogue_title": "Speech-to-text and text-to-speech APIs",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "6bc9ec40f2a84f0758a580e50a3650148083beb9",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6bc9ec40f2a84f0758a580e50a3650148083beb9/releases/captionassembly/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6bc9ec40f2a84f0758a580e50a3650148083beb9/releases/captionassembly/DeepThan0sSnap-captionassembly-v0.1.0.zip",
+  "sha256": "13846fd15ee3f7335aee484afbddf2987437942474d1405c88ab9f2e81ad7b63",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Qualify locally synthesized original speech with fixed, independently observed cue timing and actual digest linkage.",
+    "Produce an aligned WAV and WebVTT from matching saved clips; reject incorrect clip digest and truncated audio, preserving the existing destination."
+  ],
+  "zip_bytes": 11065,
+  "original_scheduled_slot": "2026-12-14T06:25:00Z",
+  "embedded_checksums": 11
+}
