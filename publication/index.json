@@ -1350,6 +1350,21 @@
       "verified_workflows": [
         "Create a portable HTML reading copy of chosen notebook narrative cells without executing code or loading resources."
       ]
+    },
+    {
+      "id": "contractcast",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-04",
+      "catalogue_title": "Structured output and function/tool calling",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "ff19c0ff19443a819399a8ddcf675a65ba08a032",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ff19c0ff19443a819399a8ddcf675a65ba08a032/releases/contractcast/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ff19c0ff19443a819399a8ddcf675a65ba08a032/releases/contractcast/DeepThan0sSnap-contractcast-v0.1.0.zip",
+      "sha256": "869f90113274ba9f79a7609cf8e746b7ee361ffbd4837609216487bf8536dd65",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Convert saved CSV into typed JSONL plus a matching schema, without partial output on invalid input."
+      ]
     }
   ]
 }

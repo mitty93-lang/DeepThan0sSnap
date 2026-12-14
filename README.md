@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: NotebookLeaf v0.1.0.** Create a portable HTML reading copy of chosen notebook narrative cells without executing code or loading resources. [Quick start](releases/notebookleaf/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1d6daf2dcb6a0849578923124d73a960491b63c3/releases/notebookleaf/DeepThan0sSnap-notebookleaf-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.93.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ContractCast v0.1.0.** Convert saved CSV into typed JSONL plus a matching schema, without partial output on invalid input. [Quick start](releases/contractcast/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ff19c0ff19443a819399a8ddcf675a65ba08a032/releases/contractcast/DeepThan0sSnap-contractcast-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.94.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-03-04: ContractCast
+
+Convert saved CSV into typed JSONL plus a matching schema, without partial output on invalid input. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/ff19c0ff19443a819399a8ddcf675a65ba08a032/releases/contractcast/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ff19c0ff19443a819399a8ddcf675a65ba08a032/releases/contractcast/DeepThan0sSnap-contractcast-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.94.json).
 
 ## DS-CAP-04-02: NotebookLeaf
 

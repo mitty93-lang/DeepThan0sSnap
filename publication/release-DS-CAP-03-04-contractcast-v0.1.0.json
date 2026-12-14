@@ -1,0 +1,28 @@
+{
+  "id": "contractcast",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-03-04",
+  "catalogue_title": "Structured output and function/tool calling",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "ff19c0ff19443a819399a8ddcf675a65ba08a032",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ff19c0ff19443a819399a8ddcf675a65ba08a032/releases/contractcast/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ff19c0ff19443a819399a8ddcf675a65ba08a032/releases/contractcast/DeepThan0sSnap-contractcast-v0.1.0.zip",
+  "sha256": "869f90113274ba9f79a7609cf8e746b7ee361ffbd4837609216487bf8536dd65",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Convert saved CSV into typed JSONL plus a matching schema, without partial output on invalid input."
+  ],
+  "original_scheduled_slot": "2026-12-14T21:25:00Z",
+  "zip_bytes": 7741,
+  "embedded_checksums": 13,
+  "isolated_acceptance": {
+    "fixture": "Original illustrative archive inventory CSV.",
+    "result": "Independent local Draft 2020-12 validator accepted two typed rows.",
+    "negative": "Row-three invalid boolean rejected with exit 2 and no partial JSONL.",
+    "output_sha256": {
+      "actual.jsonl": "edcce4ffde572fa124a4498b01e266c9b425f9f370086499b158af9b0aaa0c95",
+      "actual-schema.json": "2000b976e55dabca0f0dc0eb5188b910219447d05d22b28b3d8cb199feafa25f",
+      "negative.txt": "b9aa7faf6d9a35f899daf2202930aca9c7e147db204250bea9414bdf70ef52ef"
+    }
+  }
+}

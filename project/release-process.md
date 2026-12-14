@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: NotebookLeaf. Create a portable HTML reading copy of chosen notebook narrative cells without executing code or loading resources.
+Latest capability: ContractCast. Convert saved CSV into typed JSONL plus a matching schema, without partial output on invalid input.
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 
