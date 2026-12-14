@@ -1,0 +1,29 @@
+{
+  "schema": "deepthan0ssnap.captionassembly.v1",
+  "manifest_sha256": "a25cb6146b3b4627bf9917364457bc18173d306d2932bdb8ca949b6bed85adf4",
+  "segments": [
+    {
+      "id": "cue-1",
+      "first_frame": 0,
+      "frame_count": 16000,
+      "source_wav_sha256": "344d3faf2e24bd13afdbe9f71c4506d8e9cc91a1e3b913b0377cc3efb0fc9420",
+      "source_transcript_sha256": "2159c8d2c294ec9423ed52245399eb4349dc9ebf8c92de0ca4308d0863ca1a3e",
+      "word_count": 1
+    },
+    {
+      "id": "cue-2",
+      "first_frame": 28800,
+      "frame_count": 12560,
+      "source_wav_sha256": "b7de84f165e28642de90a098cc851ccba75d809a97166efd9f27cd01802770c3",
+      "source_transcript_sha256": "2f9b724b89068236edda5dfd159564f2f6e7e9519fd7a7bfbeb9713064860529",
+      "word_count": 1
+    }
+  ],
+  "channels": 1,
+  "rate": 16000,
+  "frames": 41360,
+  "assembled_wav_sha256": "77984a64dee4cc1e40bfbf9caa07778b775fb9a3f764166a27d43969e2b2aa5f",
+  "captions_vtt_sha256": "26469bf0020f1599227912c083a8482c016dd191e4e2320b9300d21eedeca644",
+  "words": 2,
+  "caption_warnings": []
+}

@@ -1,0 +1,11 @@
+test_clip_or_hash_mismatch (test_captionassembly.Checks.test_clip_or_hash_mismatch) ... ok
+test_csv_not_used_atomic_cli (test_captionassembly.Checks.test_csv_not_used_atomic_cli) ... ok
+test_escape (test_captionassembly.Checks.test_escape) ... ok
+test_exact_frames_and_timing (test_captionassembly.Checks.test_exact_frames_and_timing) ... ok
+test_mix_rates (test_captionassembly.Checks.test_mix_rates) ... ok
+test_truncated_audio (test_captionassembly.Checks.test_truncated_audio) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.116s
+
+OK
