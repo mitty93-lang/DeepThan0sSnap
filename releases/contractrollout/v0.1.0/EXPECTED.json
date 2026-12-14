@@ -1,0 +1,150 @@
+{
+  "schema": "deepthan0ssnap.contractrollout.v1",
+  "ready": false,
+  "reasons": [
+    "schema_breaks_upgrade",
+    "schema_breaks_rollback",
+    "observed_forward_regression",
+    "observed_rollback_regression"
+  ],
+  "rollback_required": true,
+  "sha256": {
+    "manifest": "6fbba59ee3e79ef249d92556d6245b2c64bee7c3d0db717fe9b80fb352cbdd75",
+    "old_schema": "ebaa30f4f8736c5d207a879dc3c34511f32d7db0b9cac64fc2d741e91e43e224",
+    "new_schema": "17840f7f82eed0069afedee1cc56093eda8bbc85c55444f5f8c1dbe29e7f4a2a",
+    "fixtures": "ec3c6c9c8cd2d8f4134349afa65362e26ecea5867dfe719d13073e4ea8a368b1"
+  },
+  "static": {
+    "accepts_all_old_arguments": false,
+    "accepts_all_new_arguments": false,
+    "old_to_new_findings": [
+      {
+        "schema_path": "/count",
+        "location": [
+          "count"
+        ],
+        "reason": "new_required_property"
+      },
+      {
+        "schema_path": "/labels/[]",
+        "location": [
+          "labels",
+          null
+        ],
+        "reason": "allowed_strings_narrowed"
+      },
+      {
+        "schema_path": "/notes",
+        "location": [
+          "notes"
+        ],
+        "reason": "property_no_longer_accepted"
+      }
+    ],
+    "new_to_old_findings": [
+      {
+        "schema_path": "/count",
+        "location": [
+          "count"
+        ],
+        "reason": "property_no_longer_accepted"
+      },
+      {
+        "schema_path": "/labels",
+        "location": [
+          "labels"
+        ],
+        "reason": "maximum_array_length_decreased"
+      },
+      {
+        "schema_path": "/labels/[]",
+        "location": [
+          "labels",
+          null
+        ],
+        "reason": "allowed_strings_narrowed"
+      }
+    ]
+  },
+  "counts": {
+    "forward_regressions": 1,
+    "accepted_new_only": 1,
+    "rejected_both": 1,
+    "expectation_mismatches": 0
+  },
+  "fixtures": [
+    {
+      "id": "old-paper",
+      "argument_sha256": "f16f7047872ee89a6667a1c73ded6c5775126790049fc90f1b27a8a7ae846749",
+      "old_valid": true,
+      "new_valid": false,
+      "expectation_match": true,
+      "old_rules": [],
+      "new_rules": [
+        {
+          "code": "schema_violation",
+          "keyword": "required",
+          "path": "",
+          "schema_path": "/required"
+        }
+      ]
+    },
+    {
+      "id": "new-paper",
+      "argument_sha256": "bdec943e34d794009d73da1076530d84665cc9e424677988e6757809a528b704",
+      "old_valid": false,
+      "new_valid": true,
+      "expectation_match": true,
+      "old_rules": [
+        {
+          "code": "schema_violation",
+          "keyword": "additionalProperties",
+          "path": "",
+          "schema_path": "/additionalProperties"
+        }
+      ],
+      "new_rules": []
+    },
+    {
+      "id": "invalid-case",
+      "argument_sha256": "ebcec7865d6e33b1491ef6f05fdc683426bbe9cf308a49d60473d64d91cab416",
+      "old_valid": false,
+      "new_valid": false,
+      "expectation_match": true,
+      "old_rules": [
+        {
+          "code": "schema_violation",
+          "keyword": "type",
+          "path": "/labels/0",
+          "schema_path": "/properties/labels/items/type"
+        },
+        {
+          "code": "schema_violation",
+          "keyword": "enum",
+          "path": "/labels/0",
+          "schema_path": "/properties/labels/items/enum"
+        }
+      ],
+      "new_rules": [
+        {
+          "code": "schema_violation",
+          "keyword": "required",
+          "path": "",
+          "schema_path": "/required"
+        },
+        {
+          "code": "schema_violation",
+          "keyword": "type",
+          "path": "/labels/0",
+          "schema_path": "/properties/labels/items/type"
+        },
+        {
+          "code": "schema_violation",
+          "keyword": "enum",
+          "path": "/labels/0",
+          "schema_path": "/properties/labels/items/enum"
+        }
+      ]
+    }
+  ]
+}

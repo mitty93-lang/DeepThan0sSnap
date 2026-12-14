@@ -1,0 +1,3 @@
+{"id":"old-paper","arguments":{"labels":["paper"]},"expected_old":true,"expected_new":false}
+{"id":"new-paper","arguments":{"labels":["paper"],"count":2},"expected_old":false,"expected_new":true}
+{"id":"invalid-case","arguments":{"labels":[false]},"expected_old":false,"expected_new":false}

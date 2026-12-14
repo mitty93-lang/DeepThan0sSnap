@@ -1,0 +1,1 @@
+{"old_schema":"old.json","new_schema":"new.json","fixtures":"fixtures.jsonl","rollback_required":true}

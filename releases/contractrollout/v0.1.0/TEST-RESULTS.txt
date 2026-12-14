@@ -1,0 +1,11 @@
+test_breakage (test_contractrollout.Tests.test_breakage) ... ok
+test_cli (test_contractrollout.Tests.test_cli) ... ok
+test_forbid_external_ref (test_contractrollout.Tests.test_forbid_external_ref) ... ok
+test_mislabeled_case (test_contractrollout.Tests.test_mislabeled_case) ... ok
+test_no_approved_examples_cannot_pass (test_contractrollout.Tests.test_no_approved_examples_cannot_pass) ... ok
+test_stable_contract_negative_controls (test_contractrollout.Tests.test_stable_contract_negative_controls) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.122s
+
+OK
