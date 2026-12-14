@@ -1,0 +1,7 @@
+{
+  "old_manifest_sha256": "81f99df926afa255e1eb14e0e576796d1ddab7f3179badf93d69e9369c87632b",
+  "candidate_packet_sha256": "9d4632b2bc555378aab9c4532cf56cff797b19b2dd8766cf470ebec4e281c7c5",
+  "revision_map": {
+    "ledger": 100002
+  }
+}

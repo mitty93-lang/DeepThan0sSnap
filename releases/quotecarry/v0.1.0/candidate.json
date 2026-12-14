@@ -1,0 +1,13 @@
+{
+  "schema": "deepthan0ssnap.citespindle.v1",
+  "failures": [],
+  "sources": [
+    {
+      "revision": 100002,
+      "revision_url": "https://en.wikipedia.org/w/index.php?oldid=100002",
+      "stage": "direct_url",
+      "from_revision": null,
+      "excerpt": "Update ahead. The café ledger. Draw one sample. Note the month."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+test_actual_cli (test_quotecarry.Tests.test_actual_cli) ... ok
+test_bad_old_lock (test_quotecarry.Tests.test_bad_old_lock) ... ok
+test_candidate_pin_and_mapping (test_quotecarry.Tests.test_candidate_pin_and_mapping) ... ok
+test_changed_stage_held (test_quotecarry.Tests.test_changed_stage_held) ... ok
+test_duplicate_position_no_lock (test_quotecarry.Tests.test_duplicate_position_no_lock) ... ok
+test_unique_utf8_byte_match (test_quotecarry.Tests.test_unique_utf8_byte_match) ... ok
+test_unmatched_quote_no_silent_rewording (test_quotecarry.Tests.test_unmatched_quote_no_silent_rewording) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.054s
+
+OK

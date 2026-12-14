@@ -1,0 +1,32 @@
+{
+  "all_matches_unique": true,
+  "candidate_capture_failures": 0,
+  "policy_sha256": "be7e34e49e606c82202b29de53ff5670d6090bac146d3419f3e7239c1fd5df98",
+  "proposed_manifest": {
+    "packet_sha256": "9d4632b2bc555378aab9c4532cf56cff797b19b2dd8766cf470ebec4e281c7c5",
+    "quotes": [
+      {
+        "end_byte": 31,
+        "id": "ledger",
+        "parent_revision": null,
+        "quote_sha256": "bb1b856ca60837fd6c786ed4856ce1a0bba8ca4fef42c227b22e81cbafed8f3c",
+        "revision": 100002,
+        "start_byte": 18
+      }
+    ],
+    "schema": "deepthan0ssnap.quotetrace.v1"
+  },
+  "quotes": [
+    {
+      "hold": null,
+      "id": "ledger",
+      "mapped_revision": 100002,
+      "previous_revision": 100001,
+      "proposed_span": [
+        18,
+        31
+      ]
+    }
+  ],
+  "schema": "deepthan0ssnap.quote-carry.v1"
+}

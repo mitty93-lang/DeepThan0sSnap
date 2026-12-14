@@ -1,0 +1,14 @@
+{
+  "schema": "deepthan0ssnap.quotetrace.v1",
+  "packet_sha256": "24f1368862a197b12afbd1c2f0f5d099f082ea89785b259d28373a3febe9c694",
+  "quotes": [
+    {
+      "id": "ledger",
+      "revision": 100001,
+      "start_byte": 9,
+      "end_byte": 22,
+      "quote_sha256": "bb1b856ca60837fd6c786ed4856ce1a0bba8ca4fef42c227b22e81cbafed8f3c",
+      "parent_revision": null
+    }
+  ]
+}
