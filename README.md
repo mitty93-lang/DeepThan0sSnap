@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: GapGate v0.1.0.** Review saved completion evidence and emit only an approved reconstruction. [Quick start](releases/gapgate/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d77f4dff9a66d58c06269c5a706fcf29ea32fdb5/releases/gapgate/DeepThan0sSnap-gapgate-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.67.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: PageLedger v0.1.0.** Compare review-locked document extraction snapshots and hold unexpected changes. [Quick start](releases/pageledger/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a57e3ad94a947031d8ef67ff8b307b282cfe2912/releases/pageledger/DeepThan0sSnap-pageledger-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.68.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-03: Verify approved document re-extraction changes
+
+PageLedger compares exact revision extraction units from native PDF, OCR and Office XML, validates the approved prior artifact, and reports missing and extra changes without copying the extracted text. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a57e3ad94a947031d8ef67ff8b307b282cfe2912/releases/pageledger/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a57e3ad94a947031d8ef67ff8b307b282cfe2912/releases/pageledger/DeepThan0sSnap-pageledger-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.68.json).
 
 ## DS-CAP-03-06: Verify and hand off saved fill-in-the-middle results
 

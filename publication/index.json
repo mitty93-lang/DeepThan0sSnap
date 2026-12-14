@@ -938,6 +938,22 @@
         "Reconstruct exact existing GapFill Python and text saves without invoking a model.",
         "Detect changed inputs or approval, syntax-invalid text, wrong pins and unsupported references while omitting completion text from the receipt."
       ]
+    },
+    {
+      "id": "pageledger",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a57e3ad94a947031d8ef67ff8b307b282cfe2912",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a57e3ad94a947031d8ef67ff8b307b282cfe2912/releases/pageledger/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a57e3ad94a947031d8ef67ff8b307b282cfe2912/releases/pageledger/DeepThan0sSnap-pageledger-v0.1.0.zip",
+      "sha256": "ff18de8977b65f0abbb937db97c099d605302e1197669df8bf040584ba78a539",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Read six real units produced by the local DocumentOCR tools from native/scanned PDF, Word, PowerPoint and Excel original fixtures.",
+        "Accept one allowed Word unit update, independently reject an omitted OCR page, duplicate extraction rows, wrong baseline or missing approved change."
+      ]
     }
   ]
 }
