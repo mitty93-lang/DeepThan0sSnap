@@ -1,0 +1,35 @@
+{
+  "disposition": "hold",
+  "held_windows": 2,
+  "model": "example-model",
+  "region": "us-west-2",
+  "version": "r1",
+  "windows": {
+    "first": {
+      "canary": 50,
+      "error_basis_points": "200",
+      "errors": 1,
+      "findings": [],
+      "observed_basis_points": "1000",
+      "p95_ms": 400,
+      "total": 500
+    },
+    "second": {
+      "canary": 60,
+      "error_basis_points": "1000/3",
+      "errors": 2,
+      "findings": [
+        "error_rate_exceeded",
+        "p95_exceeded"
+      ],
+      "observed_basis_points": "3000",
+      "p95_ms": 420,
+      "total": 200
+    },
+    "third": {
+      "findings": [
+        "missing_observation"
+      ]
+    }
+  }
+}

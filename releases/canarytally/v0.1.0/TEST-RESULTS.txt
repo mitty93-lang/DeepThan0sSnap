@@ -1,0 +1,12 @@
+test_cli (test_canarytally.Gates.test_cli) ... ok
+test_error_and_p95_hold (test_canarytally.Gates.test_error_and_p95_hold) ... ok
+test_exact_revision (test_canarytally.Gates.test_exact_revision) ... ok
+test_independent_rate_and_inclusive_limits (test_canarytally.Gates.test_independent_rate_and_inclusive_limits) ... ok
+test_missing_is_not_zero (test_canarytally.Gates.test_missing_is_not_zero) ... ok
+test_unplanned_window (test_canarytally.Gates.test_unplanned_window) ... ok
+test_zero_and_bad_count (test_canarytally.Gates.test_zero_and_bad_count) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.056s
+
+OK
