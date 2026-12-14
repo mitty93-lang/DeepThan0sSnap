@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-04-02, Desktop and local-file agent workflows** (Verified two separate triplets, pinned plan and output bytes, conflicting batch holds and exclusive ZIP write through the shipped CLI.).
+Latest capability: **DS-CAP-03-03, Model discovery and machine-readable metadata** (Verified the actual CLI, restored loss case, missing model, wrong input digest, and expected standalone package bytes.).
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 

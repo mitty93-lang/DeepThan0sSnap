@@ -986,6 +986,22 @@
         "Two separately reviewed documents preserve both the reviewed wording and independent edits",
         "Whole-batch hold on one conflict; refusal to overwrite a previous export; no model or network access"
       ]
+    },
+    {
+      "id": "registryguard",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-03",
+      "catalogue_title": "Model discovery and machine-readable metadata",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "b03a9b287f40900804118d3e17cf59ec8f94300b",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b03a9b287f40900804118d3e17cf59ec8f94300b/releases/registryguard/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b03a9b287f40900804118d3e17cf59ec8f94300b/releases/registryguard/DeepThan0sSnap-registryguard-v0.1.0.zip",
+      "sha256": "6081cb38ad039ca3d7511f8f32726e6cfe04b6602272eb6f8bdea6548017446b",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Detected recognizer protocol regression, gained an illustrative backup for voice and reported why the release was held",
+        "Restoring the recognizer protocol passed the same approved workload policy offline"
+      ]
     }
   ]
 }
