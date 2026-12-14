@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: EffortScore v0.1.0.** Pick a reasoning preset from matched saved evaluations. [Quick start](releases/effortscore/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4dc1f08a8287a605a74aa07a45d7ffaa9001f9c6/releases/effortscore/DeepThan0sSnap-effortscore-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.57.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ScanPack v0.1.0.** Turn a batch of saved OCR tables into accepted rows and a review report. [Quick start](releases/scanpack/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6cce320b63185b70867d958faf7238fc379d4555/releases/scanpack/DeepThan0sSnap-scanpack-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.58.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-03: Review and export a batch of OCR tables
+
+ScanPack reuses CellFrame’s grid extraction, checks all records against a declared schema, and exports accepted data as CSV or accessible HTML. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6cce320b63185b70867d958faf7238fc379d4555/releases/scanpack/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6cce320b63185b70867d958faf7238fc379d4555/releases/scanpack/DeepThan0sSnap-scanpack-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.58.json).
 
 ## DS-CAP-03-05: Select a measured reasoning preset
 
