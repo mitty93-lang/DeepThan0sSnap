@@ -1,0 +1,19 @@
+{
+  "id": "archroll",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-07-03",
+  "catalogue_title": "SGLang serving compatibility status",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "84a0243b9a8a51db01609aaceab7506b27b59935",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/84a0243b9a8a51db01609aaceab7506b27b59935/releases/archroll/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/84a0243b9a8a51db01609aaceab7506b27b59935/releases/archroll/DeepThan0sSnap-archroll-v0.1.0.zip",
+  "sha256": "6ab56c2ec980ae8b766f37dce5e116893b57ee15619c9a43be30c19e2c2090ba",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Illustrative partial candidate omits Qwen2 evidence, while a separate Llama config holds for declared quantization",
+    "Verified both a negative and affirmative review path without SGLang execution or model loading"
+  ],
+  "zip_bytes": 10152,
+  "original_scheduled_slot": "2026-12-14T12:25:00Z",
+  "embedded_checksums": 15
+}

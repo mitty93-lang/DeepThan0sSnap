@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-01-01, Reasoning, coding and agent tasks** (Qualified old and new source trees, removed dependency recovery, new cycle flagging, no supplied-source execution and reproducible ZIP.).
+Latest capability: **DS-CAP-07-03, SGLang serving compatibility status** (Qualified exact pinned inputs, evidence loss, independent special-configuration holds and reviewed success, seven extracted tests and exact ZIP.).
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 

@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ChangeScope v0.1.0.** Follow static import dependencies from both snapshots and propose mapped test labels without executing sources. [Quick start](releases/changescope/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dd09f9c54d4891f1eac267244a9310e939da6ffd/releases/changescope/DeepThan0sSnap-changescope-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.75.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ArchRoll v0.1.0.** Compare pinned saved native architecture snapshots and block metadata gaps or unresolved advanced settings. [Quick start](releases/archroll/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/84a0243b9a8a51db01609aaceab7506b27b59935/releases/archroll/DeepThan0sSnap-archroll-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.76.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-07-03: ArchRoll checks required model architecture evidence before a SGLang change
+
+Runs existing ArchMatch against two saved, pinned architecture evidence snapshots for each declared model config, without launching a runtime. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/84a0243b9a8a51db01609aaceab7506b27b59935/releases/archroll/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/84a0243b9a8a51db01609aaceab7506b27b59935/releases/archroll/DeepThan0sSnap-archroll-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.76.json).
 
 ## DS-CAP-01-01: ChangeScope maps what to review after Python sources change
 
