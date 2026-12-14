@@ -1,0 +1,62 @@
+{
+  "schema": "deepthan0ssnap.cachewaves.v1",
+  "input_sha256": "b334ddc58a74716158bd43a7a19c80b62119c4dc9ac42d5f81f09dfeb657971f",
+  "algorithm": "first_fit_decreasing_pages_then_id",
+  "page_bytes": 131072,
+  "per_wave_cache_pages": 4,
+  "wave_count": 3,
+  "planned_requests": 4,
+  "held_requests": [
+    {
+      "id": "oversized",
+      "reason": "context_limit_exceeded",
+      "required_pages": 9
+    }
+  ],
+  "waves": [
+    {
+      "wave": 1,
+      "reserved_pages": 4,
+      "requests": [
+        {
+          "id": "large",
+          "pages": 4,
+          "reserved_tokens": 49
+        }
+      ],
+      "reservation_bytes": 524288,
+      "remaining_cache_bytes": 0
+    },
+    {
+      "wave": 2,
+      "reserved_pages": 4,
+      "requests": [
+        {
+          "id": "first",
+          "pages": 3,
+          "reserved_tokens": 48
+        },
+        {
+          "id": "small",
+          "pages": 1,
+          "reserved_tokens": 16
+        }
+      ],
+      "reservation_bytes": 524288,
+      "remaining_cache_bytes": 0
+    },
+    {
+      "wave": 3,
+      "reserved_pages": 3,
+      "requests": [
+        {
+          "id": "second",
+          "pages": 3,
+          "reserved_tokens": 33
+        }
+      ],
+      "reservation_bytes": 393216,
+      "remaining_cache_bytes": 131072
+    }
+  ]
+}

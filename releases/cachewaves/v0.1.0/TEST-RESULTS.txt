@@ -1,0 +1,11 @@
+test_cli (test_cachewaves.Checks.test_cli) ... ok
+test_duplicate_rejected (test_cachewaves.Checks.test_duplicate_rejected) ... ok
+test_independent_reservations (test_cachewaves.Checks.test_independent_reservations) ... ok
+test_real_planning (test_cachewaves.Checks.test_real_planning) ... ok
+test_single_wave_unfit (test_cachewaves.Checks.test_single_wave_unfit) ... ok
+test_wave_limit (test_cachewaves.Checks.test_wave_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.062s
+
+OK

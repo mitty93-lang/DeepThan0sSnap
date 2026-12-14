@@ -1,0 +1,7 @@
+{"layout":{"layers":8,"kv_heads":4,"head_size":64,"head_size_v":64,"dtype":"bfloat16",
+"block_size":16,"context_limit":128,"cache_bytes":524288},"max_parallel":2,"max_waves":3,
+"requests":[{"id":"first","prompt_tokens":32,"output_tokens":16},
+{"id":"second","prompt_tokens":33,"output_tokens":0},
+{"id":"oversized","prompt_tokens":129,"output_tokens":0},
+{"id":"small","prompt_tokens":4,"output_tokens":12},
+{"id":"large","prompt_tokens":49,"output_tokens":0}]}
