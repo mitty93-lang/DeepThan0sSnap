@@ -1,0 +1,19 @@
+{
+  "id": "contractrollout",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-03-04",
+  "catalogue_title": "Structured output and function/tool calling",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "62a3ec0e56ecee5348c5840d9bc0174c0bed269d",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/62a3ec0e56ecee5348c5840d9bc0174c0bed269d/releases/contractrollout/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/62a3ec0e56ecee5348c5840d9bc0174c0bed269d/releases/contractrollout/DeepThan0sSnap-contractrollout-v0.1.0.zip",
+  "sha256": "c19d39af9b64b0e3566cbc3c075fba34783488242f87f3a08e7dad2cf43041ff",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Validate upward and optional rollback schema compatibility without resolving external references or executing tool requests.",
+    "Detect independently witnessed old-only, new-only and invalid control fixtures, plus expectation or accepted-coverage gaps."
+  ],
+  "zip_bytes": 12886,
+  "original_scheduled_slot": "2026-12-14T06:55:00Z",
+  "embedded_checksums": 15
+}

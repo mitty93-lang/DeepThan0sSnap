@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CaptionAssembly v0.1.0.** Join saved speech and frame-aligned captions in one local production handoff. [Quick start](releases/captionassembly/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6bc9ec40f2a84f0758a580e50a3650148083beb9/releases/captionassembly/DeepThan0sSnap-captionassembly-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.64.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ContractRollout v0.1.0.** Prove upgrade and rollback compatibility before switching a structured-output contract. [Quick start](releases/contractrollout/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/62a3ec0e56ecee5348c5840d9bc0174c0bed269d/releases/contractrollout/DeepThan0sSnap-contractrollout-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.65.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-03-04: Qualify a structured-output contract update
+
+ContractRollout combines existing static and sampled fixture gates, distinguishes deliberate negative controls from unexpected regressions, and returns a digest-bound offline decision. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/62a3ec0e56ecee5348c5840d9bc0174c0bed269d/releases/contractrollout/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/62a3ec0e56ecee5348c5840d9bc0174c0bed269d/releases/contractrollout/DeepThan0sSnap-contractrollout-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.65.json).
 
 ## DS-CAP-05-05: Assemble spoken clips with synchronized captions
 
