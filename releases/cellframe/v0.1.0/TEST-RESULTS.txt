@@ -1,0 +1,11 @@
+test_absent_and_bad_grid (test_cellframe.Tests.test_absent_and_bad_grid) ... ok
+test_cli (test_cellframe.Tests.test_cli) ... ok
+test_confidence (test_cellframe.Tests.test_confidence) ... ok
+test_crossing (test_cellframe.Tests.test_crossing) ... ok
+test_invalid_header (test_cellframe.Tests.test_invalid_header) ... ok
+test_native_table (test_cellframe.Tests.test_native_table) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.032s
+
+OK

@@ -1,0 +1,19 @@
+{
+  "page": 1,
+  "input_sha256": "a79d5ab8fef8be3942ce5f47798f360a227b5b1d4e18c57db456817594e093cb",
+  "table": [
+    [
+      "Item",
+      "Count"
+    ],
+    [
+      "Apples",
+      "42"
+    ],
+    [
+      "Pears",
+      "17"
+    ]
+  ],
+  "review": []
+}
