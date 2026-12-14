@@ -1,0 +1,12 @@
+test_cli (test_passagetrail.Trail.test_cli) ... ok
+test_dangling_link_rejected (test_passagetrail.Trail.test_dangling_link_rejected) ... ok
+test_duplicate_key (test_passagetrail.Trail.test_duplicate_key) ... ok
+test_independent_packet_result (test_passagetrail.Trail.test_independent_packet_result) ... ok
+test_never_two_hops (test_passagetrail.Trail.test_never_two_hops) ... ok
+test_unicode_search_does_not_modify_text (test_passagetrail.Trail.test_unicode_search_does_not_modify_text) ... ok
+test_zero_linked (test_passagetrail.Trail.test_zero_linked) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.115s
+
+OK

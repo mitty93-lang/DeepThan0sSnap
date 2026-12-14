@@ -1,0 +1,33 @@
+{
+  "linked_passages": [
+    {
+      "paragraph": 1,
+      "paragraph_sha256": "e330a9bfb20e5a036eb1cb28bb7ff1abcaacaa8a2219882281c88026464c14f7",
+      "revision": "desk-r4",
+      "source": "desk",
+      "text": "The retrieval deadline is 16:00 for oversize maps.",
+      "via": [
+        "guide",
+        "notice"
+      ]
+    }
+  ],
+  "packet_sha256": "7cb7a7b8bbb430526cb1f062787bb68c317f43982f585fb568f972d98c93be11",
+  "seed_passages": [
+    {
+      "paragraph": 1,
+      "paragraph_sha256": "92ca69e372eef63590cf0c58f80b1a15136962329d975541d902e90bb270b863",
+      "revision": "guide-r3",
+      "source": "guide",
+      "text": "The archive reading room uses a staff-led orientation."
+    },
+    {
+      "paragraph": 1,
+      "paragraph_sha256": "74964266540f444028e56319818e13d0b19e1e189454c461d6cb9aeff2f52603",
+      "revision": "notice-r9",
+      "source": "notice",
+      "text": "The reading room entrance is on Oak Street."
+    }
+  ],
+  "status": "ready"
+}
