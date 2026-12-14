@@ -1098,6 +1098,22 @@
         "UTF-8 byte range moves to [18,31) and the candidate lock verifies",
         "Duplicate matches, changed retrieval stage and a missing exact UTF-8 match withhold the candidate"
       ]
+    },
+    {
+      "id": "threadseal",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-02-01",
+      "catalogue_title": "Consumer chat across web and mobile",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "2b838aed9a4bbad0c81212f63c4ee777c9619f2c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2b838aed9a4bbad0c81212f63c4ee777c9619f2c/releases/threadseal/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2b838aed9a4bbad0c81212f63c4ee777c9619f2c/releases/threadseal/DeepThan0sSnap-threadseal-v0.1.0.zip",
+      "sha256": "ecd00852e4113e34a20501424f1abe92c18e32ca6efa9b873d90ee52d689fed7",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Demo includes only exchanges one and three; the original second exchange is absent from output and receipt",
+        "A changed transcript, changed selection or missing approval cannot produce a new reading copy"
+      ]
     }
   ]
 }

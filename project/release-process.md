@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-05-02, Multi-step search, page fetch and URL reading** (Verified UTF-8 offsets, one exact candidate lock, duplicate or normalized-away quote holds, changed stage and invalid digest; no page requests.).
+Latest capability: **DS-CAP-02-01, Consumer chat across web and mobile** (Seven extracted tests prove exact inclusion, literal markup, full digest binding, private metadata preview and refusal to overwrite.).
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 
