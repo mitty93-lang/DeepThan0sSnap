@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "baseline": "match",
+      "baseline_model": "b9e4379657e1450d04d02eec8e345667265b0a00",
+      "candidate": "different",
+      "candidate_model": "b9e4379657e1450d04d02eec8e345667265b0a00",
+      "id": "blue",
+      "improvement": false,
+      "regression": true
+    },
+    {
+      "baseline": "match",
+      "baseline_model": "b9e4379657e1450d04d02eec8e345667265b0a00",
+      "candidate": "truncated",
+      "candidate_model": "b9e4379657e1450d04d02eec8e345667265b0a00",
+      "id": "green",
+      "improvement": false,
+      "regression": true
+    },
+    {
+      "baseline": "match",
+      "baseline_model": "b9e4379657e1450d04d02eec8e345667265b0a00",
+      "candidate": "match",
+      "candidate_model": "b9e4379657e1450d04d02eec8e345667265b0a00",
+      "id": "red",
+      "improvement": false,
+      "regression": false
+    }
+  ],
+  "match_counts": {
+    "baseline": 3,
+    "candidate": 1
+  },
+  "policy_sha256": "4492eaa0690c1732e7727567b58327b95039e75ee545a75a587462b200a50ef0",
+  "ready": false,
+  "regressions": 2,
+  "schema": "deepthan0ssnap.vision-review.v1"
+}

@@ -1,0 +1,25 @@
+{
+  "baseline_sha256": "9adeb9c261824079c8ec32aabc6bfd7bc42447c512b9c6427ccd270e490d5fd5",
+  "candidate_sha256": "eecd6f542f9a65f4894b0e4478a528ff1120e8b06c07506171adcc1afe1ea0ab",
+  "cases": {
+    "red": {
+      "image_sha256": "57f9da4592e548774cd47d44c5e12253150193b46fed1a9c7e1ad80f8335028e",
+      "acceptable_answers": [
+        "The color of the rectangle is red.",
+        "red"
+      ]
+    },
+    "blue": {
+      "image_sha256": "77f4b12e1151337f64be4ba8b0a4ead41b8d01a3a7fe8a1b62c5e9cdc4762edf",
+      "acceptable_answers": [
+        "blue"
+      ]
+    },
+    "green": {
+      "image_sha256": "25fb76cf64c69b5cc227961c4ba111a916e554a19e4bfacbce9f210b81499e9b",
+      "acceptable_answers": [
+        "green"
+      ]
+    }
+  }
+}

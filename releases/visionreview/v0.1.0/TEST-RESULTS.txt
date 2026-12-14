@@ -1,0 +1,12 @@
+test_actual_cli (test_visionreview.Case.test_actual_cli) ... ok
+test_duplicate_or_extra_rows_refused (test_visionreview.Case.test_duplicate_or_extra_rows_refused) ... ok
+test_exact_not_substring (test_visionreview.Case.test_exact_not_substring) ... ok
+test_known_baseline_and_retained_variants (test_visionreview.Case.test_known_baseline_and_retained_variants) ... ok
+test_missing_digest_or_bad_image_rejected (test_visionreview.Case.test_missing_digest_or_bad_image_rejected) ... ok
+test_missing_not_denominator_drop (test_visionreview.Case.test_missing_not_denominator_drop) ... ok
+test_valid_candidate_agreement (test_visionreview.Case.test_valid_candidate_agreement) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.117s
+
+OK
