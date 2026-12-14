@@ -1,0 +1,27 @@
+{
+  "id": "contextpack",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-03",
+  "catalogue_title": "Long-context inference",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "3bfe50424cfb0bbb869c21e94700936c4cfb8bc2",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3bfe50424cfb0bbb869c21e94700936c4cfb8bc2/releases/contextpack/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3bfe50424cfb0bbb869c21e94700936c4cfb8bc2/releases/contextpack/DeepThan0sSnap-contextpack-v0.1.0.zip",
+  "sha256": "c53cfe0f9a58a1bd3464d4086b224efc473bf3786aec8f651d406da659a7a244",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Prepare byte-budgeted long-document context chunks with exact text, offsets and reconstruction digests."
+  ],
+  "original_scheduled_slot": "2026-12-14T23:25:00Z",
+  "zip_bytes": 6549,
+  "embedded_checksums": 10,
+  "isolated_acceptance": {
+    "fixture": "Original illustrative UTF-8 archive guide.",
+    "result": "Three whole chunks preserved exact input bytes, verified independently.",
+    "negative": "Over-budget whole block exits 2 without partial packet.",
+    "output_sha256": {
+      "actual.json": "d24554f0e0b4e4f4673c162a85a2205b7bfefd72dd05a42b2c35376b6654f3cf",
+      "negative.txt": "79e0f629e4878bb68aa2df7f207db3dcaf373fd3c9f8a022f897c2a88b5fc296"
+    }
+  }
+}
