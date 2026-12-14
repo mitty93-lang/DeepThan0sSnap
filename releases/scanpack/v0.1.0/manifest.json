@@ -1,0 +1,1 @@
+{"columns":[{"name":"Item","type":"text","required":true},{"name":"Count","type":"integer","required":true}],"pages":[{"id":"receipt-A","tsv":"example.tsv","grid":"grid.json"},{"id":"receipt-B","tsv":"second.tsv","grid":"grid.json"}]}

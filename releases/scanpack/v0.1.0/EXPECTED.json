@@ -1,0 +1,73 @@
+{
+  "manifest_sha256": "d4eee2918480c47fa56b0d26a62e6acaf167e3352dc616c220a98a9525fd0c68",
+  "columns": [
+    "Item",
+    "Count"
+  ],
+  "held_count": 1,
+  "pages": [
+    {
+      "id": "receipt-A",
+      "tsv_sha256": "a79d5ab8fef8be3942ce5f47798f360a227b5b1d4e18c57db456817594e093cb",
+      "grid_sha256": "55a7a4a5b2ac6b53270fc033b074d5c6e847ccfccbd65a1f65c1cbabb56a9a00",
+      "ocr_issues": [],
+      "rows": [
+        {
+          "grid_row": 2,
+          "status": "accepted"
+        },
+        {
+          "grid_row": 3,
+          "status": "accepted"
+        }
+      ],
+      "status": "processed"
+    },
+    {
+      "id": "receipt-B",
+      "tsv_sha256": "168adc1d58432130eba6bd929d48675ba5ac9094b58beea04be215b38a0a6a8a",
+      "grid_sha256": "55a7a4a5b2ac6b53270fc033b074d5c6e847ccfccbd65a1f65c1cbabb56a9a00",
+      "ocr_issues": [],
+      "rows": [
+        {
+          "grid_row": 2,
+          "status": "accepted"
+        },
+        {
+          "grid_row": 3,
+          "status": "held",
+          "reasons": [
+            "Count:not_integer"
+          ]
+        }
+      ],
+      "status": "review_rows"
+    }
+  ],
+  "accepted": [
+    {
+      "page": "receipt-A",
+      "grid_row": 2,
+      "values": {
+        "Item": "Apples",
+        "Count": 42
+      }
+    },
+    {
+      "page": "receipt-A",
+      "grid_row": 3,
+      "values": {
+        "Item": "Pears",
+        "Count": 17
+      }
+    },
+    {
+      "page": "receipt-B",
+      "grid_row": 2,
+      "values": {
+        "Item": "Plums",
+        "Count": 15
+      }
+    }
+  ]
+}

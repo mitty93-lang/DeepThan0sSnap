@@ -1,0 +1,11 @@
+test_cli (test_scanpack.Tests.test_cli) ... ok
+test_csv_and_html (test_scanpack.Tests.test_csv_and_html) ... ok
+test_escape (test_scanpack.Tests.test_escape) ... ok
+test_header_mismatch (test_scanpack.Tests.test_header_mismatch) ... ok
+test_paths (test_scanpack.Tests.test_paths) ... ok
+test_real_batch (test_scanpack.Tests.test_real_batch) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.037s
+
+OK
