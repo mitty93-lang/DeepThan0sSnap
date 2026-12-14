@@ -1,0 +1,47 @@
+{
+  "active_snapshot_handoffs": [
+    {
+      "at": "2026-12-01T00:00:00Z",
+      "next": "fast-202612",
+      "previous": "fast-202610"
+    }
+  ],
+  "disposition": "hold",
+  "durations_seconds": {
+    "active": 2764800,
+    "alias": 0,
+    "gap": 172800,
+    "retired": 0
+  },
+  "horizon_seconds": 2937600,
+  "model": "model-fast",
+  "provider": "example",
+  "routes_sha256": "8c8afbd2af251a06d583655fd6dd3c63f15a9cc03fd50811be0d8e28464fb1ac",
+  "scope": "direct-api",
+  "windows": [
+    {
+      "duration_seconds": 86400,
+      "end": "2026-12-01T00:00:00Z",
+      "evidence": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "snapshot": "fast-202610",
+      "start": "2026-11-30T00:00:00Z",
+      "state": "active"
+    },
+    {
+      "duration_seconds": 2678400,
+      "end": "2027-01-01T00:00:00Z",
+      "evidence": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "snapshot": "fast-202612",
+      "start": "2026-12-01T00:00:00Z",
+      "state": "active"
+    },
+    {
+      "duration_seconds": 172800,
+      "end": "2027-01-03T00:00:00Z",
+      "evidence": null,
+      "snapshot": null,
+      "start": "2027-01-01T00:00:00Z",
+      "state": "gap"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+test_alias_retirement_not_followed (test_lifecyclespan.Span.test_alias_retirement_not_followed) ... ok
+test_cli_exact_and_wrong_hash (test_lifecyclespan.Span.test_cli_exact_and_wrong_hash) ... ok
+test_half_open_exact_endpoint (test_lifecyclespan.Span.test_half_open_exact_endpoint) ... ok
+test_handoff (test_lifecyclespan.Span.test_handoff) ... ok
+test_missing_scope_not_mapped_elsewhere (test_lifecyclespan.Span.test_missing_scope_not_mapped_elsewhere) ... ok
+test_oracle_32_and_2_days (test_lifecyclespan.Span.test_oracle_32_and_2_days) ... ok
+test_overlap_invalid (test_lifecyclespan.Span.test_overlap_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.261s
+
+OK
