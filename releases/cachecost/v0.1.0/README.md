@@ -1,0 +1,8 @@
+# CacheCost v0.1.0
+CacheCost explains why two matched model benchmark runs have different estimated token costs. It combines strict request pairing with the project's already verified TokenMeter tariff logic. The output separates effects from cache hit/miss changes, output length, and time bands or rate changes so platform operators can see when a cache win was outweighed by a different traffic window.
+
+**DS-CAP-08-01: Token, cache and time-of-day pricing**, paired benchmark cost attribution. Created by Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC. MIT original source; includes existing MIT TokenMeter.
+
+With Node.js 20+ and ICU timezone data, run `node cachecost.cjs sample-tariffs.json before.json after.json`. The illustrative USD run moves from 0.065000 to 0.072500: cache −0.013250, output +0.004000, time/rates +0.016750. Validate saved event IDs actually refer to matching benchmark prompts before pairing. Route, provider, exact model version and prompt-token total must match, and duplicate or incomplete inputs fail. The counterfactual order changes cache first at original time, then output, then timing/rates; this explicit order allocates any interaction to the later factor. Money values use exact decimals.
+
+Input tariff and event formats are supplied. The software does not connect to a provider, change a runtime cache, include real bills, access payment details or represent taxes and credits. [DeepSeek prompt cache format](https://api-docs.deepseek.com/guides/kv_cache/) and [TokenMeter's primary upstream pricing reference](https://api-docs.deepseek.com/quick_start/pricing/) describe possible input sources; the bundled tariff is illustrative only.

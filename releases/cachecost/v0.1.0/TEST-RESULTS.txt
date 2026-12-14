@@ -1,0 +1,14 @@
+✔ exact independent example (45.95123ms)
+✔ same-run is zero (2.183057ms)
+✔ reordered pairs qualify (2.74256ms)
+✔ mismatched model or case rejected (1.561622ms)
+✔ negative effect for better cache, fixed output and band (1.77318ms)
+✔ real CLI (127.925549ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 341.755486

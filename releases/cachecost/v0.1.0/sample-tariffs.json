@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "tariffs": [
+    {
+      "id": "sample-2026-12",
+      "provider": "example",
+      "model": "meter-demo",
+      "model_version": "v1",
+      "route": "api",
+      "valid_from": "2026-12-01T00:00:00Z",
+      "valid_until": "2027-01-01T00:00:00Z",
+      "currency": "USD",
+      "timezone": "UTC",
+      "source": "https://example.com/sample-rates",
+      "calendar_source": "https://example.com/sample-calendar",
+      "promotion": "illustrative",
+      "holidays": [
+        "2026-12-14"
+      ],
+      "peak": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "01:00",
+          "end": "04:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "10:00"
+        }
+      ],
+      "peak_rates": {
+        "cache_hit": "0.25",
+        "cache_miss": "2.00",
+        "output": "8.00"
+      },
+      "off_peak_rates": {
+        "cache_hit": "0.10",
+        "cache_miss": "1.00",
+        "output": "4.00"
+      }
+    }
+  ]
+}
