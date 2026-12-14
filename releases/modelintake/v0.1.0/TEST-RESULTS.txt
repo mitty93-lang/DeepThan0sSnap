@@ -1,0 +1,11 @@
+test_bad_index (test_modelintake.Tests.test_bad_index) ... ok
+test_cli (test_modelintake.Tests.test_cli) ... ok
+test_extra_file (test_modelintake.Tests.test_extra_file) ... ok
+test_large_unexpected_flags (test_modelintake.Tests.test_large_unexpected_flags) ... ok
+test_match_then_payload_drift (test_modelintake.Tests.test_match_then_payload_drift) ... ok
+test_real_binary_inventory (test_modelintake.Tests.test_real_binary_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.086s
+
+OK

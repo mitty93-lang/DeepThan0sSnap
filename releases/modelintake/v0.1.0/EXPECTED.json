@@ -1,0 +1,35 @@
+{
+  "architecture": {
+    "architectures": [
+      {
+        "architecture": "Qwen2ForCausalLM",
+        "native_evidence_url": "https://github.com/sgl-project/sglang/blob/v0.5.9/python/sglang/srt/models/qwen2.py"
+      }
+    ],
+    "decision": "native_architecture_evidence_found",
+    "evidence_scope": "partial_native_entryclass_metadata_only",
+    "evidence_sha256": "ad5322c060fdd318a92f53cdce8aca7504c7d96199b4f318d9cd5175ecbe341c",
+    "model_config_sha256": "431df56e4fab4c4e6cbb83ba2bc372e6ac3b96e8eb15fb384d7d4fd36853b8c7",
+    "review_flags": {
+      "auto_map_declared": false,
+      "quantization_declared": false
+    },
+    "schema": "deepthan0ssnap.archmatch.v1",
+    "sglang_release": "v0.5.9"
+  },
+  "candidate_lock": {
+    "evidence_sha256": "ad5322c060fdd318a92f53cdce8aca7504c7d96199b4f318d9cd5175ecbe341c",
+    "files_sha256": {
+      "a.safetensors": "4027f22637cf3e272462aed8e27859f316852c6db799d0261bbdd61dedd15f76",
+      "b.safetensors": "1acad3e2506d43834fc63418aadc6dc01f21b3718040ff30bee33b8a33a7f40c",
+      "config.json": "431df56e4fab4c4e6cbb83ba2bc372e6ac3b96e8eb15fb384d7d4fd36853b8c7",
+      "index.json": "4c8201d631389be34ef2886c99d0a28cb3113b0191898951db8dff1f97a17e62"
+    },
+    "format": "modelintake.artifact-lock.v1"
+  },
+  "index_findings": [],
+  "payload_bytes": 10,
+  "ready_for_handoff": true,
+  "reasons": [],
+  "tensors": 3
+}
