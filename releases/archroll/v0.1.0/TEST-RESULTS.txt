@@ -1,0 +1,12 @@
+test_absent_requirement_invalid (test_archroll.Review.test_absent_requirement_invalid) ... ok
+test_approved_same_snapshot_pass (test_archroll.Review.test_approved_same_snapshot_pass) ... ok
+test_bad_pin (test_archroll.Review.test_bad_pin) ... ok
+test_exact_models_required (test_archroll.Review.test_exact_models_required) ... ok
+test_real_cli (test_archroll.Review.test_real_cli) ... ok
+test_required_class_is_not_any_match (test_archroll.Review.test_required_class_is_not_any_match) ... ok
+test_two_independent_holds (test_archroll.Review.test_two_independent_holds) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.036s
+
+OK

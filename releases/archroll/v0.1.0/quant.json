@@ -1,0 +1,8 @@
+{
+  "architectures": [
+    "LlamaForCausalLM"
+  ],
+  "quantization_config": {
+    "fixture": true
+  }
+}

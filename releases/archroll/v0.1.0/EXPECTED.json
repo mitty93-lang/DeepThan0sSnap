@@ -1,0 +1,65 @@
+{
+  "evidence": [
+    {
+      "sha256": "f1e1e4e5cff25badf08e6c466a902ba2c88abb079311d477953c3276670bf4bf",
+      "version": "v0.5.9"
+    },
+    {
+      "sha256": "f3f80485c7260f9a79c893a755f75c05d87abf7dfd0db5750de14f50dbab9ef0",
+      "version": "v0.5.9"
+    }
+  ],
+  "models": [
+    {
+      "candidate_evidence": [
+        "LlamaForCausalLM"
+      ],
+      "candidate_supports": true,
+      "declared": [
+        "LlamaForCausalLM"
+      ],
+      "gained": [],
+      "holds": [
+        "special_configuration_requires_review"
+      ],
+      "id": "quant",
+      "lost": [],
+      "previous_evidence": [
+        "LlamaForCausalLM"
+      ],
+      "previously_supported": true,
+      "required": "LlamaForCausalLM",
+      "review_flags": {
+        "auto_map_declared": false,
+        "quantization_declared": true
+      }
+    },
+    {
+      "candidate_evidence": [],
+      "candidate_supports": false,
+      "declared": [
+        "Qwen2ForCausalLM"
+      ],
+      "gained": [],
+      "holds": [
+        "required_architecture_missing_from_candidate_evidence"
+      ],
+      "id": "text",
+      "lost": [
+        "Qwen2ForCausalLM"
+      ],
+      "previous_evidence": [
+        "Qwen2ForCausalLM"
+      ],
+      "previously_supported": true,
+      "required": "Qwen2ForCausalLM",
+      "review_flags": {
+        "auto_map_declared": false,
+        "quantization_declared": false
+      }
+    }
+  ],
+  "plan_sha256": "f6af216a3a128f12340d8dcb208b82ac748ca3813f1b8d5715e2299144a6a7a5",
+  "ready": false,
+  "schema": "deepthan0ssnap.arch-roll.v1"
+}

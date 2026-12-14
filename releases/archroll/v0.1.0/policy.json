@@ -1,0 +1,16 @@
+{
+  "baseline_sha256": "f1e1e4e5cff25badf08e6c466a902ba2c88abb079311d477953c3276670bf4bf",
+  "candidate_sha256": "f3f80485c7260f9a79c893a755f75c05d87abf7dfd0db5750de14f50dbab9ef0",
+  "models": {
+    "text": {
+      "sha256": "146889d2fdbb3bae5e01f12dafe5c8f9f76e792653d3a5c21f0dbd621e97c4c9",
+      "required_architecture": "Qwen2ForCausalLM",
+      "permit_review_flags": false
+    },
+    "quant": {
+      "sha256": "75de6f4c1a0d6c212bf54d70d547f6ddaf4cca8438f268907000b7263832165f",
+      "required_architecture": "LlamaForCausalLM",
+      "permit_review_flags": false
+    }
+  }
+}
