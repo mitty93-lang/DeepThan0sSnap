@@ -1,0 +1,27 @@
+{
+  "id": "notebookleaf",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-04-02",
+  "catalogue_title": "Desktop and local-file agent workflows",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "1d6daf2dcb6a0849578923124d73a960491b63c3",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1d6daf2dcb6a0849578923124d73a960491b63c3/releases/notebookleaf/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1d6daf2dcb6a0849578923124d73a960491b63c3/releases/notebookleaf/DeepThan0sSnap-notebookleaf-v0.1.0.zip",
+  "sha256": "5528e0979dc4c80a073d5e2140ab86b07ed6a6f6749f9bc9f9e6da7f3eae9f66",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Create a portable HTML reading copy of chosen notebook narrative cells without executing code or loading resources."
+  ],
+  "original_scheduled_slot": "2026-12-14T20:55:00Z",
+  "zip_bytes": 8156,
+  "embedded_checksums": 12,
+  "isolated_acceptance": {
+    "fixture": "Original illustrative archive workshop notebook.",
+    "result": "Independent HTML parser confirmed selected order, literal markup, inert links and code/output omitted.",
+    "negative": "Code-cell selection exits 2 without HTML.",
+    "output_sha256": {
+      "actual.html": "836b9bd36faa780607905d91bc288d5755e20a571fd851947425b1e6311c997b",
+      "negative.txt": "8c58c2ac94825c5c486445c7997ecdfbcd7d59e7514737b9a426878c6e6d3d76"
+    }
+  }
+}

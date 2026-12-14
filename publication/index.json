@@ -1335,6 +1335,21 @@
       "verified_workflows": [
         "Search a saved research packet and follow one annotated local reference hop to produce exact, cited paragraphs."
       ]
+    },
+    {
+      "id": "notebookleaf",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-02",
+      "catalogue_title": "Desktop and local-file agent workflows",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "1d6daf2dcb6a0849578923124d73a960491b63c3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1d6daf2dcb6a0849578923124d73a960491b63c3/releases/notebookleaf/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1d6daf2dcb6a0849578923124d73a960491b63c3/releases/notebookleaf/DeepThan0sSnap-notebookleaf-v0.1.0.zip",
+      "sha256": "5528e0979dc4c80a073d5e2140ab86b07ed6a6f6749f9bc9f9e6da7f3eae9f66",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Create a portable HTML reading copy of chosen notebook narrative cells without executing code or loading resources."
+      ]
     }
   ]
 }
