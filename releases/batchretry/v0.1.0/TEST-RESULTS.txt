@@ -1,0 +1,11 @@
+test_approval_and_drift (test_batchretry.Checks.test_approval_and_drift) ... ok
+test_cap (test_batchretry.Checks.test_cap) ... ok
+test_cli_default (test_batchretry.Checks.test_cli_default) ... ok
+test_foreign_and_duplicate (test_batchretry.Checks.test_foreign_and_duplicate) ... ok
+test_subset_and_receipt (test_batchretry.Checks.test_subset_and_receipt) ... ok
+test_unlisted_failure_not_eligible (test_batchretry.Checks.test_unlisted_failure_not_eligible) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.164s
+
+OK

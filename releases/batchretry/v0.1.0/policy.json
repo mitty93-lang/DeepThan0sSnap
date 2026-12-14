@@ -1,0 +1,1 @@
+{"input":"input.jsonl","key":"item_id","outputs":[{"kind":"prediction","file":"predictions.jsonl"},{"kind":"failure","file":"failures.jsonl"}],"retry_codes":[3],"include_missing":true,"max_retry":2}

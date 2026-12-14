@@ -1,0 +1,36 @@
+{
+  "schema": "deepthan0ssnap.batchretry.v1",
+  "policy_sha256": "2a3fac76d1a744ea48fff5c8d77599058dc782700a526bbb63f5621dad83aa17",
+  "input_sha256": "783bd6b86e637281b046f496f08d951d8a265705fc5c79ed3e0cd3c14c61bf6f",
+  "output_shards": [
+    {
+      "kind": "prediction",
+      "sha256": "a7eb549cc56481de58033b2b97436dc2f9dfb9423b8ac665f8e1de9dba02e1ac"
+    },
+    {
+      "kind": "failure",
+      "sha256": "db4ce47aeca9d8e3781d8b719fc6f109542e031c484cae17c82fa1ab6085441d"
+    }
+  ],
+  "counts": {
+    "failed": 1,
+    "missing": 1,
+    "predicted": 2
+  },
+  "eligible_count": 2,
+  "review_required": [],
+  "entries": [
+    {
+      "source_line": 2,
+      "key_sha256": "38e452b56a63d9b5f397354cbd207b0e548ef8e4f49729a6f6dd8d6a9a57ab23",
+      "reason": "failed",
+      "line_sha256": "37526be77cf6dae842960cc1047d2a94026eb8eb8651c598a713d16f4fb26ebd"
+    },
+    {
+      "source_line": 3,
+      "key_sha256": "ea78c003ee5891498f3c40d2dc20aab6016711b05bd70c1e636566cd96daf10a",
+      "reason": "missing",
+      "line_sha256": "13bd775e7df071f7ec60337878e541327e985c8c9bf34cdedfdab852701720ad"
+    }
+  ]
+}
