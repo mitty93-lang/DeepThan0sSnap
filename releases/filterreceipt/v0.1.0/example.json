@@ -1,1 +1,0 @@
-{"http_status":200,"body":{"prompt_filter_results":[{"prompt_index":0,"content_filter_results":{"violence":{"filtered":false,"severity":"safe"}}}],"choices":[{"index":0,"finish_reason":"content_filter","message":{"content":"local private placeholder"},"content_filter_results":{"violence":{"filtered":true,"severity":"medium"}}}]}}

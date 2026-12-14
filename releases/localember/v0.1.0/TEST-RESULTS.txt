@@ -1,6 +1,0 @@
-LocalEmber v0.1.0 · DeepThan0sSnap DS-CAP-07-01
-Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
-
-Qualified pinned Apache-2.0 SmolLM2-135M-Instruct ONNX CPU weights, loading 137,147,981 bytes of graph and 2,104,556 bytes of tokenizer. SHA-256 verified before ONNX loads. The CPU workflow preserved single-vs-batch outputs and charged no hosted inference.
-Tests: 11 cases total with LOCALEMBER_MODEL, including three actual graph inferences through CLI and HTTP. Checks also cover malformed inputs, duplicate fields, invalid local model files, bounded JSON, absent routes, Origin and host rules, and non-loopback binding denial.
-Three observed cold runtime initializations: 2754.1, 2579.2, 1029.0 ms (median 2579.2 ms). Three warmed sequential two-prompt operations: 1475.4, 1502.9, 1466.3 ms (median 1475.4 ms), 28 generated tokens across both prompts. Time observations are for the tested Linux x86-64 host with 2 ORT threads. Benchmark includes full observed outputs and versions.

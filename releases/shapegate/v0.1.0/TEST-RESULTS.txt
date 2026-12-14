@@ -1,5 +1,0 @@
-ShapeGate v0.1.0 qualification
-Python 3.12, dependencies identical to requirements.txt.
-14 tests passed. CLI acceptance, invalid batch exit code, stdin, SHA-256,
-local and unresolved references, recursive schema rejection, format checks,
-duplicate keys, size bounds, escaped pointers, and capped redacted reports.

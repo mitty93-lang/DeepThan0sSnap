@@ -1,9 +1,0 @@
-{
-  "id":"version-route",
-  "version":"0.1.0",
-  "catalogue_id":"DS-CAP-01-05",
-  "catalogue_title":"Model identifier and lifecycle mapping",
-  "attribution":"Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
-  "license":"MIT",
-  "runtime":"Python 3.11+ standard library"
-}

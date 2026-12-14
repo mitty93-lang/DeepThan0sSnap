@@ -1,9 +1,0 @@
-{
- "availability":[{"reviewer":"R1","start":"2027-02-08T10:00:00Z","end":"2027-02-08T12:00:00Z"}],
- "appointments":[
-  {"id":"long","reviewer":"R1","start":"2027-02-08T10:00:00Z","end":"2027-02-08T12:00:00Z","priority":7},
-  {"id":"notes","reviewer":"R1","start":"2027-02-08T10:00:00Z","end":"2027-02-08T11:00:00Z","priority":4},
-  {"id":"sample","reviewer":"R1","start":"2027-02-08T11:00:00Z","end":"2027-02-08T12:00:00Z","priority":6},
-  {"id":"after","reviewer":"R1","start":"2027-02-08T12:00:00Z","end":"2027-02-08T13:00:00Z","priority":5}
- ]
-}

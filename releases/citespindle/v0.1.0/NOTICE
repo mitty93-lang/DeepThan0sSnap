@@ -1,5 +1,0 @@
-DeepThan0sSnap CiteSpindle v0.1.0.
-Catalogue DS-CAP-05-02, Multi-step search, page fetch and URL reading.
-Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
-Original engineering assistance: Clue (ChatGPT).
-The package uses the public MediaWiki REST API and includes no bundled third-party article text. Live excerpts retain English Wikipedia contributors attribution, exact revision links and the license declared by Wikimedia. Upstream services are not part of this MIT release.

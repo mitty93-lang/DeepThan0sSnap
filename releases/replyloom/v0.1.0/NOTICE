@@ -1,5 +1,0 @@
-DeepThan0sSnap ReplyLoom v0.1.0
-Catalogue DS-CAP-03-02, Anthropic Messages API compatibility.
-Creator: Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
-Original engineering assistance: Clue (ChatGPT). Adapted local runtime lifecycle from DeepThan0sSnap ChromaLens (MIT).
-The optional integration test uses the Anthropic Python SDK (MIT). The runtime is llama.cpp (MIT) and the pinned SmolLM2-135M-Instruct checkpoint is Apache-2.0, Hugging Face TB with GGUF quantization by bartowski. Runtime, model weights and SDK are not redistributed. No hosted provider or account is used.

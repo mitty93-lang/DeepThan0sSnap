@@ -1,1 +1,0 @@
-13 Python 3.12 tests verify all standalone meters and the actual command-line workflow. The suite checks overlapping tariffs, dated revision cutover, metering units, exact aggregate rounding, failed request exclusion, omitted zero lines, statement mismatches and malformed inputs. Sample result matched the example statement.

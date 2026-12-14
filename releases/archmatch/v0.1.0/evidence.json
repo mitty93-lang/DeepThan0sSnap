@@ -1,7 +1,0 @@
-{
-  "release":"v0.5.9",
-  "modules":{
-    "llama.py":["LlamaForCausalLM","Phi3ForCausalLM","InternLM3ForCausalLM","IQuestCoderForCausalLM"],
-    "qwen2.py":["Qwen2ForCausalLM"]
-  }
-}

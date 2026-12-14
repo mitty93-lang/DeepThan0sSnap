@@ -1,5 +1,5 @@
 {
-  "version": "0.1.44",
+  "version": "0.1.52",
   "source_snapshot": "releases/intake/v0.1.0/snapshot-v1.0.0.json",
   "records": [
     {
@@ -747,6 +747,134 @@
       "verified_workflows": [
         "Pin saved research packet bytes, exact UTF-8 quote ranges and recorded parent revisions.",
         "Verify quote, parent and packet integrity without repeating excerpt text or fetching URLs."
+      ]
+    },
+    {
+      "id": "tensormanifest",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-04",
+      "catalogue_title": "Open-weight model distribution",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de/releases/tensormanifest/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de/releases/tensormanifest/DeepThan0sSnap-tensormanifest-v0.1.0.zip",
+      "sha256": "6468bb87e30682ac5eeef0f23a04ebb4c34057011747e106ccb5f33c00164bdb",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Reconcile declared tensor shapes, indexed data ranges and checkpoint shard roster offline.",
+        "Identify unexpected or missing tensors and optional declared byte totals; optionally stream shard SHA-256 without interpreting tensor values."
+      ]
+    },
+    {
+      "id": "cachepair",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-01",
+      "catalogue_title": "Token, cache and time-of-day pricing",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "1fc88faa84020268ce98b46e2d5ab5580b2d00ca",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1fc88faa84020268ce98b46e2d5ab5580b2d00ca/releases/cachepair/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1fc88faa84020268ce98b46e2d5ab5580b2d00ca/releases/cachepair/DeepThan0sSnap-cachepair-v0.1.0.zip",
+      "sha256": "9ca5087a647379d9dd66c0df4627d3fe0c094262ef84d585acdfe055dbf1d2b4",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Pair recorded DeepSeek-format cache meters by declared request and exact model, revision and route.",
+        "Compare weighted cache hit rates and disclose missing, incomplete and inconsistent pairs without printing prompt content."
+      ]
+    },
+    {
+      "id": "threadpocket",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-02-01",
+      "catalogue_title": "Consumer chat across web and mobile",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "96e568572be75efd84251c37c8eafce465ce7c23",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/96e568572be75efd84251c37c8eafce465ce7c23/releases/threadpocket/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/96e568572be75efd84251c37c8eafce465ce7c23/releases/threadpocket/DeepThan0sSnap-threadpocket-v0.1.0.zip",
+      "sha256": "8e8602bb920d98002a99c794730cc4bb41e2b89d79512362ac83c90e06367a56",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Export operator-supplied consumer-chat records as inert readable HTML or plain text.",
+        "Omit explicit exchanges, retain their original numbering in the included remainder, and encode markup-looking text literally."
+      ]
+    },
+    {
+      "id": "reviewwindow",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-04",
+      "catalogue_title": "Experimental scheduling, teams, voice and approval",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e/releases/reviewwindow/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e/releases/reviewwindow/DeepThan0sSnap-reviewwindow-v0.1.0.zip",
+      "sha256": "9f2ee0c27eb439fe06efd85af3db6b5c8f8c17c7fe4acf58182a6282c29a32b3",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Select maximum-priority fixed review candidates inside declared reviewer availability.",
+        "Report excluded windows, their conflicts and lack of available time without booking anything."
+      ]
+    },
+    {
+      "id": "messagespool",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-02",
+      "catalogue_title": "Anthropic Messages API compatibility",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a443bfd1e97b804e2faa0b7ff756c16c46667092",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a443bfd1e97b804e2faa0b7ff756c16c46667092/releases/messagespool/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a443bfd1e97b804e2faa0b7ff756c16c46667092/releases/messagespool/DeepThan0sSnap-messagespool-v0.1.0.zip",
+      "sha256": "9a46f74dffd7f33878275e2fcc9ca554f1481f19094703668f48f6a4e41e90c3",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Validate complete text-only Messages event captures with ordered block and message boundaries.",
+        "Reconstruct exact text digests and report cumulative usage without exposing text by default."
+      ]
+    },
+    {
+      "id": "promptparity",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-04",
+      "catalogue_title": "Prompt encoding and model-specific runtime recipes",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "bfda5f8fab857d83b1ddf258febc1a78c437775d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/bfda5f8fab857d83b1ddf258febc1a78c437775d/releases/promptparity/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bfda5f8fab857d83b1ddf258febc1a78c437775d/releases/promptparity/DeepThan0sSnap-promptparity-v0.1.0.zip",
+      "sha256": "632b37297dc3386da6864ececa6e14e229acbd2c7e7b8c92ed36c899dc2176ed",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Validate RecipeCheck-style capture integrity and compare declared tokenizer revision and budgets.",
+        "Locate the exact differing token span and preserve private prompt/token contents in the output."
+      ]
+    },
+    {
+      "id": "panelmap",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f3989f71d5f9b15ecffbf9768b29ba6408da6151",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f3989f71d5f9b15ecffbf9768b29ba6408da6151/releases/panelmap/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3989f71d5f9b15ecffbf9768b29ba6408da6151/releases/panelmap/DeepThan0sSnap-panelmap-v0.1.0.zip",
+      "sha256": "0edb4b8bf053fdbafec80ee964cef7d8c130b4022e3918776afcda7d0a4595f6",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Compose up to four local images into labeled comparison panels, honoring orientation and aspect ratio.",
+        "Report exact panel coordinates and source/output hashes; independently decode rendered output pixels."
+      ]
+    },
+    {
+      "id": "draftmerge",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-02",
+      "catalogue_title": "Desktop and local-file agent workflows",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "0ecf63932092c1a025863fca90bfbf889be7b07b",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0ecf63932092c1a025863fca90bfbf889be7b07b/releases/draftmerge/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0ecf63932092c1a025863fca90bfbf889be7b07b/releases/draftmerge/DeepThan0sSnap-draftmerge-v0.1.0.zip",
+      "sha256": "729ddde36a784e871c0608fcec7484678b442cf82066448f321c70bd3652fc49",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Merge disjoint reviewed and parallel local line edits into a separate text copy.",
+        "Surface competing changes and repeated context without overwriting prior documents or disclosing text in the receipt."
       ]
     }
   ]

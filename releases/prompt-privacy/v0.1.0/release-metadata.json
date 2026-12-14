@@ -1,9 +1,0 @@
-{
-  "id": "prompt-privacy",
-  "version": "0.1.0",
-  "catalogue_id": "DS-CAP-05-04",
-  "catalogue_title": "Model safety checks",
-  "license": "MIT",
-  "runtime": "Python 3.11+ standard library",
-  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC"
-}

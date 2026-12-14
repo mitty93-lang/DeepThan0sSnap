@@ -1,7 +1,0 @@
-{
-  "teams":[{"id":"editorial","operators":["casey","lena"],"reviewers":["pat"]}],
-  "tasks":[
-    {"id":"collect","team":"editorial","operator":"casey","label":"Collect progress notes","start":"2026-12-13T13:00:00Z","every_minutes":60,"count":2,"dependencies":[]},
-    {"id":"review","team":"editorial","operator":"lena","label":"Review notes for clarity","start":"2026-12-13T13:10:00Z","every_minutes":60,"count":2,"dependencies":["collect"]}
-  ]
-}

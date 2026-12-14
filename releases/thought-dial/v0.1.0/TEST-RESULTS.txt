@@ -1,9 +1,0 @@
-test_real_pinned_modes (test_thinking.RealModes.test_real_pinned_modes) ... ok
-test_presets_and_custom_budget (test_thinking.ReasoningControl.test_presets_and_custom_budget) ... ok
-test_prevents_serialization_of_reasoning_payload (test_thinking.ReasoningControl.test_prevents_serialization_of_reasoning_payload) ... ok
-test_prompt_limit_and_digest (test_thinking.ReasoningControl.test_prompt_limit_and_digest) ... ok
-
-----------------------------------------------------------------------
-Ran 4 tests in 15.398s
-
-OK

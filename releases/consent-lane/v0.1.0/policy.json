@@ -1,1 +1,0 @@
-{"id":"example-policy","routes":[{"id":"chat-app","eligible_types":["prompt","feedback"],"retention_days":30},{"id":"api","eligible_types":[],"retention_days":7}]}

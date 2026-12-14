@@ -1,7 +1,0 @@
-{
-  "provider": "example-cloud",
-  "product": "model-flash",
-  "deployment": "service-docs-07",
-  "endpoint": "https://tenant.example.invalid/models/service-docs-07",
-  "selected_region": "eu-example-1"
-}

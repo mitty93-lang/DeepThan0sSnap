@@ -1,5 +1,0 @@
-{
-  "model":"example/review-demo",
-  "policy":{"priority":["alpha","beta/fast","gamma","delta","epsilon"],"blocked":["gamma"],"parameters":["response_format","temperature"],"prohibit_fallback":true},
-  "candidates":[{"provider":"alpha","supports":["temperature"]},{"provider":"beta/fast","supports":["temperature","response_format"]},{"provider":"gamma","supports":["response_format","temperature"]},{"provider":"epsilon","supports":["response_format","temperature"]}]
-}

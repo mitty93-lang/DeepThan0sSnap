@@ -1,9 +1,0 @@
-{
-  "id":"textdock",
-  "version":"0.1.0",
-  "catalogue_id":"DS-CAP-03-01",
-  "catalogue_title":"OpenAI-format chat and Responses APIs",
-  "attribution":"Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
-  "license":"MIT",
-  "runtime":"Python 3.11+ with pinned external Linux CPU model and inference runtime"
-}

@@ -1,7 +1,0 @@
-{
-  "bomFormat":"CycloneDX",
-  "specVersion":"1.5",
-  "version":1,
-  "metadata":{"component":{"type":"application","name":"PanelQuilt","version":"0.1.0","licenses":[{"license":{"id":"MIT"}}]}},
-  "components":[{"type":"platform","name":"Python","version":"3.12","externalReferences":[{"type":"website","url":"https://www.python.org/"}]}]
-}

@@ -1,3 +1,0 @@
-TokenMeter v0.1.0
-13 Node test cases cover tariff and event validation, time-band boundaries, timezone conversion, declared holidays, revision boundaries, provenance, and exact aggregate rounding.
-Sample estimated total: USD 0.065000.

@@ -1,1 +1,0 @@
-12 tests passed with Python 3.12. Qualification covered opt-in, exact withdrawal and expiry boundaries, regrant and repeated-grant handling, route separation, invalid inputs, a real current-file export and historical no-export CLI behavior. Fixtures contain benign example text only.

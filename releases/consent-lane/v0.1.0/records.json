@@ -1,6 +1,0 @@
-[
-  {"id":"record-a","subject":"A","route":"chat-app","kind":"prompt","created_at":"2026-12-12T12:00:00Z","text":"Give a brief example of erosion."},
-  {"id":"record-b","subject":"B","route":"chat-app","kind":"prompt","created_at":"2026-12-12T12:00:00Z","text":"Explain how seawater freezes."},
-  {"id":"record-c","subject":"A","route":"api","kind":"feedback","created_at":"2026-12-12T12:00:00Z","text":"The example was clear."},
-  {"id":"record-d","subject":"A","route":"chat-app","kind":"prompt","created_at":"2026-12-11T12:00:00Z","text":"What are clouds made of?"}
-]

@@ -1,5 +1,0 @@
-LocalEmber v0.1.0, DeepThan0sSnap DS-CAP-07-01.
-Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
-Original software under MIT; see LICENSE.
-Model and tokenizer not redistributed: SmolLM2-135M-Instruct by Hugging Face, Apache-2.0.
-ONNX Runtime and Hugging Face Tokenizers are separate dependencies. Their licenses are not changed by this package.

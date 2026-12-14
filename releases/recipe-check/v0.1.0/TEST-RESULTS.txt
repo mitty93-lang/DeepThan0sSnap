@@ -1,2 +1,0 @@
-13 tests passed with Python 3.12 and tokenizers 0.22.2. Four ordinary chat prompts matched text and token IDs using the pinned upstream encoder. Qualification also verified the real command-line budget boundary, tokenizer checksum, exact completion handling, reserved marker rejection, and malformed message ordering.
-Audited upstream encoder SHA-256: 13231c592e958fb39e2af6001dae69d90e7a36b265702b9b390236fb387599e2.

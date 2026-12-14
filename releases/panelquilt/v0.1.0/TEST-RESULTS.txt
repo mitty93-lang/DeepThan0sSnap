@@ -1,2 +1,0 @@
-PanelQuilt v0.1.0, Python 3.12: 10 tests passed.
-Real subprocess tests exercised review, install, refusal to overwrite a trusted receipt, plan, and approved action on a local UTF-8 sample. Additional tests cover canonical pins, altered receipts, changed document/task/action, unsupported action, duplicate keys, unknown manifest fields, output sorting, Markdown code-fence exclusion and input bounds.

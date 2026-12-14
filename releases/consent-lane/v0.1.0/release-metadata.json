@@ -1,9 +1,0 @@
-{
-  "id":"consent-lane",
-  "version":"0.1.0",
-  "catalogue_id":"DS-CAP-08-03",
-  "catalogue_title":"Consumer-service data collection and model-improvement use",
-  "attribution":"Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC",
-  "license":"MIT",
-  "runtime":"Python 3.11+ standard library"
-}

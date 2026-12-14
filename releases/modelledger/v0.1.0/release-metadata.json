@@ -1,9 +1,0 @@
-{
-  "id": "modelledger",
-  "version": "0.1.0",
-  "catalogue_id": "DS-CAP-03-03",
-  "catalogue_title": "Model discovery and machine-readable metadata",
-  "coverage_state": "initial_functional_coverage",
-  "license": "MIT",
-  "attribution": "Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC"
-}
