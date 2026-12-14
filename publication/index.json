@@ -1034,6 +1034,22 @@
         "First phase passes through December 16 inclusive; next phase held because declared fallback approval expired",
         "Explicit approved renewal restores readiness in the offline demonstration; no endpoint contacts or routing changes"
       ]
+    },
+    {
+      "id": "captiondelivery",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3ee6e9f9816c8fe21922c6c08a718e48eee4e5d1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3ee6e9f9816c8fe21922c6c08a718e48eee4e5d1/releases/captiondelivery/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3ee6e9f9816c8fe21922c6c08a718e48eee4e5d1/releases/captiondelivery/DeepThan0sSnap-captiondelivery-v0.1.0.zip",
+      "sha256": "ba7deff1a5faca7a1255603e97d6c89a7b46137ea0c8baa0e614fa746a610104",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Previously verified CaptionAssembly speech pair passed both cues over 41,360 actual PCM frames at 16 kHz",
+        "Analytic negative example held the second cue for audio extent, reading rate and line length"
+      ]
     }
   ]
 }

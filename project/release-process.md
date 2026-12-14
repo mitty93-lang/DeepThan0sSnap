@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-08-04, Provider-specific processing region and data terms** (Verified inclusive expiry, insufficient fallback, duplicate route identity, pinned evidence failure and the exact offline CLI and ZIP.).
+Latest capability: **DS-CAP-05-05, Speech-to-text and text-to-speech APIs** (Verified archived original speech sample, signed-off receipt and duration, controlled mismatched evidence and monotonic timing, deterministic ZIP.).
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 

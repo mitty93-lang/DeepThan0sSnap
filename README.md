@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: RegionHandoff v0.1.0.** Read saved route declarations before a handoff and catch fallback approvals that will expire. [Quick start](releases/regionhandoff/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/34f9dcca93a3ff53ea2dabf97cb2b065fbd131fa/releases/regionhandoff/DeepThan0sSnap-regionhandoff-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.73.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: CaptionDelivery v0.1.0.** Bind the reviewed receipt and flag captions beyond their actual audio duration or reading limits. [Quick start](releases/captiondelivery/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3ee6e9f9816c8fe21922c6c08a718e48eee4e5d1/releases/captiondelivery/DeepThan0sSnap-captiondelivery-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.74.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-05: CaptionDelivery checks a saved audio and caption pair before handoff
+
+Verifies exact CaptionAssembly outputs, real PCM frame length and plain WebVTT timing, without exporting the supplied caption text. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3ee6e9f9816c8fe21922c6c08a718e48eee4e5d1/releases/captiondelivery/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3ee6e9f9816c8fe21922c6c08a718e48eee4e5d1/releases/captiondelivery/DeepThan0sSnap-captiondelivery-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.74.json).
 
 ## DS-CAP-08-04: RegionHandoff checks route approvals across a dated transition
 
