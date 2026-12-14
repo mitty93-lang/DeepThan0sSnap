@@ -14,7 +14,7 @@ DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-sourc
 
 ## DS-CAP-03-01: Compare saved client streaming fixtures
 
-StreamCompare brings together the validated OpenAI-format and Messages-compatible decoders, verifies expected text digests, and checks cross-client parity without printing text. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23/releases/streamcompare/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23/releases/streamcompare/DeepThan0sSnap-streamcompare-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.59.json).
+StreamCompare brings together the validated OpenAI-format and Messages-compatible decoders, verifies expected text digests, and checks cross-client parity without printing text. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23/releases/streamcompare/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23/releases/streamcompare/DeepThan0sSnap-streamcompare-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.59.json) · [Cycle receipt correction](publication/slot-correction-streamcompare-v0.1.0.json).
 
 ## DS-CAP-05-03: Review and export a batch of OCR tables
 

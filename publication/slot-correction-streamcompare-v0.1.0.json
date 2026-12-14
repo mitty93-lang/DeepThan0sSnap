@@ -1,0 +1,17 @@
+{
+  "schema": "deepthan0ssnap.publication.slot-correction.v1",
+  "release": "streamcompare",
+  "version": "0.1.0",
+  "original_receipt": "publication/release-DS-CAP-03-01-streamcompare-v0.1.0.json",
+  "supersession": {
+    "field": "original_scheduled_slot",
+    "previous_value": "2026-12-14T03:55:00Z",
+    "corrected_value": "2026-12-14T05:55:00Z"
+  },
+  "reason": "Regular 05:55 UTC run was confirmed and took priority while the initial branch write was in flight.",
+  "historical_slot_status": "pending",
+  "artifact_commit": "2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23",
+  "initial_integration": "f2ff6617c72612b0b2e0d7716ce6433561f7ba95",
+  "archive_sha256": "2d4cb5eb4ab747f3f7ddbd772cbf7fb8db16a8445a243c7d09455b70636633cf",
+  "archive_bytes": 13076
+}

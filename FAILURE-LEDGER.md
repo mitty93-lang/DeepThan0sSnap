@@ -33,3 +33,7 @@ The [numbered replies, gap ratings, and exact behavior annotations](https://gith
 ## 2026-12-13 — Addendum: previously omitted turns
 
 I checked whether earlier ledger entries had been removed and answered that question instead of addressing missing coverage. The two checks are different. I added 23 annotations to the previously published interaction record, preserving entries 1–29. The additions name deferrals, topic switches, overstatement of saved workflow instructions as implementation, answers to the wrong question, repeat refusals, and failure to give an immediate result where one was available. [Expanded 52-entry record](https://github.com/mitty93-lang/StackWeft/blob/b47917204e397165f4ffa03d15226add52c3b63b/publication/2026-12-13-mesh-discussion-assistant-record.md).
+
+## StreamCompare original slot correction
+
+I initially labelled the public StreamCompare v0.1.0 receipt against the 03:55 UTC catch-up queue. The regular 05:55 UTC run took priority while the branch write was in flight. The [append-only correction](publication/slot-correction-streamcompare-v0.1.0.json) records this release exclusively for the 05:55 UTC run. The 03:55 UTC catch-up remains open. The archive, digest, catalogue coverage, and original record are unchanged. Future writes check the assigned slot immediately before the branch update.
