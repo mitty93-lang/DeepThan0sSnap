@@ -1,0 +1,12 @@
+test_bad_utf8 (test_contextpack.Pack.test_bad_utf8) ... ok
+test_cli (test_contextpack.Pack.test_cli) ... ok
+test_empty (test_contextpack.Pack.test_empty) ... ok
+test_exact_roundtrip (test_contextpack.Pack.test_exact_roundtrip) ... ok
+test_newlines_retained (test_contextpack.Pack.test_newlines_retained) ... ok
+test_oversize (test_contextpack.Pack.test_oversize) ... ok
+test_square_fits_combines (test_contextpack.Pack.test_square_fits_combines) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.051s
+
+OK

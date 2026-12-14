@@ -1,0 +1,31 @@
+{
+  "byte_budget": 80,
+  "chunks": [
+    {
+      "byte_count": 65,
+      "end_byte": 65,
+      "index": 1,
+      "sha256": "b359609b971b06e40b931a9b9b24423748fae37c687e557a68134b0f2fff99b8",
+      "start_byte": 0,
+      "text": "Archive orientation\nThe café reading room has a desk for maps.\n\n"
+    },
+    {
+      "byte_count": 62,
+      "end_byte": 127,
+      "index": 2,
+      "sha256": "51a2020d3892b6673c5b23d34f6b23380b83b9578f84be397057383bdd7b46fb",
+      "start_byte": 65,
+      "text": "Request slips\nPut the collection name and date on each slip.\n\n"
+    },
+    {
+      "byte_count": 66,
+      "end_byte": 193,
+      "index": 3,
+      "sha256": "23b7ac26702a1f1245d414ee9f1d2086d0ee42feea56ff7e21314dd343edccbd",
+      "start_byte": 127,
+      "text": "Returning material\nReturn each folder to the desk before leaving.\n"
+    }
+  ],
+  "source_bytes": 193,
+  "source_sha256": "9c4af22f6ef1fe6e0aad90077024f964efd5f80e1d4c1f0a67e1dec99156d364"
+}
