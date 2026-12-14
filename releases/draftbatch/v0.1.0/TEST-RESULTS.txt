@@ -1,0 +1,11 @@
+test_bad_input_pin (test_draftbatch.DraftBatch.test_bad_input_pin) ... ok
+test_conflicted_batch_withholds_export (test_draftbatch.DraftBatch.test_conflicted_batch_withholds_export) ... ok
+test_handwritten_result (test_draftbatch.DraftBatch.test_handwritten_result) ... ok
+test_real_cli_no_overwrite (test_draftbatch.DraftBatch.test_real_cli_no_overwrite) ... ok
+test_traversal_and_case_collision_refused (test_draftbatch.DraftBatch.test_traversal_and_case_collision_refused) ... ok
+test_wrong_output_pin_refused (test_draftbatch.DraftBatch.test_wrong_output_pin_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.151s
+
+OK

@@ -1,0 +1,29 @@
+{
+  "all_clean": true,
+  "items": [
+    {
+      "base_sha256": "4777009a4b41fc8de3767b88100050fbd0440a5834718ddaaa881cf9695f76c5",
+      "clean_merge": true,
+      "conflicts": [],
+      "current_edit_count": 1,
+      "current_sha256": "5ea84073571b05d2b72fd48f1220a27980b66ef710c0a860a7131a85d939c29b",
+      "merged_sha256": "f6dddf4443ba71dde2fb4a9d1d86f0cb7641a316f6b00770550a7b1b3655ba4a",
+      "output": "agenda.md",
+      "reviewed_edit_count": 1,
+      "reviewed_sha256": "ec282a4c889f5de0478266f36d931ab83b7bd4592095ddc1374cfddc75da2ff4"
+    },
+    {
+      "base_sha256": "e7fece7606e2f710f7ebad9e469a5d2ccc5c9fb38cea9ce471d5928cf5fcd353",
+      "clean_merge": true,
+      "conflicts": [],
+      "current_edit_count": 1,
+      "current_sha256": "a136168db79ed181a395e2d65c6ed2da01f7b01d1ed18b6abfb48e38712dfacc",
+      "merged_sha256": "648247b229e2299957aaccb51259bfcf3024fc23c814651b7c9dd42b023872c1",
+      "output": "note.txt",
+      "reviewed_edit_count": 1,
+      "reviewed_sha256": "c02c475d7f42f0a9898814f2c36347da5d302e7ad1e0570a088ee8dc15c649af"
+    }
+  ],
+  "plan_sha256": "a49f40e5cc073d0221544f920ab8f2be50fd452005e1fad1331d516eb6d71fb3",
+  "schema": "deepthan0ssnap.draft-batch.v1"
+}
