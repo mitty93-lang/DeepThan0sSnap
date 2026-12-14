@@ -1,0 +1,19 @@
+{
+  "id": "tiergate",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-06-05",
+  "catalogue_title": "Fireworks serverless and dedicated inference",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "4ddf9872cbc660edcf03852bd4d945b9f1c45373",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4ddf9872cbc660edcf03852bd4d945b9f1c45373/releases/tiergate/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ddf9872cbc660edcf03852bd4d945b9f1c45373/releases/tiergate/DeepThan0sSnap-tiergate-v0.1.0.zip",
+  "sha256": "59a20c688e4f0abd42de6866593c6e793b8a637e555cbaa631b327787f992f2f",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Two complete saved cohorts expose distinct dedicated-arm shortfalls in failure and latency rules",
+    "Serverless passes both illustrative cohorts; no real provider benchmark or provider calls"
+  ],
+  "zip_bytes": 9877,
+  "original_scheduled_slot": "2026-12-14T10:25:00Z",
+  "embedded_checksums": 13
+}

@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: RegistryGuard v0.1.0.** Pin saved registry versions and catch lost compatible models or reduced redundancy before rollout. [Quick start](releases/registryguard/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b03a9b287f40900804118d3e17cf59ec8f94300b/releases/registryguard/DeepThan0sSnap-registryguard-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.71.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: TierGate v0.1.0.** Catch cohort-specific latency and failures before using captured evidence to support a rollout. [Quick start](releases/tiergate/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ddf9872cbc660edcf03852bd4d945b9f1c45373/releases/tiergate/DeepThan0sSnap-tiergate-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.72.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-06-05: TierGate checks saved serverless and dedicated inference trials by cohort
+
+TierGate checks independently pinned saved trial cohorts against explicit matched-sample, per-arm failure and p95 gates using TierCompare. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4ddf9872cbc660edcf03852bd4d945b9f1c45373/releases/tiergate/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ddf9872cbc660edcf03852bd4d945b9f1c45373/releases/tiergate/DeepThan0sSnap-tiergate-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.72.json).
 
 ## DS-CAP-03-03: RegistryGuard checks candidate registries for workload compatibility regressions
 
