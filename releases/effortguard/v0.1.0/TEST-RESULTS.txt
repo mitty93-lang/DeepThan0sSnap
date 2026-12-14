@@ -1,0 +1,12 @@
+test_cli (test_effortguard.Rules.test_cli) ... ok
+test_digest_mismatch_rejected (test_effortguard.Rules.test_digest_mismatch_rejected) ... ok
+test_distinct_issues_and_counts (test_effortguard.Rules.test_distinct_issues_and_counts) ... ok
+test_inclusive_headroom (test_effortguard.Rules.test_inclusive_headroom) ... ok
+test_invalid_policy_and_boolean (test_effortguard.Rules.test_invalid_policy_and_boolean) ... ok
+test_no_revision_fallback (test_effortguard.Rules.test_no_revision_fallback) ... ok
+test_short_headroom (test_effortguard.Rules.test_short_headroom) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.103s
+
+OK

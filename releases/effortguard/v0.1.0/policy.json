@@ -1,0 +1,1 @@
+{"profiles":[{"model":"lab-q","revision":"rev-a","mode":"brief","min_think":16,"max_think":48,"min_final":24,"max_output":96},{"model":"lab-q","revision":"rev-a","mode":"off","min_think":0,"max_think":0,"min_final":24,"max_output":96}]}

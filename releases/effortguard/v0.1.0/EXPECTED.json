@@ -1,0 +1,50 @@
+{
+  "disposition": "hold",
+  "held": 3,
+  "policy_sha256": "e012c74efa4b86a73f19b01883e061b5cceebe0a2ba1b05feacc977312759a84",
+  "requests": [
+    {
+      "allocated_final_headroom": 24,
+      "id": "boundary",
+      "issues": [],
+      "mode": "brief",
+      "model": "lab-q",
+      "revision": "rev-a",
+      "status": "pass"
+    },
+    {
+      "allocated_final_headroom": 23,
+      "id": "headroom-short",
+      "issues": [
+        "insufficient_final_headroom"
+      ],
+      "mode": "brief",
+      "model": "lab-q",
+      "revision": "rev-a",
+      "status": "hold"
+    },
+    {
+      "allocated_final_headroom": 96,
+      "id": "off-mode",
+      "issues": [
+        "thinking_outside_declared_range",
+        "output_above_declared_cap"
+      ],
+      "mode": "off",
+      "model": "lab-q",
+      "revision": "rev-a",
+      "status": "hold"
+    },
+    {
+      "allocated_final_headroom": 48,
+      "id": "revision-drift",
+      "issues": [
+        "undeclared_exact_profile"
+      ],
+      "mode": "brief",
+      "model": "lab-q",
+      "revision": "rev-b",
+      "status": "hold"
+    }
+  ]
+}
