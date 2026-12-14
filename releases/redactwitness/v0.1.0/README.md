@@ -1,0 +1,8 @@
+# RedactWitness v0.1.0
+Verify an already prepared redacted copy before handing it to a model workflow. Given a pinned source and previously reviewed redaction spans, RedactWitness checks that the saved output implements precisely those replacements and makes no other changes. The report contains counts and decisions only, not text, excerpts, offsets, hashes or identifiers of sensitive spans.
+
+**Catalogue:** DS-CAP-05-04, Model safety checks. This increment is an offline redaction evidence check. Unlike PromptPrivacy, it never classifies or edits text and it does not call a model or send files. Adam Joseph Rivers, CEO and Founder, Synthicsoft Labs LLC.
+
+Run `python redactwitness.py review.json original.txt candidate.txt` using Python 3.10+. An approved review JSON pins the original file by lowercase SHA-256 and lists nonempty, non-overlapping zero-based half-open Unicode code-point spans. Offsets use decoded UTF-8 without normalization or newline rewriting. Choose identifier, contact or note markers; the fixed replacements are shown in candidate.txt. Store source and review privately. Passing establishes equality against the declared review only; inputs omitted by the reviewer are not detected.
+
+Exit 0 exact reviewed candidate, 1 missing/extra/otherwise different changes, 2 invalid input or original digest mismatch. Example data is original illustrative text and an invalid example address. Tests compare an independently prepared candidate, unchanged sensitive field, unapproved edit, and source drift; the multilingual heading tests code-point handling. Verify `python -B -m unittest -v` and `sha256sum -c SHA256SUMS`; rebuild with `python package.py ../rebuilt.zip`.

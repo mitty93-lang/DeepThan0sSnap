@@ -1,0 +1,12 @@
+test_cli (test_redactwitness.Evidence.test_cli) ... ok
+test_independent_manual_candidate (test_redactwitness.Evidence.test_independent_manual_candidate) ... ok
+test_missing_approved_replacement (test_redactwitness.Evidence.test_missing_approved_replacement) ... ok
+test_no_leaks_or_unapproved_extra_change (test_redactwitness.Evidence.test_no_leaks_or_unapproved_extra_change) ... ok
+test_reject_bad_utf8 (test_redactwitness.Evidence.test_reject_bad_utf8) ... ok
+test_reject_overlap_and_bad_marker (test_redactwitness.Evidence.test_reject_overlap_and_bad_marker) ... ok
+test_source_drift_invalid (test_redactwitness.Evidence.test_source_drift_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.051s
+
+OK

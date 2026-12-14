@@ -1,0 +1,4 @@
+Résumé of field kit
+Reference: SAMPLE-42
+Coordinator: example@example.invalid
+Signed off for internal use.

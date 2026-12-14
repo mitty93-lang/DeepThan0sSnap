@@ -1,0 +1,17 @@
+{
+  "original_sha256": "938350275333c52ccadd8cad50e13b6c44954a6b2a09535a601fe55aa3e41d3d",
+  "spans": [
+    {
+      "id": "code",
+      "start": 31,
+      "end": 40,
+      "marker": "identifier"
+    },
+    {
+      "id": "contact",
+      "start": 54,
+      "end": 77,
+      "marker": "contact"
+    }
+  ]
+}
