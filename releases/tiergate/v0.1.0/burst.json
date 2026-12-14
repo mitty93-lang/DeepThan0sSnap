@@ -1,0 +1,54 @@
+{
+  "serverless": [
+    {
+      "case": "case-1",
+      "model_snapshot": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "request_hash": "1111111111111111111111111111111111111111111111111111111111111111",
+      "status": 200,
+      "elapsed_ms": 220,
+      "output_tokens": 22
+    },
+    {
+      "case": "case-2",
+      "model_snapshot": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "request_hash": "2222222222222222222222222222222222222222222222222222222222222222",
+      "status": 200,
+      "elapsed_ms": 320,
+      "output_tokens": 22
+    },
+    {
+      "case": "case-3",
+      "model_snapshot": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "request_hash": "3333333333333333333333333333333333333333333333333333333333333333",
+      "status": 200,
+      "elapsed_ms": 500,
+      "output_tokens": 22
+    }
+  ],
+  "dedicated": [
+    {
+      "case": "case-1",
+      "model_snapshot": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "request_hash": "1111111111111111111111111111111111111111111111111111111111111111",
+      "status": 200,
+      "elapsed_ms": 600,
+      "output_tokens": 22
+    },
+    {
+      "case": "case-2",
+      "model_snapshot": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "request_hash": "2222222222222222222222222222222222222222222222222222222222222222",
+      "status": 200,
+      "elapsed_ms": 240,
+      "output_tokens": 22
+    },
+    {
+      "case": "case-3",
+      "model_snapshot": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "request_hash": "3333333333333333333333333333333333333333333333333333333333333333",
+      "status": 200,
+      "elapsed_ms": 100,
+      "output_tokens": 22
+    }
+  ]
+}

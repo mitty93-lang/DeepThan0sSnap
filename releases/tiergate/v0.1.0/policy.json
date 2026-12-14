@@ -1,0 +1,30 @@
+{
+  "cohorts": [
+    {
+      "id": "standard",
+      "sha256": "8df76ef1243b55c82b7acb570d47b58937a2660eca5ecf0be8563fe2a8eb4fcf",
+      "min_pairs": 2,
+      "latency_ms": {
+        "serverless": 350,
+        "dedicated": 500
+      },
+      "max_fail_bps": {
+        "serverless": 0,
+        "dedicated": 3000
+      }
+    },
+    {
+      "id": "burst",
+      "sha256": "3cb726cb56143c839a76c121bc61b9438063957bac1fc0bee03e7c0fc989ab2d",
+      "min_pairs": 2,
+      "latency_ms": {
+        "serverless": 520,
+        "dedicated": 500
+      },
+      "max_fail_bps": {
+        "serverless": 0,
+        "dedicated": 0
+      }
+    }
+  ]
+}

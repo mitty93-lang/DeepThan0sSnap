@@ -1,0 +1,12 @@
+test_actual_two_distinct_cohorts (test_tiergate.GateTest.test_actual_two_distinct_cohorts) ... ok
+test_bad_digest (test_tiergate.GateTest.test_bad_digest) ... ok
+test_exact_boundary (test_tiergate.GateTest.test_exact_boundary) ... ok
+test_extra_and_missing_rejected (test_tiergate.GateTest.test_extra_and_missing_rejected) ... ok
+test_minimum_successes (test_tiergate.GateTest.test_minimum_successes) ... ok
+test_real_cli (test_tiergate.GateTest.test_real_cli) ... ok
+test_unpaired_capture_rejected (test_tiergate.GateTest.test_unpaired_capture_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.045s
+
+OK
