@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TierGate v0.1.0.** Catch cohort-specific latency and failures before using captured evidence to support a rollout. [Quick start](releases/tiergate/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ddf9872cbc660edcf03852bd4d945b9f1c45373/releases/tiergate/DeepThan0sSnap-tiergate-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.72.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: RegionHandoff v0.1.0.** Read saved route declarations before a handoff and catch fallback approvals that will expire. [Quick start](releases/regionhandoff/v0.1.0/README.md) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/34f9dcca93a3ff53ea2dabf97cb2b065fbd131fa/releases/regionhandoff/DeepThan0sSnap-regionhandoff-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.73.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-08-04: RegionHandoff checks route approvals across a dated transition
+
+Uses the existing RegionClasp approval checker on pinned primary and fallback records across contiguous dated phases without accessing providers. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/34f9dcca93a3ff53ea2dabf97cb2b065fbd131fa/releases/regionhandoff/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/34f9dcca93a3ff53ea2dabf97cb2b065fbd131fa/releases/regionhandoff/DeepThan0sSnap-regionhandoff-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.73.json).
 
 ## DS-CAP-06-05: TierGate checks saved serverless and dedicated inference trials by cohort
 

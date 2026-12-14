@@ -1018,6 +1018,22 @@
         "Two complete saved cohorts expose distinct dedicated-arm shortfalls in failure and latency rules",
         "Serverless passes both illustrative cohorts; no real provider benchmark or provider calls"
       ]
+    },
+    {
+      "id": "regionhandoff",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-04",
+      "catalogue_title": "Provider-specific processing region and data terms",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "34f9dcca93a3ff53ea2dabf97cb2b065fbd131fa",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/34f9dcca93a3ff53ea2dabf97cb2b065fbd131fa/releases/regionhandoff/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/34f9dcca93a3ff53ea2dabf97cb2b065fbd131fa/releases/regionhandoff/DeepThan0sSnap-regionhandoff-v0.1.0.zip",
+      "sha256": "c3770d263b75683da2a2f9ada35ba7ec288491520ad4ae6981fb803188bcd3de",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "First phase passes through December 16 inclusive; next phase held because declared fallback approval expired",
+        "Explicit approved renewal restores readiness in the offline demonstration; no endpoint contacts or routing changes"
+      ]
     }
   ]
 }

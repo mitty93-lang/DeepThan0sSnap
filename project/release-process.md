@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: **DS-CAP-06-05, Fireworks serverless and dedicated inference** (Verified exact CLI and reproducible ZIP plus wrong capture digests, mismatched paired cases and threshold roundoff boundaries.).
+Latest capability: **DS-CAP-08-04, Provider-specific processing region and data terms** (Verified inclusive expiry, insufficient fallback, duplicate route identity, pinned evidence failure and the exact offline CLI and ZIP.).
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 
