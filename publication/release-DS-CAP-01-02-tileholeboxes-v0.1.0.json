@@ -1,0 +1,16 @@
+{
+  "id": "tileholeboxes",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "736ae9ea10b9cef8de81b4f906d926e6ee97cbad",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/736ae9ea10b9cef8de81b4f906d926e6ee97cbad/releases/tileholeboxes/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/736ae9ea10b9cef8de81b4f906d926e6ee97cbad/releases/tileholeboxes/DeepThan0sSnap-tileholeboxes-v0.1.0.zip",
+  "sha256": "c289e9371bf085ac7ea3c9a73b0c5422d91e1aa399d2a840c15cff375c595272",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Locate four-connected gaps in a rectangular image coverage map."
+  ],
+  "archive_bytes": 7541
+}
