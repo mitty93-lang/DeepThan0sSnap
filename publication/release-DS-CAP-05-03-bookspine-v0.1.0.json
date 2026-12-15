@@ -1,0 +1,28 @@
+{
+  "id": "bookspine",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-03",
+  "catalogue_title": "File parsing and OCR",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "595aa435a54699c3577aa67edde22f19d8db4c4d",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/595aa435a54699c3577aa67edde22f19d8db4c4d/releases/bookspine/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/595aa435a54699c3577aa67edde22f19d8db4c4d/releases/bookspine/DeepThan0sSnap-bookspine-v0.1.0.zip",
+  "sha256": "157548480620e35d797e0072c02c5478a026a10b56763c8286481ecefd6092f1",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Export a local EPUB as a plain-text reading copy in declared linear spine order."
+  ],
+  "original_scheduled_slot": "2026-12-15T09:25:00Z",
+  "base_commit": "6d8ff6df12e285a9dd47dee7573dd03f0a19a279",
+  "zip_bytes": 8074,
+  "embedded_checksums": 7,
+  "isolated_acceptance": {
+    "fixture": "Original two-chapter EPUB with independent expected text, reversed archive order, and non-linear navigation.",
+    "result": "Two chapters exported in declared order and with exact Unicode text; script and non-linear navigation omitted.",
+    "negative": "Out-of-archive or remote links and DTD declarations exit 2 with no reading copy.",
+    "output_sha256": {
+      "reading.txt": "c81fa33e4927943dbafc8d15eb6ef649d3890f22d28f3ee00e78b3b2989eab09"
+    }
+  },
+  "remaining_coverage": "One-package UTF-8 EPUB XHTML only; no CSS rendering, DRM processing, executable content or remote calls."
+}

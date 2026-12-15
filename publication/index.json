@@ -1590,6 +1590,21 @@
       "verified_workflows": [
         "Measure per-channel PCM input levels and exact saturation ranges before offline speech processing."
       ]
+    },
+    {
+      "id": "bookspine",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "595aa435a54699c3577aa67edde22f19d8db4c4d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/595aa435a54699c3577aa67edde22f19d8db4c4d/releases/bookspine/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/595aa435a54699c3577aa67edde22f19d8db4c4d/releases/bookspine/DeepThan0sSnap-bookspine-v0.1.0.zip",
+      "sha256": "157548480620e35d797e0072c02c5478a026a10b56763c8286481ecefd6092f1",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Export a local EPUB as a plain-text reading copy in declared linear spine order."
+      ]
     }
   ]
 }
