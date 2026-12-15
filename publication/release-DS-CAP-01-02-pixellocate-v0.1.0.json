@@ -1,0 +1,30 @@
+{
+  "id": "pixellocate",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "3679c3fd56664dc717e5bc522d30058c70ba8687",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3679c3fd56664dc717e5bc522d30058c70ba8687/releases/pixellocate/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3679c3fd56664dc717e5bc522d30058c70ba8687/releases/pixellocate/DeepThan0sSnap-pixellocate-v0.1.0.zip",
+  "sha256": "b68070d77df01b2c7b1e76eac169972c66bf5e335c70ba4ca46c55675de7512e",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Map saved comparison-sheet answer boxes back to upright source pixels and export exact crops."
+  ],
+  "original_scheduled_slot": "2026-12-15T00:55:00Z",
+  "base_commit": "7dd5068a438607fa990f2443c0128086b3647708",
+  "zip_bytes": 11650,
+  "embedded_checksums": 16,
+  "isolated_acceptance": {
+    "fixture": "Original raster pair assembled by the immutable existing PanelMap implementation; human-authored saved answers.",
+    "result": "Two crops at source-resolution with 12705 pixel matches; A 147x75 and B 30x56.",
+    "negative": "A box crossing padding exits 2 and creates no output.",
+    "output_sha256": {
+      "receipt.json": "3b277a266b905aa347552bd016addfc88dc468d891639b9fe0270870e91fbcbe",
+      "tall-region.png": "d871e6fa2574371a390a337af9b60d7e9b9ff00eeb7884a8c29fe0b2745948a6",
+      "wide-region.png": "79aec05a0dbf0dd58f78c02c7322e95cdee7396be9ba0db5cb1e50746a712a80"
+    }
+  },
+  "remaining_coverage": "No inference, image interpretation, or model-specific coordinate convention guessing."
+}

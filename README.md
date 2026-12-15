@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: SilenceFold v0.1.0.** Shorten sustained quiet in offline PCM audio and map retained frames back to the exact original coordinates. [Quick start](releases/silencefold/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17694a28ef623a8a88d7b76aa1fe879908c763f3/releases/silencefold/DeepThan0sSnap-silencefold-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.100.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: PixelLocate v0.1.0.** Map saved comparison-sheet answer boxes back to upright source pixels and export exact crops. [Quick start](releases/pixellocate/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3679c3fd56664dc717e5bc522d30058c70ba8687/releases/pixellocate/DeepThan0sSnap-pixellocate-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.101.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-01-02: PixelLocate
+
+Map saved comparison-sheet answer boxes back to upright source pixels and export exact crops. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3679c3fd56664dc717e5bc522d30058c70ba8687/releases/pixellocate/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3679c3fd56664dc717e5bc522d30058c70ba8687/releases/pixellocate/DeepThan0sSnap-pixellocate-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.101.json).
 
 ## DS-CAP-05-05: SilenceFold
 
