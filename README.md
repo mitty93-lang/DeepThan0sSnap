@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ThreadBranch v0.1.0.** Recover the exact selected conversation branch from a saved mapping and export readable text or JSON. [Quick start](releases/threadbranch/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/DeepThan0sSnap-threadbranch-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.104.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: PageSearch v0.1.0.** Search indexed text from explicitly selected local HTML pages and return BM25-ranked excerpts. [Quick start](releases/pagesearch/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8a15a217ee5216ab85f89e88b90c88c7db7c261a/releases/pagesearch/DeepThan0sSnap-pagesearch-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.105.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-01: PageSearch
+
+Search indexed text from explicitly selected local HTML pages and return BM25-ranked excerpts. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/8a15a217ee5216ab85f89e88b90c88c7db7c261a/releases/pagesearch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8a15a217ee5216ab85f89e88b90c88c7db7c261a/releases/pagesearch/DeepThan0sSnap-pagesearch-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.105.json).
 
 ## DS-CAP-02-01: ThreadBranch
 

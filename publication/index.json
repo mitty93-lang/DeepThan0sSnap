@@ -1515,6 +1515,21 @@
       "verified_workflows": [
         "Merge supplied overlapping grayscale scanline fragments and identify uncovered pixels."
       ]
+    },
+    {
+      "id": "pagesearch",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-01",
+      "catalogue_title": "Web and image search",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "8a15a217ee5216ab85f89e88b90c88c7db7c261a",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/8a15a217ee5216ab85f89e88b90c88c7db7c261a/releases/pagesearch/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8a15a217ee5216ab85f89e88b90c88c7db7c261a/releases/pagesearch/DeepThan0sSnap-pagesearch-v0.1.0.zip",
+      "sha256": "7ff7f498dc9518917bc083e1bd3188d51cc05565afa4c40f47407a9695fd6ff3",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Search indexed text from explicitly selected local HTML pages and return BM25-ranked excerpts."
+      ]
     }
   ]
 }
