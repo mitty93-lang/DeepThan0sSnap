@@ -1,0 +1,25 @@
+{
+  "boxes": [
+    {
+      "edges_ppm": [
+        0,
+        400000,
+        400000,
+        600000
+      ],
+      "id": "wide-region"
+    },
+    {
+      "edges_ppm": [
+        650000,
+        400000,
+        750000,
+        700000
+      ],
+      "id": "tall-region"
+    }
+  ],
+  "layout_sha256": "3eed90fad74dabbf06bb97230067ef137c07e078dae91328c82fe0061f29c061",
+  "schema": "deepthan0ssnap.pixellocate.answers.v1",
+  "sheet_sha256": "d5a8ebdb70ab0cdab3efafa4f8b5af2355726ad7ec296154b92d5c0de920f806"
+}
