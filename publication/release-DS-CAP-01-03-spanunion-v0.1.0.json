@@ -1,0 +1,29 @@
+{
+  "id": "spanunion",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-03",
+  "catalogue_title": "Long-context inference",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "b10fa8e1a60fc93385a650826d8bff0e78245cf3",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b10fa8e1a60fc93385a650826d8bff0e78245cf3/releases/spanunion/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b10fa8e1a60fc93385a650826d8bff0e78245cf3/releases/spanunion/DeepThan0sSnap-spanunion-v0.1.0.zip",
+  "sha256": "3e4adeb3f287f5fac6821438b707f5cedb0c4453d9c83eccac5751048c6b7f3a",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Consolidate overlapping UTF-8 source ranges into exact shared context and recover any requested excerpt."
+  ],
+  "original_scheduled_slot": "2026-12-15T09:55:00Z",
+  "base_commit": "82ce846b2412d1233df96831ce407040723750da",
+  "zip_bytes": 6147,
+  "embedded_checksums": 7,
+  "isolated_acceptance": {
+    "fixture": "Original accented UTF-8 notes with an independent manual byte count and an exact source slice oracle.",
+    "result": "Four requested slices total 87 bytes; one merged context block stores 45 source bytes; exact reconstruction of every request.",
+    "negative": "Bad source hash, traversal, split UTF-8 and changed bundle exit 2 without output.",
+    "output_sha256": {
+      "bundle.json": "bfddb9a73830f3d1dfecafcb4a2d807b81ba1a5c931fa1b8af1eedae69cc6e2e",
+      "west.txt": "183c52106d961484be0f106da241afaab3e0a332d7b511e80c4099b5d444bcf0"
+    }
+  },
+  "remaining_coverage": "Offline context preparation only; no model inference, promise of token savings or remote calls."
+}

@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: BookSpine v0.1.0.** Export a local EPUB as a plain-text reading copy in declared linear spine order. [Quick start](releases/bookspine/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/595aa435a54699c3577aa67edde22f19d8db4c4d/releases/bookspine/DeepThan0sSnap-bookspine-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.110.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: SpanUnion v0.1.0.** Consolidate overlapping UTF-8 source ranges into exact shared context and recover any requested excerpt. [Quick start](releases/spanunion/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b10fa8e1a60fc93385a650826d8bff0e78245cf3/releases/spanunion/DeepThan0sSnap-spanunion-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.111.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-01-03: SpanUnion
+
+Consolidate overlapping UTF-8 source ranges into exact shared context and recover any requested excerpt. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b10fa8e1a60fc93385a650826d8bff0e78245cf3/releases/spanunion/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b10fa8e1a60fc93385a650826d8bff0e78245cf3/releases/spanunion/DeepThan0sSnap-spanunion-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.111.json).
 
 ## DS-CAP-05-03: BookSpine
 
