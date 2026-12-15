@@ -1,0 +1,29 @@
+{
+  "id": "callsplice",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-03-04",
+  "catalogue_title": "Structured output and function/tool calling",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "b8e02dd41781434a25cc1981a952428103145ba4",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b8e02dd41781434a25cc1981a952428103145ba4/releases/callsplice/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b8e02dd41781434a25cc1981a952428103145ba4/releases/callsplice/DeepThan0sSnap-callsplice-v0.1.0.zip",
+  "sha256": "017cb5a33998086876d1e66c4b1b86b13c10b24ff479ea0bf4230c8d909b5658",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Reassemble interleaved structured tool-call arguments from a saved SSE stream and produce a nonexecuting review."
+  ],
+  "original_scheduled_slot": "2026-12-15T08:25:00Z",
+  "base_commit": "c0ec6022d1f18a23df1ee35d2bbbde7b06d53b7a",
+  "zip_bytes": 6339,
+  "embedded_checksums": 6,
+  "isolated_acceptance": {
+    "fixture": "Original benign Chat Completions protocol fixture with manually computed argument JSON and SHA-256.",
+    "result": "Two completed calls restored in declared index order; default receipt omits argument bodies.",
+    "negative": "Capture truncation, mixed identities, malformed and duplicate JSON arguments exit 2 with no receipt.",
+    "output_sha256": {
+      "receipt.json": "08fa15886c0938f67017bec5f0c5715474396218b2731242ea1053d22e7ede11",
+      "review.json": "a9a3a868f33b3df70e6d0dc63d5a25addff07a89a142686b217f2ba931fd3af5"
+    }
+  },
+  "remaining_coverage": "Offline Chat Completions delta review only; no model, tool execution, provider requests or Responses API decoding."
+}

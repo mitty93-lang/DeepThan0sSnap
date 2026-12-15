@@ -1560,6 +1560,21 @@
       "verified_workflows": [
         "Create a reproducible document handoff from explicitly listed local paths and verify their exact archived bytes."
       ]
+    },
+    {
+      "id": "callsplice",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-04",
+      "catalogue_title": "Structured output and function/tool calling",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "b8e02dd41781434a25cc1981a952428103145ba4",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b8e02dd41781434a25cc1981a952428103145ba4/releases/callsplice/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b8e02dd41781434a25cc1981a952428103145ba4/releases/callsplice/DeepThan0sSnap-callsplice-v0.1.0.zip",
+      "sha256": "017cb5a33998086876d1e66c4b1b86b13c10b24ff479ea0bf4230c8d909b5658",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Reassemble interleaved structured tool-call arguments from a saved SSE stream and produce a nonexecuting review."
+      ]
     }
   ]
 }
