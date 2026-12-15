@@ -1,0 +1,98 @@
+[
+  {
+    "id": "shape-1",
+    "file": "shape-1.png",
+    "sha256": "d82d41f996da62515fa12d1a2838ca7930f30324cd0477dea1dcc4875bbc8b7c",
+    "question": "Which shape is shown: circle, square, triangle, or rectangle? Answer with one word.",
+    "expected": "circle",
+    "kind": "shape"
+  },
+  {
+    "id": "shape-2",
+    "file": "shape-2.png",
+    "sha256": "ce27b4331a6011ecb1c81de94342152b1c85786af35c353acf9f6bac916193f0",
+    "question": "Which shape is shown: circle, square, triangle, or rectangle? Answer with one word.",
+    "expected": "square",
+    "kind": "shape"
+  },
+  {
+    "id": "shape-3",
+    "file": "shape-3.png",
+    "sha256": "f8296310aaec0323ad0eca75b5f3f865454ff4b3366a5aea11f2382b158616db",
+    "question": "Which shape is shown: circle, square, triangle, or rectangle? Answer with one word.",
+    "expected": "triangle",
+    "kind": "shape"
+  },
+  {
+    "id": "shape-4",
+    "file": "shape-4.png",
+    "sha256": "db4a24355118b5255211066dfe860ada1d7526cf1ebc8c811669cb2e619f0395",
+    "question": "Which shape is shown: circle, square, triangle, or rectangle? Answer with one word.",
+    "expected": "rectangle",
+    "kind": "shape"
+  },
+  {
+    "id": "count-1",
+    "file": "count-1.png",
+    "sha256": "769da186049fcf356cb3e498ffd811fb7b7346ec7f2a81d3bdccb40a0dab6312",
+    "question": "How many black dots are shown? Answer with a number only.",
+    "expected": "1",
+    "kind": "count"
+  },
+  {
+    "id": "count-2",
+    "file": "count-2.png",
+    "sha256": "b27a24a2902d4bb239ff072c8db6b357aff3ee6bf3f79a8bdf98caa220ad3e5b",
+    "question": "How many black dots are shown? Answer with a number only.",
+    "expected": "2",
+    "kind": "count"
+  },
+  {
+    "id": "count-3",
+    "file": "count-3.png",
+    "sha256": "0dd56af8498714107d1f99037fe0ebee2ed5792dc2382e0cb6364257386088bb",
+    "question": "How many black dots are shown? Answer with a number only.",
+    "expected": "3",
+    "kind": "count"
+  },
+  {
+    "id": "count-4",
+    "file": "count-4.png",
+    "sha256": "b563a9375cd944d9f713d94a74076601bc0552452b63aad9326758da9e5a1a80",
+    "question": "How many black dots are shown? Answer with a number only.",
+    "expected": "4",
+    "kind": "count"
+  },
+  {
+    "id": "text-1",
+    "file": "text-1.png",
+    "sha256": "d28c17b8da2726b80b73c248cc49e4e82327cdd68249abe9fdaec7c0b8b8927a",
+    "question": "Read the single printed word. Return the word only.",
+    "expected": "MOON",
+    "kind": "text"
+  },
+  {
+    "id": "text-2",
+    "file": "text-2.png",
+    "sha256": "1bd8ce4d04742d879aa17aa2edb749b862d1d592d402846ad337b0754873481e",
+    "question": "Read the single printed word. Return the word only.",
+    "expected": "TREE",
+    "kind": "text"
+  },
+  {
+    "id": "text-3",
+    "file": "text-3.png",
+    "sha256": "7350de301f5be24c2be745af77bce9cfea03a1dda8a2de6d9a77ac88675260cd",
+    "question": "Read the single printed word. Return the word only.",
+    "expected": "BOOK",
+    "kind": "text"
+  },
+  {
+    "id": "text-4",
+    "file": "text-4.png",
+    "sha256": "5a3bba0a3e65995b0328adc424adbaaec05bfb3e9bb50eb14d152c252d1dab6c",
+    "question": "Read the single printed word. Return the word only.",
+    "expected": "RAIN",
+    "kind": "text"
+  }
+]

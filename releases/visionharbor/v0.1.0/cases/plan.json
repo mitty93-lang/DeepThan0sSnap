@@ -1,0 +1,194 @@
+[
+  {
+    "id": "01-red",
+    "file": "01-red.png",
+    "sha256": "93ca4e4ca34a669e98c9e16396bd739043262e47a23cf64df9ae37062e4a6e70",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "red",
+    "pair": 1
+  },
+  {
+    "id": "01-blue",
+    "file": "01-blue.png",
+    "sha256": "a694eb74431b3154ee56abd55b7f9bdc4f9f6cc2c9f74af2f957ad2d3788f94f",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "blue",
+    "pair": 1
+  },
+  {
+    "id": "02-red",
+    "file": "02-red.png",
+    "sha256": "89eb810dacca809b24e6120160a925edb3b87a650b8c0fec045f978bd7ec759f",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "red",
+    "pair": 2
+  },
+  {
+    "id": "02-blue",
+    "file": "02-blue.png",
+    "sha256": "f6ec2972a1da9bef03d0692672f7435f95245ecd9e9ad74e62040c75268e1579",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "blue",
+    "pair": 2
+  },
+  {
+    "id": "03-red",
+    "file": "03-red.png",
+    "sha256": "8c2616653ff96609ddcbbc3b0c9bfaff80efd33beb207ea35299927eb3e0a59f",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "red",
+    "pair": 3
+  },
+  {
+    "id": "03-blue",
+    "file": "03-blue.png",
+    "sha256": "73f44f480983fd5072cd46fc23d64b623df98ece21fe163d7f456ed6817014cb",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "blue",
+    "pair": 3
+  },
+  {
+    "id": "04-red",
+    "file": "04-red.png",
+    "sha256": "bf67bf64bd0823a5145e2cfe65f2f90df1876a8e574f1d1d97ae0990ab09fcec",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "red",
+    "pair": 4
+  },
+  {
+    "id": "04-blue",
+    "file": "04-blue.png",
+    "sha256": "22158f90470c80ddffe983126d0658726473b67876265885672a542e17ce0871",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "blue",
+    "pair": 4
+  },
+  {
+    "id": "05-red",
+    "file": "05-red.png",
+    "sha256": "c8bfb018f0fd15552350602271d868091dd9e0047265bfb304a9546bf5cada92",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "red",
+    "pair": 5
+  },
+  {
+    "id": "05-blue",
+    "file": "05-blue.png",
+    "sha256": "10d265ba46b107635d8a8c668ae26f7aabf9629fd13ab602ad2d79e0d474a270",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "blue",
+    "pair": 5
+  },
+  {
+    "id": "06-red",
+    "file": "06-red.png",
+    "sha256": "bc588aaef1cd0fee77d0edba1af32cd1f7c63d585af526d8e784982cbe9f195c",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "red",
+    "pair": 6
+  },
+  {
+    "id": "06-blue",
+    "file": "06-blue.png",
+    "sha256": "79fd44d0dd1f9d56d124f1b46c8e6e4a1bf3db54c2da8f28c999114102743663",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "blue",
+    "pair": 6
+  },
+  {
+    "id": "07-red",
+    "file": "07-red.png",
+    "sha256": "209c8a7f90f8009206d78db635e9cf0db6e528cbf781e9406fb1043d2bc0f2b5",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "red",
+    "pair": 7
+  },
+  {
+    "id": "07-blue",
+    "file": "07-blue.png",
+    "sha256": "e99228fbd4ad096d0d8434485c010938a04ba7a4087289d0f807d8616771ff59",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "blue",
+    "pair": 7
+  },
+  {
+    "id": "08-red",
+    "file": "08-red.png",
+    "sha256": "612e6300246839232d6ba26bbd86523e11e9386a3d1abf21f1557f731af27b65",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "red",
+    "pair": 8
+  },
+  {
+    "id": "08-blue",
+    "file": "08-blue.png",
+    "sha256": "c49711ce9a2da475bc67eb649219fae36deda9d73187ea86eaa06570ae7148a2",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "blue",
+    "pair": 8
+  },
+  {
+    "id": "09-red",
+    "file": "09-red.png",
+    "sha256": "eb009e7bbd5ccb7b13bc62b7477c1932f08ff25c0cc96a1b7d39d31a5622ead7",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "red",
+    "pair": 9
+  },
+  {
+    "id": "09-blue",
+    "file": "09-blue.png",
+    "sha256": "a8e88aa12498b9c7896382ea5e65b111f97810061bd746c15f5e7739bc1760be",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "blue",
+    "pair": 9
+  },
+  {
+    "id": "10-red",
+    "file": "10-red.png",
+    "sha256": "38eae3037c16b7a0f8d944fa72e937248cc115544d9f4074c471f3d3ff25c4a5",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "red",
+    "pair": 10
+  },
+  {
+    "id": "10-blue",
+    "file": "10-blue.png",
+    "sha256": "60c51412de36810f358f6b409d713f5c049254a185b9fe1b38bcb24842d09674",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "blue",
+    "pair": 10
+  },
+  {
+    "id": "11-red",
+    "file": "11-red.png",
+    "sha256": "9ecc3e1ba292c5524f97725581ce12f4459ec36babd6361c98ec7fd0b37d33c5",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "red",
+    "pair": 11
+  },
+  {
+    "id": "11-blue",
+    "file": "11-blue.png",
+    "sha256": "317f1abda81927b78b8b711f958c8f1317ef819ae0f0209e48720c65ce4f44e0",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "blue",
+    "pair": 11
+  },
+  {
+    "id": "12-red",
+    "file": "12-red.png",
+    "sha256": "9d21f149eca9b1f94e9f563719b489366ac20df8884655dca512c3d2bc2cde11",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "red",
+    "pair": 12
+  },
+  {
+    "id": "12-blue",
+    "file": "12-blue.png",
+    "sha256": "b19c0c1646f67be2c6ca68c5fe9e882b7977692036a055c70e2f0ad5b630189a",
+    "question": "What color is the large shape? Answer with one word: red or blue.",
+    "expected": "blue",
+    "pair": 12
+  }
+]

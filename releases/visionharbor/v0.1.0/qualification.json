@@ -1,0 +1,69 @@
+{
+  "breadth": {
+    "exact": 7,
+    "groups": {
+      "count": {
+        "correct": 1,
+        "total": 4
+      },
+      "shape": {
+        "correct": 2,
+        "total": 4
+      },
+      "text": {
+        "correct": 4,
+        "total": 4
+      }
+    },
+    "p95_seconds": 3.622706,
+    "total": 12,
+    "wrong": [
+      "shape-2",
+      "shape-3",
+      "count-1",
+      "count-2",
+      "count-4"
+    ]
+  },
+  "browser_external_requests": 0,
+  "browser_multiturn": {
+    "1220": {
+      "calls": 6,
+      "expected_answers": 6,
+      "p95_seconds": 3.2243
+    },
+    "390": {
+      "calls": 6,
+      "expected_answers": 6,
+      "p95_seconds": 3.576048
+    }
+  },
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "held_out_color_cli": {
+    "correct": 22,
+    "correct_swap_pairs": 10,
+    "p95_runtime_seconds": 3.125542,
+    "total": 24,
+    "truncated": 0,
+    "wrong": [
+      "04-red",
+      "07-red"
+    ]
+  },
+  "negatives": {
+    "corrupt_replacement": 422,
+    "followup_after_reset": 422,
+    "foreign_origin": 403,
+    "same_revision_race": [
+      200,
+      409
+    ],
+    "stale_revision": 409,
+    "unknown_session": 410,
+    "wrong_runtime_archive_exit": 1,
+    "wrong_runtime_archive_inference_outputs": 0
+  },
+  "regressions": 7,
+  "source_of_evidence": "Real Linux x86-64 local cloud sandbox replay; clean extract and separately unpacked hash-pinned dependencies. Static repository CI does not run model inference."
+}
