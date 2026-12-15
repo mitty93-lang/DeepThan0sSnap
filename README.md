@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: OpaquePatch v0.1.0.** Create a verified PNG copy with explicitly selected upright regions replaced by opaque color and original metadata removed. [Quick start](releases/opaquepatch/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/DeepThan0sSnap-opaquepatch-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.124.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: NoteAnchor v0.1.0.** Export saved DOCX paragraphs and their footnotes to standalone HTML with linked references and back-links. [Quick start](releases/noteanchor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.125.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-03: NoteAnchor
+
+Export saved DOCX paragraphs and their footnotes to standalone HTML with linked references and back-links. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.125.json).
 
 ## DS-CAP-01-02: OpaquePatch
 

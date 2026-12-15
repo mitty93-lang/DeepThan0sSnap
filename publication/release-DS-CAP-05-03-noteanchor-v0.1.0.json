@@ -1,0 +1,28 @@
+{
+  "id": "noteanchor",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-03",
+  "catalogue_title": "File parsing and OCR",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "6eb80c03dff3e1a189d7f160d3a012c2191c2bb7",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip",
+  "sha256": "93a77ef13ba7a0715f8fe223e1b0805247b2fa3223d3da47ddf7613d85362f87",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Export saved DOCX paragraphs and their footnotes to standalone HTML with linked references and back-links."
+  ],
+  "original_scheduled_slot": "2026-12-15T15:55:00Z",
+  "base_commit": "03f8cb721db90046b2f25723f955323cd75a736c",
+  "zip_bytes": 7619,
+  "embedded_checksums": 7,
+  "isolated_acceptance": {
+    "fixture": "Original independently declared OOXML package with two notes whose stored order differs from first reference order.",
+    "result": "Both notes linked and ordinal order verified; Unicode and escaped literal text survive.",
+    "negative": "Duplicate or unpaired references, bad XML and remote/off-part notes relationships exit 2 without output.",
+    "output_sha256": {
+      "reading.html": "1bed66365b3098b7df6dd882c2f124729de599167344e4468fd702914af6fd1b"
+    }
+  },
+  "remaining_coverage": "Offline simple DOCX narrative and standard footnotes only; no DOCX modification, remote assets, OCR or code execution."
+}
