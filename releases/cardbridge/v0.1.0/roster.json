@@ -1,0 +1,12 @@
+[
+  {
+    "id": "demo/caption",
+    "file": "caption-card.md",
+    "sha256": "796855138f9ca7e5637a694b69ba8e88d0aabc83e2a99192d5da41810de3b6e5"
+  },
+  {
+    "id": "demo/bare",
+    "file": "bare-card.md",
+    "sha256": "fb1e47b116e7d6913e5726e0d2e674699eb20c2575e1ace8a3fa815792606cee"
+  }
+]
