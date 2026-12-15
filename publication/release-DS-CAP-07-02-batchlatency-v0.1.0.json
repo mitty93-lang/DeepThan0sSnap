@@ -1,0 +1,29 @@
+{
+  "id": "batchlatency",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-07-02",
+  "catalogue_title": "vLLM serving support",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "6c557f031e9da507624a49fb1491187ea5e57fd0",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6c557f031e9da507624a49fb1491187ea5e57fd0/releases/batchlatency/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6c557f031e9da507624a49fb1491187ea5e57fd0/releases/batchlatency/DeepThan0sSnap-batchlatency-v0.1.0.zip",
+  "sha256": "374377b8c4d58910f10b6003c89a00915258ab3628c992d8bdb755a061aaa6cd",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Compare matched saved serving benchmarks with independent first-token and inter-token p95 regression guards."
+  ],
+  "original_scheduled_slot": "2026-12-15T12:25:00Z",
+  "base_commit": "55709d506f1782634d12c9fdecb24cb9597811ba",
+  "zip_bytes": 6172,
+  "embedded_checksums": 8,
+  "isolated_acceptance": {
+    "fixture": "Original analytic four-request timing captures with hand-computed nearest-rank quantiles.",
+    "result": "Improved scenario first-token p95 4000 to 3500 us and inter-token p95 250 to 200 us; slow-tail scenario correctly fails.",
+    "negative": "Tail regression exits 1 with report; mismatched fixture IDs or token counts and malformed intervals exit 2 without report.",
+    "output_sha256": {
+      "improved.json": "5ba2379f7e12dd3d0b4ed5cf3b6571f829c99a96b4b7cbb23a121bcee7b8fa06",
+      "tail.json": "5692c97bdb120ac54e0f38ba064e3c7be04352407174289ebbe75aaee527c0f0"
+    }
+  },
+  "remaining_coverage": "Offline saved benchmark support only; no serving, live inference, tuning or measured performance claim."
+}

@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: NotebookScrub v0.1.0.** Create a separate local notebook review copy without generated outputs, execution counts, attachments or metadata. [Quick start](releases/notebookscrub/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2fc1ad0547d680bc889abe645e8e36bd28722d3a/releases/notebookscrub/DeepThan0sSnap-notebookscrub-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.115.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: BatchLatency v0.1.0.** Compare matched saved serving benchmarks with independent first-token and inter-token p95 regression guards. [Quick start](releases/batchlatency/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6c557f031e9da507624a49fb1491187ea5e57fd0/releases/batchlatency/DeepThan0sSnap-batchlatency-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.116.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-07-02: BatchLatency
+
+Compare matched saved serving benchmarks with independent first-token and inter-token p95 regression guards. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6c557f031e9da507624a49fb1491187ea5e57fd0/releases/batchlatency/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6c557f031e9da507624a49fb1491187ea5e57fd0/releases/batchlatency/DeepThan0sSnap-batchlatency-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.116.json).
 
 ## DS-CAP-04-02: NotebookScrub
 
