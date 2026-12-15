@@ -5,8 +5,10 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.128.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Latest release: TileSafeCrop v0.1.0.** Find the largest rectangular image crop with complete pixel coverage. [Quick start](releases/tilesafecrop/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/261d3f8f816aca6de2249e123b07212c7d279727/releases/tilesafecrop/DeepThan0sSnap-tilesafecrop-v0.1.0.zip).
+
+- **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.129.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -14,7 +16,7 @@ DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-sourc
 
 ## DS-CAP-01-02: VisionHarbor
 
-Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.128.json).
+Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.129.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -539,3 +541,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileGapRuns v0.1.0**. Identify contiguous gaps in supplied tile coverage. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/5071b31dbc8141a2e2f95ce8db5c6e08d5cc081b/releases/tilegapruns/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/5071b31dbc8141a2e2f95ce8db5c6e08d5cc081b/releases/tilegapruns/DeepThan0sSnap-tilegapruns-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilegapruns-v0.1.0.json).
 
 - **TileHoleBoxes v0.1.0**. Locate four-connected gaps in a rectangular image coverage map. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/736ae9ea10b9cef8de81b4f906d926e6ee97cbad/releases/tileholeboxes/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/736ae9ea10b9cef8de81b4f906d926e6ee97cbad/releases/tileholeboxes/DeepThan0sSnap-tileholeboxes-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileholeboxes-v0.1.0.json).
+
+- **TileSafeCrop v0.1.0**. Find the largest rectangular image crop with complete pixel coverage. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/261d3f8f816aca6de2249e123b07212c7d279727/releases/tilesafecrop/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/261d3f8f816aca6de2249e123b07212c7d279727/releases/tilesafecrop/DeepThan0sSnap-tilesafecrop-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilesafecrop-v0.1.0.json).

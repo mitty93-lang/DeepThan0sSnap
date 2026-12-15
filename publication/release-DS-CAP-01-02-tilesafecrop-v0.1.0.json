@@ -1,0 +1,16 @@
+{
+  "id": "tilesafecrop",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "261d3f8f816aca6de2249e123b07212c7d279727",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/261d3f8f816aca6de2249e123b07212c7d279727/releases/tilesafecrop/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/261d3f8f816aca6de2249e123b07212c7d279727/releases/tilesafecrop/DeepThan0sSnap-tilesafecrop-v0.1.0.zip",
+  "sha256": "c1bd36f47fb0afc2bd1e8d9ac9119518cf396b5aaad01ca0d4174501db91f4c8",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find the largest rectangular image crop with complete pixel coverage."
+  ],
+  "archive_bytes": 7173
+}
