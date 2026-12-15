@@ -1,0 +1,29 @@
+{
+  "id": "exportprojection",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-08-03",
+  "catalogue_title": "Consumer-service data collection and model-improvement use",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "25220ff47c05638fdcdb19934643c292a017898c",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/25220ff47c05638fdcdb19934643c292a017898c/releases/exportprojection/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/25220ff47c05638fdcdb19934643c292a017898c/releases/exportprojection/DeepThan0sSnap-exportprojection-v0.1.0.zip",
+  "sha256": "271ee3ab41423f623a04300d994a4ed9bdac42f7e17b767e49a94ed353c2ad90",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Produce an offline minimized JSONL copy from hash-pinned source records using an explicit typed JSON Pointer allowlist."
+  ],
+  "original_scheduled_slot": "2026-12-15T14:55:00Z",
+  "base_commit": "a05b9b0c5276800af14da49ba9f9ff481a171f7e",
+  "zip_bytes": 6434,
+  "embedded_checksums": 7,
+  "isolated_acceptance": {
+    "fixture": "Three original example export records with independently defined allowed fields and privacy-safe expected output.",
+    "result": "Two exact approved scalar records, one withheld for missing label; narrative, account and whole-object fields excluded.",
+    "negative": "Whole-batch mode fails with no data on a withheld row; bad pin, duplicate keys and invalid JSON Pointer escape reject.",
+    "output_sha256": {
+      "projected.jsonl": "2cf23ca07f26a017c9618ef023301ec1652892fb377345d26907f929c0356a64",
+      "receipt.json": "0c5a77c525a7844ba9f53261e00055a9c2345c4222eee970569c7d24aa9dcd83"
+    }
+  },
+  "remaining_coverage": "Offline local export minimization only; not anonymization, consent verification, submission or training."
+}

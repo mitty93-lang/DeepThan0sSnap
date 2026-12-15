@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CardBridge v0.1.0.** Compile hash-pinned local Markdown model cards into a machine-readable discovery registry with explicit missing declarations. [Quick start](releases/cardbridge/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aa289200da86094cf2ac596b4666a31bcf2ecb47/releases/cardbridge/DeepThan0sSnap-cardbridge-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.121.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ExportProjection v0.1.0.** Produce an offline minimized JSONL copy from hash-pinned source records using an explicit typed JSON Pointer allowlist. [Quick start](releases/exportprojection/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/25220ff47c05638fdcdb19934643c292a017898c/releases/exportprojection/DeepThan0sSnap-exportprojection-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.122.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-08-03: ExportProjection
+
+Produce an offline minimized JSONL copy from hash-pinned source records using an explicit typed JSON Pointer allowlist. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/25220ff47c05638fdcdb19934643c292a017898c/releases/exportprojection/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/25220ff47c05638fdcdb19934643c292a017898c/releases/exportprojection/DeepThan0sSnap-exportprojection-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.122.json).
 
 ## DS-CAP-03-03: CardBridge
 

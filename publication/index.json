@@ -1770,6 +1770,21 @@
       "verified_workflows": [
         "Compile hash-pinned local Markdown model cards into a machine-readable discovery registry with explicit missing declarations."
       ]
+    },
+    {
+      "id": "exportprojection",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-03",
+      "catalogue_title": "Consumer-service data collection and model-improvement use",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "25220ff47c05638fdcdb19934643c292a017898c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/25220ff47c05638fdcdb19934643c292a017898c/releases/exportprojection/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/25220ff47c05638fdcdb19934643c292a017898c/releases/exportprojection/DeepThan0sSnap-exportprojection-v0.1.0.zip",
+      "sha256": "271ee3ab41423f623a04300d994a4ed9bdac42f7e17b767e49a94ed353c2ad90",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Produce an offline minimized JSONL copy from hash-pinned source records using an explicit typed JSON Pointer allowlist."
+      ]
     }
   ]
 }
