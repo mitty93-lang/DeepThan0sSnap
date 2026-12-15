@@ -1,0 +1,1 @@
+{"model":"sample-chat","max_tokens":32,"messages":[{"role":"system","content":"Answer with library hours only."},{"role":"user","content":"When does the café open?"},{"role":"assistant","content":"09:00 on Monday.\nClosed on Sunday."},{"role":"user","content":"And the west room?  "}]}
