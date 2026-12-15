@@ -1,0 +1,71 @@
+{
+  "voice": "slt",
+  "evaluator": "PocketSphinx 5.0.4 unprompted local default English",
+  "rows": [
+    {
+      "cue": 0,
+      "expected": "the west entrance opens at nine",
+      "recognized": "the west entrance opens at nine",
+      "word_errors": 0,
+      "words": 6,
+      "exact_pcm": true
+    },
+    {
+      "cue": 1,
+      "expected": "please keep the reading desk clear",
+      "recognized": "please keep reading desk clear",
+      "word_errors": 1,
+      "words": 6,
+      "exact_pcm": true
+    },
+    {
+      "cue": 2,
+      "expected": "the next workshop is on friday",
+      "recognized": "the next workshop is on friday",
+      "word_errors": 0,
+      "words": 6,
+      "exact_pcm": true
+    },
+    {
+      "cue": 3,
+      "expected": "collect your ticket at the front counter",
+      "recognized": "the luckier ticket at the front counter",
+      "word_errors": 2,
+      "words": 7,
+      "exact_pcm": true
+    },
+    {
+      "cue": 4,
+      "expected": "leave the blue folder by the lamp",
+      "recognized": "leave the blue filter by the land",
+      "word_errors": 2,
+      "words": 7,
+      "exact_pcm": true
+    },
+    {
+      "cue": 5,
+      "expected": "the library closes at six this evening",
+      "recognized": "the library closes at six this evening",
+      "word_errors": 0,
+      "words": 7,
+      "exact_pcm": true
+    },
+    {
+      "cue": 6,
+      "expected": "remember to bring a pencil and paper",
+      "recognized": "remember to bring a pencil and paper",
+      "word_errors": 0,
+      "words": 7,
+      "exact_pcm": true
+    },
+    {
+      "cue": 7,
+      "expected": "your group meets in room seven",
+      "recognized": "yeah grape meet center and seven",
+      "word_errors": 5,
+      "words": 6,
+      "exact_pcm": true
+    }
+  ],
+  "negative_checks": 8
+}

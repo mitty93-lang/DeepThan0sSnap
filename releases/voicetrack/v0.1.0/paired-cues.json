@@ -1,0 +1,8 @@
+[
+ {"start_ms":200,"end_ms":4800,"text":"Read the first paragraph in silence."},
+ {"start_ms":5100,"end_ms":9600,"text":"Move the red chair beside the window."},
+ {"start_ms":9900,"end_ms":14400,"text":"Hang your coat on the left hook."},
+ {"start_ms":14700,"end_ms":19200,"text":"Write your name on the last page."},
+ {"start_ms":19500,"end_ms":24000,"text":"Follow the path along the lake."},
+ {"start_ms":24300,"end_ms":28800,"text":"Return the book before the bell rings."}
+]

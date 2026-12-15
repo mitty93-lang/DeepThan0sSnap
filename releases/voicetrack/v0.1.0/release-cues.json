@@ -1,0 +1,23 @@
+{
+  "voice": "slt",
+  "evaluator": "PocketSphinx 5.0.4 unprompted local default English",
+  "rows": [
+    {
+      "cue": 0,
+      "expected": "welcome to the reading room",
+      "recognized": "welcome to the reading room",
+      "word_errors": 0,
+      "words": 5,
+      "exact_pcm": true
+    },
+    {
+      "cue": 1,
+      "expected": "the next activity begins soon",
+      "recognized": "the next activity begin soon",
+      "word_errors": 1,
+      "words": 5,
+      "exact_pcm": true
+    }
+  ],
+  "negative_checks": 8
+}

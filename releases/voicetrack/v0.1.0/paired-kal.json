@@ -1,0 +1,55 @@
+{
+  "voice": "kal",
+  "evaluator": "PocketSphinx 5.0.4 unprompted local default English",
+  "rows": [
+    {
+      "cue": 0,
+      "expected": "read the first paragraph in silence",
+      "recognized": "but first paragraph and ireland",
+      "word_errors": 4,
+      "words": 6,
+      "exact_pcm": true
+    },
+    {
+      "cue": 1,
+      "expected": "move the red chair beside the window",
+      "recognized": "moreover i added a back window",
+      "word_errors": 6,
+      "words": 7,
+      "exact_pcm": true
+    },
+    {
+      "cue": 2,
+      "expected": "hang your coat on the left hook",
+      "recognized": "and er but i'm glad that",
+      "word_errors": 7,
+      "words": 7,
+      "exact_pcm": true
+    },
+    {
+      "cue": 3,
+      "expected": "write your name on the last page",
+      "recognized": "right or nay an awful lot and",
+      "word_errors": 7,
+      "words": 7,
+      "exact_pcm": true
+    },
+    {
+      "cue": 4,
+      "expected": "follow the path along the lake",
+      "recognized": "hello the battle and blow it",
+      "word_errors": 5,
+      "words": 6,
+      "exact_pcm": true
+    },
+    {
+      "cue": 5,
+      "expected": "return the book before the bell rings",
+      "recognized": "return public before the bell rings",
+      "word_errors": 2,
+      "words": 7,
+      "exact_pcm": true
+    }
+  ],
+  "negative_checks": 8
+}

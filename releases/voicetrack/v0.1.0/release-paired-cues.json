@@ -1,0 +1,55 @@
+{
+  "voice": "slt",
+  "evaluator": "PocketSphinx 5.0.4 unprompted local default English",
+  "rows": [
+    {
+      "cue": 0,
+      "expected": "read the first paragraph in silence",
+      "recognized": "read the first paragraph in silence",
+      "word_errors": 0,
+      "words": 6,
+      "exact_pcm": true
+    },
+    {
+      "cue": 1,
+      "expected": "move the red chair beside the window",
+      "recognized": "none of the red chair beside the window",
+      "word_errors": 2,
+      "words": 7,
+      "exact_pcm": true
+    },
+    {
+      "cue": 2,
+      "expected": "hang your coat on the left hook",
+      "recognized": "and your code on the left hip",
+      "word_errors": 3,
+      "words": 7,
+      "exact_pcm": true
+    },
+    {
+      "cue": 3,
+      "expected": "write your name on the last page",
+      "recognized": "write your name on the last page",
+      "word_errors": 0,
+      "words": 7,
+      "exact_pcm": true
+    },
+    {
+      "cue": 4,
+      "expected": "follow the path along the lake",
+      "recognized": "follow the path along the lake",
+      "word_errors": 0,
+      "words": 6,
+      "exact_pcm": true
+    },
+    {
+      "cue": 5,
+      "expected": "return the book before the bell rings",
+      "recognized": "return the book before the bell rings",
+      "word_errors": 0,
+      "words": 7,
+      "exact_pcm": true
+    }
+  ],
+  "negative_checks": 8
+}
