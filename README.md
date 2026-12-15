@@ -5,14 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: VoiceTrack v0.1.0.** Synthesize a timed English cue sheet locally with exact frame placement, silent gaps and checksum-verified recovery of individual cues. [Quick start](releases/voicetrack/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d845b7e2639324a5c0a09dc77de3ebc85068301f/releases/voicetrack/DeepThan0sSnap-voicetrack-v0.1.0.zip).
+- **Latest release: TileFocusCrop v0.1.0.** Place a fixed-size image crop around a required subject region while minimizing missing pixels. [Quick start](releases/tilefocuscrop/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9cbac62060b0e6dc33e8f3322fa9d52431310e9f/releases/tilefocuscrop/DeepThan0sSnap-tilefocuscrop-v0.1.0.zip).
+
+- **Previous release: VoiceTrack v0.1.0.** Synthesize a timed English cue sheet locally with exact frame placement, silent gaps and checksum-verified recovery of individual cues. [Quick start](releases/voicetrack/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d845b7e2639324a5c0a09dc77de3ebc85068301f/releases/voicetrack/DeepThan0sSnap-voicetrack-v0.1.0.zip).
 
 - **Previous release: TileRepairCrop v0.1.0.** Find the largest image crop within a specified budget of uncovered pixels. [Quick start](releases/tilerepaircrop/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/385ccb5cce6f50b6d2fe60a0831541d76ba461b0/releases/tilerepaircrop/DeepThan0sSnap-tilerepaircrop-v0.1.0.zip).
 
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.133.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.134.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -28,7 +30,7 @@ Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get ex
 
 ## DS-CAP-05-05: VoiceTrack
 
-Synthesize a timed English cue sheet locally with exact frame placement, silent gaps and checksum-verified recovery of individual cues. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d845b7e2639324a5c0a09dc77de3ebc85068301f/releases/voicetrack/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d845b7e2639324a5c0a09dc77de3ebc85068301f/releases/voicetrack/DeepThan0sSnap-voicetrack-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.133.json).
+Synthesize a timed English cue sheet locally with exact frame placement, silent gaps and checksum-verified recovery of individual cues. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d845b7e2639324a5c0a09dc77de3ebc85068301f/releases/voicetrack/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d845b7e2639324a5c0a09dc77de3ebc85068301f/releases/voicetrack/DeepThan0sSnap-voicetrack-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.134.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -559,3 +561,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileRepairCrop v0.1.0**. Find the largest image crop within a specified budget of uncovered pixels. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/385ccb5cce6f50b6d2fe60a0831541d76ba461b0/releases/tilerepaircrop/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/385ccb5cce6f50b6d2fe60a0831541d76ba461b0/releases/tilerepaircrop/DeepThan0sSnap-tilerepaircrop-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilerepaircrop-v0.1.0.json).
 
 - **TileAspectCrop v0.1.0**. Select the largest exact-aspect crop within a missing-pixel budget. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/171a4adfaf67d8775de2eb1c2ae9cbd5f8461ab2/releases/tileaspectcrop/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/171a4adfaf67d8775de2eb1c2ae9cbd5f8461ab2/releases/tileaspectcrop/DeepThan0sSnap-tileaspectcrop-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileaspectcrop-v0.1.0.json).
+
+- **TileFocusCrop v0.1.0**. Place a fixed-size image crop around a required subject region while minimizing missing pixels. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/9cbac62060b0e6dc33e8f3322fa9d52431310e9f/releases/tilefocuscrop/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9cbac62060b0e6dc33e8f3322fa9d52431310e9f/releases/tilefocuscrop/DeepThan0sSnap-tilefocuscrop-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilefocuscrop-v0.1.0.json).

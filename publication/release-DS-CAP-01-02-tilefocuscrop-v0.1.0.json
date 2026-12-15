@@ -1,0 +1,16 @@
+{
+  "id": "tilefocuscrop",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "9cbac62060b0e6dc33e8f3322fa9d52431310e9f",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9cbac62060b0e6dc33e8f3322fa9d52431310e9f/releases/tilefocuscrop/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9cbac62060b0e6dc33e8f3322fa9d52431310e9f/releases/tilefocuscrop/DeepThan0sSnap-tilefocuscrop-v0.1.0.zip",
+  "sha256": "7313d177edfd3819ff984379b8ad8fcd69928fc3df834f6ec11c7d28b80296c3",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Place a fixed-size image crop around a required subject region while minimizing missing pixels."
+  ],
+  "archive_bytes": 8133
+}
