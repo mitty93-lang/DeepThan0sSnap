@@ -1,0 +1,29 @@
+{
+  "id": "tensordelta",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-04",
+  "catalogue_title": "Open-weight model distribution",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "1e608f546a81fcf8aa7a7158727946501cb64b8f",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1e608f546a81fcf8aa7a7158727946501cb64b8f/releases/tensordelta/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1e608f546a81fcf8aa7a7158727946501cb64b8f/releases/tensordelta/DeepThan0sSnap-tensordelta-v0.1.0.zip",
+  "sha256": "dfecce86d7f134ab738e49af9931605ab15bee0ade32e6816117ee88d3fc242b",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Compare two saved SafeTensors snapshots and flag numerical or shape changes before distributing updated open weights."
+  ],
+  "original_scheduled_slot": "2026-12-15T05:55:00Z",
+  "base_commit": "d3aefc51c006f481cdd142405963cbed63153d95",
+  "zip_bytes": 6718,
+  "embedded_checksums": 8,
+  "isolated_acceptance": {
+    "fixture": "Original designed numeric SafeTensors checkpoints with independently calculated differences.",
+    "result": "Two changed values, maximum absolute difference 0.125, no differences outside atol 0.125.",
+    "negative": "At atol 0.0625, index 3 fails; truncated checkpoint exits 2 with no JSON.",
+    "output_sha256": {
+      "pass.json": "4d3f4eec84ef373e5b2ee812d7730a3a529588b97e1fe013a8b3eb61be842b42",
+      "review.json": "f669c2c5377a08b0a0376d20236beadec49f4234041ee5e88af4befbfeb6827f"
+    }
+  },
+  "remaining_coverage": "Local F32/F64 comparison only; no weight retrieval, extraction, reconstruction, model serving or inference."
+}

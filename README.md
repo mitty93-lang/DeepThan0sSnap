@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: PixelLocate v0.1.0.** Map saved comparison-sheet answer boxes back to upright source pixels and export exact crops. [Quick start](releases/pixellocate/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3679c3fd56664dc717e5bc522d30058c70ba8687/releases/pixellocate/DeepThan0sSnap-pixellocate-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.101.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: TensorDelta v0.1.0.** Compare two saved SafeTensors snapshots and flag numerical or shape changes before distributing updated open weights. [Quick start](releases/tensordelta/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1e608f546a81fcf8aa7a7158727946501cb64b8f/releases/tensordelta/DeepThan0sSnap-tensordelta-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.102.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-01-04: TensorDelta
+
+Compare two saved SafeTensors snapshots and flag numerical or shape changes before distributing updated open weights. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/1e608f546a81fcf8aa7a7158727946501cb64b8f/releases/tensordelta/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1e608f546a81fcf8aa7a7158727946501cb64b8f/releases/tensordelta/DeepThan0sSnap-tensordelta-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.102.json).
 
 ## DS-CAP-01-02: PixelLocate
 
