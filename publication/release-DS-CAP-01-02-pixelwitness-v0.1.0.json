@@ -1,0 +1,28 @@
+{
+  "id": "pixelwitness",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "ed1017f181c10395daf4051eb741f5a170f76c85",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ed1017f181c10395daf4051eb741f5a170f76c85/releases/pixelwitness/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ed1017f181c10395daf4051eb741f5a170f76c85/releases/pixelwitness/DeepThan0sSnap-pixelwitness-v0.1.0.zip",
+  "sha256": "0326c21a98ab5ea40fdcc9745c1ca667b6049a070272dcd4723a09fa355f65f7",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Check declared exact RGBA colors in local PNG regions and report observed counts and sample coordinates."
+  ],
+  "original_scheduled_slot": "2026-12-15T10:25:00Z",
+  "base_commit": "5528e65b9f8d31baf5d68c34cfaca0c7d15bc2b4",
+  "zip_bytes": 7011,
+  "embedded_checksums": 9,
+  "isolated_acceptance": {
+    "fixture": "Original pixel calibration fixture from independent standard-library PNG encoder.",
+    "result": "Whole-image exact 5 red, 4 partially transparent green, 3 transparent pixels; first coordinates and independent subset verified.",
+    "negative": "Well-formed count mismatch exits 1 with evidence; invalid digest, PNG or region exits 2 without output.",
+    "output_sha256": {
+      "counts.json": "2f1ee39aaf750d4ab375f585ebde6f5e5a6ead2b0a408486a66e2e1ed6509b7b"
+    }
+  },
+  "remaining_coverage": "Offline PNG exact sample verification only; no visual similarity, model inference, color profile conversion or provider requests."
+}
