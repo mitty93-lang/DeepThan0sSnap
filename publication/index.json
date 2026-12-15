@@ -1545,6 +1545,21 @@
       "verified_workflows": [
         "Export a standalone rehearsal transcript from a saved PowerPoint deck, retaining declared slide order and optionally including speaker notes."
       ]
+    },
+    {
+      "id": "docenvelope",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-02",
+      "catalogue_title": "Desktop and local-file agent workflows",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d3493f9d659dc6a1d89120a5540575d2c1ac3aac",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d3493f9d659dc6a1d89120a5540575d2c1ac3aac/releases/docenvelope/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d3493f9d659dc6a1d89120a5540575d2c1ac3aac/releases/docenvelope/DeepThan0sSnap-docenvelope-v0.1.0.zip",
+      "sha256": "1f0df42999b1ffd113f4bc3b24178777bc62e2aa39c83fb4484a24be44aca426",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Create a reproducible document handoff from explicitly listed local paths and verify their exact archived bytes."
+      ]
     }
   ]
 }

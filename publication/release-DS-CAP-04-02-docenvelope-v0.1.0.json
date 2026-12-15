@@ -1,0 +1,29 @@
+{
+  "id": "docenvelope",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-04-02",
+  "catalogue_title": "Desktop and local-file agent workflows",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "d3493f9d659dc6a1d89120a5540575d2c1ac3aac",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d3493f9d659dc6a1d89120a5540575d2c1ac3aac/releases/docenvelope/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d3493f9d659dc6a1d89120a5540575d2c1ac3aac/releases/docenvelope/DeepThan0sSnap-docenvelope-v0.1.0.zip",
+  "sha256": "1f0df42999b1ffd113f4bc3b24178777bc62e2aa39c83fb4484a24be44aca426",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Create a reproducible document handoff from explicitly listed local paths and verify their exact archived bytes."
+  ],
+  "original_scheduled_slot": "2026-12-15T07:55:00Z",
+  "base_commit": "aa669684d05131a0223081d942db2a361cc465fa",
+  "zip_bytes": 7153,
+  "embedded_checksums": 9,
+  "isolated_acceptance": {
+    "fixture": "Original meeting-hours CSV, orientation Markdown and unlisted draft; manually checked expected allowlisted membership and CSV digest.",
+    "result": "Two documents and a manifest, with the nearby draft excluded. Standalone verification matches the create receipt.",
+    "negative": "Existing destination, path escape, alias and tampered bytes exit 2; the original destination remains intact.",
+    "output_sha256": {
+      "create.json": "e8c36eff4d7d78676a1cbd6063c118a1cd821d04f1aa9984a1e4b84f06c92a02",
+      "verify.json": "e8c36eff4d7d78676a1cbd6063c118a1cd821d04f1aa9984a1e4b84f06c92a02"
+    }
+  },
+  "remaining_coverage": "Offline byte-preserving transfer only; no execution or encryption; manifest provides integrity, not authentication."
+}

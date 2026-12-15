@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: SlideScript. Export a standalone rehearsal transcript from a saved PowerPoint deck, retaining declared slide order and optionally including speaker notes.
+Latest capability: DocEnvelope. Create a reproducible document handoff from explicitly listed local paths and verify their exact archived bytes.
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 
