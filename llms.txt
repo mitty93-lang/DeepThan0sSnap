@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.131.json)
+- [Coverage record](publication/coverage-v0.1.132.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -271,3 +271,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileSafeCrop v0.1.0**. Find the largest rectangular image crop with complete pixel coverage. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/261d3f8f816aca6de2249e123b07212c7d279727/releases/tilesafecrop/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/261d3f8f816aca6de2249e123b07212c7d279727/releases/tilesafecrop/DeepThan0sSnap-tilesafecrop-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilesafecrop-v0.1.0.json).
 
 - **TileRepairCrop v0.1.0**. Find the largest image crop within a specified budget of uncovered pixels. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/385ccb5cce6f50b6d2fe60a0831541d76ba461b0/releases/tilerepaircrop/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/385ccb5cce6f50b6d2fe60a0831541d76ba461b0/releases/tilerepaircrop/DeepThan0sSnap-tilerepaircrop-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilerepaircrop-v0.1.0.json).
+
+- **TileAspectCrop v0.1.0**. Select the largest exact-aspect crop within a missing-pixel budget. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/171a4adfaf67d8775de2eb1c2ae9cbd5f8461ab2/releases/tileaspectcrop/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/171a4adfaf67d8775de2eb1c2ae9cbd5f8461ab2/releases/tileaspectcrop/DeepThan0sSnap-tileaspectcrop-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileaspectcrop-v0.1.0.json).

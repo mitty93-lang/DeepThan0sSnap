@@ -1,0 +1,16 @@
+{
+  "id": "tileaspectcrop",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "171a4adfaf67d8775de2eb1c2ae9cbd5f8461ab2",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/171a4adfaf67d8775de2eb1c2ae9cbd5f8461ab2/releases/tileaspectcrop/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/171a4adfaf67d8775de2eb1c2ae9cbd5f8461ab2/releases/tileaspectcrop/DeepThan0sSnap-tileaspectcrop-v0.1.0.zip",
+  "sha256": "1ea4e063975630bc6051263bbc6c46a2182e7650694c5c9a4ff8155536b06d9a",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Select the largest exact-aspect crop within a missing-pixel budget."
+  ],
+  "archive_bytes": 8074
+}
