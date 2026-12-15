@@ -1,0 +1,29 @@
+{
+  "id": "symbolatlas",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-01",
+  "catalogue_title": "Reasoning, coding and agent tasks",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "a7d1cb60615d4c822b4f9e7a6a574b44bdd95343",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a7d1cb60615d4c822b4f9e7a6a574b44bdd95343/releases/symbolatlas/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a7d1cb60615d4c822b4f9e7a6a574b44bdd95343/releases/symbolatlas/DeepThan0sSnap-symbolatlas-v0.1.0.zip",
+  "sha256": "b2ba0ab4d64e0ea02f19bed895fab7a8292e67a699dfbbb28ddb2d310c8f8fe3",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Index Python definitions and recover their exact source lines without importing target code."
+  ],
+  "original_scheduled_slot": "2026-12-15T12:55:00Z",
+  "base_commit": "0dbc199172882015a1b0986fd33f25713cbf953e",
+  "zip_bytes": 5697,
+  "embedded_checksums": 6,
+  "isolated_acceptance": {
+    "fixture": "Original deliberate import-failure fixture with independently specified decorated and nested definition lines.",
+    "result": "Six exact indexed definitions including repeated names, async/nested methods and exact decorator-inclusive bytes.",
+    "negative": "Changed source, tampered ranges, syntax errors and traversal exit 2 without output.",
+    "output_sha256": {
+      "atlas.json": "d912c6588425427ce81db7ba6b7890aaafaa7eaaec8bccd7ab6cf398f56e808a",
+      "hours.txt": "754cc2580f5a0454a1b2eee99c4e88bffa095eb31303779a10191457986457e6"
+    }
+  },
+  "remaining_coverage": "Offline static source navigation only; no import or execution, live inference, call graph or dynamic analysis."
+}

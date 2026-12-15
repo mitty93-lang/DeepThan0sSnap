@@ -1695,6 +1695,21 @@
       "verified_workflows": [
         "Compare matched saved serving benchmarks with independent first-token and inter-token p95 regression guards."
       ]
+    },
+    {
+      "id": "symbolatlas",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-01",
+      "catalogue_title": "Reasoning, coding and agent tasks",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a7d1cb60615d4c822b4f9e7a6a574b44bdd95343",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a7d1cb60615d4c822b4f9e7a6a574b44bdd95343/releases/symbolatlas/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a7d1cb60615d4c822b4f9e7a6a574b44bdd95343/releases/symbolatlas/DeepThan0sSnap-symbolatlas-v0.1.0.zip",
+      "sha256": "b2ba0ab4d64e0ea02f19bed895fab7a8292e67a699dfbbb28ddb2d310c8f8fe3",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Index Python definitions and recover their exact source lines without importing target code."
+      ]
     }
   ]
 }

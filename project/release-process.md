@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: BatchLatency. Compare matched saved serving benchmarks with independent first-token and inter-token p95 regression guards.
+Latest capability: SymbolAtlas. Index Python definitions and recover their exact source lines without importing target code.
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 

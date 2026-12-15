@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: BatchLatency v0.1.0.** Compare matched saved serving benchmarks with independent first-token and inter-token p95 regression guards. [Quick start](releases/batchlatency/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6c557f031e9da507624a49fb1491187ea5e57fd0/releases/batchlatency/DeepThan0sSnap-batchlatency-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.116.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: SymbolAtlas v0.1.0.** Index Python definitions and recover their exact source lines without importing target code. [Quick start](releases/symbolatlas/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a7d1cb60615d4c822b4f9e7a6a574b44bdd95343/releases/symbolatlas/DeepThan0sSnap-symbolatlas-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.117.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-01-01: SymbolAtlas
+
+Index Python definitions and recover their exact source lines without importing target code. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a7d1cb60615d4c822b4f9e7a6a574b44bdd95343/releases/symbolatlas/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a7d1cb60615d4c822b4f9e7a6a574b44bdd95343/releases/symbolatlas/DeepThan0sSnap-symbolatlas-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.117.json).
 
 ## DS-CAP-07-02: BatchLatency
 
