@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ExportProjection v0.1.0.** Produce an offline minimized JSONL copy from hash-pinned source records using an explicit typed JSON Pointer allowlist. [Quick start](releases/exportprojection/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/25220ff47c05638fdcdb19934643c292a017898c/releases/exportprojection/DeepThan0sSnap-exportprojection-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.122.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: OpaquePatch v0.1.0.** Create a verified PNG copy with explicitly selected upright regions replaced by opaque color and original metadata removed. [Quick start](releases/opaquepatch/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/DeepThan0sSnap-opaquepatch-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.123.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-01-02: OpaquePatch
+
+Create a verified PNG copy with explicitly selected upright regions replaced by opaque color and original metadata removed. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/DeepThan0sSnap-opaquepatch-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.123.json).
 
 ## DS-CAP-08-03: ExportProjection
 

@@ -1,0 +1,29 @@
+{
+  "id": "opaquepatch",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "14b55f3d6899762f35b31974eece87c66d47d930",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/DeepThan0sSnap-opaquepatch-v0.1.0.zip",
+  "sha256": "e6e6c70370320f878ee6c1f32e12130015a7f7c7fce429bd514540e9da4554db",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Create a verified PNG copy with explicitly selected upright regions replaced by opaque color and original metadata removed."
+  ],
+  "original_scheduled_slot": "2026-12-15T15:25:00Z",
+  "base_commit": "515099769545c390c88d7568299c75f4520223d6",
+  "zip_bytes": 7034,
+  "embedded_checksums": 9,
+  "isolated_acceptance": {
+    "fixture": "Original independently packed PNG fixture with transparent pixels, metadata and known overlapping rectangular regions.",
+    "result": "Exactly seven covered pixels and five outside pixels verified independently; embedded text metadata removed.",
+    "negative": "Out-of-bounds, wrong pin, nonopaque fill and occupied destination refuse without publishing an output.",
+    "output_sha256": {
+      "receipt.json": "1827370c9a96519a2c7d4782ce2b3623685b2eb77efc4d1d21510b12e63a4e4c",
+      "review.png": "ca665b058d1213b0eb37c86ab0cf046bcf65c04e6265a6c213cd3a17f54a441d"
+    }
+  },
+  "remaining_coverage": "Offline declared region replacement only; no sensitive-content detection, inference or provider services."
+}
