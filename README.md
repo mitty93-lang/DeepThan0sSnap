@@ -6,7 +6,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 ## Start here
 
 - **Latest release: OpaquePatch v0.1.0.** Create a verified PNG copy with explicitly selected upright regions replaced by opaque color and original metadata removed. [Quick start](releases/opaquepatch/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/DeepThan0sSnap-opaquepatch-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.123.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.124.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
@@ -14,7 +14,7 @@ DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-sourc
 
 ## DS-CAP-01-02: OpaquePatch
 
-Create a verified PNG copy with explicitly selected upright regions replaced by opaque color and original metadata removed. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/DeepThan0sSnap-opaquepatch-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.123.json).
+Create a verified PNG copy with explicitly selected upright regions replaced by opaque color and original metadata removed. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/DeepThan0sSnap-opaquepatch-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.124.json).
 
 ## DS-CAP-08-03: ExportProjection
 
@@ -525,3 +525,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileBlend v0.1.0**. Merge supplied overlapping grayscale scanline fragments and identify uncovered pixels. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/aaa38ac9d4e71435b619a9585926490387c8558e/releases/tileblend/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aaa38ac9d4e71435b619a9585926490387c8558e/releases/tileblend/TileBlend-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileblend-v0.1.0.json).
 
 - **WeightedTileBlend v0.1.0**. Blend aligned grayscale fragments using supplied integer weights. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a944d79c2f0c11ee3eaaa1e4fbe6d5b73c1de120/releases/weightedtileblend/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a944d79c2f0c11ee3eaaa1e4fbe6d5b73c1de120/releases/weightedtileblend/DeepThan0sSnap-weightedtileblend-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-weightedtileblend-v0.1.0.json).
+
+- **TileDisagreement v0.1.0**. Report per-pixel sample counts and grayscale ranges before blending. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/68c2de37b4c2d3d61d1e5eedef92e57e6aca176c/releases/tiledisagreement/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/68c2de37b4c2d3d61d1e5eedef92e57e6aca176c/releases/tiledisagreement/DeepThan0sSnap-tiledisagreement-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tiledisagreement-v0.1.0.json).

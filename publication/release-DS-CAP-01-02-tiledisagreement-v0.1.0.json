@@ -1,0 +1,16 @@
+{
+  "id": "tiledisagreement",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "68c2de37b4c2d3d61d1e5eedef92e57e6aca176c",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/68c2de37b4c2d3d61d1e5eedef92e57e6aca176c/releases/tiledisagreement/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/68c2de37b4c2d3d61d1e5eedef92e57e6aca176c/releases/tiledisagreement/DeepThan0sSnap-tiledisagreement-v0.1.0.zip",
+  "sha256": "52cd2c28d97aa872ffb8d05204af6232e9e1efb62140be384131412a20a439cd",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Report per-pixel sample counts and grayscale ranges before blending."
+  ],
+  "archive_bytes": 6856
+}
