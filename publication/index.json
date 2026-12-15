@@ -1665,6 +1665,21 @@
       "verified_workflows": [
         "Translate the supported text subset of local saved Chat Completions and Anthropic Messages requests without submitting them."
       ]
+    },
+    {
+      "id": "notebookscrub",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-02",
+      "catalogue_title": "Desktop and local-file agent workflows",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "2fc1ad0547d680bc889abe645e8e36bd28722d3a",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2fc1ad0547d680bc889abe645e8e36bd28722d3a/releases/notebookscrub/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2fc1ad0547d680bc889abe645e8e36bd28722d3a/releases/notebookscrub/DeepThan0sSnap-notebookscrub-v0.1.0.zip",
+      "sha256": "29a064efec6e195728e546cb71241d68badcb79c3e663db74bb8f5ebc87675e1",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Create a separate local notebook review copy without generated outputs, execution counts, attachments or metadata."
+      ]
     }
   ]
 }

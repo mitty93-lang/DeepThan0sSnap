@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: MessageTape v0.1.0.** Translate the supported text subset of local saved Chat Completions and Anthropic Messages requests without submitting them. [Quick start](releases/messagetape/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/30d33b1f55b37a02f89b614001924270df1a462b/releases/messagetape/DeepThan0sSnap-messagetape-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.114.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: NotebookScrub v0.1.0.** Create a separate local notebook review copy without generated outputs, execution counts, attachments or metadata. [Quick start](releases/notebookscrub/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2fc1ad0547d680bc889abe645e8e36bd28722d3a/releases/notebookscrub/DeepThan0sSnap-notebookscrub-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.115.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-04-02: NotebookScrub
+
+Create a separate local notebook review copy without generated outputs, execution counts, attachments or metadata. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/2fc1ad0547d680bc889abe645e8e36bd28722d3a/releases/notebookscrub/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2fc1ad0547d680bc889abe645e8e36bd28722d3a/releases/notebookscrub/DeepThan0sSnap-notebookscrub-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.115.json).
 
 ## DS-CAP-03-02: MessageTape
 

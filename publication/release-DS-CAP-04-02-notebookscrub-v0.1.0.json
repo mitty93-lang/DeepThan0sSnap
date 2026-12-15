@@ -1,0 +1,29 @@
+{
+  "id": "notebookscrub",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-04-02",
+  "catalogue_title": "Desktop and local-file agent workflows",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "2fc1ad0547d680bc889abe645e8e36bd28722d3a",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2fc1ad0547d680bc889abe645e8e36bd28722d3a/releases/notebookscrub/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2fc1ad0547d680bc889abe645e8e36bd28722d3a/releases/notebookscrub/DeepThan0sSnap-notebookscrub-v0.1.0.zip",
+  "sha256": "29a064efec6e195728e546cb71241d68badcb79c3e663db74bb8f5ebc87675e1",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Create a separate local notebook review copy without generated outputs, execution counts, attachments or metadata."
+  ],
+  "original_scheduled_slot": "2026-12-15T11:55:00Z",
+  "base_commit": "ef6bf56eaa7687a1277afa82d2f40fc2e8a9394f",
+  "zip_bytes": 5954,
+  "embedded_checksums": 6,
+  "isolated_acceptance": {
+    "fixture": "Original Jupyter notebook with independently known three cell sources, one stream output and an unused attachment.",
+    "result": "Three sources and IDs retained; removes one output/counter/attachment, two top-level and two cell metadata entries; repeat cleaning yields identical copy.",
+    "negative": "Existing destination, duplicate IDs, unresolved attachments and unknown fields exit 2 without writing a copy.",
+    "output_sha256": {
+      "receipt.json": "a74492b2fddff322da015d0ab721d6aa53840e48179448fb0910d756768ae764",
+      "review.ipynb": "f8cb9ec214fb8f2cbb65c53bc89b6502d84107ccb7b1d0a5f9b06e45d0add4d9"
+    }
+  },
+  "remaining_coverage": "Offline notebook review preparation only; no execution, secret scanning, attachment resolution or code changes."
+}
