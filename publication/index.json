@@ -1845,6 +1845,21 @@
       "verified_workflows": [
         "Identify contiguous gaps in supplied tile coverage."
       ]
+    },
+    {
+      "id": "visionharbor",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d63c286bca1221fb00129135dfe55e184c5efa13",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip",
+      "sha256": "4aa851d1270dd7ffe399d766240104edf86878b6e27af3c20927639b621673f6",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI."
+      ]
     }
   ]
 }

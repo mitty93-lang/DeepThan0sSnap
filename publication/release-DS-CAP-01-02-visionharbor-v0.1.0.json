@@ -1,0 +1,21 @@
+{
+  "id": "visionharbor",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "d63c286bca1221fb00129135dfe55e184c5efa13",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip",
+  "sha256": "4aa851d1270dd7ffe399d766240104edf86878b6e27af3c20927639b621673f6",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI."
+  ],
+  "original_scheduled_slot": "2026-12-15T17:55:00Z",
+  "base_commit": "ee7878840428841ee22fcce9379166413086f382",
+  "zip_bytes": 73527,
+  "embedded_checksums": 59,
+  "qualification": "releases/visionharbor/v0.1.0/qualification.json",
+  "scope": "Verified local pinned CPU single-image questions and browser follow-ups, replacement and reset; partial catalogue coverage."
+}
