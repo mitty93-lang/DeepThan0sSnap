@@ -1,0 +1,21 @@
+{
+  "id": "voicetrack",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-05",
+  "catalogue_title": "Speech-to-text and text-to-speech APIs",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "d845b7e2639324a5c0a09dc77de3ebc85068301f",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d845b7e2639324a5c0a09dc77de3ebc85068301f/releases/voicetrack/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d845b7e2639324a5c0a09dc77de3ebc85068301f/releases/voicetrack/DeepThan0sSnap-voicetrack-v0.1.0.zip",
+  "sha256": "bdd25a46791cbaa0f707ea67099694a560871cd34043e048900fc3262d0515e5",
+  "tests_passed": 24,
+  "verified_workflows": [
+    "Synthesize a timed English cue sheet locally with exact frame placement, silent gaps and checksum-verified recovery of individual cues."
+  ],
+  "original_scheduled_slot": "2026-12-15T23:25:00Z",
+  "base_commit": "29613b1cace3f6035ccba698580e11f9df994bb0",
+  "zip_bytes": 13613,
+  "embedded_checksums": 21,
+  "qualification": "releases/voicetrack/v0.1.0/README.md",
+  "scope": "Verified offline SLT synthesis and exact PCM cue recovery; partial text-to-speech catalogue coverage, no speech-to-text."
+}

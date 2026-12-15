@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: CiteHarbor. Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer.
+Latest capability: VoiceTrack. Synthesize a timed English cue sheet locally with exact frame placement, silent gaps and checksum-verified recovery of individual cues.
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 
