@@ -1,0 +1,29 @@
+{
+  "id": "tablejoin",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-03",
+  "catalogue_title": "File parsing and OCR",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "f3ed0280561abda0c2e36ab0fa5397161084c679",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f3ed0280561abda0c2e36ab0fa5397161084c679/releases/tablejoin/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3ed0280561abda0c2e36ab0fa5397161084c679/releases/tablejoin/DeepThan0sSnap-tablejoin-v0.1.0.zip",
+  "sha256": "ce49e8d8569fbb3c493a687316770ce233f94ba156ebf9fdc19805d03263bfec",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Join declared CSV extraction pages into one table with digest, exact repeated-header, duplicate-key and line provenance checks."
+  ],
+  "original_scheduled_slot": "2026-12-15T13:55:00Z",
+  "base_commit": "cd58dff8a18c68813519c88a51628bcd22a38675",
+  "zip_bytes": 6156,
+  "embedded_checksums": 8,
+  "isolated_acceptance": {
+    "fixture": "Two original paginated table exports with independent row and physical line-range expectations.",
+    "result": "Three rows, one repeated page header removed, multiline source spans [2,3], [4,4] and [2,2].",
+    "negative": "Malformed quoting, duplicates, mismatched header or pin and traversal are rejected without a table.",
+    "output_sha256": {
+      "joined.csv": "199ac7fe85b406600b90ac57f5dc473b6ef4fb747b586ee09a5cbb88214a31b5",
+      "receipt.json": "739dbab376eb3f7d8db85a2d7c090ffc69a015f4f04c667f4a89f2914b435dde"
+    }
+  },
+  "remaining_coverage": "Local CSV post-extraction only; no OCR, workbook parsing, content execution, spreadsheet safeguards, or live services."
+}

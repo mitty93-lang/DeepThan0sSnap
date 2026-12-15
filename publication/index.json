@@ -1740,6 +1740,21 @@
       "verified_workflows": [
         "Blend aligned grayscale fragments using supplied integer weights."
       ]
+    },
+    {
+      "id": "tablejoin",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f3ed0280561abda0c2e36ab0fa5397161084c679",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f3ed0280561abda0c2e36ab0fa5397161084c679/releases/tablejoin/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3ed0280561abda0c2e36ab0fa5397161084c679/releases/tablejoin/DeepThan0sSnap-tablejoin-v0.1.0.zip",
+      "sha256": "ce49e8d8569fbb3c493a687316770ce233f94ba156ebf9fdc19805d03263bfec",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Join declared CSV extraction pages into one table with digest, exact repeated-header, duplicate-key and line provenance checks."
+      ]
     }
   ]
 }

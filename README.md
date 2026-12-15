@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: ChannelExtract v0.1.0.** Copy one explicitly selected stereo WAV channel to original-rate mono for local speech preparation without mixing or resampling. [Quick start](releases/channelextract/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/db801450706652c1b95f4aba70a603f46f014048/releases/channelextract/DeepThan0sSnap-channelextract-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.119.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: TableJoin v0.1.0.** Join declared CSV extraction pages into one table with digest, exact repeated-header, duplicate-key and line provenance checks. [Quick start](releases/tablejoin/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3ed0280561abda0c2e36ab0fa5397161084c679/releases/tablejoin/DeepThan0sSnap-tablejoin-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.120.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-03: TableJoin
+
+Join declared CSV extraction pages into one table with digest, exact repeated-header, duplicate-key and line provenance checks. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f3ed0280561abda0c2e36ab0fa5397161084c679/releases/tablejoin/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3ed0280561abda0c2e36ab0fa5397161084c679/releases/tablejoin/DeepThan0sSnap-tablejoin-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.120.json).
 
 ## DS-CAP-05-05: ChannelExtract
 
