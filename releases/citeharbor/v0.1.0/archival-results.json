@@ -1,0 +1,144 @@
+{
+  "matches": 7,
+  "total": 7,
+  "rows": [
+    {
+      "question": "What was the Apollo 11 launch date?",
+      "expected_status": "grounded",
+      "expected_answer": "July 16, 1969",
+      "actual": {
+        "answer": "July 16, 1969",
+        "citations": [
+          {
+            "label": "Apollo 11 launch date",
+            "line": 1,
+            "quote": "July 16, 1969",
+            "source": "nasa-history.txt",
+            "source_sha256": "05c86c9b0d48b9e0ac5af561d85a77a7033a18c1e6ed02ac9faf4f68d2a357a1"
+          }
+        ],
+        "status": "grounded"
+      },
+      "correct": true
+    },
+    {
+      "question": "What was the Apollo 11 lunar landing date?",
+      "expected_status": "grounded",
+      "expected_answer": "July 20, 1969",
+      "actual": {
+        "answer": "July 20, 1969",
+        "citations": [
+          {
+            "label": "Apollo 11 lunar landing date",
+            "line": 2,
+            "quote": "July 20, 1969",
+            "source": "nasa-goddard.csv",
+            "source_sha256": "5b86093afc73e76f8fd49166924eb3e8d23cd73fa1b438ad547a330637d9122d"
+          },
+          {
+            "label": "Apollo 11 lunar landing date",
+            "line": 2,
+            "quote": "July 20, 1969",
+            "source": "nasa-history.txt",
+            "source_sha256": "05c86c9b0d48b9e0ac5af561d85a77a7033a18c1e6ed02ac9faf4f68d2a357a1"
+          }
+        ],
+        "status": "grounded"
+      },
+      "correct": true
+    },
+    {
+      "question": "What was the Apollo 11 Earth landing date?",
+      "expected_status": "grounded",
+      "expected_answer": "July 24, 1969",
+      "actual": {
+        "answer": "July 24, 1969",
+        "citations": [
+          {
+            "label": "Apollo 11 Earth landing splashdown date",
+            "line": 3,
+            "quote": "July 24, 1969",
+            "source": "nasa-history.txt",
+            "source_sha256": "05c86c9b0d48b9e0ac5af561d85a77a7033a18c1e6ed02ac9faf4f68d2a357a1"
+          }
+        ],
+        "status": "grounded"
+      },
+      "correct": true
+    },
+    {
+      "question": "What was the Apollo 11 lunar landing site?",
+      "expected_status": "grounded",
+      "expected_answer": "Sea of Tranquility",
+      "actual": {
+        "answer": "Sea of Tranquility",
+        "citations": [
+          {
+            "label": "Apollo 11 lunar landing site",
+            "line": 3,
+            "quote": "Sea of Tranquility",
+            "source": "nasa-goddard.csv",
+            "source_sha256": "5b86093afc73e76f8fd49166924eb3e8d23cd73fa1b438ad547a330637d9122d"
+          }
+        ],
+        "status": "grounded"
+      },
+      "correct": true
+    },
+    {
+      "question": "What was the Apollo 11 landing date?",
+      "expected_status": "ambiguous_question",
+      "expected_answer": null,
+      "actual": {
+        "answer": null,
+        "citations": [
+          {
+            "label": "Apollo 11 lunar landing date",
+            "line": 2,
+            "quote": "July 20, 1969",
+            "source": "nasa-goddard.csv",
+            "source_sha256": "5b86093afc73e76f8fd49166924eb3e8d23cd73fa1b438ad547a330637d9122d"
+          },
+          {
+            "label": "Apollo 11 lunar landing date",
+            "line": 2,
+            "quote": "July 20, 1969",
+            "source": "nasa-history.txt",
+            "source_sha256": "05c86c9b0d48b9e0ac5af561d85a77a7033a18c1e6ed02ac9faf4f68d2a357a1"
+          },
+          {
+            "label": "Apollo 11 Earth landing splashdown date",
+            "line": 3,
+            "quote": "July 24, 1969",
+            "source": "nasa-history.txt",
+            "source_sha256": "05c86c9b0d48b9e0ac5af561d85a77a7033a18c1e6ed02ac9faf4f68d2a357a1"
+          }
+        ],
+        "status": "ambiguous_question"
+      },
+      "correct": true
+    },
+    {
+      "question": "What was the Apollo 11 launch cost?",
+      "expected_status": "no_evidence",
+      "expected_answer": null,
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": true
+    },
+    {
+      "question": "What was the Apollo 12 lunar landing date?",
+      "expected_status": "no_evidence",
+      "expected_answer": null,
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": true
+    }
+  ]
+}

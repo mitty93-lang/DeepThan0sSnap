@@ -1,0 +1,120 @@
+{
+  "matches": 3,
+  "total": 9,
+  "results": [
+    {
+      "question": "How many millimeters per inch?",
+      "status": "grounded",
+      "expected": "25.4 mm",
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": false
+    },
+    {
+      "question": "What is the international foot in meters?",
+      "status": "grounded",
+      "expected": "0.3048 m",
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": false
+    },
+    {
+      "question": "How many meters per yard?",
+      "status": "grounded",
+      "expected": "0.9144 m",
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": false
+    },
+    {
+      "question": "What is standard atmosphere pressure in pascals?",
+      "status": "grounded",
+      "expected": "101325 Pa",
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": false
+    },
+    {
+      "question": "What is standard sea level pressure in hectopascals?",
+      "status": "grounded",
+      "expected": "1013.25 hPa",
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": false
+    },
+    {
+      "question": "What is standard sea level pressure in millibars?",
+      "status": "grounded",
+      "expected": "1013.25 mbar",
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": false
+    },
+    {
+      "question": "What is standard sea level pressure?",
+      "status": "ambiguous_question",
+      "expected": null,
+      "actual": {
+        "answer": null,
+        "citations": [
+          {
+            "label": "standard sea level pressure hectopascal",
+            "line": 1,
+            "quote": "1013.25 hPa",
+            "source": "noaa.md",
+            "source_sha256": "7246347f1031a592df0687b9acf5caf08c73a9338909dbcaf7229568868d2225"
+          },
+          {
+            "label": "standard sea level pressure millibar",
+            "line": 2,
+            "quote": "1013.25 mbar",
+            "source": "noaa.md",
+            "source_sha256": "7246347f1031a592df0687b9acf5caf08c73a9338909dbcaf7229568868d2225"
+          }
+        ],
+        "status": "ambiguous_question"
+      },
+      "correct": true
+    },
+    {
+      "question": "How many meters per nautical mile?",
+      "status": "no_evidence",
+      "expected": null,
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": true
+    },
+    {
+      "question": "What is sea level pressure in Denver today?",
+      "status": "no_evidence",
+      "expected": null,
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": true
+    }
+  ]
+}

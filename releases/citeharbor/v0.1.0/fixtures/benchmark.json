@@ -1,0 +1,10 @@
+[
+ ["When does it open on Saturdays?", "09:00"],
+ ["How much is the yearly membership cost?", "12 dollars"],
+ ["Where is the reading room?", "ground floor"],
+ ["Where do I collect my repair ticket?", "North counter"],
+ ["When is the repair deadline?", "Thursday"],
+ ["What is the weekend parking charge?", null],
+ ["Is the building insured?", null],
+ ["What is the annual repair warranty?", null]
+]

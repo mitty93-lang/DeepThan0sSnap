@@ -1,0 +1,9 @@
+[["How many millimeters per inch?","grounded","25.4 mm"],
+ ["What is the international foot in meters?","grounded","0.3048 m"],
+ ["How many meters per yard?","grounded","0.9144 m"],
+ ["What is standard atmosphere pressure in pascals?","grounded","101325 Pa"],
+ ["What is standard sea level pressure in hectopascals?","grounded","1013.25 hPa"],
+ ["What is standard sea level pressure in millibars?","grounded","1013.25 mbar"],
+ ["What is standard sea level pressure?","ambiguous_question",null],
+ ["How many meters per nautical mile?","no_evidence",null],
+ ["What is sea level pressure in Denver today?","no_evidence",null]]

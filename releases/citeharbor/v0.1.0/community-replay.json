@@ -1,0 +1,153 @@
+{
+  "independent_cases": 10,
+  "grounded": 7,
+  "withheld": 3,
+  "rows": [
+    {
+      "question": "Where is the garden shed key?",
+      "expected": "Room 2, lower cabinet",
+      "actual": {
+        "answer": "Room 2, lower cabinet",
+        "citations": [
+          {
+            "label": "Garden shed key location",
+            "line": 2,
+            "quote": "Room 2, lower cabinet",
+            "source": "community.csv",
+            "source_sha256": "0cd6b04bacaf0c22c7cf65dbe142c6d9b47db2629dd9f0f11dc152ff64d7c54f"
+          }
+        ],
+        "status": "grounded"
+      }
+    },
+    {
+      "question": "What is the watering interval?",
+      "expected": "48 hours",
+      "actual": {
+        "answer": "48 hours",
+        "citations": [
+          {
+            "label": "Watering interval",
+            "line": 3,
+            "quote": "48 hours",
+            "source": "community.csv",
+            "source_sha256": "0cd6b04bacaf0c22c7cf65dbe142c6d9b47db2629dd9f0f11dc152ff64d7c54f"
+          }
+        ],
+        "status": "grounded"
+      }
+    },
+    {
+      "question": "What is the seed sharing limit?",
+      "expected": "Three packets",
+      "actual": {
+        "answer": "Three packets",
+        "citations": [
+          {
+            "label": "Seed sharing limit",
+            "line": 4,
+            "quote": "Three packets",
+            "source": "community.csv",
+            "source_sha256": "0cd6b04bacaf0c22c7cf65dbe142c6d9b47db2629dd9f0f11dc152ff64d7c54f"
+          }
+        ],
+        "status": "grounded"
+      }
+    },
+    {
+      "question": "When is the bike repair workshop?",
+      "expected": "June 7",
+      "actual": {
+        "answer": "June 7",
+        "citations": [
+          {
+            "label": "Bike repair workshop date",
+            "line": 5,
+            "quote": "June 7",
+            "source": "community.csv",
+            "source_sha256": "0cd6b04bacaf0c22c7cf65dbe142c6d9b47db2629dd9f0f11dc152ff64d7c54f"
+          }
+        ],
+        "status": "grounded"
+      }
+    },
+    {
+      "question": "Where is the accessible entrance?",
+      "expected": "East ramp",
+      "actual": {
+        "answer": "East ramp",
+        "citations": [
+          {
+            "label": "Accessible entrance location",
+            "line": 1,
+            "quote": "East ramp",
+            "source": "venue.md",
+            "source_sha256": "e9ffd0388f7705dddb0f981bbdef2f65ae642cf01e6171fa1a6a554fb857510c"
+          }
+        ],
+        "status": "grounded"
+      }
+    },
+    {
+      "question": "When is volunteer check-in?",
+      "expected": "08:30",
+      "actual": {
+        "answer": "08:30",
+        "citations": [
+          {
+            "label": "Volunteer check-in time",
+            "line": 2,
+            "quote": "08:30",
+            "source": "venue.md",
+            "source_sha256": "e9ffd0388f7705dddb0f981bbdef2f65ae642cf01e6171fa1a6a554fb857510c"
+          }
+        ],
+        "status": "grounded"
+      }
+    },
+    {
+      "question": "Where is the emergency contact station?",
+      "expected": "Information desk",
+      "actual": {
+        "answer": "Information desk",
+        "citations": [
+          {
+            "label": "Emergency contact station",
+            "line": 3,
+            "quote": "Information desk",
+            "source": "venue.md",
+            "source_sha256": "e9ffd0388f7705dddb0f981bbdef2f65ae642cf01e6171fa1a6a554fb857510c"
+          }
+        ],
+        "status": "grounded"
+      }
+    },
+    {
+      "question": "What is the bike rental price?",
+      "expected": null,
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      }
+    },
+    {
+      "question": "Does the watering interval apply to tomatoes?",
+      "expected": null,
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      }
+    },
+    {
+      "question": "How many shovels are available?",
+      "expected": null,
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      }
+    }
+  ]
+}

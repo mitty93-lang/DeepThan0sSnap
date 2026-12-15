@@ -1,0 +1,3 @@
+- Accessible entrance location: East ramp
+- Volunteer check-in time: 08:30
+- Emergency contact station: Information desk

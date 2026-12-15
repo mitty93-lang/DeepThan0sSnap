@@ -1,0 +1,2 @@
+- standard sea level pressure hectopascal: 1013.25 hPa
+- standard sea level pressure millibar: 1013.25 mbar

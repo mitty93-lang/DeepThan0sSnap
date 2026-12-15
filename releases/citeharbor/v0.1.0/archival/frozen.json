@@ -1,0 +1,9 @@
+[
+ ["What was the Apollo 11 launch date?","grounded","July 16, 1969"],
+ ["What was the Apollo 11 lunar landing date?","grounded","July 20, 1969"],
+ ["What was the Apollo 11 Earth landing date?","grounded","July 24, 1969"],
+ ["What was the Apollo 11 lunar landing site?","grounded","Sea of Tranquility"],
+ ["What was the Apollo 11 landing date?","ambiguous_question",null],
+ ["What was the Apollo 11 launch cost?","no_evidence",null],
+ ["What was the Apollo 12 lunar landing date?","no_evidence",null]
+]

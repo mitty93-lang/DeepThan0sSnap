@@ -1,0 +1,83 @@
+{
+  "matches": 2,
+  "total": 7,
+  "rows": [
+    {
+      "question": "What was the Apollo 11 launch date?",
+      "expected_status": "grounded",
+      "expected_answer": "July 16, 1969",
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": false
+    },
+    {
+      "question": "What was the Apollo 11 lunar landing date?",
+      "expected_status": "grounded",
+      "expected_answer": "July 20, 1969",
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": false
+    },
+    {
+      "question": "What was the Apollo 11 Earth landing date?",
+      "expected_status": "grounded",
+      "expected_answer": "July 24, 1969",
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": false
+    },
+    {
+      "question": "What was the Apollo 11 lunar landing site?",
+      "expected_status": "grounded",
+      "expected_answer": "Sea of Tranquility",
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": false
+    },
+    {
+      "question": "What was the Apollo 11 landing date?",
+      "expected_status": "ambiguous_question",
+      "expected_answer": null,
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": false
+    },
+    {
+      "question": "What was the Apollo 11 launch cost?",
+      "expected_status": "no_evidence",
+      "expected_answer": null,
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": true
+    },
+    {
+      "question": "What was the Apollo 12 lunar landing date?",
+      "expected_status": "no_evidence",
+      "expected_answer": null,
+      "actual": {
+        "answer": null,
+        "citations": [],
+        "status": "no_evidence"
+      },
+      "correct": true
+    }
+  ]
+}

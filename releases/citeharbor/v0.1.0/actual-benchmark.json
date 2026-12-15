@@ -1,0 +1,122 @@
+[
+  {
+    "question": "When does it open on Saturdays?",
+    "expected": "09:00",
+    "matched": true,
+    "actual": {
+      "answer": "09:00",
+      "citations": [
+        {
+          "label": "Saturday opening time",
+          "line": 2,
+          "quote": "09:00",
+          "source": "branch.md",
+          "source_sha256": "99ae23ee5f4fcf40541629bdf8afdd5777ded27bc25d72c0d2f7a7a7cbf9cdd1"
+        }
+      ],
+      "status": "grounded"
+    }
+  },
+  {
+    "question": "How much is the yearly membership cost?",
+    "expected": "12 dollars",
+    "matched": true,
+    "actual": {
+      "answer": "12 dollars",
+      "citations": [
+        {
+          "label": "Annual membership fee",
+          "line": 3,
+          "quote": "12 dollars",
+          "source": "branch.md",
+          "source_sha256": "99ae23ee5f4fcf40541629bdf8afdd5777ded27bc25d72c0d2f7a7a7cbf9cdd1"
+        }
+      ],
+      "status": "grounded"
+    }
+  },
+  {
+    "question": "Where is the reading room?",
+    "expected": "ground floor",
+    "matched": true,
+    "actual": {
+      "answer": "ground floor",
+      "citations": [
+        {
+          "label": "Reading room access",
+          "line": 4,
+          "quote": "ground floor",
+          "source": "branch.md",
+          "source_sha256": "99ae23ee5f4fcf40541629bdf8afdd5777ded27bc25d72c0d2f7a7a7cbf9cdd1"
+        }
+      ],
+      "status": "grounded"
+    }
+  },
+  {
+    "question": "Where do I collect my repair ticket?",
+    "expected": "North counter",
+    "matched": true,
+    "actual": {
+      "answer": "North counter",
+      "citations": [
+        {
+          "label": "Repair ticket pickup location",
+          "line": 4,
+          "quote": "North counter",
+          "source": "repair.html",
+          "source_sha256": "d1dd47071b84484fdaa57e975b490b023ab96074181d57dffd053f5e2544588c"
+        }
+      ],
+      "status": "grounded"
+    }
+  },
+  {
+    "question": "When is the repair deadline?",
+    "expected": "Thursday",
+    "matched": true,
+    "actual": {
+      "answer": "Thursday",
+      "citations": [
+        {
+          "label": "Repair request deadline",
+          "line": 5,
+          "quote": "Thursday",
+          "source": "repair.html",
+          "source_sha256": "d1dd47071b84484fdaa57e975b490b023ab96074181d57dffd053f5e2544588c"
+        }
+      ],
+      "status": "grounded"
+    }
+  },
+  {
+    "question": "What is the weekend parking charge?",
+    "expected": null,
+    "matched": true,
+    "actual": {
+      "answer": null,
+      "citations": [],
+      "status": "no_evidence"
+    }
+  },
+  {
+    "question": "Is the building insured?",
+    "expected": null,
+    "matched": true,
+    "actual": {
+      "answer": null,
+      "citations": [],
+      "status": "no_evidence"
+    }
+  },
+  {
+    "question": "What is the annual repair warranty?",
+    "expected": null,
+    "matched": true,
+    "actual": {
+      "answer": null,
+      "citations": [],
+      "status": "no_evidence"
+    }
+  }
+]
