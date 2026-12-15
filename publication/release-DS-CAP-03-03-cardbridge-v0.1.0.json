@@ -1,0 +1,28 @@
+{
+  "id": "cardbridge",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-03-03",
+  "catalogue_title": "Model discovery and machine-readable metadata",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "aa289200da86094cf2ac596b4666a31bcf2ecb47",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/aa289200da86094cf2ac596b4666a31bcf2ecb47/releases/cardbridge/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aa289200da86094cf2ac596b4666a31bcf2ecb47/releases/cardbridge/DeepThan0sSnap-cardbridge-v0.1.0.zip",
+  "sha256": "0ebf8244332e0978b5a384075c9cf019bc7f22c0300c9b51f90d0e284489637e",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Compile hash-pinned local Markdown model cards into a machine-readable discovery registry with explicit missing declarations."
+  ],
+  "original_scheduled_slot": "2026-12-15T14:25:00Z",
+  "base_commit": "e3e94cf9ef14efc6188f651bf51d4d1e86906e4d",
+  "zip_bytes": 6625,
+  "embedded_checksums": 9,
+  "isolated_acceptance": {
+    "fixture": "Two original Markdown card fixtures with independently specified declaration, absent-field and source-digest checks.",
+    "result": "Two records; explicit license, pipeline and two languages retained; absent declarations reported without inventing terms.",
+    "negative": "Invalid source pin, duplicate YAML fields, tags, anchors and aliases are rejected without JSON.",
+    "output_sha256": {
+      "index.json": "6a04d274596f497eaaccf626a407c770235ad59786b03dcff190e721a9b93ade"
+    }
+  },
+  "remaining_coverage": "Offline metadata intake, not proof of reuse rights, model/weight verification, remote fetch or provider execution."
+}

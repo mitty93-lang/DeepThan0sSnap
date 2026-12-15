@@ -1755,6 +1755,21 @@
       "verified_workflows": [
         "Join declared CSV extraction pages into one table with digest, exact repeated-header, duplicate-key and line provenance checks."
       ]
+    },
+    {
+      "id": "cardbridge",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-03",
+      "catalogue_title": "Model discovery and machine-readable metadata",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "aa289200da86094cf2ac596b4666a31bcf2ecb47",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/aa289200da86094cf2ac596b4666a31bcf2ecb47/releases/cardbridge/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aa289200da86094cf2ac596b4666a31bcf2ecb47/releases/cardbridge/DeepThan0sSnap-cardbridge-v0.1.0.zip",
+      "sha256": "0ebf8244332e0978b5a384075c9cf019bc7f22c0300c9b51f90d0e284489637e",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Compile hash-pinned local Markdown model cards into a machine-readable discovery registry with explicit missing declarations."
+      ]
     }
   ]
 }

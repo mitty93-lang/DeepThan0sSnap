@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TableJoin v0.1.0.** Join declared CSV extraction pages into one table with digest, exact repeated-header, duplicate-key and line provenance checks. [Quick start](releases/tablejoin/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3ed0280561abda0c2e36ab0fa5397161084c679/releases/tablejoin/DeepThan0sSnap-tablejoin-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.120.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: CardBridge v0.1.0.** Compile hash-pinned local Markdown model cards into a machine-readable discovery registry with explicit missing declarations. [Quick start](releases/cardbridge/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aa289200da86094cf2ac596b4666a31bcf2ecb47/releases/cardbridge/DeepThan0sSnap-cardbridge-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.121.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-03-03: CardBridge
+
+Compile hash-pinned local Markdown model cards into a machine-readable discovery registry with explicit missing declarations. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/aa289200da86094cf2ac596b4666a31bcf2ecb47/releases/cardbridge/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aa289200da86094cf2ac596b4666a31bcf2ecb47/releases/cardbridge/DeepThan0sSnap-cardbridge-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.121.json).
 
 ## DS-CAP-05-03: TableJoin
 

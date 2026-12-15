@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: TableJoin. Join declared CSV extraction pages into one table with digest, exact repeated-header, duplicate-key and line provenance checks.
+Latest capability: CardBridge. Compile hash-pinned local Markdown model cards into a machine-readable discovery registry with explicit missing declarations.
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 
