@@ -1,0 +1,21 @@
+{
+  "id": "citeharbor",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-04-02",
+  "catalogue_title": "Desktop and local-file agent workflows",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "4ead76d79cc38b0027bbc9a51cc61023d3fd4692",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip",
+  "sha256": "f2dc43299e6d68d2b1cdfb354be3f58b5191d07e5e876df4aa9497c447c46104",
+  "tests_passed": 27,
+  "verified_workflows": [
+    "Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer."
+  ],
+  "original_scheduled_slot": "2026-12-15T20:55:00Z",
+  "base_commit": "e5b530679b7b9386142fd7bc631d566ff27b2368",
+  "zip_bytes": 23543,
+  "embedded_checksums": 36,
+  "qualification": "releases/citeharbor/v0.1.0/README.md",
+  "scope": "Verified offline exact quotations and versioned snapshots for labeled facts; partial catalogue coverage."
+}
