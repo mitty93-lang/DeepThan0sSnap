@@ -1,0 +1,31 @@
+{
+  "id": "channelextract",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-05",
+  "catalogue_title": "Speech-to-text and text-to-speech APIs",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "db801450706652c1b95f4aba70a603f46f014048",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/db801450706652c1b95f4aba70a603f46f014048/releases/channelextract/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/db801450706652c1b95f4aba70a603f46f014048/releases/channelextract/DeepThan0sSnap-channelextract-v0.1.0.zip",
+  "sha256": "0a48b3bf5b8ade7bf33491f31de9a8de98f3c4670940535c3b9746eda5b213b2",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Copy one explicitly selected stereo WAV channel to original-rate mono for local speech preparation without mixing or resampling."
+  ],
+  "original_scheduled_slot": "2026-12-15T13:25:00Z",
+  "base_commit": "6466da722c241d39bb5aa1ca8e7c9ac5dba4eb99",
+  "zip_bytes": 6171,
+  "embedded_checksums": 8,
+  "isolated_acceptance": {
+    "fixture": "Original stereo RIFF fixture built with independent byte packing and manually specified 24-bit sample oracle.",
+    "result": "Both five-sample channels match exact signed PCM extrema and independent samples; output rate and exact RIFF pad verified.",
+    "negative": "Changed hash, malformed PCM, mono input and existing destination exit 2 with no output changes.",
+    "output_sha256": {
+      "left.json": "69d0b4389d3c776de598ef7c785850f08839b420475f0d5c4903364ae772dea4",
+      "left.wav": "4813e0474de32fcac9873044d28df917287bd1b4125f29cc672d83b429ca5e2c",
+      "right.json": "d2ca9cff8a32d88260e6e847d1dba82fcb3dc74bb4469270828c1cb36b035926",
+      "right.wav": "9475d0490a7847477046cd35c0ace65e626be9e4093af4c88067f7122f376f4a"
+    }
+  },
+  "remaining_coverage": "Offline explicit channel selection only; no speaker identification, denoising, transcription, model or provider calls."
+}

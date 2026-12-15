@@ -1710,6 +1710,21 @@
       "verified_workflows": [
         "Index Python definitions and recover their exact source lines without importing target code."
       ]
+    },
+    {
+      "id": "channelextract",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "db801450706652c1b95f4aba70a603f46f014048",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/db801450706652c1b95f4aba70a603f46f014048/releases/channelextract/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/db801450706652c1b95f4aba70a603f46f014048/releases/channelextract/DeepThan0sSnap-channelextract-v0.1.0.zip",
+      "sha256": "0a48b3bf5b8ade7bf33491f31de9a8de98f3c4670940535c3b9746eda5b213b2",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Copy one explicitly selected stereo WAV channel to original-rate mono for local speech preparation without mixing or resampling."
+      ]
     }
   ]
 }

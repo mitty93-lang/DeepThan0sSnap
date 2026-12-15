@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: SymbolAtlas. Index Python definitions and recover their exact source lines without importing target code.
+Latest capability: ChannelExtract. Copy one explicitly selected stereo WAV channel to original-rate mono for local speech preparation without mixing or resampling.
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 
