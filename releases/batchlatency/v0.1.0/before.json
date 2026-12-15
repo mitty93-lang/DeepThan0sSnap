@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fixture-1",
+    "input_tokens": 32,
+    "output_tokens": 3,
+    "ttft_us": 1000,
+    "itl_us": [
+      200,
+      250
+    ]
+  },
+  {
+    "id": "fixture-2",
+    "input_tokens": 64,
+    "output_tokens": 3,
+    "ttft_us": 2000,
+    "itl_us": [
+      200,
+      250
+    ]
+  },
+  {
+    "id": "fixture-3",
+    "input_tokens": 96,
+    "output_tokens": 3,
+    "ttft_us": 3000,
+    "itl_us": [
+      200,
+      250
+    ]
+  },
+  {
+    "id": "fixture-4",
+    "input_tokens": 128,
+    "output_tokens": 3,
+    "ttft_us": 4000,
+    "itl_us": [
+      200,
+      250
+    ]
+  }
+]
