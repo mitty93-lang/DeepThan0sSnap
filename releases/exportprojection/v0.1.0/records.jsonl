@@ -1,0 +1,3 @@
+{"conversation":{"label":"Café visit","full_text":"private example","metadata":{"usage/ok":true}},"events":[{"count":4}],"account":"local-example"}
+{"conversation":{"label":"Study room","full_text":"not shared"},"events":[{"count":0}]}
+{"conversation":{"full_text":"withheld example"},"events":[{"count":2}]}

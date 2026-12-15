@@ -1,0 +1,23 @@
+{
+  "source_sha256": "200bebf32241e07b873b5334ca6b9fe343ae094e9bd657820732dbc858c01b6b",
+  "fields": [
+    {
+      "name": "label",
+      "pointer": "/conversation/label",
+      "type": "string",
+      "required": true
+    },
+    {
+      "name": "count",
+      "pointer": "/events/0/count",
+      "type": "integer",
+      "required": true
+    },
+    {
+      "name": "usage",
+      "pointer": "/conversation/metadata/usage~1ok",
+      "type": "boolean",
+      "required": false
+    }
+  ]
+}
