@@ -1,0 +1,11 @@
+{
+  "name": "TileBlend",
+  "repository": "DeepThan0sSnap",
+  "license": "MIT",
+  "cli_cases": 3,
+  "attribution_checks": 3,
+  "passed": true,
+  "storage_oracle_cases": 0,
+  "python": "3.12.16",
+  "status": "engineering candidate"
+}
