@@ -1,0 +1,35 @@
+{
+  "id": "silencefold",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-05",
+  "catalogue_title": "Speech-to-text and text-to-speech APIs",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "17694a28ef623a8a88d7b76aa1fe879908c763f3",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/17694a28ef623a8a88d7b76aa1fe879908c763f3/releases/silencefold/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17694a28ef623a8a88d7b76aa1fe879908c763f3/releases/silencefold/DeepThan0sSnap-silencefold-v0.1.0.zip",
+  "sha256": "ab68325157a59075cc3f586e5a8888018f2607c1efa921993e9f96c8d4bcdbea",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Shorten sustained quiet in offline PCM audio and map retained frames back to the exact original coordinates."
+  ],
+  "original_scheduled_slot": "2026-12-15T00:25:00Z",
+  "base_commit": "2ae23355c63efc8022c38beaea2f5a61b82c2b3e",
+  "zip_bytes": 19046,
+  "embedded_checksums": 11,
+  "isolated_acceptance": {
+    "fixture": "Pinned CC BY-SA Free Spoken Digit Dataset genuine speech with a documented inserted quiet interval.",
+    "result": {
+      "input_frames": 18720,
+      "output_frames": 12000,
+      "removed_frames": 6720,
+      "join_output_frame": 6000,
+      "join_input_frame": 12720
+    },
+    "negative": "Invalid guard duration rejected with exit 2 and no destination.",
+    "output_sha256": {
+      "folded.wav": "64c8f64de286a87ec779d03cd37555da875fd743350f7e54e90d16ae29e6ad3e",
+      "frame-map.json": "abf5cf29c29e4ccd955892b1846a7d61a06405faa617d15ec4562d2cfe54d288"
+    }
+  },
+  "remaining_coverage": "No speech recognition, generation, or voice-activity classification; offline amplitude-based preprocessing and frame map only."
+}

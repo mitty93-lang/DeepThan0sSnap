@@ -1440,6 +1440,21 @@
       "verified_workflows": [
         "Export a selected XLSX range as standalone HTML while retaining merges, explicit header relationships and exact formula omission."
       ]
+    },
+    {
+      "id": "silencefold",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "17694a28ef623a8a88d7b76aa1fe879908c763f3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/17694a28ef623a8a88d7b76aa1fe879908c763f3/releases/silencefold/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17694a28ef623a8a88d7b76aa1fe879908c763f3/releases/silencefold/DeepThan0sSnap-silencefold-v0.1.0.zip",
+      "sha256": "ab68325157a59075cc3f586e5a8888018f2607c1efa921993e9f96c8d4bcdbea",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Shorten sustained quiet in offline PCM audio and map retained frames back to the exact original coordinates."
+      ]
     }
   ]
 }

@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: GridWeave v0.1.0.** Export a selected XLSX range as standalone HTML while retaining merges, explicit header relationships and exact formula omission. [Quick start](releases/gridweave/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3cd8a13bc61ae52f94d53b8a584f737a1bfd3179/releases/gridweave/DeepThan0sSnap-gridweave-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.99.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: SilenceFold v0.1.0.** Shorten sustained quiet in offline PCM audio and map retained frames back to the exact original coordinates. [Quick start](releases/silencefold/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17694a28ef623a8a88d7b76aa1fe879908c763f3/releases/silencefold/DeepThan0sSnap-silencefold-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.100.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-05: SilenceFold
+
+Shorten sustained quiet in offline PCM audio and map retained frames back to the exact original coordinates. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/17694a28ef623a8a88d7b76aa1fe879908c763f3/releases/silencefold/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17694a28ef623a8a88d7b76aa1fe879908c763f3/releases/silencefold/DeepThan0sSnap-silencefold-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.100.json).
 
 ## DS-CAP-05-03: GridWeave
 
