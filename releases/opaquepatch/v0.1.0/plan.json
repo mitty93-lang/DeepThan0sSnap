@@ -1,0 +1,18 @@
+{
+  "source_sha256": "6facb03c514f0a6f6d0cac62c282a07c63f8cbe89acf66dc05375f4bc59bcabc",
+  "color": "#112233",
+  "boxes": [
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      2,
+      1,
+      4,
+      3
+    ]
+  ]
+}
