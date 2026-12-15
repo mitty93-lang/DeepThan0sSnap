@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: FrameTariff v0.1.0.** Compare per-clip and pooled rounding scenarios using verified local PCM audio length and a declared fictional or user-supplied tariff. [Quick start](releases/frametariff/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/01df1ba8ac08007600332013c7322dcb9cfeafbd/releases/frametariff/DeepThan0sSnap-frametariff-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.113.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: MessageTape v0.1.0.** Translate the supported text subset of local saved Chat Completions and Anthropic Messages requests without submitting them. [Quick start](releases/messagetape/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/30d33b1f55b37a02f89b614001924270df1a462b/releases/messagetape/DeepThan0sSnap-messagetape-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.114.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-03-02: MessageTape
+
+Translate the supported text subset of local saved Chat Completions and Anthropic Messages requests without submitting them. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/30d33b1f55b37a02f89b614001924270df1a462b/releases/messagetape/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/30d33b1f55b37a02f89b614001924270df1a462b/releases/messagetape/DeepThan0sSnap-messagetape-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.114.json).
 
 ## DS-CAP-08-02: FrameTariff
 

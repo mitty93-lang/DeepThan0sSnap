@@ -1650,6 +1650,21 @@
       "verified_workflows": [
         "Compare per-clip and pooled rounding scenarios using verified local PCM audio length and a declared fictional or user-supplied tariff."
       ]
+    },
+    {
+      "id": "messagetape",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-02",
+      "catalogue_title": "Anthropic Messages API compatibility",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "30d33b1f55b37a02f89b614001924270df1a462b",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/30d33b1f55b37a02f89b614001924270df1a462b/releases/messagetape/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/30d33b1f55b37a02f89b614001924270df1a462b/releases/messagetape/DeepThan0sSnap-messagetape-v0.1.0.zip",
+      "sha256": "a17dcda678756747cabfc2f579e102d63257f75a52f8d4e2b659b9ff7ac35a40",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Translate the supported text subset of local saved Chat Completions and Anthropic Messages requests without submitting them."
+      ]
     }
   ]
 }

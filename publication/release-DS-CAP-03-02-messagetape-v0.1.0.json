@@ -1,0 +1,29 @@
+{
+  "id": "messagetape",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-03-02",
+  "catalogue_title": "Anthropic Messages API compatibility",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "30d33b1f55b37a02f89b614001924270df1a462b",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/30d33b1f55b37a02f89b614001924270df1a462b/releases/messagetape/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/30d33b1f55b37a02f89b614001924270df1a462b/releases/messagetape/DeepThan0sSnap-messagetape-v0.1.0.zip",
+  "sha256": "a17dcda678756747cabfc2f579e102d63257f75a52f8d4e2b659b9ff7ac35a40",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Translate the supported text subset of local saved Chat Completions and Anthropic Messages requests without submitting them."
+  ],
+  "original_scheduled_slot": "2026-12-15T11:25:00Z",
+  "base_commit": "a54d8116708d240d35c726bbdebac7f982885733",
+  "zip_bytes": 5911,
+  "embedded_checksums": 6,
+  "isolated_acceptance": {
+    "fixture": "Original fictional library text request with independently specified destination and exact restored transcript.",
+    "result": "Three alternating turns, system message and declared limit preserved through exact semantic round-trip including accents and whitespace.",
+    "negative": "Unsupported tools, image blocks, bad role order and model IDs exit 2 without output.",
+    "output_sha256": {
+      "messages.json": "6f0737ca436c0c269a9185ee848d57b5cbf8d32c4a5ea7aa5cd290fc8e924e85",
+      "restored.json": "f1e3ccaa8d5cabf768a481110508582ae6e31605072b2d185ff6e11a63bf9f31"
+    }
+  },
+  "remaining_coverage": "Offline text request conversion only; no provider or model execution, tokenizer recalculation, tools or multimodal conversion."
+}
