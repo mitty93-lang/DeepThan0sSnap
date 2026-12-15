@@ -1830,6 +1830,21 @@
       "verified_workflows": [
         "Export saved DOCX paragraphs and their footnotes to standalone HTML with linked references and back-links."
       ]
+    },
+    {
+      "id": "tilegapruns",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "5071b31dbc8141a2e2f95ce8db5c6e08d5cc081b",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/5071b31dbc8141a2e2f95ce8db5c6e08d5cc081b/releases/tilegapruns/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/5071b31dbc8141a2e2f95ce8db5c6e08d5cc081b/releases/tilegapruns/DeepThan0sSnap-tilegapruns-v0.1.0.zip",
+      "sha256": "b287273909b716e3acdd1e56ba85aa5656d2f11d80fc1cec128c19f324fb2f80",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Identify contiguous gaps in supplied tile coverage."
+      ]
     }
   ]
 }

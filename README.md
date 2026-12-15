@@ -6,7 +6,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 ## Start here
 
 - **Latest release: NoteAnchor v0.1.0.** Export saved DOCX paragraphs and their footnotes to standalone HTML with linked references and back-links. [Quick start](releases/noteanchor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.125.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.126.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -14,7 +14,7 @@ DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-sourc
 
 ## DS-CAP-05-03: NoteAnchor
 
-Export saved DOCX paragraphs and their footnotes to standalone HTML with linked references and back-links. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.125.json).
+Export saved DOCX paragraphs and their footnotes to standalone HTML with linked references and back-links. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.126.json).
 
 ## DS-CAP-01-02: OpaquePatch
 
@@ -531,3 +531,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **WeightedTileBlend v0.1.0**. Blend aligned grayscale fragments using supplied integer weights. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a944d79c2f0c11ee3eaaa1e4fbe6d5b73c1de120/releases/weightedtileblend/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a944d79c2f0c11ee3eaaa1e4fbe6d5b73c1de120/releases/weightedtileblend/DeepThan0sSnap-weightedtileblend-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-weightedtileblend-v0.1.0.json).
 
 - **TileDisagreement v0.1.0**. Report per-pixel sample counts and grayscale ranges before blending. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/68c2de37b4c2d3d61d1e5eedef92e57e6aca176c/releases/tiledisagreement/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/68c2de37b4c2d3d61d1e5eedef92e57e6aca176c/releases/tiledisagreement/DeepThan0sSnap-tiledisagreement-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tiledisagreement-v0.1.0.json).
+
+- **TileGapRuns v0.1.0**. Identify contiguous gaps in supplied tile coverage. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/5071b31dbc8141a2e2f95ce8db5c6e08d5cc081b/releases/tilegapruns/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/5071b31dbc8141a2e2f95ce8db5c6e08d5cc081b/releases/tilegapruns/DeepThan0sSnap-tilegapruns-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilegapruns-v0.1.0.json).
