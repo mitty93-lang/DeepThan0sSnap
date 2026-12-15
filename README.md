@@ -6,7 +6,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 ## Start here
 
 - **Latest release: NoteAnchor v0.1.0.** Export saved DOCX paragraphs and their footnotes to standalone HTML with linked references and back-links. [Quick start](releases/noteanchor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.125.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.125.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
