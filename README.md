@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: CallSplice v0.1.0.** Reassemble interleaved structured tool-call arguments from a saved SSE stream and produce a nonexecuting review. [Quick start](releases/callsplice/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b8e02dd41781434a25cc1981a952428103145ba4/releases/callsplice/DeepThan0sSnap-callsplice-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.108.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: VoiceMeter v0.1.0.** Measure per-channel PCM input levels and exact saturation ranges before offline speech processing. [Quick start](releases/voicemeter/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2556f1de985b96f5fc673effb29364aadda211c2/releases/voicemeter/DeepThan0sSnap-voicemeter-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.109.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-05: VoiceMeter
+
+Measure per-channel PCM input levels and exact saturation ranges before offline speech processing. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/2556f1de985b96f5fc673effb29364aadda211c2/releases/voicemeter/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2556f1de985b96f5fc673effb29364aadda211c2/releases/voicemeter/DeepThan0sSnap-voicemeter-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.109.json).
 
 ## DS-CAP-03-04: CallSplice
 

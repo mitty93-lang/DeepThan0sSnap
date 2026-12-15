@@ -1575,6 +1575,21 @@
       "verified_workflows": [
         "Reassemble interleaved structured tool-call arguments from a saved SSE stream and produce a nonexecuting review."
       ]
+    },
+    {
+      "id": "voicemeter",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "2556f1de985b96f5fc673effb29364aadda211c2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2556f1de985b96f5fc673effb29364aadda211c2/releases/voicemeter/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2556f1de985b96f5fc673effb29364aadda211c2/releases/voicemeter/DeepThan0sSnap-voicemeter-v0.1.0.zip",
+      "sha256": "e3fced4a88eba6d4dfbf6814f7b1ac01d19f5b38ec29dbed734c6ce6b098e1e3",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Measure per-channel PCM input levels and exact saturation ranges before offline speech processing."
+      ]
     }
   ]
 }
