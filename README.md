@@ -6,7 +6,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 ## Start here
 
 - **Latest release: ChannelExtract v0.1.0.** Copy one explicitly selected stereo WAV channel to original-rate mono for local speech preparation without mixing or resampling. [Quick start](releases/channelextract/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/db801450706652c1b95f4aba70a603f46f014048/releases/channelextract/DeepThan0sSnap-channelextract-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.118.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.119.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
@@ -14,7 +14,7 @@ DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-sourc
 
 ## DS-CAP-05-05: ChannelExtract
 
-Copy one explicitly selected stereo WAV channel to original-rate mono for local speech preparation without mixing or resampling. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/db801450706652c1b95f4aba70a603f46f014048/releases/channelextract/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/db801450706652c1b95f4aba70a603f46f014048/releases/channelextract/DeepThan0sSnap-channelextract-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.118.json).
+Copy one explicitly selected stereo WAV channel to original-rate mono for local speech preparation without mixing or resampling. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/db801450706652c1b95f4aba70a603f46f014048/releases/channelextract/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/db801450706652c1b95f4aba70a603f46f014048/releases/channelextract/DeepThan0sSnap-channelextract-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.119.json).
 
 ## DS-CAP-01-01: SymbolAtlas
 
@@ -507,3 +507,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **PanelQuilt v0.1.0 (DS-CAP-04-01, Plugin-based agent harness)**: Reviewed data-only plugin manifests and approved, bounded built-in actions over local document text. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/DeepThan0sSnap-panelquilt-v0.1.0.zip) · 10 tests passed.
 
 - **TileBlend v0.1.0**. Merge supplied overlapping grayscale scanline fragments and identify uncovered pixels. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/aaa38ac9d4e71435b619a9585926490387c8558e/releases/tileblend/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aaa38ac9d4e71435b619a9585926490387c8558e/releases/tileblend/TileBlend-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileblend-v0.1.0.json).
+
+- **WeightedTileBlend v0.1.0**. Blend aligned grayscale fragments using supplied integer weights. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a944d79c2f0c11ee3eaaa1e4fbe6d5b73c1de120/releases/weightedtileblend/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a944d79c2f0c11ee3eaaa1e4fbe6d5b73c1de120/releases/weightedtileblend/DeepThan0sSnap-weightedtileblend-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-weightedtileblend-v0.1.0.json).

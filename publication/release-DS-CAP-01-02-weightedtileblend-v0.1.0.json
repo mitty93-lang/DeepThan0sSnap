@@ -1,0 +1,16 @@
+{
+  "id": "weightedtileblend",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "a944d79c2f0c11ee3eaaa1e4fbe6d5b73c1de120",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a944d79c2f0c11ee3eaaa1e4fbe6d5b73c1de120/releases/weightedtileblend/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a944d79c2f0c11ee3eaaa1e4fbe6d5b73c1de120/releases/weightedtileblend/DeepThan0sSnap-weightedtileblend-v0.1.0.zip",
+  "sha256": "07d2daa711a5af92e66467efcf8a2c2bd445989270b9401d6c2b7181801fcbbd",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Blend aligned grayscale fragments using supplied integer weights."
+  ],
+  "archive_bytes": 6391
+}
