@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TensorDelta v0.1.0.** Compare two saved SafeTensors snapshots and flag numerical or shape changes before distributing updated open weights. [Quick start](releases/tensordelta/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1e608f546a81fcf8aa7a7158727946501cb64b8f/releases/tensordelta/DeepThan0sSnap-tensordelta-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.102.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: ThreadBranch v0.1.0.** Recover the exact selected conversation branch from a saved mapping and export readable text or JSON. [Quick start](releases/threadbranch/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/DeepThan0sSnap-threadbranch-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.103.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-02-01: ThreadBranch
+
+Recover the exact selected conversation branch from a saved mapping and export readable text or JSON. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/DeepThan0sSnap-threadbranch-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.103.json).
 
 ## DS-CAP-01-04: TensorDelta
 

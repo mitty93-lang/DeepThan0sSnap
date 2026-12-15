@@ -1,0 +1,29 @@
+{
+  "id": "threadbranch",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-02-01",
+  "catalogue_title": "Consumer chat across web and mobile",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "74ae577ef07ff2446813948d4af7aca31a039579",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/DeepThan0sSnap-threadbranch-v0.1.0.zip",
+  "sha256": "75744c7c2b03f303000e7d349103a200252d422c683e01547fc8688ea918dc7a",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Recover the exact selected conversation branch from a saved mapping and export readable text or JSON."
+  ],
+  "original_scheduled_slot": "2026-12-15T06:25:00Z",
+  "base_commit": "3aa96c5ebd22a471e86d05d7265c562778304fb0",
+  "zip_bytes": 5503,
+  "embedded_checksums": 6,
+  "isolated_acceptance": {
+    "fixture": "Original example with one draft branch and one edited branch; manually checked expected order and contents.",
+    "result": "The current and older branches each retain their own two messages without including their sibling.",
+    "negative": "An unknown tip exits 2 without a transcript; cyclic and broken ancestry also fail.",
+    "output_sha256": {
+      "current.json": "bc0160cf64fdfbcc977b94a056d941a842051b9d73249016761e6ff5143078fe",
+      "sibling.txt": "6c36f1d8d8860aeb15ea290a671e634140656e0d0f43f2388c2c249267cdc6bb"
+    }
+  },
+  "remaining_coverage": "Local saved text mappings only; no attachments, deleted records, authenticated export or live services."
+}

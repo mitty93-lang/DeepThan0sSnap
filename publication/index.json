@@ -1485,6 +1485,21 @@
       "verified_workflows": [
         "Compare two saved SafeTensors snapshots and flag numerical or shape changes before distributing updated open weights."
       ]
+    },
+    {
+      "id": "threadbranch",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-02-01",
+      "catalogue_title": "Consumer chat across web and mobile",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "74ae577ef07ff2446813948d4af7aca31a039579",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/DeepThan0sSnap-threadbranch-v0.1.0.zip",
+      "sha256": "75744c7c2b03f303000e7d349103a200252d422c683e01547fc8688ea918dc7a",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Recover the exact selected conversation branch from a saved mapping and export readable text or JSON."
+      ]
     }
   ]
 }
