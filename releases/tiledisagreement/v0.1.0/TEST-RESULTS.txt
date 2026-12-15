@@ -1,0 +1,8 @@
+test_negative (test_release.ReleaseTests.test_negative) ... ok
+test_positive (test_release.ReleaseTests.test_positive) ... ok
+test_regression (test_release.ReleaseTests.test_regression) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.067s
+
+OK
