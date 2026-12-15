@@ -1,0 +1,16 @@
+{
+  "currency": "USD",
+  "quantum_seconds": 1,
+  "minimum_quanta": 1,
+  "rate_per_quantum": "0.012500",
+  "clips": [
+    {
+      "file": "first.wav",
+      "sha256": "645344efe9d21b5b8bc4d015ed06ee6b1bd0515007946eba3ebfa29f41faa461"
+    },
+    {
+      "file": "second.wav",
+      "sha256": "af076b10920e2933995e902958eb013cee8745705ca9970f32f2380410d87e14"
+    }
+  ]
+}
