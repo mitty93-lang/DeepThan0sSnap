@@ -6,7 +6,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 ## Start here
 
 - **Latest release: ThreadBranch v0.1.0.** Recover the exact selected conversation branch from a saved mapping and export readable text or JSON. [Quick start](releases/threadbranch/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/DeepThan0sSnap-threadbranch-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.103.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.104.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
@@ -14,7 +14,7 @@ DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-sourc
 
 ## DS-CAP-02-01: ThreadBranch
 
-Recover the exact selected conversation branch from a saved mapping and export readable text or JSON. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/DeepThan0sSnap-threadbranch-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.103.json).
+Recover the exact selected conversation branch from a saved mapping and export readable text or JSON. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/DeepThan0sSnap-threadbranch-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.104.json).
 
 ## DS-CAP-01-04: TensorDelta
 
@@ -449,3 +449,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 [Release workflow](project/release-process.md) · [Discovery index](llms.txt)
 
 - **PanelQuilt v0.1.0 (DS-CAP-04-01, Plugin-based agent harness)**: Reviewed data-only plugin manifests and approved, bounded built-in actions over local document text. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/DeepThan0sSnap-panelquilt-v0.1.0.zip) · 10 tests passed.
+
+- **TileBlend v0.1.0**. Merge supplied overlapping grayscale scanline fragments and identify uncovered pixels. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/aaa38ac9d4e71435b619a9585926490387c8558e/releases/tileblend/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aaa38ac9d4e71435b619a9585926490387c8558e/releases/tileblend/TileBlend-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileblend-v0.1.0.json).

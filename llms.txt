@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.103.json)
+- [Coverage record](publication/coverage-v0.1.104.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-02-01: ThreadBranch source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/v0.1.0)
 - [DS-CAP-02-01: ThreadBranch ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/DeepThan0sSnap-threadbranch-v0.1.0.zip)
@@ -215,3 +215,5 @@ Working open-source software built from the project's supplied AI capability cat
 - [DS-CAP-06-08: ShardLoom ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c/releases/shardloom/DeepThan0sSnap-shardloom-v0.1.0.zip)
 - [DS-CAP-04-04: RosterGate source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/v0.1.0)
 - [DS-CAP-04-04: RosterGate ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/DeepThan0sSnap-rostergate-v0.1.0.zip)
+
+- **TileBlend v0.1.0**. Merge supplied overlapping grayscale scanline fragments and identify uncovered pixels. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/aaa38ac9d4e71435b619a9585926490387c8558e/releases/tileblend/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aaa38ac9d4e71435b619a9585926490387c8558e/releases/tileblend/TileBlend-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileblend-v0.1.0.json).

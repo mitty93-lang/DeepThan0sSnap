@@ -1,0 +1,18 @@
+{
+  "version": "0.1.0",
+  "artifact_commit": "aaa38ac9d4e71435b619a9585926490387c8558e",
+  "sha256": "da6f7b37058768d42287312a46ce2a4402e6268feba173b65e4c2993efcd4a71",
+  "id": "tileblend",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/aaa38ac9d4e71435b619a9585926490387c8558e/releases/tileblend/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aaa38ac9d4e71435b619a9585926490387c8558e/releases/tileblend/TileBlend-v0.1.0.zip",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Merge supplied overlapping grayscale scanline fragments and identify uncovered pixels."
+  ],
+  "engineering_commit": "e1887f70d44accb7e0f91947c16952459fa09d8f",
+  "archive_bytes": 9610,
+  "reference": "https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.blend"
+}
