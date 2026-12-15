@@ -16,6 +16,14 @@ DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-sourc
 
 Map saved comparison-sheet answer boxes back to upright source pixels and export exact crops. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3679c3fd56664dc717e5bc522d30058c70ba8687/releases/pixellocate/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3679c3fd56664dc717e5bc522d30058c70ba8687/releases/pixellocate/DeepThan0sSnap-pixellocate-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.101.json).
 
+## Public release history
+
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.101.json)
+
+<details>
+<summary>Expand all previous capability implementations</summary>
+
+
 ## DS-CAP-05-05: SilenceFold
 
 Shorten sustained quiet in offline PCM audio and map retained frames back to the exact original coordinates. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/17694a28ef623a8a88d7b76aa1fe879908c763f3/releases/silencefold/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17694a28ef623a8a88d7b76aa1fe879908c763f3/releases/silencefold/DeepThan0sSnap-silencefold-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.100.json).
@@ -415,6 +423,8 @@ VoiceBridge v0.1.0 gives desktop tools and accessibility workflows a local API a
 ## DS-CAP-05-03: File parsing and OCR
 
 Document Text and OCR v0.1.0 extracts text locally from PDFs, PNG/JPEG/TIFF images and Office files. It outputs structured JSON or JSONL with page, sheet or slide provenance. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/v0.1.0) · [Complete ZIP](https://github.com/mitty93-lang/DeepThan0sSnap/blob/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/DeepThan0sSnap-document-ocr-v0.1.0.zip) · [Coverage](https://github.com/mitty93-lang/DeepThan0sSnap/blob/main/publication/coverage-v0.1.0.json)
+
+</details>
 
 ## Browse the build queue
 
