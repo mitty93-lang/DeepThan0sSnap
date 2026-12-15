@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: PixelWitness v0.1.0.** Check declared exact RGBA colors in local PNG regions and report observed counts and sample coordinates. [Quick start](releases/pixelwitness/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ed1017f181c10395daf4051eb741f5a170f76c85/releases/pixelwitness/DeepThan0sSnap-pixelwitness-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.112.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: FrameTariff v0.1.0.** Compare per-clip and pooled rounding scenarios using verified local PCM audio length and a declared fictional or user-supplied tariff. [Quick start](releases/frametariff/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/01df1ba8ac08007600332013c7322dcb9cfeafbd/releases/frametariff/DeepThan0sSnap-frametariff-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.113.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-08-02: FrameTariff
+
+Compare per-clip and pooled rounding scenarios using verified local PCM audio length and a declared fictional or user-supplied tariff. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/01df1ba8ac08007600332013c7322dcb9cfeafbd/releases/frametariff/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/01df1ba8ac08007600332013c7322dcb9cfeafbd/releases/frametariff/DeepThan0sSnap-frametariff-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.113.json).
 
 ## DS-CAP-01-02: PixelWitness
 

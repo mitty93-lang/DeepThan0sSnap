@@ -1,0 +1,29 @@
+{
+  "id": "frametariff",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-08-02",
+  "catalogue_title": "Ancillary tool and speech pricing",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "01df1ba8ac08007600332013c7322dcb9cfeafbd",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/01df1ba8ac08007600332013c7322dcb9cfeafbd/releases/frametariff/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/01df1ba8ac08007600332013c7322dcb9cfeafbd/releases/frametariff/DeepThan0sSnap-frametariff-v0.1.0.zip",
+  "sha256": "f6aa1e7e2374fd17833ad18988953de3e5dc9351062a0cf8df90018fa2f5ea02",
+  "tests_passed": 7,
+  "verified_workflows": [
+    "Compare per-clip and pooled rounding scenarios using verified local PCM audio length and a declared fictional or user-supplied tariff."
+  ],
+  "original_scheduled_slot": "2026-12-15T10:55:00Z",
+  "base_commit": "ed844fd15139425ccb8378e5f73c843b9456ed54",
+  "zip_bytes": 6829,
+  "embedded_checksums": 9,
+  "isolated_acceptance": {
+    "fixture": "Original two-rate PCM timing fixture with independent rational-duration and decimal-cost calculation.",
+    "result": "Exact 16003/16000 verified seconds; changing minimum to two units yields four per-clip versus two pooled, fictional difference USD 0.025000.",
+    "negative": "Invalid hash, truncated audio, traversal or non-string rate exits 2 and emits no estimate.",
+    "output_sha256": {
+      "minimum-two.json": "d245f4e827aaa17001c23791c32428349128dd1f1fa526c543bd9fa5c3c7dcf5",
+      "scenario.json": "ea9f91363a61845c25cd1736ba7214ec6eb74d41dd983bdabca93c48aa5eb1f9"
+    }
+  },
+  "remaining_coverage": "Local comparative arithmetic only; no pricing lookup, provider policy inference, audio joining, or payments."
+}

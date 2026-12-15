@@ -1635,6 +1635,21 @@
       "verified_workflows": [
         "Check declared exact RGBA colors in local PNG regions and report observed counts and sample coordinates."
       ]
+    },
+    {
+      "id": "frametariff",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-02",
+      "catalogue_title": "Ancillary tool and speech pricing",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "01df1ba8ac08007600332013c7322dcb9cfeafbd",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/01df1ba8ac08007600332013c7322dcb9cfeafbd/releases/frametariff/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/01df1ba8ac08007600332013c7322dcb9cfeafbd/releases/frametariff/DeepThan0sSnap-frametariff-v0.1.0.zip",
+      "sha256": "f6aa1e7e2374fd17833ad18988953de3e5dc9351062a0cf8df90018fa2f5ea02",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Compare per-clip and pooled rounding scenarios using verified local PCM audio length and a declared fictional or user-supplied tariff."
+      ]
     }
   ]
 }

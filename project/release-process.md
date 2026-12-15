@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: PixelWitness. Check declared exact RGBA colors in local PNG regions and report observed counts and sample coordinates.
+Latest capability: FrameTariff. Compare per-clip and pooled rounding scenarios using verified local PCM audio length and a declared fictional or user-supplied tariff.
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 
