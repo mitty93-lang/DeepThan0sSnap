@@ -1,0 +1,9 @@
+v0.1.0 PASS
+test_independent_pixel_oracle (test_release.ReleaseTests.test_independent_pixel_oracle) ... ok
+test_malformed_json (test_release.ReleaseTests.test_malformed_json) ... ok
+test_published_cli_cases (test_release.ReleaseTests.test_published_cli_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.089s
+
+OK
