@@ -1,0 +1,13 @@
+: original illustrative parallel calls; no provider or tools contacted
+data: {"id":"demo","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"id":"demo0","type":"function","function":{"name":"room_hours","arguments":"{\"room\":\"st"}}]},"finish_reason":null}]}
+
+data: {"id":"demo","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"tool_calls":[{"index":1,"id":"demo1","type":"function","function":{"name":"weekday","arguments":"{\"day\":"}}]},"finish_reason":null}]}
+
+data: {"id":"demo","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"tool_calls":[{"index":1,"function":{"arguments":"4}"}},{"index":0,"function":{"arguments":"udio\"}"}}]},"finish_reason":null}]}
+
+data: {"id":"demo","object":"chat.completion.chunk","choices":[{"index":0,"delta":{},"finish_reason":"tool_calls"}]}
+
+data: {"id":"demo","object":"chat.completion.chunk","choices":[]}
+
+data: [DONE]
+
