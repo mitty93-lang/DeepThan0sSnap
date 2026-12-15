@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: PageSearch. Search indexed text from explicitly selected local HTML pages and return BM25-ranked excerpts.
+Latest capability: SlideScript. Export a standalone rehearsal transcript from a saved PowerPoint deck, retaining declared slide order and optionally including speaker notes.
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 

@@ -5,12 +5,16 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: PageSearch v0.1.0.** Search indexed text from explicitly selected local HTML pages and return BM25-ranked excerpts. [Quick start](releases/pagesearch/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8a15a217ee5216ab85f89e88b90c88c7db7c261a/releases/pagesearch/DeepThan0sSnap-pagesearch-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.105.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
+- **Latest release: SlideScript v0.1.0.** Export a standalone rehearsal transcript from a saved PowerPoint deck, retaining declared slide order and optionally including speaker notes. [Quick start](releases/slidescript/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d00d8d225f78dfd0895d9ca0d9cac647ba59f66d/releases/slidescript/DeepThan0sSnap-slidescript-v0.1.0.zip).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.106.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json).
 
 ## About
 
 DeepThan0sSnap uses the supplied catalogue as a build queue for free, open-source implementations of listed AI capabilities. Each release targets a useful workflow people can run themselves. Market references help define the work; they are not the finished product.
+
+## DS-CAP-05-03: SlideScript
+
+Export a standalone rehearsal transcript from a saved PowerPoint deck, retaining declared slide order and optionally including speaker notes. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d00d8d225f78dfd0895d9ca0d9cac647ba59f66d/releases/slidescript/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d00d8d225f78dfd0895d9ca0d9cac647ba59f66d/releases/slidescript/DeepThan0sSnap-slidescript-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.106.json).
 
 ## DS-CAP-05-01: PageSearch
 

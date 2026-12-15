@@ -1530,6 +1530,21 @@
       "verified_workflows": [
         "Search indexed text from explicitly selected local HTML pages and return BM25-ranked excerpts."
       ]
+    },
+    {
+      "id": "slidescript",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d00d8d225f78dfd0895d9ca0d9cac647ba59f66d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d00d8d225f78dfd0895d9ca0d9cac647ba59f66d/releases/slidescript/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d00d8d225f78dfd0895d9ca0d9cac647ba59f66d/releases/slidescript/DeepThan0sSnap-slidescript-v0.1.0.zip",
+      "sha256": "afcbdb2dda4fd59f629d6ce7ecfa43d11979f1ec118fec2a9ba75a5050de62f0",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Export a standalone rehearsal transcript from a saved PowerPoint deck, retaining declared slide order and optionally including speaker notes."
+      ]
     }
   ]
 }
