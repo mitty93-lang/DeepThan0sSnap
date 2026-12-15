@@ -1,0 +1,16 @@
+{
+  "id": "tilerepaircrop",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "385ccb5cce6f50b6d2fe60a0831541d76ba461b0",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/385ccb5cce6f50b6d2fe60a0831541d76ba461b0/releases/tilerepaircrop/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/385ccb5cce6f50b6d2fe60a0831541d76ba461b0/releases/tilerepaircrop/DeepThan0sSnap-tilerepaircrop-v0.1.0.zip",
+  "sha256": "07de95e7c0c2f6449d9efe954eb189d482b96b6c8f8e5afad3663146166c0456",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find the largest image crop within a specified budget of uncovered pixels."
+  ],
+  "archive_bytes": 7307
+}
