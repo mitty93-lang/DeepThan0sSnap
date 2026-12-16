@@ -1,0 +1,21 @@
+{
+  "id": "billtrace",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-08-01",
+  "catalogue_title": "Token, cache and time-of-day pricing",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "d38d551b3f6c11c9b1c9b787859dbc5fbc71842c",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d38d551b3f6c11c9b1c9b787859dbc5fbc71842c/releases/billtrace/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d38d551b3f6c11c9b1c9b787859dbc5fbc71842c/releases/billtrace/DeepThan0sSnap-billtrace-v0.1.0.zip",
+  "sha256": "2718675a2f82b1d2568cca5852283324609e1952ac2deb9c1cd3e38196acca08",
+  "tests_passed": 8,
+  "verified_workflows": [
+    "Reconcile saved USD invoice lines against metered token events and published-rate inputs, rounding once per line and tracing discrepancies."
+  ],
+  "original_scheduled_slot": "2026-12-16T03:55:00Z",
+  "base_commit": "1d23d1dbf97657a9db6f60508d8ca230b93d4114",
+  "zip_bytes": 23629,
+  "embedded_checksums": 11,
+  "qualification": "releases/billtrace/v0.1.0/README.md",
+  "scope": "Offline saved token-charge reconciliation for explicit USD line composition and half-up cent rounding; no provider account, payment, tax, or credit action."
+}
