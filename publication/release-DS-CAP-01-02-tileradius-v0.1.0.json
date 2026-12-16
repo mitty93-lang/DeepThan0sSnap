@@ -1,0 +1,16 @@
+{
+  "id": "tileradius",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "35724e1c1a8f929180e9987379ca0c161e50a519",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/35724e1c1a8f929180e9987379ca0c161e50a519/releases/tileradius/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/35724e1c1a8f929180e9987379ca0c161e50a519/releases/tileradius/DeepThan0sSnap-tileradius-v0.1.0.zip",
+  "sha256": "c3db86af04df2c151c47beef1b292bba8eff5d6096deb06e1a22c1ff3fb5e7e5",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find the smallest motion allowance that keeps every crop below a supplied defect ceiling or at it."
+  ],
+  "archive_bytes": 9716
+}
