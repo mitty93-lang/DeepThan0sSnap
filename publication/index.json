@@ -2025,6 +2025,21 @@
       "verified_workflows": [
         "Correct right-angle orientation on local printed scans, keep unreadable pages in order, and create a standalone HTML review with page-source checksums."
       ]
+    },
+    {
+      "id": "irisdesk",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-01",
+      "catalogue_title": "Customer-operated open-weight inference",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "726cdd445e695037d54d41e5b0870093d5614ba8",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/726cdd445e695037d54d41e5b0870093d5614ba8/releases/irisdesk/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/726cdd445e695037d54d41e5b0870093d5614ba8/releases/irisdesk/DeepThan0sSnap-irisdesk-v0.1.0.zip",
+      "sha256": "aad4c22abd5673215fed009660b31dbcd322d903fec59ab4bb408c29182bf27a",
+      "tests_passed": 9,
+      "verified_workflows": [
+        "Train and use an offline open-weight Iris classifier, including checksum-bound CSV inference with explicit out-of-range withholding."
+      ]
     }
   ]
 }

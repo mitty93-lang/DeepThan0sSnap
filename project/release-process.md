@@ -4,7 +4,7 @@ Use the catalogue as an open-source build queue. Select a materially distinct li
 
 Publish runnable source and a reproducible ZIP, with a plain-language About, tested Quick start, explicit supported inputs and outputs, attribution and relevant implementation reference. Verify the published artefacts and record the exact capability, what works, what remains open, and a next distinct build candidate.
 
-Latest capability: TurnRead. Correct right-angle orientation on local printed scans, keep unreadable pages in order, and create a standalone HTML review with page-source checksums.
+Latest capability: IrisDesk. Train and use an offline open-weight Iris classifier, including checksum-bound CSV inference with explicit out-of-range withholding.
 
 Next candidate: reconcile catalogue and verified releases; select a different unresolved offline workflow.
 

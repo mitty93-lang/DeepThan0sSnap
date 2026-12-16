@@ -5,7 +5,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TurnRead v0.1.0.** Correct right-angle orientation on local printed scans, keep unreadable pages in order, and create a standalone HTML review with page-source checksums. [Quick start](releases/turnread/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9d2e9cc121eaecf63cefb10b1e36277b2fbbba7c/releases/turnread/DeepThan0sSnap-turnread-v0.1.0.zip).
+- **Latest release: IrisDesk v0.1.0.** Train and use an offline open-weight Iris classifier, including checksum-bound CSV inference with explicit out-of-range withholding. [Quick start](releases/irisdesk/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/726cdd445e695037d54d41e5b0870093d5614ba8/releases/irisdesk/DeepThan0sSnap-irisdesk-v0.1.0.zip).
 
 - **Previous release: TilePan v0.1.0.** Choose a full-height crop path across aligned frames with a cost for horizontal motion. [Quick start](releases/tilepan/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3510ced8a89e599b336c270741333687e62b1cc1/releases/tilepan/DeepThan0sSnap-tilepan-v0.1.0.zip).
 
@@ -20,7 +20,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.138.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.139.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -41,6 +41,10 @@ Synthesize a timed English cue sheet locally with exact frame placement, silent 
 ## DS-CAP-05-03: TurnRead
 
 Correct right-angle orientation on local printed scans, keep unreadable pages in order, and create a standalone HTML review with page-source checksums. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/9d2e9cc121eaecf63cefb10b1e36277b2fbbba7c/releases/turnread/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9d2e9cc121eaecf63cefb10b1e36277b2fbbba7c/releases/turnread/DeepThan0sSnap-turnread-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.138.json).
+
+## DS-CAP-07-01: IrisDesk
+
+Train and use an offline open-weight Iris classifier, including checksum-bound CSV inference with explicit out-of-range withholding. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/726cdd445e695037d54d41e5b0870093d5614ba8/releases/irisdesk/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/726cdd445e695037d54d41e5b0870093d5614ba8/releases/irisdesk/DeepThan0sSnap-irisdesk-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.139.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
