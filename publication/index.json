@@ -2100,6 +2100,21 @@
       "verified_workflows": [
         "Transcribe a local English PCM WAV into WebVTT captions, timestamped transcript and a checksum-bound review ZIP."
       ]
+    },
+    {
+      "id": "cellline",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d0e89fe8d107b1b4559c9aba5901fdc42684fa3f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d0e89fe8d107b1b4559c9aba5901fdc42684fa3f/releases/cellline/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d0e89fe8d107b1b4559c9aba5901fdc42684fa3f/releases/cellline/DeepThan0sSnap-cellline-v0.1.0.zip",
+      "sha256": "bb783164f4445b1492dbb7dbfe3af168ca86c39aa913d98032d97da10c31f637",
+      "tests_passed": 5,
+      "verified_workflows": [
+        "Trace local workbook formula references across worksheets, expand bounded ranges, and flag cycles and unresolved outside references without calculating formulas."
+      ]
     }
   ]
 }
