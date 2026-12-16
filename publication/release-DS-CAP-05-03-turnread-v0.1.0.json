@@ -1,0 +1,21 @@
+{
+  "id": "turnread",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-03",
+  "catalogue_title": "File parsing and OCR",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "9d2e9cc121eaecf63cefb10b1e36277b2fbbba7c",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9d2e9cc121eaecf63cefb10b1e36277b2fbbba7c/releases/turnread/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9d2e9cc121eaecf63cefb10b1e36277b2fbbba7c/releases/turnread/DeepThan0sSnap-turnread-v0.1.0.zip",
+  "sha256": "de6b7467fb145bad96fca9cc82b86b14716327d3eccefe82ba706f4d106febef",
+  "tests_passed": 14,
+  "verified_workflows": [
+    "Correct right-angle orientation on local printed scans, keep unreadable pages in order, and create a standalone HTML review with page-source checksums."
+  ],
+  "original_scheduled_slot": "2026-12-16T02:55:00Z",
+  "base_commit": "d34330391f36043cd5eecc111dda84fedf9624cc",
+  "zip_bytes": 547552,
+  "embedded_checksums": 27,
+  "qualification": "releases/turnread/v0.1.0/README.md",
+  "scope": "Verified local printed English raster OCR and provenance-bearing review for right-angle pages; partial OCR catalogue coverage."
+}

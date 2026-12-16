@@ -2010,6 +2010,21 @@
       "verified_workflows": [
         "Track a rectangular crop in two dimensions while balancing missing pixels against motion."
       ]
+    },
+    {
+      "id": "turnread",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "9d2e9cc121eaecf63cefb10b1e36277b2fbbba7c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9d2e9cc121eaecf63cefb10b1e36277b2fbbba7c/releases/turnread/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9d2e9cc121eaecf63cefb10b1e36277b2fbbba7c/releases/turnread/DeepThan0sSnap-turnread-v0.1.0.zip",
+      "sha256": "de6b7467fb145bad96fca9cc82b86b14716327d3eccefe82ba706f4d106febef",
+      "tests_passed": 14,
+      "verified_workflows": [
+        "Correct right-angle orientation on local printed scans, keep unreadable pages in order, and create a standalone HTML review with page-source checksums."
+      ]
     }
   ]
 }
