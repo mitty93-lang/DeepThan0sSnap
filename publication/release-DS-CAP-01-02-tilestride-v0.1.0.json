@@ -1,0 +1,16 @@
+{
+  "id": "tilestride",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "2c89fed557dcae7410d1513f6b855d2e956dcbed",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2c89fed557dcae7410d1513f6b855d2e956dcbed/releases/tilestride/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2c89fed557dcae7410d1513f6b855d2e956dcbed/releases/tilestride/DeepThan0sSnap-tilestride-v0.1.0.zip",
+  "sha256": "62dda469c2f88daa7414366f537be796c407258199eb87816dd8994528b7aedb",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find stable crop paths with grid-aligned origins, required content and excluded regions."
+  ],
+  "archive_bytes": 12986
+}
