@@ -1,0 +1,16 @@
+{
+  "id": "tilephase",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "bef123d9a8fcf89614a2fac4a796bf9638d1da73",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/bef123d9a8fcf89614a2fac4a796bf9638d1da73/releases/tilephase/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bef123d9a8fcf89614a2fac4a796bf9638d1da73/releases/tilephase/DeepThan0sSnap-tilephase-v0.1.0.zip",
+  "sha256": "692465a22a1b5c96ebe02128abf090732ce8e217831db9d88b00f6e11636e19e",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find stable crops on shifted pixel grids while enforcing inclusion and exclusion zones."
+  ],
+  "archive_bytes": 13259
+}

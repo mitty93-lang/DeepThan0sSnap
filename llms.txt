@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.155.json)
+- [Coverage record](publication/coverage-v0.1.156.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -319,3 +319,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileCompose v0.1.0**. Keep required regions fully visible while avoiding excluded regions along a crop path. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4e9a857c657717fcf7e581314601fcca81ac3757/releases/tilecompose/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4e9a857c657717fcf7e581314601fcca81ac3757/releases/tilecompose/DeepThan0sSnap-tilecompose-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilecompose-v0.1.0.json).
 
 - **TileStride v0.1.0**. Find stable crop paths with grid-aligned origins, required content and excluded regions. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/2c89fed557dcae7410d1513f6b855d2e956dcbed/releases/tilestride/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2c89fed557dcae7410d1513f6b855d2e956dcbed/releases/tilestride/DeepThan0sSnap-tilestride-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilestride-v0.1.0.json).
+
+- **TilePhase v0.1.0**. Find stable crops on shifted pixel grids while enforcing inclusion and exclusion zones. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/bef123d9a8fcf89614a2fac4a796bf9638d1da73/releases/tilephase/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bef123d9a8fcf89614a2fac4a796bf9638d1da73/releases/tilephase/DeepThan0sSnap-tilephase-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilephase-v0.1.0.json).
