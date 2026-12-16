@@ -1,0 +1,16 @@
+{
+  "id": "tileoffsets",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "e7f7295338e46858bc3e83b51ac842e9ba434bf1",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e7f7295338e46858bc3e83b51ac842e9ba434bf1/releases/tileoffsets/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e7f7295338e46858bc3e83b51ac842e9ba434bf1/releases/tileoffsets/DeepThan0sSnap-tileoffsets-v0.1.0.zip",
+  "sha256": "60ffc01c523858f959a520619775aa069c30e15128f7ef321bf6bff8b516872c",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Plan stable image crops when the sampling grid shifts from frame to frame."
+  ],
+  "archive_bytes": 14065
+}
