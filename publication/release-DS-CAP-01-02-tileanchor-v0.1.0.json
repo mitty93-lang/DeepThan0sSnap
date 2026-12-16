@@ -1,0 +1,16 @@
+{
+  "id": "tileanchor",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "aaff872f02a2f5e56eee4afc53daccc2b97bd407",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/aaff872f02a2f5e56eee4afc53daccc2b97bd407/releases/tileanchor/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aaff872f02a2f5e56eee4afc53daccc2b97bd407/releases/tileanchor/DeepThan0sSnap-tileanchor-v0.1.0.zip",
+  "sha256": "fdfb2878d0dca64e5d7c32e088bd28b7b5ae2b4fa104a570fbc2fe515782e753",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Keep a chosen pixel inside each crop while minimizing motion and missing coverage."
+  ],
+  "archive_bytes": 10805
+}

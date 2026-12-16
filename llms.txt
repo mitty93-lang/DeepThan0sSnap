@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.149.json)
+- [Coverage record](publication/coverage-v0.1.150.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -307,3 +307,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileAllowance v0.1.0**. Find minimum crop motion under both a per-frame hole limit and a total hole budget. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8c596397218f84caadd25e449e8b068a7e57781/releases/tileallowance/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8c596397218f84caadd25e449e8b068a7e57781/releases/tileallowance/DeepThan0sSnap-tileallowance-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileallowance-v0.1.0.json).
 
 - **TileFrontier v0.1.0**. List every motion allowance that improves total crop coverage, with a path for each choice. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e4b1cf7ea50ab3f8d0f67fcabe7304e624c5a32d/releases/tilefrontier/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e4b1cf7ea50ab3f8d0f67fcabe7304e624c5a32d/releases/tilefrontier/DeepThan0sSnap-tilefrontier-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilefrontier-v0.1.0.json).
+
+- **TileAnchor v0.1.0**. Keep a chosen pixel inside each crop while minimizing motion and missing coverage. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/aaff872f02a2f5e56eee4afc53daccc2b97bd407/releases/tileanchor/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aaff872f02a2f5e56eee4afc53daccc2b97bd407/releases/tileanchor/DeepThan0sSnap-tileanchor-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileanchor-v0.1.0.json).
