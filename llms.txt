@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.136.json)
+- [Coverage record](publication/coverage-v0.1.137.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -281,3 +281,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileStableCrop v0.1.0**. Choose one fixed image crop that minimizes the worst missing-pixel count across aligned frames. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a7e2901159eeaa982b66d73c540dc6e5ffdb1921/releases/tilestablecrop/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a7e2901159eeaa982b66d73c540dc6e5ffdb1921/releases/tilestablecrop/DeepThan0sSnap-tilestablecrop-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilestablecrop-v0.1.0.json).
 
 - **TilePan v0.1.0**. Choose a full-height crop path across aligned frames with a cost for horizontal motion. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3510ced8a89e599b336c270741333687e62b1cc1/releases/tilepan/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3510ced8a89e599b336c270741333687e62b1cc1/releases/tilepan/DeepThan0sSnap-tilepan-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilepan-v0.1.0.json).
+
+- **TileTrack v0.1.0**. Track a rectangular crop in two dimensions while balancing missing pixels against motion. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a35ee78ea29daf79893c9500d37172f6eda89fd3/releases/tiletrack/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a35ee78ea29daf79893c9500d37172f6eda89fd3/releases/tiletrack/DeepThan0sSnap-tiletrack-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tiletrack-v0.1.0.json).

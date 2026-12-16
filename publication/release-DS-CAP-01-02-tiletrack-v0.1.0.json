@@ -1,0 +1,16 @@
+{
+  "id": "tiletrack",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "a35ee78ea29daf79893c9500d37172f6eda89fd3",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a35ee78ea29daf79893c9500d37172f6eda89fd3/releases/tiletrack/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a35ee78ea29daf79893c9500d37172f6eda89fd3/releases/tiletrack/DeepThan0sSnap-tiletrack-v0.1.0.zip",
+  "sha256": "872405a3b78e0496c2aa9ad8adf09dbffa23d46f94e30f3ff55a4363117eb006",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Track a rectangular crop in two dimensions while balancing missing pixels against motion."
+  ],
+  "archive_bytes": 8941
+}
