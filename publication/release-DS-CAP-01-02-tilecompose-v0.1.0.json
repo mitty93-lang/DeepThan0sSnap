@@ -1,0 +1,16 @@
+{
+  "id": "tilecompose",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "4e9a857c657717fcf7e581314601fcca81ac3757",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4e9a857c657717fcf7e581314601fcca81ac3757/releases/tilecompose/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4e9a857c657717fcf7e581314601fcca81ac3757/releases/tilecompose/DeepThan0sSnap-tilecompose-v0.1.0.zip",
+  "sha256": "ae99140ce9721aa8feedec9a1b960cefd7e09ed0d62d3fc17da9d4e91f397895",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Keep required regions fully visible while avoiding excluded regions along a crop path."
+  ],
+  "archive_bytes": 12986
+}

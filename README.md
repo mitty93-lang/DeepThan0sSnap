@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileZones v0.1.0.** Avoid any number of overlapping exclusion rectangles while planning stable crop paths. [Quick start](releases/tilezones/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c657d82991afa3ebe9f5373bf86a2f36dca36de9/releases/tilezones/DeepThan0sSnap-tilezones-v0.1.0.zip).
+- **Latest release: TileCompose v0.1.0.** Keep required regions fully visible while avoiding excluded regions along a crop path. [Quick start](releases/tilecompose/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4e9a857c657717fcf7e581314601fcca81ac3757/releases/tilecompose/DeepThan0sSnap-tilecompose-v0.1.0.zip).
+
+- **Previous release: TileZones v0.1.0.** Avoid any number of overlapping exclusion rectangles while planning stable crop paths. [Quick start](releases/tilezones/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c657d82991afa3ebe9f5373bf86a2f36dca36de9/releases/tilezones/DeepThan0sSnap-tilezones-v0.1.0.zip).
 
 - **Previous release: TileExclusion v0.1.0.** Find low-motion crop paths that avoid annotated rectangular regions in each frame. [Quick start](releases/tileexclusion/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9f5f7422dea0530f3663972b15b4d2681fd6f1ea/releases/tileexclusion/DeepThan0sSnap-tileexclusion-v0.1.0.zip).
 
@@ -40,7 +42,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.153.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.154.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -80,7 +82,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.153.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.154.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -639,3 +641,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileExclusion v0.1.0**. Find low-motion crop paths that avoid annotated rectangular regions in each frame. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/9f5f7422dea0530f3663972b15b4d2681fd6f1ea/releases/tileexclusion/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9f5f7422dea0530f3663972b15b4d2681fd6f1ea/releases/tileexclusion/DeepThan0sSnap-tileexclusion-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileexclusion-v0.1.0.json).
 
 - **TileZones v0.1.0**. Avoid any number of overlapping exclusion rectangles while planning stable crop paths. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c657d82991afa3ebe9f5373bf86a2f36dca36de9/releases/tilezones/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c657d82991afa3ebe9f5373bf86a2f36dca36de9/releases/tilezones/DeepThan0sSnap-tilezones-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilezones-v0.1.0.json).
+
+- **TileCompose v0.1.0**. Keep required regions fully visible while avoiding excluded regions along a crop path. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4e9a857c657717fcf7e581314601fcca81ac3757/releases/tilecompose/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4e9a857c657717fcf7e581314601fcca81ac3757/releases/tilecompose/DeepThan0sSnap-tilecompose-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilecompose-v0.1.0.json).
