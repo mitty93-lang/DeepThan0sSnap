@@ -1,0 +1,28 @@
+{
+  "blank_malformed_and_overwrite_passed": true,
+  "reference_words": 15,
+  "rows": [
+    {
+      "caption_words": 4,
+      "edits": 1,
+      "expected": "Please open your book.",
+      "recognized": "please open your buck",
+      "ref_words": 4
+    },
+    {
+      "caption_words": 5,
+      "edits": 1,
+      "expected": "The next activity begins soon.",
+      "recognized": "the next activity begin soon",
+      "ref_words": 5
+    },
+    {
+      "caption_words": 6,
+      "edits": 1,
+      "expected": "Welcome to the quiet reading room.",
+      "recognized": "welcome to the client reading room",
+      "ref_words": 6
+    }
+  ],
+  "total_word_edits": 3
+}
