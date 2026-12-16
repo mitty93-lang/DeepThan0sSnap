@@ -1,0 +1,16 @@
+{
+  "id": "tilebox",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "a71d73074f0c6165fc77a7356a4211a50ae4a2c7",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a71d73074f0c6165fc77a7356a4211a50ae4a2c7/releases/tilebox/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a71d73074f0c6165fc77a7356a4211a50ae4a2c7/releases/tilebox/DeepThan0sSnap-tilebox-v0.1.0.zip",
+  "sha256": "7f001eeb6c32150cb2ad75fc54593633f8e6b493a9310572a92aeef4366fbfd2",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Preserve whole annotated rectangles across a crop sequence while minimizing motion and missing coverage."
+  ],
+  "archive_bytes": 11110
+}
