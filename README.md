@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileAllowance v0.1.0.** Find minimum crop motion under both a per-frame hole limit and a total hole budget. [Quick start](releases/tileallowance/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8c596397218f84caadd25e449e8b068a7e57781/releases/tileallowance/DeepThan0sSnap-tileallowance-v0.1.0.zip).
+- **Latest release: TileFrontier v0.1.0.** List every motion allowance that improves total crop coverage, with a path for each choice. [Quick start](releases/tilefrontier/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e4b1cf7ea50ab3f8d0f67fcabe7304e624c5a32d/releases/tilefrontier/DeepThan0sSnap-tilefrontier-v0.1.0.zip).
+
+- **Previous release: TileAllowance v0.1.0.** Find minimum crop motion under both a per-frame hole limit and a total hole budget. [Quick start](releases/tileallowance/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8c596397218f84caadd25e449e8b068a7e57781/releases/tileallowance/DeepThan0sSnap-tileallowance-v0.1.0.zip).
 
 - **Previous release: TileRadius v0.1.0.** Find the smallest motion allowance that keeps every crop below a supplied defect ceiling or at it. [Quick start](releases/tileradius/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/35724e1c1a8f929180e9987379ca0c161e50a519/releases/tileradius/DeepThan0sSnap-tileradius-v0.1.0.zip).
 
@@ -30,7 +32,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.148.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.149.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -70,7 +72,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.148.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.149.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -619,3 +621,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileRadius v0.1.0**. Find the smallest motion allowance that keeps every crop below a supplied defect ceiling or at it. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/35724e1c1a8f929180e9987379ca0c161e50a519/releases/tileradius/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/35724e1c1a8f929180e9987379ca0c161e50a519/releases/tileradius/DeepThan0sSnap-tileradius-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileradius-v0.1.0.json).
 
 - **TileAllowance v0.1.0**. Find minimum crop motion under both a per-frame hole limit and a total hole budget. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8c596397218f84caadd25e449e8b068a7e57781/releases/tileallowance/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8c596397218f84caadd25e449e8b068a7e57781/releases/tileallowance/DeepThan0sSnap-tileallowance-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileallowance-v0.1.0.json).
+
+- **TileFrontier v0.1.0**. List every motion allowance that improves total crop coverage, with a path for each choice. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e4b1cf7ea50ab3f8d0f67fcabe7304e624c5a32d/releases/tilefrontier/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e4b1cf7ea50ab3f8d0f67fcabe7304e624c5a32d/releases/tilefrontier/DeepThan0sSnap-tilefrontier-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilefrontier-v0.1.0.json).

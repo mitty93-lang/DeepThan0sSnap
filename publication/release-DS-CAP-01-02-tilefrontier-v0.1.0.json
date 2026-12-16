@@ -1,0 +1,16 @@
+{
+  "id": "tilefrontier",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "e4b1cf7ea50ab3f8d0f67fcabe7304e624c5a32d",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e4b1cf7ea50ab3f8d0f67fcabe7304e624c5a32d/releases/tilefrontier/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e4b1cf7ea50ab3f8d0f67fcabe7304e624c5a32d/releases/tilefrontier/DeepThan0sSnap-tilefrontier-v0.1.0.zip",
+  "sha256": "cfe03a7b9f828f839546867de8191fc5f205a7accfe5320c9266f5ebf6fc5b32",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "List every motion allowance that improves total crop coverage, with a path for each choice."
+  ],
+  "archive_bytes": 10175
+}
