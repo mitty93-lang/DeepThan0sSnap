@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.144.json)
+- [Coverage record](publication/coverage-v0.1.145.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -297,3 +297,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileSpeed v0.1.0**. Track a crop through aligned frames under separate horizontal and vertical speed limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cd1831112ba314d77e5bbd65f755d37a414218dd/releases/tilespeed/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cd1831112ba314d77e5bbd65f755d37a414218dd/releases/tilespeed/DeepThan0sSnap-tilespeed-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilespeed-v0.1.0.json).
 
 - **TilePeak v0.1.0**. Minimize the worst single-frame crop defect under horizontal and vertical movement limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/ac4818dbc705392e268f16770215e900187a4395/releases/tilepeak/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ac4818dbc705392e268f16770215e900187a4395/releases/tilepeak/DeepThan0sSnap-tilepeak-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilepeak-v0.1.0.json).
+
+- **TileGuard v0.1.0**. Minimize total crop holes while enforcing a hard per-frame defect ceiling and movement bounds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f90b39e11eb3016f7975191b6edc18dda1babd1a/releases/tileguard/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f90b39e11eb3016f7975191b6edc18dda1babd1a/releases/tileguard/DeepThan0sSnap-tileguard-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileguard-v0.1.0.json).

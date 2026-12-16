@@ -1,0 +1,16 @@
+{
+  "id": "tileguard",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "f90b39e11eb3016f7975191b6edc18dda1babd1a",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f90b39e11eb3016f7975191b6edc18dda1babd1a/releases/tileguard/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f90b39e11eb3016f7975191b6edc18dda1babd1a/releases/tileguard/DeepThan0sSnap-tileguard-v0.1.0.zip",
+  "sha256": "b4b973e3d3ab357a7107f54abad2dff8c80570e2951a7b358aae19a608a33b93",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Minimize total crop holes while enforcing a hard per-frame defect ceiling and movement bounds."
+  ],
+  "archive_bytes": 9090
+}
