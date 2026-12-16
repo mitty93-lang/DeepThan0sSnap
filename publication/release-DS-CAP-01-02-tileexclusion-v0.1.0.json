@@ -1,0 +1,16 @@
+{
+  "id": "tileexclusion",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "9f5f7422dea0530f3663972b15b4d2681fd6f1ea",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9f5f7422dea0530f3663972b15b4d2681fd6f1ea/releases/tileexclusion/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9f5f7422dea0530f3663972b15b4d2681fd6f1ea/releases/tileexclusion/DeepThan0sSnap-tileexclusion-v0.1.0.zip",
+  "sha256": "2f9754d1b1c6c864f0c4d700cce197c691d6b3d43ebc3c31be64938322975105",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find low-motion crop paths that avoid annotated rectangular regions in each frame."
+  ],
+  "archive_bytes": 11192
+}
