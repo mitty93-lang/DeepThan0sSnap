@@ -1,0 +1,31 @@
+{
+  "input_sha256": "a076cda0821c744ac0b12f4c395b79ecfef07a9fcb9f81d1294fc718dfa28db4",
+  "pairs": [
+    {
+      "call": [
+        2,
+        3
+      ],
+      "id": "toolu_b",
+      "outcome": "reported_error",
+      "result": [
+        3,
+        1
+      ]
+    },
+    {
+      "call": [
+        2,
+        2
+      ],
+      "id": "toolu_a",
+      "outcome": "reported_result",
+      "result": [
+        3,
+        2
+      ]
+    }
+  ],
+  "status": "matched",
+  "unresolved": []
+}

@@ -1,0 +1,6 @@
+[
+ {"role":"user","content":[{"type":"text","text":"Find the dates from two local library records."}]},
+ {"role":"assistant","content":[{"type":"text","text":"There are two possible records."},{"type":"tool_use","id":"toolu_a","name":"library_lookup","input":{"record":"almanac"}},{"type":"tool_use","id":"toolu_b","name":"library_lookup","input":{"record":"garden-guide"}}]},
+ {"role":"user","content":[{"type":"tool_result","tool_use_id":"toolu_b","content":"Catalog entry unavailable","is_error":true},{"type":"tool_result","tool_use_id":"toolu_a","content":"November 1850"},{"type":"text","text":"Continue with the item found."}]},
+ {"role":"assistant","content":[{"type":"text","text":"One date was found."}]}
+]
