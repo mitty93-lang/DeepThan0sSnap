@@ -2085,6 +2085,21 @@
       "verified_workflows": [
         "Minimize the worst single-frame crop defect under horizontal and vertical movement limits."
       ]
+    },
+    {
+      "id": "captionrun",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "7f10c50969b662b028487341167ef9498a774cce",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/7f10c50969b662b028487341167ef9498a774cce/releases/captionrun/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7f10c50969b662b028487341167ef9498a774cce/releases/captionrun/DeepThan0sSnap-captionrun-v0.1.0.zip",
+      "sha256": "e5789dad3c9bbbb367c2f138ad492ebfb6f1a83d76d47bde4c6cdc6eab174619",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Transcribe a local English PCM WAV into WebVTT captions, timestamped transcript and a checksum-bound review ZIP."
+      ]
     }
   ]
 }
