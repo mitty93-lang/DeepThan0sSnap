@@ -1,0 +1,12 @@
+[
+  {
+    "label": "Iris-setosa",
+    "margin": 8.851727,
+    "out_of_training_range": false
+  },
+  {
+    "label": "Iris-virginica",
+    "margin": 3.893114,
+    "out_of_training_range": false
+  }
+]

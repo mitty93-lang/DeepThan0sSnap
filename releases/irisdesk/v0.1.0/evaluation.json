@@ -1,0 +1,219 @@
+{
+  "baseline_correct": 10,
+  "correct": 28,
+  "held_out": 30,
+  "majority_baseline": "Iris-setosa",
+  "rows": [
+    {
+      "label": "Iris-setosa",
+      "margin": 5.865791,
+      "out_of_training_range": false,
+      "row": 1,
+      "truth": "Iris-setosa"
+    },
+    {
+      "label": "Iris-setosa",
+      "margin": 6.62839,
+      "out_of_training_range": false,
+      "row": 8,
+      "truth": "Iris-setosa"
+    },
+    {
+      "label": "Iris-setosa",
+      "margin": 10.236031,
+      "out_of_training_range": false,
+      "row": 16,
+      "truth": "Iris-setosa"
+    },
+    {
+      "label": "Iris-setosa",
+      "margin": 8.464208,
+      "out_of_training_range": false,
+      "row": 17,
+      "truth": "Iris-setosa"
+    },
+    {
+      "label": "Iris-setosa",
+      "margin": 6.696153,
+      "out_of_training_range": false,
+      "row": 20,
+      "truth": "Iris-setosa"
+    },
+    {
+      "label": "Iris-setosa",
+      "margin": 7.287981,
+      "out_of_training_range": false,
+      "row": 26,
+      "truth": "Iris-setosa"
+    },
+    {
+      "label": "Iris-setosa",
+      "margin": 6.507942,
+      "out_of_training_range": false,
+      "row": 30,
+      "truth": "Iris-setosa"
+    },
+    {
+      "label": "Iris-setosa",
+      "margin": 7.528262,
+      "out_of_training_range": false,
+      "row": 38,
+      "truth": "Iris-setosa"
+    },
+    {
+      "label": "Iris-setosa",
+      "margin": 1.837131,
+      "out_of_training_range": false,
+      "row": 41,
+      "truth": "Iris-setosa"
+    },
+    {
+      "label": "Iris-setosa",
+      "margin": 7.716474,
+      "out_of_training_range": false,
+      "row": 49,
+      "truth": "Iris-setosa"
+    },
+    {
+      "label": "Iris-versicolor",
+      "margin": 2.046326,
+      "out_of_training_range": false,
+      "row": 71,
+      "truth": "Iris-versicolor"
+    },
+    {
+      "label": "Iris-versicolor",
+      "margin": 1.721305,
+      "out_of_training_range": false,
+      "row": 73,
+      "truth": "Iris-versicolor"
+    },
+    {
+      "label": "Iris-versicolor",
+      "margin": 4.146422,
+      "out_of_training_range": false,
+      "row": 79,
+      "truth": "Iris-versicolor"
+    },
+    {
+      "label": "Iris-versicolor",
+      "margin": 4.338962,
+      "out_of_training_range": false,
+      "row": 80,
+      "truth": "Iris-versicolor"
+    },
+    {
+      "label": "Iris-versicolor",
+      "margin": 4.648539,
+      "out_of_training_range": false,
+      "row": 81,
+      "truth": "Iris-versicolor"
+    },
+    {
+      "label": "Iris-versicolor",
+      "margin": 3.038235,
+      "out_of_training_range": false,
+      "row": 82,
+      "truth": "Iris-versicolor"
+    },
+    {
+      "label": "Iris-versicolor",
+      "margin": 2.112198,
+      "out_of_training_range": false,
+      "row": 84,
+      "truth": "Iris-versicolor"
+    },
+    {
+      "label": "Iris-versicolor",
+      "margin": 3.323943,
+      "out_of_training_range": false,
+      "row": 90,
+      "truth": "Iris-versicolor"
+    },
+    {
+      "label": "Iris-versicolor",
+      "margin": 3.113319,
+      "out_of_training_range": false,
+      "row": 92,
+      "truth": "Iris-versicolor"
+    },
+    {
+      "label": "Iris-versicolor",
+      "margin": 2.670898,
+      "out_of_training_range": false,
+      "row": 99,
+      "truth": "Iris-versicolor"
+    },
+    {
+      "label": "Iris-versicolor",
+      "margin": 3.303611,
+      "out_of_training_range": false,
+      "row": 106,
+      "truth": "Iris-virginica"
+    },
+    {
+      "label": "Iris-virginica",
+      "margin": 5.553512,
+      "out_of_training_range": false,
+      "row": 109,
+      "truth": "Iris-virginica"
+    },
+    {
+      "label": "Iris-virginica",
+      "margin": 2.432979,
+      "out_of_training_range": false,
+      "row": 115,
+      "truth": "Iris-virginica"
+    },
+    {
+      "label": "Iris-virginica",
+      "margin": 6.527393,
+      "out_of_training_range": false,
+      "row": 117,
+      "truth": "Iris-virginica"
+    },
+    {
+      "label": "Iris-virginica",
+      "margin": 2.316811,
+      "out_of_training_range": false,
+      "row": 129,
+      "truth": "Iris-virginica"
+    },
+    {
+      "label": "Iris-virginica",
+      "margin": 1.823064,
+      "out_of_training_range": false,
+      "row": 132,
+      "truth": "Iris-virginica"
+    },
+    {
+      "label": "Iris-versicolor",
+      "margin": 0.361301,
+      "out_of_training_range": false,
+      "row": 133,
+      "truth": "Iris-virginica"
+    },
+    {
+      "label": "Iris-virginica",
+      "margin": 5.046423,
+      "out_of_training_range": false,
+      "row": 135,
+      "truth": "Iris-virginica"
+    },
+    {
+      "label": "Iris-virginica",
+      "margin": 1.285957,
+      "out_of_training_range": false,
+      "row": 137,
+      "truth": "Iris-virginica"
+    },
+    {
+      "label": "Iris-virginica",
+      "margin": 3.274719,
+      "out_of_training_range": false,
+      "row": 140,
+      "truth": "Iris-virginica"
+    }
+  ],
+  "training_rows": 120
+}
