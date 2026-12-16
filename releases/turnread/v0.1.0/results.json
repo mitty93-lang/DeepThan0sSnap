@@ -1,0 +1,155 @@
+{
+  "baseline_correct": 1,
+  "cases": [
+    {
+      "actual": {
+        "attempts": [
+          {
+            "rotation": 0,
+            "score": 3786.121322,
+            "text": "READING ROOM HOURS PLEASE SIGN THE VISITOR BOOK RETURN ALL MAPS TO THE DESK",
+            "words": 14
+          },
+          {
+            "rotation": 90,
+            "score": 812.129173,
+            "text": "Ww4 SO o w m0 ac ww n Og = 5\u00b0 n O o> Ff = Wn Lu s ri o Fs 2 3 3 Oo a o un < oF Bo 8 a a",
+            "words": 35
+          },
+          {
+            "rotation": 180,
+            "score": 1454.092271,
+            "text": "SAG AHL OL SdVW T1V NYNLad MOO YOLISIA AHL NOSIS ASWA1d SUYNOH WOOY ONICGVAY",
+            "words": 14
+          },
+          {
+            "rotation": 270,
+            "score": 811.925298,
+            "text": "p> UD 5S wu \u00a5Y 5S m 2 p> 2 \u00ae - OO FB + Sz Ss vn TO Z 4 = @ oY & + zo m o YB m oO n Oo A KR",
+            "words": 36
+          }
+        ],
+        "rotation": 0,
+        "source_sha256": "cf2f99d1468a1ea4e55db0844ad477beb3cc2c917f00589ea57bfd0338affde8",
+        "status": "read",
+        "text": "READING ROOM HOURS PLEASE SIGN THE VISITOR BOOK RETURN ALL MAPS TO THE DESK"
+      },
+      "baseline_correct": true,
+      "case": "original-0.png",
+      "rotation": 0
+    },
+    {
+      "actual": {
+        "attempts": [
+          {
+            "rotation": 0,
+            "score": 840.592696,
+            "text": "iva) S G oO a (6) 2 \u00a9 < o 6 Ww O Ss a ke a 5 {e) zm wi 2 = = a fad tw > wi a = O x . a > & ac = WW S Oo =",
+            "words": 43
+          },
+          {
+            "rotation": 90,
+            "score": 521.991472,
+            "text": "FONVYLNA LSAM AHL Ad LAA SAAO19 YOM ANV YALVM ONIYE JOILLON \u20acN19 NAGYVS",
+            "words": 13
+          },
+          {
+            "rotation": 180,
+            "score": 341.823426,
+            "text": "wo OO = 5 $ 7 2 6 9 Om << 2 toed c = 278 > m2 6 4 9 S m =O Zz om qd Dp gy XZ fa) Zz @ oe) < Mm Ww",
+            "words": 37
+          },
+          {
+            "rotation": 270,
+            "score": 3679.867579,
+            "text": "GARDEN CLUB NOTICE BRING WATER AND WORK GLOVES MEET BY THE WEST ENTRANCE",
+            "words": 13
+          }
+        ],
+        "rotation": 270,
+        "source_sha256": "1698870f6c46de2bdc5546b4b066077048015ef67394e5fb1fa02ea2ced78cf6",
+        "status": "read",
+        "text": "GARDEN CLUB NOTICE BRING WATER AND WORK GLOVES MEET BY THE WEST ENTRANCE"
+      },
+      "baseline_correct": false,
+      "case": "original-1.png",
+      "rotation": 270
+    },
+    {
+      "actual": {
+        "attempts": [
+          {
+            "rotation": 0,
+            "score": 1235.371086,
+            "text": "AVWVA1D YAEWAN XOE AHL ALM YdAdYO Y\u00a5AC104 IVNISIYO AHL daa ACIND AAIHDYV ALINAWWOD",
+            "words": 13
+          },
+          {
+            "rotation": 90,
+            "score": 1049.378384,
+            "text": "= AO DB m Q 7 2s 4 i \u00a2 am \u00a7 323 x 2 B za qe FF i =z fr < on 2 m m 2 \u00a9 PH C Oo m ogo iF F m > Oo D> Dw KOR D",
+            "words": 43
+          },
+          {
+            "rotation": 180,
+            "score": 4323.995914,
+            "text": "COMMUNITY ARCHIVE GUIDE KEEP THE ORIGINAL FOLDER ORDER WRITE THE BOX NUMBER CLEARLY",
+            "words": 13
+          },
+          {
+            "rotation": 270,
+            "score": 908.117724,
+            "text": "G Q 2 5 & wie YW Q w Oo 2 9 \u00a2 o WwW u oc 2 >a & =z 5 2 5 x <2 8 Ea S re = Fo ow =o & ow \u00ab Oo \u201c~",
+            "words": 39
+          }
+        ],
+        "rotation": 180,
+        "source_sha256": "c393405dbdd9deb4cdb18e437df122b58a338fe2bafe6151adbcd07c4c6a2d3a",
+        "status": "read",
+        "text": "COMMUNITY ARCHIVE GUIDE KEEP THE ORIGINAL FOLDER ORDER WRITE THE BOX NUMBER CLEARLY"
+      },
+      "baseline_correct": false,
+      "case": "original-2.png",
+      "rotation": 180
+    },
+    {
+      "actual": {
+        "attempts": [
+          {
+            "rotation": 0,
+            "score": 921.524263,
+            "text": "~A a s m m m oO + mr o4 \u00a5 m 2 m m 9 x xo a wn 2 2 & zm oy ig 3 om O vu iO = m ym Mm = m Q uv x a za Q@",
+            "words": 43
+          },
+          {
+            "rotation": 90,
+            "score": 3969.776301,
+            "text": "WORKSHOP SAFETY CHECK CLEAR THE TABLE BEFORE STARTING KEEP THE EXIT PATH OPEN",
+            "words": 13
+          },
+          {
+            "rotation": 180,
+            "score": 362.709578,
+            "text": "ro) = fe th v Lu Owe re 6 O ow pr OE wii \u00a2 a Yn F SX ow Qo = w zc F Tr Vn 28 fi 4 w = 0 x",
+            "words": 34
+          },
+          {
+            "rotation": 270,
+            "score": 813.239614,
+            "text": "NAdO H1Wd LIX4d AHL daa ONILEVLS 4YO444 AIEVL AHL YVA19 MIOAHSD ALAAVS dOHSAYOM",
+            "words": 13
+          }
+        ],
+        "rotation": 90,
+        "source_sha256": "3288ffa7e5721c344f4db625acc3448f588dedbbd39314f9b69f23dce8b8430a",
+        "status": "read",
+        "text": "WORKSHOP SAFETY CHECK CLEAR THE TABLE BEFORE STARTING KEEP THE EXIT PATH OPEN"
+      },
+      "baseline_correct": false,
+      "case": "original-3.png",
+      "rotation": 90
+    }
+  ],
+  "correct": 4,
+  "negatives": 2
+}

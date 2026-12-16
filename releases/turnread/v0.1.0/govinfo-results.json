@@ -1,0 +1,34 @@
+{
+  "bad_digest_rejected": true,
+  "cases": [
+    {
+      "baseline": [],
+      "expected": [
+        "federal constitution",
+        "articles of confederation"
+      ],
+      "page": 1,
+      "phrases": [
+        "federal constitution",
+        "articles of confederation"
+      ],
+      "rotation": 270
+    },
+    {
+      "baseline": [],
+      "expected": [
+        "we the people",
+        "establish this constitution"
+      ],
+      "page": 3,
+      "phrases": [
+        "we the people",
+        "establish this constitution"
+      ],
+      "rotation": 90
+    }
+  ],
+  "html_sha256": "14416f48d69c512e6fe2396c0c93b0662769e46104097671cc7416ebcaa1e028",
+  "overwrite_rejected": true,
+  "partial_failure": true
+}

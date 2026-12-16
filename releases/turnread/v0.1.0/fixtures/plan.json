@@ -1,0 +1,26 @@
+[
+  {
+    "file": "original-0.png",
+    "rotation": 0,
+    "expected": "READING ROOM HOURS PLEASE SIGN THE VISITOR BOOK RETURN ALL MAPS TO THE DESK",
+    "sha": "cf2f99d1468a1ea4e55db0844ad477beb3cc2c917f00589ea57bfd0338affde8"
+  },
+  {
+    "file": "original-1.png",
+    "rotation": 90,
+    "expected": "GARDEN CLUB NOTICE BRING WATER AND WORK GLOVES MEET BY THE WEST ENTRANCE",
+    "sha": "1698870f6c46de2bdc5546b4b066077048015ef67394e5fb1fa02ea2ced78cf6"
+  },
+  {
+    "file": "original-2.png",
+    "rotation": 180,
+    "expected": "COMMUNITY ARCHIVE GUIDE KEEP THE ORIGINAL FOLDER ORDER WRITE THE BOX NUMBER CLEARLY",
+    "sha": "c393405dbdd9deb4cdb18e437df122b58a338fe2bafe6151adbcd07c4c6a2d3a"
+  },
+  {
+    "file": "original-3.png",
+    "rotation": 270,
+    "expected": "WORKSHOP SAFETY CHECK CLEAR THE TABLE BEFORE STARTING KEEP THE EXIT PATH OPEN",
+    "sha": "3288ffa7e5721c344f4db625acc3448f588dedbbd39314f9b69f23dce8b8430a"
+  }
+]

@@ -1,0 +1,1 @@
+{"complete_recovery": true, "duplicate_rejected": true, "order": ["read", "invalid", "read", "review", "read"], "rotation": [0, 270, 90]}

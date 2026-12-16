@@ -1,0 +1,33 @@
+{
+  "cases": [
+    {
+      "baseline": [],
+      "expected": [
+        "federal constitution",
+        "articles of confederation"
+      ],
+      "page": 1,
+      "phrases": [
+        "federal constitution",
+        "articles of confederation"
+      ],
+      "rotation": 270
+    },
+    {
+      "baseline": [],
+      "expected": [
+        "we the people",
+        "establish this constitution"
+      ],
+      "page": 3,
+      "phrases": [
+        "we the people",
+        "establish this constitution"
+      ],
+      "rotation": 90
+    }
+  ],
+  "html_sha256": "2a795f05f8144a235594c2af72e264a898571f1fe205fe57835ed5481c80a91e",
+  "overwrite_rejected": true,
+  "partial_failure": true
+}
