@@ -5,7 +5,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileGuard v0.1.0.** Minimize total crop holes while enforcing a hard per-frame defect ceiling and movement bounds. [Quick start](releases/tileguard/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f90b39e11eb3016f7975191b6edc18dda1babd1a/releases/tileguard/DeepThan0sSnap-tileguard-v0.1.0.zip).
+- **Latest release: ToolReceipt v0.1.0.** Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Quick start](releases/toolreceipt/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip).
 
 - **Previous release: CellLine v0.1.0.** Trace local workbook formula references across worksheets, expand bounded ranges, and flag cycles and unresolved outside references without calculating formulas. [Quick start](releases/cellline/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d0e89fe8d107b1b4559c9aba5901fdc42684fa3f/releases/cellline/DeepThan0sSnap-cellline-v0.1.0.zip).
 
@@ -26,7 +26,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.145.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.146.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -63,6 +63,10 @@ Transcribe a local English PCM WAV into WebVTT captions, timestamped transcript 
 ## DS-CAP-05-03: CellLine
 
 Trace local workbook formula references across worksheets, expand bounded ranges, and flag cycles and unresolved outside references without calculating formulas. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d0e89fe8d107b1b4559c9aba5901fdc42684fa3f/releases/cellline/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d0e89fe8d107b1b4559c9aba5901fdc42684fa3f/releases/cellline/DeepThan0sSnap-cellline-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.145.json).
+
+## DS-CAP-03-02: ToolReceipt
+
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.146.json).
 
 ## DS-CAP-05-03: NoteAnchor
 

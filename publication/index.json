@@ -2130,6 +2130,21 @@
       "verified_workflows": [
         "Minimize total crop holes while enforcing a hard per-frame defect ceiling and movement bounds."
       ]
+    },
+    {
+      "id": "toolreceipt",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-02",
+      "catalogue_title": "Anthropic Messages API compatibility",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip",
+      "sha256": "2e3db82982a31a218589fff4a55c06ee61422751e5785615b5a04e16f92019bd",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads."
+      ]
     }
   ]
 }
