@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.147.json)
+- [Coverage record](publication/coverage-v0.1.148.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -303,3 +303,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileGuard v0.1.0**. Minimize total crop holes while enforcing a hard per-frame defect ceiling and movement bounds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f90b39e11eb3016f7975191b6edc18dda1babd1a/releases/tileguard/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f90b39e11eb3016f7975191b6edc18dda1babd1a/releases/tileguard/DeepThan0sSnap-tileguard-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileguard-v0.1.0.json).
 
 - **TileRadius v0.1.0**. Find the smallest motion allowance that keeps every crop below a supplied defect ceiling or at it. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/35724e1c1a8f929180e9987379ca0c161e50a519/releases/tileradius/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/35724e1c1a8f929180e9987379ca0c161e50a519/releases/tileradius/DeepThan0sSnap-tileradius-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileradius-v0.1.0.json).
+
+- **TileAllowance v0.1.0**. Find minimum crop motion under both a per-frame hole limit and a total hole budget. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8c596397218f84caadd25e449e8b068a7e57781/releases/tileallowance/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8c596397218f84caadd25e449e8b068a7e57781/releases/tileallowance/DeepThan0sSnap-tileallowance-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileallowance-v0.1.0.json).
