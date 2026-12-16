@@ -1,0 +1,1 @@
+{"currency":"USD","rounding":"half-up-after-line-sum","lines":[{"id":"peak-sum","event_ids":["evt-1","evt-3"],"billed_usd":"0.01"},{"id":"off-peak","event_ids":["evt-2"],"billed_usd":"0.00"}]}

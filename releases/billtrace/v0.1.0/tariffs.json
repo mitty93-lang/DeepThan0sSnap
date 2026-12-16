@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "tariffs": [
+    {
+      "id": "official-flash-example",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "model_version": "v4.1-flash-example",
+      "route": "api",
+      "valid_from": "2026-12-01T00:00:00Z",
+      "valid_until": "2027-01-01T00:00:00Z",
+      "currency": "USD",
+      "timezone": "UTC",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "calendar_source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "promotion": "published-example",
+      "holidays": [],
+      "peak": [
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "01:00",
+          "end": "04:00"
+        },
+        {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": "06:00",
+          "end": "10:00"
+        }
+      ],
+      "peak_rates": {
+        "cache_hit": "0.006",
+        "cache_miss": "0.3",
+        "output": "1.2"
+      },
+      "off_peak_rates": {
+        "cache_hit": "0.003",
+        "cache_miss": "0.15",
+        "output": "0.6"
+      }
+    }
+  ]
+}

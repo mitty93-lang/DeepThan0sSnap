@@ -1,0 +1,31 @@
+{
+  "matched": {
+    "currency": "USD",
+    "status": "matched",
+    "missing_events": [],
+    "lines": [
+      {
+        "id": "peak-sum",
+        "events": 2,
+        "billed": "0.01",
+        "computed": "0.01",
+        "difference": "0.00"
+      },
+      {
+        "id": "off-peak",
+        "events": 1,
+        "billed": "0.00",
+        "computed": "0.00",
+        "difference": "0.00"
+      }
+    ],
+    "inputs": [
+      "c0346c9840678c80aa802df3d7ff7cc5132c0b200cd307bb3868e18bed8da7bc",
+      "63faeaf676dac5d671f7881a8de32996a258a6d47bddbb130eb068f94f489b7a",
+      "97f0bd25d1d71ccdedeae7c2eed48872769983223a6f0b5326abcb2f5237e72d"
+    ]
+  },
+  "missing_event_detected": true,
+  "one_cent_difference": true,
+  "rejected_contracts": 4
+}

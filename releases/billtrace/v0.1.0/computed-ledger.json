@@ -1,0 +1,104 @@
+{
+  "schema": "deepthan0ssnap.token-meter.v1",
+  "components": [
+    "cache_hit",
+    "cache_miss",
+    "output"
+  ],
+  "currency": "USD",
+  "events": [
+    {
+      "id": "evt-1",
+      "timestamp": "2026-12-15T01:00:00Z",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "model_version": "v4.1-flash-example",
+      "route": "api",
+      "rate_id": "official-flash-example",
+      "currency": "USD",
+      "local_date": "2026-12-15",
+      "time_band": "peak",
+      "timezone": "UTC",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "calendar_source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "promotion": "published-example",
+      "valid_from": "2026-12-01T00:00:00Z",
+      "valid_until": "2027-01-01T00:00:00Z",
+      "token_counts": [
+        "20000",
+        "10000",
+        "1000"
+      ],
+      "exact_costs": [
+        "0.000120000000",
+        "0.003000000000",
+        "0.001200000000"
+      ]
+    },
+    {
+      "id": "evt-2",
+      "timestamp": "2026-12-15T04:00:00Z",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "model_version": "v4.1-flash-example",
+      "route": "api",
+      "rate_id": "official-flash-example",
+      "currency": "USD",
+      "local_date": "2026-12-15",
+      "time_band": "off_peak",
+      "timezone": "UTC",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "calendar_source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "promotion": "published-example",
+      "valid_from": "2026-12-01T00:00:00Z",
+      "valid_until": "2027-01-01T00:00:00Z",
+      "token_counts": [
+        "20000",
+        "10000",
+        "1000"
+      ],
+      "exact_costs": [
+        "0.000060000000",
+        "0.001500000000",
+        "0.000600000000"
+      ]
+    },
+    {
+      "id": "evt-3",
+      "timestamp": "2026-12-14T06:00:00Z",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "model_version": "v4.1-flash-example",
+      "route": "api",
+      "rate_id": "official-flash-example",
+      "currency": "USD",
+      "local_date": "2026-12-14",
+      "time_band": "peak",
+      "timezone": "UTC",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "calendar_source": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "promotion": "published-example",
+      "valid_from": "2026-12-01T00:00:00Z",
+      "valid_until": "2027-01-01T00:00:00Z",
+      "token_counts": [
+        "20000",
+        "10000",
+        "1000"
+      ],
+      "exact_costs": [
+        "0.000120000000",
+        "0.003000000000",
+        "0.001200000000"
+      ]
+    }
+  ],
+  "component_totals": [
+    "0.000300000000",
+    "0.007500000000",
+    "0.003000000000"
+  ],
+  "exact_total": "0.010800000000",
+  "rounded_total": "0.010800",
+  "tariffs_sha256": "c0346c9840678c80aa802df3d7ff7cc5132c0b200cd307bb3868e18bed8da7bc",
+  "events_sha256": "63faeaf676dac5d671f7881a8de32996a258a6d47bddbb130eb068f94f489b7a"
+}
