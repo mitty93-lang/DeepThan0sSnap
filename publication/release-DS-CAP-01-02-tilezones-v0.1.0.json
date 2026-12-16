@@ -1,0 +1,16 @@
+{
+  "id": "tilezones",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "c657d82991afa3ebe9f5373bf86a2f36dca36de9",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c657d82991afa3ebe9f5373bf86a2f36dca36de9/releases/tilezones/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c657d82991afa3ebe9f5373bf86a2f36dca36de9/releases/tilezones/DeepThan0sSnap-tilezones-v0.1.0.zip",
+  "sha256": "eee2ef6916e9bda2837ec16ad16705fc40031f2b4ef3e25b27baef61fa0dd20d",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Avoid any number of overlapping exclusion rectangles while planning stable crop paths."
+  ],
+  "archive_bytes": 12037
+}
