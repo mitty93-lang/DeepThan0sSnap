@@ -2490,6 +2490,21 @@
       "verified_workflows": [
         "Allow rectangular keyframe tolerances in moving crops to reduce unnecessary repositioning."
       ]
+    },
+    {
+      "id": "tilefence",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d5e4d6e67ff9fe4a8dc0a140f925a929ce91cbc7",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d5e4d6e67ff9fe4a8dc0a140f925a929ce91cbc7/releases/tilefence/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d5e4d6e67ff9fe4a8dc0a140f925a929ce91cbc7/releases/tilefence/DeepThan0sSnap-tilefence-v0.1.0.zip",
+      "sha256": "568c93d9b67cb2efba5059f65ea37a604048c878f1b48cf8190fc21e99fec18b",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Restrict moving crop origins to hard frame-specific rectangles alongside soft guide preferences."
+      ]
     }
   ]
 }
