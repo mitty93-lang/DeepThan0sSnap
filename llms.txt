@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.157.json)
+- [Coverage record](publication/coverage-v0.1.158.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -323,3 +323,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TilePhase v0.1.0**. Find stable crops on shifted pixel grids while enforcing inclusion and exclusion zones. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/bef123d9a8fcf89614a2fac4a796bf9638d1da73/releases/tilephase/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bef123d9a8fcf89614a2fac4a796bf9638d1da73/releases/tilephase/DeepThan0sSnap-tilephase-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilephase-v0.1.0.json).
 
 - **TileOffsets v0.1.0**. Plan stable image crops when the sampling grid shifts from frame to frame. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e7f7295338e46858bc3e83b51ac842e9ba434bf1/releases/tileoffsets/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e7f7295338e46858bc3e83b51ac842e9ba434bf1/releases/tileoffsets/DeepThan0sSnap-tileoffsets-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileoffsets-v0.1.0.json).
+
+- **TileLattice v0.1.0**. Plan stable crops across frames with different horizontal and vertical grid spacings and offsets. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/17d9ee277f00871fb1b365772dc7e117c06e503e/releases/tilelattice/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17d9ee277f00871fb1b365772dc7e117c06e503e/releases/tilelattice/DeepThan0sSnap-tilelattice-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilelattice-v0.1.0.json).

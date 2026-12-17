@@ -1,0 +1,16 @@
+{
+  "id": "tilelattice",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "17d9ee277f00871fb1b365772dc7e117c06e503e",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/17d9ee277f00871fb1b365772dc7e117c06e503e/releases/tilelattice/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17d9ee277f00871fb1b365772dc7e117c06e503e/releases/tilelattice/DeepThan0sSnap-tilelattice-v0.1.0.zip",
+  "sha256": "37ddd3b98cd396c981ca113cf4c21ba893bd0c0c76f1570eeae87e57ddaf4ae2",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Plan stable crops across frames with different horizontal and vertical grid spacings and offsets."
+  ],
+  "archive_bytes": 14133
+}
