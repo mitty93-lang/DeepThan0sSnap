@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileHold v0.1.0.** Freeze crop coordinates across selected frame transitions while optimizing motion elsewhere. [Quick start](releases/tilehold/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f7379677ce102cdcee4735875f7ae9a99f9231bd/releases/tilehold/DeepThan0sSnap-tilehold-v0.1.0.zip).
+- **Latest release: TileSlew v0.1.0.** Limit horizontal and vertical crop displacement separately at every transition, including scene cuts. [Quick start](releases/tileslew/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3909b9e3dadf9f0ea47da89c872a22f577cbc3cb/releases/tileslew/DeepThan0sSnap-tileslew-v0.1.0.zip).
+
+- **Previous release: TileHold v0.1.0.** Freeze crop coordinates across selected frame transitions while optimizing motion elsewhere. [Quick start](releases/tilehold/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f7379677ce102cdcee4735875f7ae9a99f9231bd/releases/tilehold/DeepThan0sSnap-tilehold-v0.1.0.zip).
 
 - **Previous release: TileCuts v0.1.0.** Optimize timed crop paths across shot boundaries without charging camera motion across cuts. [Quick start](releases/tilecuts/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d276e11b8676a70639b96ca1d498a7a5c7c4476f/releases/tilecuts/DeepThan0sSnap-tilecuts-v0.1.0.zip).
 
@@ -60,7 +62,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.163.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.164.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -100,7 +102,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.163.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.164.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -679,3 +681,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileCuts v0.1.0**. Optimize timed crop paths across shot boundaries without charging camera motion across cuts. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d276e11b8676a70639b96ca1d498a7a5c7c4476f/releases/tilecuts/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d276e11b8676a70639b96ca1d498a7a5c7c4476f/releases/tilecuts/DeepThan0sSnap-tilecuts-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilecuts-v0.1.0.json).
 
 - **TileHold v0.1.0**. Freeze crop coordinates across selected frame transitions while optimizing motion elsewhere. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f7379677ce102cdcee4735875f7ae9a99f9231bd/releases/tilehold/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f7379677ce102cdcee4735875f7ae9a99f9231bd/releases/tilehold/DeepThan0sSnap-tilehold-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilehold-v0.1.0.json).
+
+- **TileSlew v0.1.0**. Limit horizontal and vertical crop displacement separately at every transition, including scene cuts. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3909b9e3dadf9f0ea47da89c872a22f577cbc3cb/releases/tileslew/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3909b9e3dadf9f0ea47da89c872a22f577cbc3cb/releases/tileslew/DeepThan0sSnap-tileslew-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileslew-v0.1.0.json).

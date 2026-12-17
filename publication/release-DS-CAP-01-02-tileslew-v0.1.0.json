@@ -1,0 +1,16 @@
+{
+  "id": "tileslew",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "3909b9e3dadf9f0ea47da89c872a22f577cbc3cb",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3909b9e3dadf9f0ea47da89c872a22f577cbc3cb/releases/tileslew/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3909b9e3dadf9f0ea47da89c872a22f577cbc3cb/releases/tileslew/DeepThan0sSnap-tileslew-v0.1.0.zip",
+  "sha256": "1147fe57318d744158a3c25900cdf95a503706305f4341a3543cf348d4e687a1",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Limit horizontal and vertical crop displacement separately at every transition, including scene cuts."
+  ],
+  "archive_bytes": 18488
+}
