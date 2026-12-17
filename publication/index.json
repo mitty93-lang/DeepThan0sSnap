@@ -2370,6 +2370,21 @@
       "verified_workflows": [
         "Choose timed crop paths with independently scaled horizontal and vertical speed limits."
       ]
+    },
+    {
+      "id": "tilecuts",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d276e11b8676a70639b96ca1d498a7a5c7c4476f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d276e11b8676a70639b96ca1d498a7a5c7c4476f/releases/tilecuts/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d276e11b8676a70639b96ca1d498a7a5c7c4476f/releases/tilecuts/DeepThan0sSnap-tilecuts-v0.1.0.zip",
+      "sha256": "dd5807de3a4d9662857d0fb992f4a17995c3a9fcb55e6196ff69e1a2812d8076",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Optimize timed crop paths across shot boundaries without charging camera motion across cuts."
+      ]
     }
   ]
 }

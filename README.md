@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileAxis v0.1.0.** Choose timed crop paths with independently scaled horizontal and vertical speed limits. [Quick start](releases/tileaxis/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/61f0af4a08b15804d1f331be5f4862c3460685f2/releases/tileaxis/DeepThan0sSnap-tileaxis-v0.1.0.zip).
+- **Latest release: TileCuts v0.1.0.** Optimize timed crop paths across shot boundaries without charging camera motion across cuts. [Quick start](releases/tilecuts/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d276e11b8676a70639b96ca1d498a7a5c7c4476f/releases/tilecuts/DeepThan0sSnap-tilecuts-v0.1.0.zip).
+
+- **Previous release: TileAxis v0.1.0.** Choose timed crop paths with independently scaled horizontal and vertical speed limits. [Quick start](releases/tileaxis/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/61f0af4a08b15804d1f331be5f4862c3460685f2/releases/tileaxis/DeepThan0sSnap-tileaxis-v0.1.0.zip).
 
 - **Previous release: TileTempo v0.1.0.** Find minimum-speed crop paths for irregularly timed frames with moving grids and hole ceilings. [Quick start](releases/tiletempo/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/800b807b1578afbcd6523971ce5c9131e20396aa/releases/tiletempo/DeepThan0sSnap-tiletempo-v0.1.0.zip).
 
@@ -56,7 +58,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.161.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.162.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -96,7 +98,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.161.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.162.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -671,3 +673,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileTempo v0.1.0**. Find minimum-speed crop paths for irregularly timed frames with moving grids and hole ceilings. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/800b807b1578afbcd6523971ce5c9131e20396aa/releases/tiletempo/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/800b807b1578afbcd6523971ce5c9131e20396aa/releases/tiletempo/DeepThan0sSnap-tiletempo-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tiletempo-v0.1.0.json).
 
 - **TileAxis v0.1.0**. Choose timed crop paths with independently scaled horizontal and vertical speed limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/61f0af4a08b15804d1f331be5f4862c3460685f2/releases/tileaxis/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/61f0af4a08b15804d1f331be5f4862c3460685f2/releases/tileaxis/DeepThan0sSnap-tileaxis-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileaxis-v0.1.0.json).
+
+- **TileCuts v0.1.0**. Optimize timed crop paths across shot boundaries without charging camera motion across cuts. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d276e11b8676a70639b96ca1d498a7a5c7c4476f/releases/tilecuts/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d276e11b8676a70639b96ca1d498a7a5c7c4476f/releases/tilecuts/DeepThan0sSnap-tilecuts-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilecuts-v0.1.0.json).
