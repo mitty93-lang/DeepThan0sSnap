@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileIslands v0.1.0.** Plan moving crops across disconnected allowed origin regions with exact motion limits. [Quick start](releases/tileislands/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f11323269f28c0fff8e0139d3c74ad6cab448695/releases/tileislands/DeepThan0sSnap-tileislands-v0.1.0.zip).
+- **Latest release: TileCorridor v0.1.0.** Constrain moving crop origins to slanted strips using exact integer coordinates. [Quick start](releases/tilecorridor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f2416a389e65a14124af79d2c974067e7b8163af/releases/tilecorridor/DeepThan0sSnap-tilecorridor-v0.1.0.zip).
+
+- **Previous release: TileIslands v0.1.0.** Plan moving crops across disconnected allowed origin regions with exact motion limits. [Quick start](releases/tileislands/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f11323269f28c0fff8e0139d3c74ad6cab448695/releases/tileislands/DeepThan0sSnap-tileislands-v0.1.0.zip).
 
 - **Previous release: TileFence v0.1.0.** Restrict moving crop origins to hard frame-specific rectangles alongside soft guide preferences. [Quick start](releases/tilefence/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d5e4d6e67ff9fe4a8dc0a140f925a929ce91cbc7/releases/tilefence/DeepThan0sSnap-tilefence-v0.1.0.zip).
 
@@ -76,7 +78,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.171.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.172.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -116,7 +118,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.171.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.172.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -711,3 +713,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileFence v0.1.0**. Restrict moving crop origins to hard frame-specific rectangles alongside soft guide preferences. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d5e4d6e67ff9fe4a8dc0a140f925a929ce91cbc7/releases/tilefence/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d5e4d6e67ff9fe4a8dc0a140f925a929ce91cbc7/releases/tilefence/DeepThan0sSnap-tilefence-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilefence-v0.1.0.json).
 
 - **TileIslands v0.1.0**. Plan moving crops across disconnected allowed origin regions with exact motion limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f11323269f28c0fff8e0139d3c74ad6cab448695/releases/tileislands/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f11323269f28c0fff8e0139d3c74ad6cab448695/releases/tileislands/DeepThan0sSnap-tileislands-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileislands-v0.1.0.json).
+
+- **TileCorridor v0.1.0**. Constrain moving crop origins to slanted strips using exact integer coordinates. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f2416a389e65a14124af79d2c974067e7b8163af/releases/tilecorridor/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f2416a389e65a14124af79d2c974067e7b8163af/releases/tilecorridor/DeepThan0sSnap-tilecorridor-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilecorridor-v0.1.0.json).

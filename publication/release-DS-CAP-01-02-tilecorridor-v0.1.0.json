@@ -1,0 +1,16 @@
+{
+  "id": "tilecorridor",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "f2416a389e65a14124af79d2c974067e7b8163af",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f2416a389e65a14124af79d2c974067e7b8163af/releases/tilecorridor/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f2416a389e65a14124af79d2c974067e7b8163af/releases/tilecorridor/DeepThan0sSnap-tilecorridor-v0.1.0.zip",
+  "sha256": "9572048102943aa5c0cb556d5d4764b51859b0a40eec089519836971adc5a31e",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Constrain moving crop origins to slanted strips using exact integer coordinates."
+  ],
+  "archive_bytes": 30171
+}
