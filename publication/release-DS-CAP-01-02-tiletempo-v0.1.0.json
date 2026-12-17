@@ -1,0 +1,16 @@
+{
+  "id": "tiletempo",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "800b807b1578afbcd6523971ce5c9131e20396aa",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/800b807b1578afbcd6523971ce5c9131e20396aa/releases/tiletempo/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/800b807b1578afbcd6523971ce5c9131e20396aa/releases/tiletempo/DeepThan0sSnap-tiletempo-v0.1.0.zip",
+  "sha256": "0dae20fb3dd1a71fcbb485ae01d75dfd2f7214a9e3c1b36b831b7012377ae4b2",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find minimum-speed crop paths for irregularly timed frames with moving grids and hole ceilings."
+  ],
+  "archive_bytes": 14965
+}
