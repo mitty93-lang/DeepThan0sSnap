@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.165.json)
+- [Coverage record](publication/coverage-v0.1.166.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -339,3 +339,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileSlew v0.1.0**. Limit horizontal and vertical crop displacement separately at every transition, including scene cuts. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3909b9e3dadf9f0ea47da89c872a22f577cbc3cb/releases/tileslew/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3909b9e3dadf9f0ea47da89c872a22f577cbc3cb/releases/tileslew/DeepThan0sSnap-tileslew-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileslew-v0.1.0.json).
 
 - **TilePriority v0.1.0**. Prioritize key frames when selecting crop paths while keeping physical hole limits per frame. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/14e280cd329de72cc5dd09dc30f5687cbed8e68e/releases/tilepriority/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/14e280cd329de72cc5dd09dc30f5687cbed8e68e/releases/tilepriority/DeepThan0sSnap-tilepriority-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilepriority-v0.1.0.json).
+
+- **TileSalience v0.1.0**. Balance missing pixels against excluded visual importance when planning a moving image crop. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/ba22374fa2d670d50dc2e902168c4171682b5b80/releases/tilesalience/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ba22374fa2d670d50dc2e902168c4171682b5b80/releases/tilesalience/DeepThan0sSnap-tilesalience-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilesalience-v0.1.0.json).

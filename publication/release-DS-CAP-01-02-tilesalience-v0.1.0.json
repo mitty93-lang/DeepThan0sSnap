@@ -1,0 +1,16 @@
+{
+  "id": "tilesalience",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "ba22374fa2d670d50dc2e902168c4171682b5b80",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ba22374fa2d670d50dc2e902168c4171682b5b80/releases/tilesalience/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ba22374fa2d670d50dc2e902168c4171682b5b80/releases/tilesalience/DeepThan0sSnap-tilesalience-v0.1.0.zip",
+  "sha256": "8cc2a334fa01c7416cc29f8d4d69b20e654fb5165a216b5b054228eada1bd0b3",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Balance missing pixels against excluded visual importance when planning a moving image crop."
+  ],
+  "archive_bytes": 21442
+}
