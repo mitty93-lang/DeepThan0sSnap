@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileLattice v0.1.0.** Plan stable crops across frames with different horizontal and vertical grid spacings and offsets. [Quick start](releases/tilelattice/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17d9ee277f00871fb1b365772dc7e117c06e503e/releases/tilelattice/DeepThan0sSnap-tilelattice-v0.1.0.zip).
+- **Latest release: TileBudgets v0.1.0.** Plan crop paths with frame-specific missing-pixel ceilings and moving sampling grids. [Quick start](releases/tilebudgets/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/72a65bbca13ad923d03d52e24e84141c57f01ab8/releases/tilebudgets/DeepThan0sSnap-tilebudgets-v0.1.0.zip).
+
+- **Previous release: TileLattice v0.1.0.** Plan stable crops across frames with different horizontal and vertical grid spacings and offsets. [Quick start](releases/tilelattice/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17d9ee277f00871fb1b365772dc7e117c06e503e/releases/tilelattice/DeepThan0sSnap-tilelattice-v0.1.0.zip).
 
 - **Previous release: TileOffsets v0.1.0.** Plan stable image crops when the sampling grid shifts from frame to frame. [Quick start](releases/tileoffsets/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e7f7295338e46858bc3e83b51ac842e9ba434bf1/releases/tileoffsets/DeepThan0sSnap-tileoffsets-v0.1.0.zip).
 
@@ -50,7 +52,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.158.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.159.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -90,7 +92,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.158.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.159.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -659,3 +661,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileOffsets v0.1.0**. Plan stable image crops when the sampling grid shifts from frame to frame. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e7f7295338e46858bc3e83b51ac842e9ba434bf1/releases/tileoffsets/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e7f7295338e46858bc3e83b51ac842e9ba434bf1/releases/tileoffsets/DeepThan0sSnap-tileoffsets-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileoffsets-v0.1.0.json).
 
 - **TileLattice v0.1.0**. Plan stable crops across frames with different horizontal and vertical grid spacings and offsets. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/17d9ee277f00871fb1b365772dc7e117c06e503e/releases/tilelattice/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17d9ee277f00871fb1b365772dc7e117c06e503e/releases/tilelattice/DeepThan0sSnap-tilelattice-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilelattice-v0.1.0.json).
+
+- **TileBudgets v0.1.0**. Plan crop paths with frame-specific missing-pixel ceilings and moving sampling grids. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/72a65bbca13ad923d03d52e24e84141c57f01ab8/releases/tilebudgets/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/72a65bbca13ad923d03d52e24e84141c57f01ab8/releases/tilebudgets/DeepThan0sSnap-tilebudgets-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilebudgets-v0.1.0.json).
