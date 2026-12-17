@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.172.json)
+- [Coverage record](publication/coverage-v0.1.173.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -353,3 +353,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileIslands v0.1.0**. Plan moving crops across disconnected allowed origin regions with exact motion limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f11323269f28c0fff8e0139d3c74ad6cab448695/releases/tileislands/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f11323269f28c0fff8e0139d3c74ad6cab448695/releases/tileislands/DeepThan0sSnap-tileislands-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileislands-v0.1.0.json).
 
 - **TileCorridor v0.1.0**. Constrain moving crop origins to slanted strips using exact integer coordinates. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f2416a389e65a14124af79d2c974067e7b8163af/releases/tilecorridor/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f2416a389e65a14124af79d2c974067e7b8163af/releases/tilecorridor/DeepThan0sSnap-tilecorridor-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilecorridor-v0.1.0.json).
+
+- **TileSlack v0.1.0**. Find the least widening of crop corridors that meets both speed and loss limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b945a67bc6a181d91ec397c0981cf1a0f5ff6fac/releases/tileslack/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b945a67bc6a181d91ec397c0981cf1a0f5ff6fac/releases/tileslack/DeepThan0sSnap-tileslack-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileslack-v0.1.0.json).
