@@ -1,0 +1,16 @@
+{
+  "id": "tilemotion",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "e342c5aee49ebbb86125ad23a3fbdb8c62a5598d",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e342c5aee49ebbb86125ad23a3fbdb8c62a5598d/releases/tilemotion/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e342c5aee49ebbb86125ad23a3fbdb8c62a5598d/releases/tilemotion/DeepThan0sSnap-tilemotion-v0.1.0.zip",
+  "sha256": "4720c9871f705521afac6867e155e06225ff290248b3294939e0b47cfd1d19cd",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Plan moving crops with separate horizontal and vertical travel penalties and hard movement limits."
+  ],
+  "archive_bytes": 22876
+}
