@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileLossPrice v0.1.0.** Price crop loss alongside movement speed and guide corridor widening. [Quick start](releases/tilelossprice/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2fa6407b7520197b5a5f28de24e31c38d40c14e5/releases/tilelossprice/DeepThan0sSnap-tilelossprice-v0.1.0.zip).
+- **Latest release: TileChargeLimit v0.1.0.** Find the best affordable crop path by visiting only corridor admission thresholds. [Quick start](releases/tilechargelimit/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/032d0eb7974814c145cfb0ad89d55f15428dc30d/releases/tilechargelimit/DeepThan0sSnap-tilechargelimit-v0.1.0.zip).
+
+- **Previous release: TileLossPrice v0.1.0.** Price crop loss alongside movement speed and guide corridor widening. [Quick start](releases/tilelossprice/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2fa6407b7520197b5a5f28de24e31c38d40c14e5/releases/tilelossprice/DeepThan0sSnap-tilelossprice-v0.1.0.zip).
 
 - **Previous release: TilePaceCost v0.1.0.** Choose a crop path by jointly pricing speed and corridor expansion. [Quick start](releases/tilepacecost/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c73fbf983a070cfcf8efc46e71e6693e739e5f3b/releases/tilepacecost/DeepThan0sSnap-tilepacecost-v0.1.0.zip).
 
@@ -86,7 +88,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.176.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.177.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -126,7 +128,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.176.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.177.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -731,3 +733,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TilePaceCost v0.1.0**. Choose a crop path by jointly pricing speed and corridor expansion. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c73fbf983a070cfcf8efc46e71e6693e739e5f3b/releases/tilepacecost/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c73fbf983a070cfcf8efc46e71e6693e739e5f3b/releases/tilepacecost/DeepThan0sSnap-tilepacecost-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilepacecost-v0.1.0.json).
 
 - **TileLossPrice v0.1.0**. Price crop loss alongside movement speed and guide corridor widening. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/2fa6407b7520197b5a5f28de24e31c38d40c14e5/releases/tilelossprice/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2fa6407b7520197b5a5f28de24e31c38d40c14e5/releases/tilelossprice/DeepThan0sSnap-tilelossprice-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilelossprice-v0.1.0.json).
+
+- **TileChargeLimit v0.1.0**. Find the best affordable crop path by visiting only corridor admission thresholds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/032d0eb7974814c145cfb0ad89d55f15428dc30d/releases/tilechargelimit/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/032d0eb7974814c145cfb0ad89d55f15428dc30d/releases/tilechargelimit/DeepThan0sSnap-tilechargelimit-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelimit-v0.1.0.json).

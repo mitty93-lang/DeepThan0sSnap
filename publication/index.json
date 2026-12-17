@@ -2595,6 +2595,21 @@
       "verified_workflows": [
         "Price crop loss alongside movement speed and guide corridor widening."
       ]
+    },
+    {
+      "id": "tilechargelimit",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "032d0eb7974814c145cfb0ad89d55f15428dc30d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/032d0eb7974814c145cfb0ad89d55f15428dc30d/releases/tilechargelimit/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/032d0eb7974814c145cfb0ad89d55f15428dc30d/releases/tilechargelimit/DeepThan0sSnap-tilechargelimit-v0.1.0.zip",
+      "sha256": "006f576b4adfe41db0288370fd3d7613ae4627c9e37171acb19bfd58f965a0b9",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the best affordable crop path by visiting only corridor admission thresholds."
+      ]
     }
   ]
 }

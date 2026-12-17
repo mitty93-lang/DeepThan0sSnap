@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.176.json)
+- [Coverage record](publication/coverage-v0.1.177.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -361,3 +361,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TilePaceCost v0.1.0**. Choose a crop path by jointly pricing speed and corridor expansion. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c73fbf983a070cfcf8efc46e71e6693e739e5f3b/releases/tilepacecost/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c73fbf983a070cfcf8efc46e71e6693e739e5f3b/releases/tilepacecost/DeepThan0sSnap-tilepacecost-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilepacecost-v0.1.0.json).
 
 - **TileLossPrice v0.1.0**. Price crop loss alongside movement speed and guide corridor widening. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/2fa6407b7520197b5a5f28de24e31c38d40c14e5/releases/tilelossprice/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2fa6407b7520197b5a5f28de24e31c38d40c14e5/releases/tilelossprice/DeepThan0sSnap-tilelossprice-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilelossprice-v0.1.0.json).
+
+- **TileChargeLimit v0.1.0**. Find the best affordable crop path by visiting only corridor admission thresholds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/032d0eb7974814c145cfb0ad89d55f15428dc30d/releases/tilechargelimit/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/032d0eb7974814c145cfb0ad89d55f15428dc30d/releases/tilechargelimit/DeepThan0sSnap-tilechargelimit-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelimit-v0.1.0.json).
