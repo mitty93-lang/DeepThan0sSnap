@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.162.json)
+- [Coverage record](publication/coverage-v0.1.163.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -333,3 +333,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileAxis v0.1.0**. Choose timed crop paths with independently scaled horizontal and vertical speed limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/61f0af4a08b15804d1f331be5f4862c3460685f2/releases/tileaxis/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/61f0af4a08b15804d1f331be5f4862c3460685f2/releases/tileaxis/DeepThan0sSnap-tileaxis-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileaxis-v0.1.0.json).
 
 - **TileCuts v0.1.0**. Optimize timed crop paths across shot boundaries without charging camera motion across cuts. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d276e11b8676a70639b96ca1d498a7a5c7c4476f/releases/tilecuts/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d276e11b8676a70639b96ca1d498a7a5c7c4476f/releases/tilecuts/DeepThan0sSnap-tilecuts-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilecuts-v0.1.0.json).
+
+- **TileHold v0.1.0**. Freeze crop coordinates across selected frame transitions while optimizing motion elsewhere. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f7379677ce102cdcee4735875f7ae9a99f9231bd/releases/tilehold/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f7379677ce102cdcee4735875f7ae9a99f9231bd/releases/tilehold/DeepThan0sSnap-tilehold-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilehold-v0.1.0.json).

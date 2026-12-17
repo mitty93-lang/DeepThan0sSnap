@@ -2385,6 +2385,21 @@
       "verified_workflows": [
         "Optimize timed crop paths across shot boundaries without charging camera motion across cuts."
       ]
+    },
+    {
+      "id": "tilehold",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f7379677ce102cdcee4735875f7ae9a99f9231bd",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f7379677ce102cdcee4735875f7ae9a99f9231bd/releases/tilehold/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f7379677ce102cdcee4735875f7ae9a99f9231bd/releases/tilehold/DeepThan0sSnap-tilehold-v0.1.0.zip",
+      "sha256": "05baf8ad5e2e33652bf0cce21a128a62a9734fb4fa7becc80658fd50c9788dba",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Freeze crop coordinates across selected frame transitions while optimizing motion elsewhere."
+      ]
     }
   ]
 }
