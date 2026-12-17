@@ -1,0 +1,16 @@
+{
+  "id": "tileislands",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "f11323269f28c0fff8e0139d3c74ad6cab448695",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f11323269f28c0fff8e0139d3c74ad6cab448695/releases/tileislands/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f11323269f28c0fff8e0139d3c74ad6cab448695/releases/tileislands/DeepThan0sSnap-tileislands-v0.1.0.zip",
+  "sha256": "16197c61f0576a493b7e378f8e4b8a43ecc709bc4df3771c2f5b33d57207a16f",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Plan moving crops across disconnected allowed origin regions with exact motion limits."
+  ],
+  "archive_bytes": 28228
+}

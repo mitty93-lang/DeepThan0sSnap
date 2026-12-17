@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.170.json)
+- [Coverage record](publication/coverage-v0.1.171.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -349,3 +349,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileLatitude v0.1.0**. Allow rectangular keyframe tolerances in moving crops to reduce unnecessary repositioning. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4bcde8a689d295cfb8738e1164a13ea9e96b8673/releases/tilelatitude/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4bcde8a689d295cfb8738e1164a13ea9e96b8673/releases/tilelatitude/DeepThan0sSnap-tilelatitude-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilelatitude-v0.1.0.json).
 
 - **TileFence v0.1.0**. Restrict moving crop origins to hard frame-specific rectangles alongside soft guide preferences. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d5e4d6e67ff9fe4a8dc0a140f925a929ce91cbc7/releases/tilefence/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d5e4d6e67ff9fe4a8dc0a140f925a929ce91cbc7/releases/tilefence/DeepThan0sSnap-tilefence-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilefence-v0.1.0.json).
+
+- **TileIslands v0.1.0**. Plan moving crops across disconnected allowed origin regions with exact motion limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f11323269f28c0fff8e0139d3c74ad6cab448695/releases/tileislands/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f11323269f28c0fff8e0139d3c74ad6cab448695/releases/tileislands/DeepThan0sSnap-tileislands-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileislands-v0.1.0.json).
