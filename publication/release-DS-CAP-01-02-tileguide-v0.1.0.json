@@ -1,0 +1,16 @@
+{
+  "id": "tileguide",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "d25a2664298464c60a6aceccf3aaa0db3d584343",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d25a2664298464c60a6aceccf3aaa0db3d584343/releases/tileguide/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d25a2664298464c60a6aceccf3aaa0db3d584343/releases/tileguide/DeepThan0sSnap-tileguide-v0.1.0.zip",
+  "sha256": "71918c0552d0c0b6f2da9e8c163f61ed8ccfca37f97558108ebe2545144727b7",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Steer moving image crops with soft keyframes while preserving hard crop and speed constraints."
+  ],
+  "archive_bytes": 24072
+}

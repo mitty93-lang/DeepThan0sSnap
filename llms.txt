@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.167.json)
+- [Coverage record](publication/coverage-v0.1.168.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -343,3 +343,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileSalience v0.1.0**. Balance missing pixels against excluded visual importance when planning a moving image crop. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/ba22374fa2d670d50dc2e902168c4171682b5b80/releases/tilesalience/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ba22374fa2d670d50dc2e902168c4171682b5b80/releases/tilesalience/DeepThan0sSnap-tilesalience-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilesalience-v0.1.0.json).
 
 - **TileMotion v0.1.0**. Plan moving crops with separate horizontal and vertical travel penalties and hard movement limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e342c5aee49ebbb86125ad23a3fbdb8c62a5598d/releases/tilemotion/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e342c5aee49ebbb86125ad23a3fbdb8c62a5598d/releases/tilemotion/DeepThan0sSnap-tilemotion-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilemotion-v0.1.0.json).
+
+- **TileGuide v0.1.0**. Steer moving image crops with soft keyframes while preserving hard crop and speed constraints. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d25a2664298464c60a6aceccf3aaa0db3d584343/releases/tileguide/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d25a2664298464c60a6aceccf3aaa0db3d584343/releases/tileguide/DeepThan0sSnap-tileguide-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tileguide-v0.1.0.json).
