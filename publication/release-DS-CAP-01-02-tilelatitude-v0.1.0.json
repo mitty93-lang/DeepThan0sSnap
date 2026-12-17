@@ -1,0 +1,16 @@
+{
+  "id": "tilelatitude",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "4bcde8a689d295cfb8738e1164a13ea9e96b8673",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4bcde8a689d295cfb8738e1164a13ea9e96b8673/releases/tilelatitude/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4bcde8a689d295cfb8738e1164a13ea9e96b8673/releases/tilelatitude/DeepThan0sSnap-tilelatitude-v0.1.0.zip",
+  "sha256": "6dbb673c3bb920184e8265a438bd3b4114143316288d7043d5327513c2fc9df9",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Allow rectangular keyframe tolerances in moving crops to reduce unnecessary repositioning."
+  ],
+  "archive_bytes": 24796
+}
