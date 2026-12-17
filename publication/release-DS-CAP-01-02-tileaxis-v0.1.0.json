@@ -1,0 +1,16 @@
+{
+  "id": "tileaxis",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "61f0af4a08b15804d1f331be5f4862c3460685f2",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/61f0af4a08b15804d1f331be5f4862c3460685f2/releases/tileaxis/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/61f0af4a08b15804d1f331be5f4862c3460685f2/releases/tileaxis/DeepThan0sSnap-tileaxis-v0.1.0.zip",
+  "sha256": "e5cb464f1a20daac7d03944922f799f9005dea108f17d1a46b7451020e672c0d",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Choose timed crop paths with independently scaled horizontal and vertical speed limits."
+  ],
+  "archive_bytes": 15673
+}
