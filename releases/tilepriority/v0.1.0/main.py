@@ -1,0 +1,185 @@
+# SPDX-License-Identifier: MIT
+import json
+import sys
+
+
+from collections import deque
+
+
+def minima(line, radius):
+    result = []
+    queue = deque()
+    right = 0
+    for center in range(len(line)):
+        while right < len(line) and right <= center + radius:
+            while queue and line[queue[-1]] >= line[right]:
+                queue.pop()
+            queue.append(right)
+            right += 1
+        while queue[0] < center - radius:
+            queue.popleft()
+        result.append(line[queue[0]])
+    return result
+
+
+def route(data, limits, weights):
+    if type(data) is not list or len(data) != 10:
+        raise ValueError()
+    width, height, dx, dy, caps, frames, exclusions, grids, ticks, cuts = data
+    if any(type(v) is not int or v < 0 for v in (width, height, dx, dy)):
+        raise ValueError()
+    if min(width,height) < 1 or type(frames) is not list or not frames:
+        raise ValueError()
+    parents = []
+    costs = {}
+    if type(exclusions) is not list or len(exclusions) != len(frames):
+        raise ValueError()
+    for frame, rules, (sx,sy,ox,oy), cap in zip(frames, exclusions, grids, caps):
+        if type(frame) is not list or len(frame) < height or len(frame) != len(frames[0]):
+            raise ValueError()
+        sums = []
+        for row in frame:
+            if type(row) is not list or len(row) < width or len(row) != len(frames[0][0]):
+                raise ValueError()
+            if any(type(x) is not int or x < 0 for x in row):
+                raise ValueError()
+            if not sums:
+                sums.append([0]*(len(row)+1))
+            line = [0]
+            for i, value in enumerate(row, 1):
+                line.append(line[-1] + sums[-1][i] - sums[-1][i-1] + (value == 0))
+            sums.append(line)
+        if type(rules) is not list or len(rules)!=2:
+            raise ValueError()
+        keep, zones = rules
+        if type(keep) is not list or type(zones) is not list:
+            raise ValueError()
+        nx, ny = len(frame[0])-width+1, len(frame)-height+1
+        blocked = [[0]*(nx+1) for _ in range(ny+1)]
+        xmin, xmax, ymin, ymax = 0, nx-1, 0, ny-1
+        for index, point in enumerate(keep + zones):
+            if type(point) is not list or len(point)!=4 or any(type(i) is not int for i in point):
+                raise ValueError()
+            if not (0<=point[0]<point[2]<=len(frame[0]) and 0<=point[1]<point[3]<=len(frame)):
+                raise ValueError()
+            left, top, right, bottom = point
+            if index < len(keep):
+                xmin, xmax = max(xmin,right-width), min(xmax,left)
+                ymin, ymax = max(ymin,bottom-height), min(ymax,top)
+                continue
+            a, b = max(0,left-width+1), min(nx,right)
+            c, d = max(0,top-height+1), min(ny,bottom)
+            blocked[c][a] += 1
+            blocked[c][b] -= 1
+            blocked[d][a] -= 1
+            blocked[d][b] += 1
+        for y in range(ny):
+            row = 0
+            for x in range(nx):
+                row += blocked[y][x]
+                blocked[y][x] = row + (blocked[y-1][x] if y else 0)
+        xs = range(nx)
+        ys = range(len(frame)-height+1)
+        if costs:
+            delta = ticks[len(parents)+1]-ticks[len(parents)]
+            cut = cuts[len(parents)]
+            if cut is None:
+                delta = 0
+            rx, ry = (len(xs),len(ys)) if cut else (dx*delta,dy*delta)
+            if limits is not None:
+                lx,ly = limits[len(parents)]
+                rx,ry = min(rx,lx),min(ry,ly)
+            rows = [minima([(costs[x,y], (x,y)) for x in xs], rx) for y in ys]
+            columns = [minima([rows[y][x] for y in ys], ry) for x in xs]
+            parents.append({(x,y):columns[x][y][1] for x in xs for y in ys})
+        for x in xs:
+            for y in ys:
+                holes = sums[y+height][x+width] - sums[y][x+width] - sums[y+height][x] + sums[y][x]
+                allowed = x % sx == ox and y % sy == oy and xmin <= x <= xmax and ymin <= y <= ymax and blocked[y][x] == 0
+                costs[x,y] = (holes*weights[len(parents)] if allowed and holes <= cap else float("inf")) + (columns[x][y][0] if parents else 0)
+    total, position = min((cost, point) for point, cost in costs.items())
+    if total == float("inf"):
+        return []
+    path = [position]
+    for links in reversed(parents):
+        path.append(links[path[-1]])
+    return [total, [list(point) for point in reversed(path)]]
+
+
+def solve(data):
+    weights = None
+    if type(data) is list and len(data)==13:
+        data,weights=data[:12],data[12]
+        if type(weights) is not list or any(type(x) is not int or x<1 for x in weights):
+            raise ValueError()
+    limits = None
+    if type(data) is list and len(data)==12:
+        data,limits=data[:11],data[11]
+        if type(limits) is not list or type(data[9]) is not list or len(limits)!=len(data[9]):
+            raise ValueError()
+        for pair in limits:
+            if type(pair) is not list or len(pair)!=2 or any(type(x) is not int or x<0 for x in pair):
+                raise ValueError()
+    if type(data) is list and len(data)==11:
+        data, holds = data[:10], data[10]
+        cuts = data[-1]
+        if type(holds) is not list or type(cuts) is not list or len(holds)!=len(cuts):
+            raise ValueError()
+        if any(type(h) is not bool or type(c) is not bool or (h and c) for h,c in zip(holds,cuts)):
+            raise ValueError()
+        data[-1] = [None if h else c for h,c in zip(holds,cuts)]
+    elif type(data) is list and len(data)==10 and type(data[-1]) is list and any(type(c) is not bool for c in data[-1]):
+        raise ValueError()
+    if type(data) is not list or len(data) != 10:
+        raise ValueError()
+    w, h, caps, frames, exclusions, grids, ticks, horizontal, vertical, cuts = data
+    if type(frames) is not list or type(cuts) is not list or len(cuts)!=len(frames)-1 or any(x is not None and type(x) is not bool for x in cuts):
+        raise ValueError()
+    if any(type(v) is not int or v<1 for v in (horizontal,vertical)):
+        raise ValueError()
+    if type(frames) is not list or type(grids) is not list or len(grids)!=len(frames):
+        raise ValueError()
+    if type(caps) is not list or len(caps)!=len(frames) or any(type(c) is not int or c<0 for c in caps):
+        raise ValueError()
+    if type(ticks) is not list or len(ticks)!=len(frames) or any(type(v) is not int or v<0 for v in ticks):
+        raise ValueError()
+    if any(a>=b for a,b in zip(ticks,ticks[1:])):
+        raise ValueError()
+    for grid in grids:
+        if type(grid) is not list or len(grid)!=4 or any(type(x) is not int for x in grid):
+            raise ValueError()
+        sx,sy,ox,oy=grid
+        if not (0<=ox<sx and 0<=oy<sy):
+            raise ValueError()
+    if weights is None:
+        weights=[1]*len(frames)
+    if len(weights)!=len(frames):
+        raise ValueError()
+    def query(r):
+        return route([w, h, r*horizontal, r*vertical, caps, frames, exclusions, grids, ticks, cuts], limits, weights)
+    zero = query(0)
+    maximum = max(len(frames[0])-h, len(frames[0][0])-w)
+    last = query(maximum) if maximum else zero
+    if not last:
+        return []
+    rows = [[0, *zero]] if zero else []
+    while not rows or rows[-1][1] > last[0]:
+        lo = rows[-1][0]+1 if rows else 1
+        hi = maximum
+        while lo < hi:
+            mid = (lo+hi)//2
+            candidate = query(mid)
+            if candidate and (not rows or candidate[0] < rows[-1][1]):
+                hi = mid
+            else:
+                lo = mid+1
+        rows.append([lo, *query(lo)])
+    return rows
+
+
+if __name__ == "__main__":
+    print("Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/DeepThan0sSnap", file=sys.stderr)
+    try:
+        print(json.dumps(solve(json.load(sys.stdin))))
+    except (ValueError, TypeError, RecursionError):
+        sys.exit(2)
