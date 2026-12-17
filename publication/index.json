@@ -2550,6 +2550,21 @@
       "verified_workflows": [
         "Find the least widening of crop corridors that meets both speed and loss limits."
       ]
+    },
+    {
+      "id": "tilepace",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "032cac4550cde391f3a4162cfaa5490f71d597ab",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/032cac4550cde391f3a4162cfaa5490f71d597ab/releases/tilepace/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/032cac4550cde391f3a4162cfaa5490f71d597ab/releases/tilepace/DeepThan0sSnap-tilepace-v0.1.0.zip",
+      "sha256": "f7d07a8c0bf55a8d4acda6f58ffe9525b877d99f3fd9042685e15404dbc674b7",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize crop movement speed before corridor expansion while respecting a loss limit."
+      ]
     }
   ]
 }
