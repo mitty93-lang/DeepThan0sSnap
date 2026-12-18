@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeOverrun v0.1.0.** Measure threshold failures and weighted excess for selected peak pace, separating infeasible scenarios. [Quick start](releases/tilechargeoverrun/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/02da3cd6af34449ad1686b4c0664e40f87657e27/releases/tilechargeoverrun/DeepThan0sSnap-tilechargeoverrun-v0.1.0.zip).
+- **Latest release: TileChargeLimitFit v0.1.0.** Find the lowest limit on selected peak pace meeting both a failure-weight budget and a finite excess budget. [Quick start](releases/tilechargelimitfit/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0a207d78ca81d865d1774c79e6f37d2cb4584bfc/releases/tilechargelimitfit/DeepThan0sSnap-tilechargelimitfit-v0.1.0.zip).
+
+- **Previous release: TileChargeOverrun v0.1.0.** Measure threshold failures and weighted excess for selected peak pace, separating infeasible scenarios. [Quick start](releases/tilechargeoverrun/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/02da3cd6af34449ad1686b4c0664e40f87657e27/releases/tilechargeoverrun/DeepThan0sSnap-tilechargeoverrun-v0.1.0.zip).
 
 - **Previous release: TileChargeTailMean v0.1.0.** Compute exact upper-tail means of selected peak pace over weighted scenarios, including partial boundary weights. [Quick start](releases/tilechargetailmean/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/edeafc8c5c9a8d00b5e9783589c462f7153c3546/releases/tilechargetailmean/DeepThan0sSnap-tilechargetailmean-v0.1.0.zip).
 
@@ -104,7 +106,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.185.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.186.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -144,7 +146,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.185.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.186.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -767,3 +769,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeTailMean v0.1.0**. Compute exact upper-tail means of selected peak pace over weighted scenarios, including partial boundary weights. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/edeafc8c5c9a8d00b5e9783589c462f7153c3546/releases/tilechargetailmean/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/edeafc8c5c9a8d00b5e9783589c462f7153c3546/releases/tilechargetailmean/DeepThan0sSnap-tilechargetailmean-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargetailmean-v0.1.0.json).
 
 - **TileChargeOverrun v0.1.0**. Measure threshold failures and weighted excess for selected peak pace, separating infeasible scenarios. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/02da3cd6af34449ad1686b4c0664e40f87657e27/releases/tilechargeoverrun/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/02da3cd6af34449ad1686b4c0664e40f87657e27/releases/tilechargeoverrun/DeepThan0sSnap-tilechargeoverrun-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargeoverrun-v0.1.0.json).
+
+- **TileChargeLimitFit v0.1.0**. Find the lowest limit on selected peak pace meeting both a failure-weight budget and a finite excess budget. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/0a207d78ca81d865d1774c79e6f37d2cb4584bfc/releases/tilechargelimitfit/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0a207d78ca81d865d1774c79e6f37d2cb4584bfc/releases/tilechargelimitfit/DeepThan0sSnap-tilechargelimitfit-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelimitfit-v0.1.0.json).

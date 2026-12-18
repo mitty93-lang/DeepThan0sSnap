@@ -2730,6 +2730,21 @@
       "verified_workflows": [
         "Measure threshold failures and weighted excess for selected peak pace, separating infeasible scenarios."
       ]
+    },
+    {
+      "id": "tilechargelimitfit",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "0a207d78ca81d865d1774c79e6f37d2cb4584bfc",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0a207d78ca81d865d1774c79e6f37d2cb4584bfc/releases/tilechargelimitfit/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0a207d78ca81d865d1774c79e6f37d2cb4584bfc/releases/tilechargelimitfit/DeepThan0sSnap-tilechargelimitfit-v0.1.0.zip",
+      "sha256": "041820c61c9d74aed4007f069877f8987eaa072f31aa0faad271fa5b2d43235a",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the lowest limit on selected peak pace meeting both a failure-weight budget and a finite excess budget."
+      ]
     }
   ]
 }
