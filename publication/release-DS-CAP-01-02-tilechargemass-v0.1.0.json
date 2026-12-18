@@ -1,0 +1,16 @@
+{
+  "id": "tilechargemass",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "c7808ffe3341b6f9ef498ec5f0a03919e121e066",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c7808ffe3341b6f9ef498ec5f0a03919e121e066/releases/tilechargemass/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c7808ffe3341b6f9ef498ec5f0a03919e121e066/releases/tilechargemass/DeepThan0sSnap-tilechargemass-v0.1.0.zip",
+  "sha256": "3d3f66eee2d8b09b1878eea80a8f54a20fa4ae288d9de90f1ed49b939ba85d9e",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Measure the distribution of chosen crop speeds across weighted charge ranges."
+  ],
+  "archive_bytes": 45783
+}
