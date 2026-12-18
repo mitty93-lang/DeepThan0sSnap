@@ -1,0 +1,16 @@
+{
+  "id": "tilechargeoverrun",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "02da3cd6af34449ad1686b4c0664e40f87657e27",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/02da3cd6af34449ad1686b4c0664e40f87657e27/releases/tilechargeoverrun/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/02da3cd6af34449ad1686b4c0664e40f87657e27/releases/tilechargeoverrun/DeepThan0sSnap-tilechargeoverrun-v0.1.0.zip",
+  "sha256": "fd159f2648213e56c8b86a675af8fefd691bca4806698c623824c27f36c29eb9",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Measure threshold failures and weighted excess for selected peak pace, separating infeasible scenarios."
+  ],
+  "archive_bytes": 52932
+}
