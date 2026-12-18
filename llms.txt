@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.179.json)
+- [Coverage record](publication/coverage-v0.1.180.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -367,3 +367,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileWidthLadder v0.1.0**. Choose an affordable crop path when each successive widening unit costs more. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6be6fbe7b0f9db0c206b2ca4ef3610e3711e63e8/releases/tilewidthladder/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6be6fbe7b0f9db0c206b2ca4ef3610e3711e63e8/releases/tilewidthladder/DeepThan0sSnap-tilewidthladder-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilewidthladder-v0.1.0.json).
 
 - **TileQualityFirst v0.1.0**. Minimize crop loss within a fixed charge budget before breaking ties by cost and motion. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e74599bed589073455a6676a4095e0531e28ece8/releases/tilequalityfirst/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e74599bed589073455a6676a4095e0531e28ece8/releases/tilequalityfirst/DeepThan0sSnap-tilequalityfirst-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilequalityfirst-v0.1.0.json).
+
+- **TileMotionPrice v0.1.0**. Balance crop loss against linear and quadratic penalties for peak motion under an independent charge ceiling. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/dcf53f86af5ff0ea16d0dd9d74f92087d41e6b67/releases/tilemotionprice/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dcf53f86af5ff0ea16d0dd9d74f92087d41e6b67/releases/tilemotionprice/DeepThan0sSnap-tilemotionprice-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilemotionprice-v0.1.0.json).
