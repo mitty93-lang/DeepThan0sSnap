@@ -1,0 +1,528 @@
+# SPDX-License-Identifier: MIT
+import json
+import sys
+
+
+def solve(data):
+    if type(data) is not dict or 'charge_mass' not in data:
+        return partition(data)
+    from bisect import bisect_right
+    base=dict(data)
+    bands=base.pop('charge_mass')
+    top=base.get('charge_limit')
+    if base.get('charge_curve') is not True or type(top) is not int or type(bands) is not list or not bands:
+        raise ValueError()
+    changes={}
+    for band in bands:
+        if (type(band) is not list or len(band)!=3 or any(type(v) is not int for v in band)
+                or not 0<=band[0]<=band[1]<=top or band[2]<1):
+            raise ValueError()
+        lo,hi,w=band
+        changes[lo]=changes.get(lo,0)+w
+        changes[hi+1]=changes.get(hi+1,0)-w
+    ticks=sorted(changes)
+    prefix=[]
+    weight=total=last=0
+    for tick in ticks:
+        total+=(tick-last)*weight
+        weight+=changes[tick]
+        prefix.append((total,weight))
+        last=tick
+    def before(x):
+        j=bisect_right(ticks,x)-1
+        if j<0:
+            return 0
+        area,height=prefix[j]
+        return area+(x-ticks[j])*height
+    rows=partition(base)
+    hist=[{} for _ in range(1)]
+    missing=[0]*len(hist)
+    for lo,hi,plan in rows:
+        mass=before(hi+1)-before(lo)
+        if not mass:
+            continue
+        for j,item in enumerate([plan]):
+            if item is None:
+                missing[j]+=mass
+            else:
+                value=item[1]
+                hist[j][value]=hist[j].get(value,0)+mass
+    return [total,[[bad,[[v,h[v]] for v in sorted(h)]] for bad,h in zip(missing,hist)]]
+
+
+def partition(data):
+    if type(data) is not dict or 'charge_curve' not in data:
+        return point(data)
+    base=dict(data)
+    if base.pop('charge_curve') is not True or 'motion_price' not in base or 'quality_first' not in base:
+        raise ValueError()
+    high=base.get('charge_limit')
+    if type(high) is not int or high<0:
+        raise ValueError()
+    def at(value):
+        return point(dict(base, charge_limit=value))
+    left=at(0)
+    pending=[(0,high,left,at(high) if high else left)]
+    result=[]
+    while pending:
+        lo,hi,a,b=pending.pop()
+        if a==b:
+            if result and result[-1][2]==a:
+                result[-1][1]=hi
+            else:
+                result.append([lo,hi,a])
+        else:
+            mid=(lo+hi)//2
+            pending.append((mid+1,hi,b if mid+1==hi else at(mid+1),b))
+            pending.append((lo,mid,a,a if mid==lo else at(mid)))
+    return result
+
+
+def point(data):
+    if type(data) is not dict or 'loss_price' not in data:
+        return priced(data)
+    fee=data['loss_price']
+    if type(fee) is not int or fee<1 or 'pace_cost' not in data:
+        raise ValueError()
+    base={k:v for k,v in data.items() if k!='loss_price'}
+    ceiling=base.pop('charge_limit',-1)
+    if 'charge_limit' in data and (type(ceiling) is not int or ceiling<0 or 'crop' not in base):
+        raise ValueError()
+    step=base.pop('width_step',0)
+    if type(step) is not int or step<0 or ('width_step' in data and 'charge_limit' not in data):
+        raise ValueError()
+    motion_price=base.pop('motion_price',[0,0])
+    if type(motion_price) is not list or len(motion_price)!=2 or any(type(v) is not int or v<0 for v in motion_price):
+        raise ValueError()
+    if motion_price!=[0,0] and 'quality_first' not in base:
+        raise ValueError()
+    quality='quality_first' in base
+    if quality and (base.pop('quality_first') is not True or ceiling<0):
+        raise ValueError()
+    initial=priced(base)
+    if initial is None:
+        return None
+    maximum,speed,loss=base['slack']
+    a,b=base['pace_cost']
+    source={k:v for k,v in base.items() if k not in ('pace_cost','pace_limit','slack')}
+    best=None
+    levels={0}
+    if 'crop' in source:
+        for frame,strip in zip(source['crop'][3],source['corridors']):
+            if strip is None:
+                continue
+            u,v,low,high=strip
+            for y,line in enumerate(frame):
+                for x in range(len(line)):
+                    point=u*x+v*y
+                    needed=max(0,low-point,point-high)
+                    if needed<=maximum:
+                        levels.add(needed)
+    result=None
+    for width in sorted(levels) if 'crop' in source else range(maximum+1):
+        if best is not None and width*b+step*width*(width-1)//2>(ceiling if quality else best[0]):
+            break
+        strips=[None if r is None else [r[0],r[1],r[2]-width,r[3]+width] for r in source['corridors']]
+        for row in frontier(dict(source,corridors=strips)):
+            rate,cost,path=row
+            if rate<=min(speed,base['pace_limit']) and cost<=loss:
+                key=(a*rate+b*width+fee*cost+step*width*(width-1)//2,rate,width,cost)
+                charge=key[0]
+                if quality:
+                    if charge>ceiling:
+                        continue
+                    key=(cost+motion_price[0]*rate+motion_price[1]*rate*rate,cost,charge,rate,width)
+                if best is None or key<best:
+                    best=key
+                    result=[charge,rate,[width,row]]
+        if all(r is None for r in strips):
+            break
+    return result if result is not None and (ceiling<0 or result[0]<=ceiling) else None
+
+
+def priced(data):
+    if type(data) is not dict or 'pace_cost' not in data:
+        return cheapest_speed(data)
+    prices=data['pace_cost']
+    if type(prices) is not list or len(prices)!=2 or any(type(v) is not int or v<1 for v in prices):
+        raise ValueError()
+    base={k:v for k,v in data.items() if k!='pace_cost'}
+    if 'pace_limit' not in base:
+        raise ValueError()
+    start=cheapest_speed(base)
+    if start is None:
+        return None
+    width,limit,loss=base['slack']
+    rest={k:v for k,v in base.items() if k!='pace_limit'}
+    best=None
+    for speed in range(start[0],min(limit,base['pace_limit'])+1):
+        if best is not None and prices[0]*speed>=best[0]:
+            break
+        row=previous(dict(rest,slack=[width,speed,loss]))
+        if row is None:
+            continue
+        cost=speed*prices[0]+row[0]*prices[1]
+        if best is None or cost<best[0]:
+            best=[cost,speed,row]
+    return best
+
+
+def cheapest_speed(data):
+    if type(data) is not dict or 'pace_limit' not in data:
+        return previous(data)
+    target=data['pace_limit']
+    if type(target) is not int or target<0:
+        raise ValueError()
+    base={k:v for k,v in data.items() if k!='pace_limit'}
+    if 'slack' not in base:
+        raise ValueError()
+    previous(base)
+    width,speed,loss=base['slack']
+    def check(amount):
+        return previous(dict(base,slack=[width,amount,loss]))
+    return first(0,min(speed,target),check)
+
+
+def first(low,high,check):
+    best=None
+    while low<=high:
+        mid=(low+high)//2
+        result=check(mid)
+        if result is None:
+            low=mid+1
+        else:
+            high=mid-1
+            best=[mid,result]
+    return best
+
+
+def previous(data):
+    if type(data) is not dict or 'slack' not in data:
+        return frontier(data)
+    if 'corridors' not in data:
+        raise ValueError()
+    request=data['slack']
+    if type(request) is not list or len(request)!=3 or any(type(v) is not int or v<0 for v in request):
+        raise ValueError()
+    maximum,speed,loss=request
+    base={k:v for k,v in data.items() if k!='slack'}
+    zero=frontier(base)
+    def pick(rows):
+        possible=[r for r in rows if r[0]<=speed and r[1]<=loss]
+        return possible[-1] if possible else None
+    exact=pick(zero)
+    if exact is not None:
+        return [0,exact]
+    low,high=1,maximum
+    best=None
+    while low<=high:
+        mid=(low+high)//2
+        strips=[None if r is None else [r[0],r[1],r[2]-mid,r[3]+mid] for r in base['corridors']]
+        found=pick(frontier(dict(base,corridors=strips)))
+        if found is None:
+            low=mid+1
+        else:
+            best=[mid,found]
+            high=mid-1
+    return best
+
+
+from collections import deque
+
+
+def minima(line, radius):
+    result = []
+    queue = deque()
+    right = 0
+    for center in range(len(line)):
+        while right < len(line) and right <= center + radius:
+            while queue and line[queue[-1]] >= line[right]:
+                queue.pop()
+            queue.append(right)
+            right += 1
+        while queue[0] < center - radius:
+            queue.popleft()
+        result.append(line[queue[0]])
+    return result
+
+
+def travel(line,radius,fee):
+    if not fee:
+        return minima(line,radius)
+    def sweep(values):
+        q=deque()
+        out=[]
+        for i,(cost,point) in enumerate(values):
+            candidate=(cost-fee*i,point,i)
+            while q and q[-1]>=candidate:
+                q.pop()
+            q.append(candidate)
+            while q[0][2]<i-radius:
+                q.popleft()
+            out.append((q[0][0]+fee*i,q[0][1]))
+        return out
+    return [min(a,b) for a,b in zip(sweep(line),reversed(sweep(reversed(line))))]
+
+
+def route(data, limits, weights, maps, motion, guides, fences, islands, corridors):
+    if type(data) is not list or len(data) != 10:
+        raise ValueError()
+    width, height, dx, dy, caps, frames, exclusions, grids, ticks, cuts = data
+    if any(type(v) is not int or v < 0 for v in (width, height, dx, dy)):
+        raise ValueError()
+    if min(width,height) < 1 or type(frames) is not list or not frames:
+        raise ValueError()
+    parents = []
+    costs = {}
+    if type(exclusions) is not list or len(exclusions) != len(frames):
+        raise ValueError()
+    for frame_index, (frame, rules, (sx,sy,ox,oy), cap) in enumerate(zip(frames, exclusions, grids, caps)):
+        if type(frame) is not list or len(frame) < height or len(frame) != len(frames[0]):
+            raise ValueError()
+        sums = []
+        for row in frame:
+            if type(row) is not list or len(row) < width or len(row) != len(frames[0][0]):
+                raise ValueError()
+            if any(type(x) is not int or x < 0 for x in row):
+                raise ValueError()
+            if not sums:
+                sums.append([0]*(len(row)+1))
+            line = [0]
+            for i, value in enumerate(row, 1):
+                line.append(line[-1] + sums[-1][i] - sums[-1][i-1] + (value == 0))
+            sums.append(line)
+        salience=None
+        if maps is not None:
+            image=maps[frame_index]
+            if type(image) is not list or len(image)!=len(frame):
+                raise ValueError()
+            salience=[[0]*(len(frame[0])+1)]
+            for values in image:
+                if type(values) is not list or len(values)!=len(frame[0]) or any(type(v) is not int or v<0 for v in values):
+                    raise ValueError()
+                line=[0]
+                for i,v in enumerate(values,1):
+                    line.append(v+line[-1]+salience[-1][i]-salience[-1][i-1])
+                salience.append(line)
+        if type(rules) is not list or len(rules)!=2:
+            raise ValueError()
+        keep, zones = rules
+        if type(keep) is not list or type(zones) is not list:
+            raise ValueError()
+        nx, ny = len(frame[0])-width+1, len(frame)-height+1
+        blocked = [[0]*(nx+1) for _ in range(ny+1)]
+        xmin, xmax, ymin, ymax = 0, nx-1, 0, ny-1
+        for index, point in enumerate(keep + zones):
+            if type(point) is not list or len(point)!=4 or any(type(i) is not int for i in point):
+                raise ValueError()
+            if not (0<=point[0]<point[2]<=len(frame[0]) and 0<=point[1]<point[3]<=len(frame)):
+                raise ValueError()
+            left, top, right, bottom = point
+            if index < len(keep):
+                xmin, xmax = max(xmin,right-width), min(xmax,left)
+                ymin, ymax = max(ymin,bottom-height), min(ymax,top)
+                continue
+            a, b = max(0,left-width+1), min(nx,right)
+            c, d = max(0,top-height+1), min(ny,bottom)
+            blocked[c][a] += 1
+            blocked[c][b] -= 1
+            blocked[d][a] -= 1
+            blocked[d][b] += 1
+        for y in range(ny):
+            row = 0
+            for x in range(nx):
+                row += blocked[y][x]
+                blocked[y][x] = row + (blocked[y-1][x] if y else 0)
+        xs = range(nx)
+        ys = range(len(frame)-height+1)
+        if costs:
+            delta = ticks[len(parents)+1]-ticks[len(parents)]
+            cut = cuts[len(parents)]
+            if cut is None:
+                delta = 0
+            rx, ry = (len(xs),len(ys)) if cut else (dx*delta,dy*delta)
+            if limits is not None:
+                lx,ly = limits[len(parents)]
+                rx,ry = min(rx,lx),min(ry,ly)
+            rows = [travel([(costs[x,y], (x,y)) for x in xs], rx, motion[0]) for y in ys]
+            columns = [travel([rows[y][x] for y in ys], ry, motion[1]) for x in xs]
+            parents.append({(x,y):columns[x][y][1] for x in xs for y in ys})
+        for x in xs:
+            for y in ys:
+                holes = sums[y+height][x+width] - sums[y][x+width] - sums[y+height][x] + sums[y][x]
+                allowed = x % sx == ox and y % sy == oy and xmin <= x <= xmax and ymin <= y <= ymax and blocked[y][x] == 0
+                if fences is not None and fences[frame_index] is not None:
+                    x0,y0,x1,y1=fences[frame_index]
+                    allowed=allowed and x0<=x<=x1 and y0<=y<=y1
+                if islands is not None and islands[frame_index] is not None:
+                    allowed=allowed and any(a<=x<=c and b<=y<=d for a,b,c,d in islands[frame_index])
+                if corridors is not None and corridors[frame_index] is not None:
+                    ca,cb,low,high=corridors[frame_index]
+                    allowed=allowed and low<=ca*x+cb*y<=high
+                outside=0
+                if salience is not None:
+                    inside=salience[y+height][x+width]-salience[y][x+width]-salience[y+height][x]+salience[y][x]
+                    outside=salience[-1][-1]-inside
+                if guides is not None and guides[frame_index] is not None:
+                    gx,gy,px,py,*radius=guides[frame_index]
+                    tolx,toly=radius or (0,0)
+                    outside+=px*max(0,abs(gx-x)-tolx)+py*max(0,abs(gy-y)-toly)
+                costs[x,y] = (outside+holes*weights[len(parents)] if allowed and holes <= cap else float("inf")) + (columns[x][y][0] if parents else 0)
+    total, position = min((cost, point) for point, cost in costs.items())
+    if total == float("inf"):
+        return []
+    path = [position]
+    for links in reversed(parents):
+        path.append(links[path[-1]])
+    return [total, [list(point) for point in reversed(path)]]
+
+
+def frontier(data):
+    corridors=None
+    if type(data) is dict and 'corridors' in data:
+        corridors=data['corridors']
+        if type(corridors) is not list:
+            raise ValueError()
+        for strip in corridors:
+            if strip is None:
+                continue
+            if type(strip) is not list or len(strip)!=4 or any(type(v) is not int for v in strip):
+                raise ValueError()
+            a,b,low,high=strip
+            if (a==0 and b==0) or low>high:
+                raise ValueError()
+        data={k:v for k,v in data.items() if k!='corridors'}
+    islands=None
+    if type(data) is dict and 'islands' in data:
+        islands=data['islands']
+        if type(islands) is not list:
+            raise ValueError()
+        for group in islands:
+            if group is None:
+                continue
+            if type(group) is not list:
+                raise ValueError()
+            for box in group:
+                if type(box) is not list or len(box)!=4 or any(type(v) is not int or v<0 for v in box):
+                    raise ValueError()
+                if box[0]>box[2] or box[1]>box[3]:
+                    raise ValueError()
+        data={k:v for k,v in data.items() if k!='islands'}
+    fences=None
+    if type(data) is dict and 'fences' in data:
+        fences=data['fences']
+        if type(fences) is not list:
+            raise ValueError()
+        for box in fences:
+            if box is None:
+                continue
+            if type(box) is not list or len(box)!=4 or any(type(v) is not int or v<0 for v in box):
+                raise ValueError()
+            if box[0]>box[2] or box[1]>box[3]:
+                raise ValueError()
+        data={k:v for k,v in data.items() if k!='fences'}
+    guides=None
+    if type(data) is dict and 'guides' in data:
+        guides=data['guides']
+        if type(guides) is not list:
+            raise ValueError()
+        for guide in guides:
+            if guide is not None and (type(guide) is not list or len(guide) not in (4,6) or any(type(v) is not int or v<0 for v in guide)):
+                raise ValueError()
+        data={k:v for k,v in data.items() if k!='guides'}
+    motion=[0,0]
+    if type(data) is dict:
+        if set(data)!={'crop','motion'}:
+            raise ValueError()
+        data,motion=data['crop'],data['motion']
+        if type(motion) is not list or len(motion)!=2 or any(type(v) is not int or v<0 for v in motion):
+            raise ValueError()
+    maps = None
+    if type(data) is list and len(data)==14:
+        data,maps=data[:13],data[13]
+        if type(maps) is not list or type(data[3]) is not list or len(maps)!=len(data[3]):
+            raise ValueError()
+    weights = None
+    if type(data) is list and len(data)==13:
+        data,weights=data[:12],data[12]
+        if type(weights) is not list or any(type(x) is not int or x<1 for x in weights):
+            raise ValueError()
+    limits = None
+    if type(data) is list and len(data)==12:
+        data,limits=data[:11],data[11]
+        if type(limits) is not list or type(data[9]) is not list or len(limits)!=len(data[9]):
+            raise ValueError()
+        for pair in limits:
+            if type(pair) is not list or len(pair)!=2 or any(type(x) is not int or x<0 for x in pair):
+                raise ValueError()
+    if type(data) is list and len(data)==11:
+        data, holds = data[:10], data[10]
+        cuts = data[-1]
+        if type(holds) is not list or type(cuts) is not list or len(holds)!=len(cuts):
+            raise ValueError()
+        if any(type(h) is not bool or type(c) is not bool or (h and c) for h,c in zip(holds,cuts)):
+            raise ValueError()
+        data[-1] = [None if h else c for h,c in zip(holds,cuts)]
+    elif type(data) is list and len(data)==10 and type(data[-1]) is list and any(type(c) is not bool for c in data[-1]):
+        raise ValueError()
+    if type(data) is not list or len(data) != 10:
+        raise ValueError()
+    w, h, caps, frames, exclusions, grids, ticks, horizontal, vertical, cuts = data
+    if type(frames) is not list or type(cuts) is not list or len(cuts)!=len(frames)-1 or any(x is not None and type(x) is not bool for x in cuts):
+        raise ValueError()
+    if any(type(v) is not int or v<1 for v in (horizontal,vertical)):
+        raise ValueError()
+    if type(frames) is not list or type(grids) is not list or len(grids)!=len(frames):
+        raise ValueError()
+    if type(caps) is not list or len(caps)!=len(frames) or any(type(c) is not int or c<0 for c in caps):
+        raise ValueError()
+    if type(ticks) is not list or len(ticks)!=len(frames) or any(type(v) is not int or v<0 for v in ticks):
+        raise ValueError()
+    if any(a>=b for a,b in zip(ticks,ticks[1:])):
+        raise ValueError()
+    for grid in grids:
+        if type(grid) is not list or len(grid)!=4 or any(type(x) is not int for x in grid):
+            raise ValueError()
+        sx,sy,ox,oy=grid
+        if not (0<=ox<sx and 0<=oy<sy):
+            raise ValueError()
+    if weights is None:
+        weights=[1]*len(frames)
+    if len(weights)!=len(frames):
+        raise ValueError()
+    if guides is not None and len(guides)!=len(frames):
+        raise ValueError()
+    if fences is not None and len(fences)!=len(frames):
+        raise ValueError()
+    if islands is not None and len(islands)!=len(frames):
+        raise ValueError()
+    if corridors is not None and len(corridors)!=len(frames):
+        raise ValueError()
+    def query(r):
+        return route([w, h, r*horizontal, r*vertical, caps, frames, exclusions, grids, ticks, cuts], limits, weights, maps, motion, guides, fences, islands, corridors)
+    zero = query(0)
+    maximum = max(len(frames[0])-h, len(frames[0][0])-w)
+    last = query(maximum) if maximum else zero
+    if not last:
+        return []
+    rows = [[0, *zero]] if zero else []
+    while not rows or rows[-1][1] > last[0]:
+        lo = rows[-1][0]+1 if rows else 1
+        hi = maximum
+        while lo < hi:
+            mid = (lo+hi)//2
+            candidate = query(mid)
+            if candidate and (not rows or candidate[0] < rows[-1][1]):
+                hi = mid
+            else:
+                lo = mid+1
+        rows.append([lo, *query(lo)])
+    return rows
+
+
+if __name__ == "__main__":
+    print("Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/DeepThan0sSnap", file=sys.stderr)
+    try:
+        print(json.dumps(solve(json.load(sys.stdin))))
+    except (ValueError, TypeError, RecursionError):
+        sys.exit(2)
