@@ -1,0 +1,16 @@
+{
+  "id": "tilechargequantiles",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "9ce001ec2b032e2f3092bf755293bd01e79a60f2",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9ce001ec2b032e2f3092bf755293bd01e79a60f2/releases/tilechargequantiles/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9ce001ec2b032e2f3092bf755293bd01e79a60f2/releases/tilechargequantiles/DeepThan0sSnap-tilechargequantiles-v0.1.0.zip",
+  "sha256": "114cb62324a94b9cde2767a45ab28573c1d01c4890e66a0c5d73160e3c2059fb",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Compute exact selected peak pace quantiles both across all weighted outcomes and among feasible plans."
+  ],
+  "archive_bytes": 48200
+}

@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.182.json)
+- [Coverage record](publication/coverage-v0.1.183.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -373,3 +373,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeCurve v0.1.0**. Identify the charge thresholds where the preferred crop path or motion penalty changes. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/369cbc3ab295137e6920b2dc19419ff544dc1342/releases/tilechargecurve/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/369cbc3ab295137e6920b2dc19419ff544dc1342/releases/tilechargecurve/DeepThan0sSnap-tilechargecurve-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargecurve-v0.1.0.json).
 
 - **TileChargeMass v0.1.0**. Measure the distribution of chosen crop speeds across weighted charge ranges. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c7808ffe3341b6f9ef498ec5f0a03919e121e066/releases/tilechargemass/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c7808ffe3341b6f9ef498ec5f0a03919e121e066/releases/tilechargemass/DeepThan0sSnap-tilechargemass-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargemass-v0.1.0.json).
+
+- **TileChargeQuantiles v0.1.0**. Compute exact selected peak pace quantiles both across all weighted outcomes and among feasible plans. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/9ce001ec2b032e2f3092bf755293bd01e79a60f2/releases/tilechargequantiles/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9ce001ec2b032e2f3092bf755293bd01e79a60f2/releases/tilechargequantiles/DeepThan0sSnap-tilechargequantiles-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargequantiles-v0.1.0.json).
