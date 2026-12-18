@@ -2700,6 +2700,21 @@
       "verified_workflows": [
         "Compute exact selected peak pace quantiles both across all weighted outcomes and among feasible plans."
       ]
+    },
+    {
+      "id": "tilechargetailmean",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "edeafc8c5c9a8d00b5e9783589c462f7153c3546",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/edeafc8c5c9a8d00b5e9783589c462f7153c3546/releases/tilechargetailmean/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/edeafc8c5c9a8d00b5e9783589c462f7153c3546/releases/tilechargetailmean/DeepThan0sSnap-tilechargetailmean-v0.1.0.zip",
+      "sha256": "ec7c359bbccfea82e10ec7aece27eb06512edd613dd955908f6be7e0051f2ade",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Compute exact upper-tail means of selected peak pace over weighted scenarios, including partial boundary weights."
+      ]
     }
   ]
 }
