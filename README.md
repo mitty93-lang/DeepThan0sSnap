@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileMotionPrice v0.1.0.** Balance crop loss against linear and quadratic penalties for peak motion under an independent charge ceiling. [Quick start](releases/tilemotionprice/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dcf53f86af5ff0ea16d0dd9d74f92087d41e6b67/releases/tilemotionprice/DeepThan0sSnap-tilemotionprice-v0.1.0.zip).
+- **Latest release: TileChargeCurve v0.1.0.** Identify the charge thresholds where the preferred crop path or motion penalty changes. [Quick start](releases/tilechargecurve/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/369cbc3ab295137e6920b2dc19419ff544dc1342/releases/tilechargecurve/DeepThan0sSnap-tilechargecurve-v0.1.0.zip).
+
+- **Previous release: TileMotionPrice v0.1.0.** Balance crop loss against linear and quadratic penalties for peak motion under an independent charge ceiling. [Quick start](releases/tilemotionprice/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dcf53f86af5ff0ea16d0dd9d74f92087d41e6b67/releases/tilemotionprice/DeepThan0sSnap-tilemotionprice-v0.1.0.zip).
 
 - **Previous release: TileQualityFirst v0.1.0.** Minimize crop loss within a fixed charge budget before breaking ties by cost and motion. [Quick start](releases/tilequalityfirst/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e74599bed589073455a6676a4095e0531e28ece8/releases/tilequalityfirst/DeepThan0sSnap-tilequalityfirst-v0.1.0.zip).
 
@@ -94,7 +96,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.180.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.181.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -134,7 +136,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.180.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.181.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -747,3 +749,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileQualityFirst v0.1.0**. Minimize crop loss within a fixed charge budget before breaking ties by cost and motion. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e74599bed589073455a6676a4095e0531e28ece8/releases/tilequalityfirst/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e74599bed589073455a6676a4095e0531e28ece8/releases/tilequalityfirst/DeepThan0sSnap-tilequalityfirst-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilequalityfirst-v0.1.0.json).
 
 - **TileMotionPrice v0.1.0**. Balance crop loss against linear and quadratic penalties for peak motion under an independent charge ceiling. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/dcf53f86af5ff0ea16d0dd9d74f92087d41e6b67/releases/tilemotionprice/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dcf53f86af5ff0ea16d0dd9d74f92087d41e6b67/releases/tilemotionprice/DeepThan0sSnap-tilemotionprice-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilemotionprice-v0.1.0.json).
+
+- **TileChargeCurve v0.1.0**. Identify the charge thresholds where the preferred crop path or motion penalty changes. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/369cbc3ab295137e6920b2dc19419ff544dc1342/releases/tilechargecurve/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/369cbc3ab295137e6920b2dc19419ff544dc1342/releases/tilechargecurve/DeepThan0sSnap-tilechargecurve-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargecurve-v0.1.0.json).

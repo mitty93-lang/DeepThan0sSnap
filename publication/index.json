@@ -2655,6 +2655,21 @@
       "verified_workflows": [
         "Balance crop loss against linear and quadratic penalties for peak motion under an independent charge ceiling."
       ]
+    },
+    {
+      "id": "tilechargecurve",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "369cbc3ab295137e6920b2dc19419ff544dc1342",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/369cbc3ab295137e6920b2dc19419ff544dc1342/releases/tilechargecurve/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/369cbc3ab295137e6920b2dc19419ff544dc1342/releases/tilechargecurve/DeepThan0sSnap-tilechargecurve-v0.1.0.zip",
+      "sha256": "10d06a99f96c1db133fee2b51601cf1f9371fa08abdff73ed800e3289943712e",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Identify the charge thresholds where the preferred crop path or motion penalty changes."
+      ]
     }
   ]
 }
