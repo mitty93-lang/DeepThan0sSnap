@@ -1,0 +1,16 @@
+{
+  "id": "tilequalityfirst",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "e74599bed589073455a6676a4095e0531e28ece8",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e74599bed589073455a6676a4095e0531e28ece8/releases/tilequalityfirst/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e74599bed589073455a6676a4095e0531e28ece8/releases/tilequalityfirst/DeepThan0sSnap-tilequalityfirst-v0.1.0.zip",
+  "sha256": "3e8241e7294f69f7716858064b3fb692990900780e0f4ce302738b4032824704",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Minimize crop loss within a fixed charge budget before breaking ties by cost and motion."
+  ],
+  "archive_bytes": 40087
+}
