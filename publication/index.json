@@ -2761,6 +2761,22 @@
       "verified_workflows": [
         "Stress-test selected peak pace limits by redistributing bounded weight among observed feasible outcomes."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargeexcessmargin",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "6946609d51477127c91b17fe54094c4d69b112c6",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6946609d51477127c91b17fe54094c4d69b112c6/releases/tilechargeexcessmargin/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6946609d51477127c91b17fe54094c4d69b112c6/releases/tilechargeexcessmargin/DeepThan0sSnap-tilechargeexcessmargin-v0.1.0.zip",
+      "sha256": "2c9f9806bed2aed6ffe7657810e1e5015347705d61e4f830829717284dba67d1",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Calculate the minimum scenario weight transfer that pushes weighted excess above budget for selected peak pace."
+      ]
     }
   ]
 }
