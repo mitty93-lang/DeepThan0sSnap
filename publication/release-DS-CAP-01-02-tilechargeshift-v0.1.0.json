@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargeshift",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "44800012c89da51041482840f5191329ceb65838",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/44800012c89da51041482840f5191329ceb65838/releases/tilechargeshift/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/44800012c89da51041482840f5191329ceb65838/releases/tilechargeshift/DeepThan0sSnap-tilechargeshift-v0.1.0.zip",
+  "sha256": "1ea799352159eef57fe32d9cb8d3b7a579d226518f1f605d282db3ea1eccddbc",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Stress-test selected peak pace limits by redistributing bounded weight among observed feasible outcomes."
+  ],
+  "archive_bytes": 61649
+}
