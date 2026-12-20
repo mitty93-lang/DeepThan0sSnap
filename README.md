@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeRoomPlan v0.1.0.** Minimize receiving capacity then weight moved for selected crop speeds under failure and excess limits. [Quick start](releases/tilechargeroomplan/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/12c68b25d0697109e8ac59eb4a6c81f52d43b60e/releases/tilechargeroomplan/DeepThan0sSnap-tilechargeroomplan-v0.1.0.zip).
+- **Latest release: TileChargeBudgetGap v0.1.0.** Measure the smallest simultaneous failure and excess budget increases for selected crop speeds under fixed transfer and receiving limits. [Quick start](releases/tilechargebudgetgap/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3f41a52b131eae0d19f0876c429e477c4f7aa8b5/releases/tilechargebudgetgap/DeepThan0sSnap-tilechargebudgetgap-v0.1.0.zip).
+
+- **Previous release: TileChargeRoomPlan v0.1.0.** Minimize receiving capacity then weight moved for selected crop speeds under failure and excess limits. [Quick start](releases/tilechargeroomplan/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/12c68b25d0697109e8ac59eb4a6c81f52d43b60e/releases/tilechargeroomplan/DeepThan0sSnap-tilechargeroomplan-v0.1.0.zip).
 
 - **Previous release: TileChargeRoomFloor v0.1.0.** Find minimum receiving capacity per outcome for selected crop speed under joint failure, excess and transfer limits. [Quick start](releases/tilechargeroomfloor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d0b62e30d53b674a9defb9b616cf46d6f28cadd1/releases/tilechargeroomfloor/DeepThan0sSnap-tilechargeroomfloor-v0.1.0.zip).
 
@@ -118,7 +120,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.192.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.193.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -158,7 +160,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.192.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.193.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -795,3 +797,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeRoomFloor v0.1.0**. Find minimum receiving capacity per outcome for selected crop speed under joint failure, excess and transfer limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d0b62e30d53b674a9defb9b616cf46d6f28cadd1/releases/tilechargeroomfloor/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d0b62e30d53b674a9defb9b616cf46d6f28cadd1/releases/tilechargeroomfloor/DeepThan0sSnap-tilechargeroomfloor-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargeroomfloor-v0.1.0.json).
 
 - **TileChargeRoomPlan v0.1.0**. Minimize receiving capacity then weight moved for selected crop speeds under failure and excess limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/12c68b25d0697109e8ac59eb4a6c81f52d43b60e/releases/tilechargeroomplan/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/12c68b25d0697109e8ac59eb4a6c81f52d43b60e/releases/tilechargeroomplan/DeepThan0sSnap-tilechargeroomplan-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargeroomplan-v0.1.0.json).
+
+- **TileChargeBudgetGap v0.1.0**. Measure the smallest simultaneous failure and excess budget increases for selected crop speeds under fixed transfer and receiving limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3f41a52b131eae0d19f0876c429e477c4f7aa8b5/releases/tilechargebudgetgap/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3f41a52b131eae0d19f0876c429e477c4f7aa8b5/releases/tilechargebudgetgap/DeepThan0sSnap-tilechargebudgetgap-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargebudgetgap-v0.1.0.json).

@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargebudgetgap",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "3f41a52b131eae0d19f0876c429e477c4f7aa8b5",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3f41a52b131eae0d19f0876c429e477c4f7aa8b5/releases/tilechargebudgetgap/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3f41a52b131eae0d19f0876c429e477c4f7aa8b5/releases/tilechargebudgetgap/DeepThan0sSnap-tilechargebudgetgap-v0.1.0.zip",
+  "sha256": "6b5331766a89fa206cdd20a01b9e8b7da399ff6d5f33ef22303c5bb812898984",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Measure the smallest simultaneous failure and excess budget increases for selected crop speeds under fixed transfer and receiving limits."
+  ],
+  "archive_bytes": 82549
+}
