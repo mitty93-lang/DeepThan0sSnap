@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossbudget",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "c1d0a81844fb7674a65404b8d3ce78f121156dfc",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c1d0a81844fb7674a65404b8d3ce78f121156dfc/releases/tilechargelossbudget/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c1d0a81844fb7674a65404b8d3ce78f121156dfc/releases/tilechargelossbudget/DeepThan0sSnap-tilechargelossbudget-v0.1.0.zip",
+  "sha256": "3436f516749200d102fbc978ff09b567913cc552fee538e047810c02113a25b4",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find the largest guaranteed missed-increment budget by a fixed deadline and exhibit the first failing split for selected crop speeds."
+  ],
+  "archive_bytes": 97623
+}
