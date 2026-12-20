@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelosstolerance",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "829a344be246b59780d79507c9c8a5d61e8682de",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/829a344be246b59780d79507c9c8a5d61e8682de/releases/tilechargelosstolerance/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/829a344be246b59780d79507c9c8a5d61e8682de/releases/tilechargelosstolerance/DeepThan0sSnap-tilechargelosstolerance-v0.1.0.zip",
+  "sha256": "964a9bd4e2664250ea22d2bb86d627ade42339eeff027f2d1c212b74980d56a1",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find the maximum number of missed increments compatible with an exact success probability target for selected crop speeds."
+  ],
+  "archive_bytes": 107075
+}
