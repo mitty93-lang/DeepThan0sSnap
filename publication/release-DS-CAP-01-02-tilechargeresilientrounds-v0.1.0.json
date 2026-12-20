@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargeresilientrounds",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "31bff4e4a76c161ad3f17ad330066781b7295e62",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/31bff4e4a76c161ad3f17ad330066781b7295e62/releases/tilechargeresilientrounds/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/31bff4e4a76c161ad3f17ad330066781b7295e62/releases/tilechargeresilientrounds/DeepThan0sSnap-tilechargeresilientrounds-v0.1.0.zip",
+  "sha256": "ce6268b0a1604c33afd486dbfbf2b56bc771f5aa3df2ca1c5f5478e15cb050b8",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Compute minimum upgrade rounds that tolerate a shared budget of missed increments for selected crop speeds."
+  ],
+  "archive_bytes": 94955
+}
