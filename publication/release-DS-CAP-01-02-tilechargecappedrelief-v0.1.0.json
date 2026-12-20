@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargecappedrelief",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "af57a3d009d659968a44e6610b6b3096bfa7e1df",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/af57a3d009d659968a44e6610b6b3096bfa7e1df/releases/tilechargecappedrelief/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/af57a3d009d659968a44e6610b6b3096bfa7e1df/releases/tilechargecappedrelief/DeepThan0sSnap-tilechargecappedrelief-v0.1.0.zip",
+  "sha256": "a3c0cfb536694d25da08addebf2c8c26d593bb54e46cbd62afe40153795068b4",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Minimize scenario weight transfers under destination caps and two budgets for selected peak pace."
+  ],
+  "archive_bytes": 71293
+}

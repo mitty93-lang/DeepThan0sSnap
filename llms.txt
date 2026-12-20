@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.189.json)
+- [Coverage record](publication/coverage-v0.1.190.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -387,3 +387,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeExcessMargin v0.1.0**. Calculate the minimum scenario weight transfer that pushes weighted excess above budget for selected peak pace. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6946609d51477127c91b17fe54094c4d69b112c6/releases/tilechargeexcessmargin/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6946609d51477127c91b17fe54094c4d69b112c6/releases/tilechargeexcessmargin/DeepThan0sSnap-tilechargeexcessmargin-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargeexcessmargin-v0.1.0.json).
 
 - **TileChargeReliefPlan v0.1.0**. Find the smallest redistribution meeting both failure and excess budgets for selected peak pace. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a8bc27baecad44002ee1510404376daf5126894f/releases/tilechargereliefplan/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8bc27baecad44002ee1510404376daf5126894f/releases/tilechargereliefplan/DeepThan0sSnap-tilechargereliefplan-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargereliefplan-v0.1.0.json).
+
+- **TileChargeCappedRelief v0.1.0**. Minimize scenario weight transfers under destination caps and two budgets for selected peak pace. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/af57a3d009d659968a44e6610b6b3096bfa7e1df/releases/tilechargecappedrelief/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/af57a3d009d659968a44e6610b6b3096bfa7e1df/releases/tilechargecappedrelief/DeepThan0sSnap-tilechargecappedrelief-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargecappedrelief-v0.1.0.json).
