@@ -2809,6 +2809,22 @@
       "verified_workflows": [
         "Minimize scenario weight transfers under destination caps and two budgets for selected peak pace."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargeroomfloor",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d0b62e30d53b674a9defb9b616cf46d6f28cadd1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d0b62e30d53b674a9defb9b616cf46d6f28cadd1/releases/tilechargeroomfloor/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d0b62e30d53b674a9defb9b616cf46d6f28cadd1/releases/tilechargeroomfloor/DeepThan0sSnap-tilechargeroomfloor-v0.1.0.zip",
+      "sha256": "5181a37235c009638e9bce6662e0bdcddfe0022a8a69d251ed89bfdc924f87b0",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find minimum receiving capacity per outcome for selected crop speed under joint failure, excess and transfer limits."
+      ]
     }
   ]
 }
