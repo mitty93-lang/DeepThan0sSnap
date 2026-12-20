@@ -2777,6 +2777,22 @@
       "verified_workflows": [
         "Calculate the minimum scenario weight transfer that pushes weighted excess above budget for selected peak pace."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargereliefplan",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a8bc27baecad44002ee1510404376daf5126894f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a8bc27baecad44002ee1510404376daf5126894f/releases/tilechargereliefplan/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8bc27baecad44002ee1510404376daf5126894f/releases/tilechargereliefplan/DeepThan0sSnap-tilechargereliefplan-v0.1.0.zip",
+      "sha256": "143f8070e2b52e9cc1c25e08cd7620beada2c5e8526f916b182fee56e775d4a1",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the smallest redistribution meeting both failure and excess budgets for selected peak pace."
+      ]
     }
   ]
 }

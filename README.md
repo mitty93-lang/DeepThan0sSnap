@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeExcessMargin v0.1.0.** Calculate the minimum scenario weight transfer that pushes weighted excess above budget for selected peak pace. [Quick start](releases/tilechargeexcessmargin/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6946609d51477127c91b17fe54094c4d69b112c6/releases/tilechargeexcessmargin/DeepThan0sSnap-tilechargeexcessmargin-v0.1.0.zip).
+- **Latest release: TileChargeReliefPlan v0.1.0.** Find the smallest redistribution meeting both failure and excess budgets for selected peak pace. [Quick start](releases/tilechargereliefplan/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8bc27baecad44002ee1510404376daf5126894f/releases/tilechargereliefplan/DeepThan0sSnap-tilechargereliefplan-v0.1.0.zip).
+
+- **Previous release: TileChargeExcessMargin v0.1.0.** Calculate the minimum scenario weight transfer that pushes weighted excess above budget for selected peak pace. [Quick start](releases/tilechargeexcessmargin/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6946609d51477127c91b17fe54094c4d69b112c6/releases/tilechargeexcessmargin/DeepThan0sSnap-tilechargeexcessmargin-v0.1.0.zip).
 
 - **Previous release: TileChargeShift v0.1.0.** Stress-test selected peak pace limits by redistributing bounded weight among observed feasible outcomes. [Quick start](releases/tilechargeshift/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/44800012c89da51041482840f5191329ceb65838/releases/tilechargeshift/DeepThan0sSnap-tilechargeshift-v0.1.0.zip).
 
@@ -110,7 +112,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.188.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.189.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -150,7 +152,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.188.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.189.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -779,3 +781,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeShift v0.1.0**. Stress-test selected peak pace limits by redistributing bounded weight among observed feasible outcomes. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/44800012c89da51041482840f5191329ceb65838/releases/tilechargeshift/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/44800012c89da51041482840f5191329ceb65838/releases/tilechargeshift/DeepThan0sSnap-tilechargeshift-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargeshift-v0.1.0.json).
 
 - **TileChargeExcessMargin v0.1.0**. Calculate the minimum scenario weight transfer that pushes weighted excess above budget for selected peak pace. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6946609d51477127c91b17fe54094c4d69b112c6/releases/tilechargeexcessmargin/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6946609d51477127c91b17fe54094c4d69b112c6/releases/tilechargeexcessmargin/DeepThan0sSnap-tilechargeexcessmargin-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargeexcessmargin-v0.1.0.json).
+
+- **TileChargeReliefPlan v0.1.0**. Find the smallest redistribution meeting both failure and excess budgets for selected peak pace. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a8bc27baecad44002ee1510404376daf5126894f/releases/tilechargereliefplan/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8bc27baecad44002ee1510404376daf5126894f/releases/tilechargereliefplan/DeepThan0sSnap-tilechargereliefplan-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargereliefplan-v0.1.0.json).
