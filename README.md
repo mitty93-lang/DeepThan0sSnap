@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossBudget v0.1.0.** Find the largest guaranteed missed-increment budget by a fixed deadline and exhibit the first failing split for selected crop speeds. [Quick start](releases/tilechargelossbudget/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c1d0a81844fb7674a65404b8d3ce78f121156dfc/releases/tilechargelossbudget/DeepThan0sSnap-tilechargelossbudget-v0.1.0.zip).
+- **Latest release: TileChargeLossWindow v0.1.0.** Find every feasible split of a known number of missed capacity increments by a fixed deadline for selected crop speeds. [Quick start](releases/tilechargelosswindow/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ed2261cec2d80d9c9c686b9f84ebe28399f03e92/releases/tilechargelosswindow/DeepThan0sSnap-tilechargelosswindow-v0.1.0.zip).
+
+- **Previous release: TileChargeLossBudget v0.1.0.** Find the largest guaranteed missed-increment budget by a fixed deadline and exhibit the first failing split for selected crop speeds. [Quick start](releases/tilechargelossbudget/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c1d0a81844fb7674a65404b8d3ce78f121156dfc/releases/tilechargelossbudget/DeepThan0sSnap-tilechargelossbudget-v0.1.0.zip).
 
 - **Previous release: TileChargeResilientRounds v0.1.0.** Compute minimum upgrade rounds that tolerate a shared budget of missed increments for selected crop speeds. [Quick start](releases/tilechargeresilientrounds/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/31bff4e4a76c161ad3f17ad330066781b7295e62/releases/tilechargeresilientrounds/DeepThan0sSnap-tilechargeresilientrounds-v0.1.0.zip).
 
@@ -128,7 +130,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.197.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.198.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -168,7 +170,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.197.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.198.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -815,3 +817,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeResilientRounds v0.1.0**. Compute minimum upgrade rounds that tolerate a shared budget of missed increments for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/31bff4e4a76c161ad3f17ad330066781b7295e62/releases/tilechargeresilientrounds/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/31bff4e4a76c161ad3f17ad330066781b7295e62/releases/tilechargeresilientrounds/DeepThan0sSnap-tilechargeresilientrounds-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargeresilientrounds-v0.1.0.json).
 
 - **TileChargeLossBudget v0.1.0**. Find the largest guaranteed missed-increment budget by a fixed deadline and exhibit the first failing split for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c1d0a81844fb7674a65404b8d3ce78f121156dfc/releases/tilechargelossbudget/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c1d0a81844fb7674a65404b8d3ce78f121156dfc/releases/tilechargelossbudget/DeepThan0sSnap-tilechargelossbudget-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossbudget-v0.1.0.json).
+
+- **TileChargeLossWindow v0.1.0**. Find every feasible split of a known number of missed capacity increments by a fixed deadline for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/ed2261cec2d80d9c9c686b9f84ebe28399f03e92/releases/tilechargelosswindow/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ed2261cec2d80d9c9c686b9f84ebe28399f03e92/releases/tilechargelosswindow/DeepThan0sSnap-tilechargelosswindow-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosswindow-v0.1.0.json).

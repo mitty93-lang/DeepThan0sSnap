@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelosswindow",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "ed2261cec2d80d9c9c686b9f84ebe28399f03e92",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ed2261cec2d80d9c9c686b9f84ebe28399f03e92/releases/tilechargelosswindow/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ed2261cec2d80d9c9c686b9f84ebe28399f03e92/releases/tilechargelosswindow/DeepThan0sSnap-tilechargelosswindow-v0.1.0.zip",
+  "sha256": "a65090a0f4ed402f3dc61fa17990c3cb4e752690ee8950bacd8d8f63418c4dec",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find every feasible split of a known number of missed capacity increments by a fixed deadline for selected crop speeds."
+  ],
+  "archive_bytes": 100684
+}
