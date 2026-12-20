@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossshare",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "bf9b4e0c0088c4f48832c7e982180134dcbea3bf",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/bf9b4e0c0088c4f48832c7e982180134dcbea3bf/releases/tilechargelossshare/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bf9b4e0c0088c4f48832c7e982180134dcbea3bf/releases/tilechargelossshare/DeepThan0sSnap-tilechargelossshare-v0.1.0.zip",
+  "sha256": "6d95e650e4c85aaf28d03b323eb97c7ccf43605b9c4226c5e025f29cdfca4e25",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Count exact successful subsets under uniformly misplaced capacity increments for selected crop speeds."
+  ],
+  "archive_bytes": 102881
+}

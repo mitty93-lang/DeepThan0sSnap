@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.198.json)
+- [Coverage record](publication/coverage-v0.1.199.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -405,3 +405,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossBudget v0.1.0**. Find the largest guaranteed missed-increment budget by a fixed deadline and exhibit the first failing split for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c1d0a81844fb7674a65404b8d3ce78f121156dfc/releases/tilechargelossbudget/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c1d0a81844fb7674a65404b8d3ce78f121156dfc/releases/tilechargelossbudget/DeepThan0sSnap-tilechargelossbudget-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossbudget-v0.1.0.json).
 
 - **TileChargeLossWindow v0.1.0**. Find every feasible split of a known number of missed capacity increments by a fixed deadline for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/ed2261cec2d80d9c9c686b9f84ebe28399f03e92/releases/tilechargelosswindow/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ed2261cec2d80d9c9c686b9f84ebe28399f03e92/releases/tilechargelosswindow/DeepThan0sSnap-tilechargelosswindow-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosswindow-v0.1.0.json).
+
+- **TileChargeLossShare v0.1.0**. Count exact successful subsets under uniformly misplaced capacity increments for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/bf9b4e0c0088c4f48832c7e982180134dcbea3bf/releases/tilechargelossshare/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bf9b4e0c0088c4f48832c7e982180134dcbea3bf/releases/tilechargelossshare/DeepThan0sSnap-tilechargelossshare-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossshare-v0.1.0.json).
