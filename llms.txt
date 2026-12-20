@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.194.json)
+- [Coverage record](publication/coverage-v0.1.195.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -397,3 +397,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeBudgetGap v0.1.0**. Measure the smallest simultaneous failure and excess budget increases for selected crop speeds under fixed transfer and receiving limits. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3f41a52b131eae0d19f0876c429e477c4f7aa8b5/releases/tilechargebudgetgap/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3f41a52b131eae0d19f0876c429e477c4f7aa8b5/releases/tilechargebudgetgap/DeepThan0sSnap-tilechargebudgetgap-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargebudgetgap-v0.1.0.json).
 
 - **TileChargeGapShares v0.1.0**. Separate transfer and receiving constraints in failure and excess shortfalls for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d1cfddc94be8e7a0b250e4f12aa5a4b98b0d2562/releases/tilechargegapshares/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d1cfddc94be8e7a0b250e4f12aa5a4b98b0d2562/releases/tilechargegapshares/DeepThan0sSnap-tilechargegapshares-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargegapshares-v0.1.0.json).
+
+- **TileChargeUpgradeRounds v0.1.0**. Find the earliest joint capacity upgrade meeting both failure and excess targets for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/63022940e76c39250e7caf258baa27350959afbe/releases/tilechargeupgraderounds/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/63022940e76c39250e7caf258baa27350959afbe/releases/tilechargeupgraderounds/DeepThan0sSnap-tilechargeupgraderounds-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargeupgraderounds-v0.1.0.json).

@@ -2873,6 +2873,22 @@
       "verified_workflows": [
         "Separate transfer and receiving constraints in failure and excess shortfalls for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargeupgraderounds",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "63022940e76c39250e7caf258baa27350959afbe",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/63022940e76c39250e7caf258baa27350959afbe/releases/tilechargeupgraderounds/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/63022940e76c39250e7caf258baa27350959afbe/releases/tilechargeupgraderounds/DeepThan0sSnap-tilechargeupgraderounds-v0.1.0.zip",
+      "sha256": "dc2d4b6312ecfb8353761fa837a35fdabea0e87914b414b0618954516c9cf4be",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the earliest joint capacity upgrade meeting both failure and excess targets for selected crop speeds."
+      ]
     }
   ]
 }
