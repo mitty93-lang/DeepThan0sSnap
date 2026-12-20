@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargegapshares",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "d1cfddc94be8e7a0b250e4f12aa5a4b98b0d2562",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d1cfddc94be8e7a0b250e4f12aa5a4b98b0d2562/releases/tilechargegapshares/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d1cfddc94be8e7a0b250e4f12aa5a4b98b0d2562/releases/tilechargegapshares/DeepThan0sSnap-tilechargegapshares-v0.1.0.zip",
+  "sha256": "bce623c4b52abc7b76887a8cb18e5b3e132be723870600c4e666cd4e26f7d359",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Separate transfer and receiving constraints in failure and excess shortfalls for selected crop speeds."
+  ],
+  "archive_bytes": 85892
+}

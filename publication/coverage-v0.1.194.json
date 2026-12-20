@@ -1,0 +1,3053 @@
+{
+  "version": "0.1.194",
+  "source_snapshot": "releases/intake/v0.1.0/snapshot-v1.0.0.json",
+  "records": [
+    {
+      "id": "document-ocr",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "b078756f9b77bee407c96b19fad07336f459adf7",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/v0.1.0",
+      "zip": "https://github.com/mitty93-lang/DeepThan0sSnap/blob/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/DeepThan0sSnap-document-ocr-v0.1.0.zip",
+      "sha256": "2fc1fac59185b9984bd58fbb1bd53ebfe4f3eced29543bf0f6dcda68eb49396a",
+      "tests_passed": 15,
+      "independent_office_integration": [
+        "DOCX",
+        "PPTX",
+        "XLSX"
+      ]
+    },
+    {
+      "id": "voicebridge",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "eb74bdcced81835ada7ad2df1601e3db3987d4df",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/eb74bdcced81835ada7ad2df1601e3db3987d4df/releases/voicebridge/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/eb74bdcced81835ada7ad2df1601e3db3987d4df/releases/voicebridge/DeepThan0sSnap-voicebridge-v0.1.0.zip",
+      "sha256": "11cdd9d16a3edb081399b0e518571a51174e8a49d38955a38bf362da81755a3a",
+      "tests_passed": 14,
+      "verified_workflows": [
+        "Offline US English WAV transcription with word timestamps",
+        "Offline text to WAV in three voices",
+        "Both workflows via localhost API and CLI"
+      ]
+    },
+    {
+      "id": "modelledger",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-03",
+      "catalogue_title": "Model discovery and machine-readable metadata",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "1c0f8b98542f640f78484190d41bbbba3dd50b66",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1c0f8b98542f640f78484190d41bbbba3dd50b66/releases/modelledger/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1c0f8b98542f640f78484190d41bbbba3dd50b66/releases/modelledger/DeepThan0sSnap-modelledger-v0.1.0.zip",
+      "sha256": "1019481be33c119fa29708e6ec1735afecd5a1bcfc4790df7692ba5c89b2478e",
+      "tests_passed": 13,
+      "verified_workflows": [
+        "Authenticated local /models and /v1/models model discovery",
+        "Model retrieval with exact ID, modality and protocol filters, validated sourced metadata",
+        "Deterministic CLI and HTTP output"
+      ]
+    },
+    {
+      "id": "shapegate",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-04",
+      "catalogue_title": "Structured output and function/tool calling",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "042efbfa60e37e4ddf3d095516a5540995de60d3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/042efbfa60e37e4ddf3d095516a5540995de60d3/releases/shapegate/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/042efbfa60e37e4ddf3d095516a5540995de60d3/releases/shapegate/DeepThan0sSnap-shapegate-v0.1.0.zip",
+      "sha256": "3ac63bbec9006b0cfc1e7d0c8bd29a8e8f81835afcdfaab9d013ddc89bac4d5e",
+      "tests_passed": 14,
+      "verified_workflows": [
+        "Application-side JSON and JSONL contract validation",
+        "SHA-256s, JSON Pointer diagnostics, and failure exit codes for local pipelines"
+      ]
+    },
+    {
+      "id": "token-meter",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-01",
+      "catalogue_title": "Token, cache and time-of-day pricing",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "cfccbe5452b0ea4229e9837cbcf2b80797ac32e3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/cfccbe5452b0ea4229e9837cbcf2b80797ac32e3/releases/token-meter/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cfccbe5452b0ea4229e9837cbcf2b80797ac32e3/releases/token-meter/DeepThan0sSnap-token-meter-v0.1.0.zip",
+      "sha256": "3446abd32adaf3aa0b39401eab56ee9c89f53fc565a8e15964dee8fcaa4bf861",
+      "tests_passed": 13,
+      "verified_workflows": [
+        "Offline tariff lookup by provider, model version and route",
+        "Cached, uncached and output reconciliation with time band and explicit holiday calendar",
+        "Exact fixed-point estimates with source and promotion provenance"
+      ]
+    },
+    {
+      "id": "service-receipt",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-02",
+      "catalogue_title": "Ancillary tool and speech pricing",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "57ea78ac42e8f42eede5845c83e86716e6c2d121",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/57ea78ac42e8f42eede5845c83e86716e6c2d121/releases/service-receipt/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/57ea78ac42e8f42eede5845c83e86716e6c2d121/releases/service-receipt/DeepThan0sSnap-service-receipt-v0.1.0.zip",
+      "sha256": "22d1eaa82bab59419120f34219e36c90d52c4ebde991fb32033de221bc5c4b92",
+      "tests_passed": 13,
+      "verified_workflows": [
+        "Five distinct standalone service meters",
+        "Dated rate revisions and exact amount arithmetic",
+        "Per-service statement reconciliation with source and input hashes"
+      ]
+    },
+    {
+      "id": "prompt-privacy",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-04",
+      "catalogue_title": "Model safety checks",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "c34d52584cc24c776720330db1ecce897adf5f15",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c34d52584cc24c776720330db1ecce897adf5f15/releases/prompt-privacy/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c34d52584cc24c776720330db1ecce897adf5f15/releases/prompt-privacy/DeepThan0sSnap-prompt-privacy-v0.1.0.zip",
+      "sha256": "5cb9ef2c8f4ed012bd39765e905587026b2a8df15970c6ccd21c3c593e63b29d",
+      "tests_passed": 13,
+      "verified_workflows": [
+        "Input and output policy scopes and deterministic action precedence",
+        "Common ASCII email and payment-card checksum checks",
+        "Redacted or suppressed response handling and machine-readable batch decisions"
+      ]
+    },
+    {
+      "id": "version-route",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-05",
+      "catalogue_title": "Model identifier and lifecycle mapping",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "f163eddb9199b3a09b41a394d72976c16ad68de4",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f163eddb9199b3a09b41a394d72976c16ad68de4/releases/version-route/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f163eddb9199b3a09b41a394d72976c16ad68de4/releases/version-route/DeepThan0sSnap-version-route-v0.1.0.zip",
+      "sha256": "095751b9fd600bd3b2f4b5d5c5f25bcc95283d8bf85b13126bc67cee04c52b06",
+      "tests_passed": 13,
+      "verified_workflows": [
+        "Dated alias and snapshot resolution within exact provider/deployment scope",
+        "Explicit retirement and optional approved replacement with compatibility recheck",
+        "Protocol and required-feature verification with source and time-window provenance"
+      ]
+    },
+    {
+      "id": "recipe-check",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-04",
+      "catalogue_title": "Prompt encoding and model-specific runtime recipes",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "7e4eac4191d5eb58fba52dad05780fb96637bcdf",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/7e4eac4191d5eb58fba52dad05780fb96637bcdf/releases/recipe-check/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7e4eac4191d5eb58fba52dad05780fb96637bcdf/releases/recipe-check/DeepThan0sSnap-recipe-check-v0.1.0.zip",
+      "sha256": "6dbc5053cc7230671899d3dcf4bd2a3394609a79a73612fef39037bfc418f722",
+      "tests_passed": 13,
+      "verified_workflows": [
+        "Pinned model/tokenizer for ordinary non-thinking text chat",
+        "Token budget with explicit output reservation",
+        "Plain text completion response parser, four reference prompt and token matches"
+      ]
+    },
+    {
+      "id": "checkpoint-crate",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-04",
+      "catalogue_title": "Open-weight model distribution",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "e0045adcb9c165f1fb676dddbce699d94de0e6ff",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e0045adcb9c165f1fb676dddbce699d94de0e6ff/releases/checkpoint-crate/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e0045adcb9c165f1fb676dddbce699d94de0e6ff/releases/checkpoint-crate/DeepThan0sSnap-checkpoint-crate-v0.1.0.zip",
+      "sha256": "c6f3b187654874febeecd08432e81b49edcfef7bb4410b5e8345a4b2aaf48023",
+      "tests_passed": 11,
+      "verified_workflows": [
+        "Assemble pinned MIT checkpoint, tokenizer, runtime source and license",
+        "Verify and install full local distribution archive",
+        "Build from installed archive and replay deterministic CPU inference"
+      ]
+    },
+    {
+      "id": "gapfill",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-06",
+      "catalogue_title": "Fill-in-the-middle completion",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "865e31a2cf473ba348cb11f55022eff69b12aac1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/865e31a2cf473ba348cb11f55022eff69b12aac1/releases/gapfill/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/865e31a2cf473ba348cb11f55022eff69b12aac1/releases/gapfill/DeepThan0sSnap-gapfill-v0.1.0.zip",
+      "sha256": "2d369232e9c82234148573bc07496a2f55c54a22a00faff34c41773c8c198a70",
+      "tests_passed": 12,
+      "verified_workflows": [
+        "Verified local non-thinking fill-in-the-middle generation on benign Python and plain text",
+        "Exact prefix and suffix preservation with digest evidence",
+        "Bounded runtime and rejection of truncated completions"
+      ]
+    },
+    {
+      "id": "consent-lane",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-03",
+      "catalogue_title": "Consumer-service data collection and model-improvement use",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "487488250154da5bb97a42e2a87c00acdaf1effd",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/487488250154da5bb97a42e2a87c00acdaf1effd/releases/consent-lane/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/487488250154da5bb97a42e2a87c00acdaf1effd/releases/consent-lane/DeepThan0sSnap-consent-lane-v0.1.0.zip",
+      "sha256": "c6f4a40b5a9498ba2ae0462625b043e3b36b46fe9c4602b8e334043fb7996b9a",
+      "tests_passed": 12,
+      "verified_workflows": [
+        "Local purpose-specific eligibility and current authorized export",
+        "Route-specific opt-in, withdrawal, regrant and retention handling",
+        "Replayable historical audit without historical content export"
+      ]
+    },
+    {
+      "id": "source-sift",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-01",
+      "catalogue_title": "Web and image search",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "21e15de1df0e8d9aff363928722246e3d18439b2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/21e15de1df0e8d9aff363928722246e3d18439b2/releases/source-sift/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/21e15de1df0e8d9aff363928722246e3d18439b2/releases/source-sift/DeepThan0sSnap-source-sift-v0.1.0.zip",
+      "sha256": "d798bb53bb3206a44e0199b3641df1e3d2b4013b31a63ceb9a9f0a669424d7ce",
+      "tests_passed": 11,
+      "verified_workflows": [
+        "Live standalone web and image search over Wikimedia surfaces",
+        "Allowed Creative Commons licensing links and attribution verification",
+        "Source-specific status and safe JSON or CSV export"
+      ]
+    },
+    {
+      "id": "textdock",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-01",
+      "catalogue_title": "OpenAI-format chat and Responses APIs",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "58075beaa047e4db3c042481b26d9c3078e273ad",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/58075beaa047e4db3c042481b26d9c3078e273ad/releases/textdock/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/58075beaa047e4db3c042481b26d9c3078e273ad/releases/textdock/DeepThan0sSnap-textdock-v0.1.0.zip",
+      "sha256": "0ae25aeb1879e851176d5cb85d00de7d85fd04d8c88da4addf2d4f2707550b4b",
+      "tests_passed": 8,
+      "verified_workflows": [
+        "Verified actual local text inference through Chat Completions and Responses request and output shapes",
+        "Explicit incomplete token-limit behavior",
+        "Bounded localhost HTTP requests and pinned executable and model hashes"
+      ]
+    },
+    {
+      "id": "chromalens",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "657e6f3348f030e61fe79f09d6eeffabb25a5c02",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/657e6f3348f030e61fe79f09d6eeffabb25a5c02/releases/chromalens/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/657e6f3348f030e61fe79f09d6eeffabb25a5c02/releases/chromalens/DeepThan0sSnap-chromalens-v0.1.0.zip",
+      "sha256": "95a2bbc7cbd1f0150074916add3dfaaead19581fe866f9c7f0798b1e363bac3a",
+      "tests_passed": 9,
+      "verified_workflows": [
+        "Verified actual local visual question answering across PNG and JPEG using the complete pinned SmolVLM and vision projector",
+        "Three distinct image-grounded results, per-image provenance, batch error isolation and explicit token truncation"
+      ]
+    },
+    {
+      "id": "replyloom",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-02",
+      "catalogue_title": "Anthropic Messages API compatibility",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "edb19161999584077962c7bb65420387ad372cf3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/edb19161999584077962c7bb65420387ad372cf3/releases/replyloom/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/edb19161999584077962c7bb65420387ad372cf3/releases/replyloom/DeepThan0sSnap-replyloom-v0.1.0.zip",
+      "sha256": "7c64b9345004bcd172d4d32d6cadb2f8c0eb15a7d0ef8a28a1dc066380bdbd86",
+      "tests_passed": 11,
+      "verified_workflows": [
+        "Verified the Anthropic Python SDK on local Messages creation and token counting with the same real tokenizer",
+        "Text request blocks, system instructions, explicit stop reasons and token usage; no hosted requests, streaming or tool execution"
+      ]
+    },
+    {
+      "id": "citespindle",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-02",
+      "catalogue_title": "Multi-step search, page fetch and URL reading",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "a9805e82c1b9d50a34dc6057fc490941b527c22d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a9805e82c1b9d50a34dc6057fc490941b527c22d/releases/citespindle/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a9805e82c1b9d50a34dc6057fc490941b527c22d/releases/citespindle/DeepThan0sSnap-citespindle-v0.1.0.zip",
+      "sha256": "4dbef7e0a3600e8bc693a30b9130f10a90ba6d409b8497baa87c41b7155fa673",
+      "tests_passed": 8,
+      "verified_workflows": [
+        "Verified real MediaWiki REST search, direct URL reading and a linked second hop with immutable citation and attribution",
+        "Bounded English Wikipedia article research only; no arbitrary URLs or hosted language model generation"
+      ]
+    },
+    {
+      "id": "threadharbor",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-02-01",
+      "catalogue_title": "Consumer chat across web and mobile",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "e82c9892b480dadb67f3e30e7936662fa9fa0b93",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e82c9892b480dadb67f3e30e7936662fa9fa0b93/releases/threadharbor/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e82c9892b480dadb67f3e30e7936662fa9fa0b93/releases/threadharbor/DeepThan0sSnap-threadharbor-v0.1.0.zip",
+      "sha256": "ed45f6b7f332d6de3b134ed5bea54c3d2b27bc66ee44294d6f6793a1982998db",
+      "tests_passed": 5,
+      "verified_workflows": [
+        "Verified real end-to-end browser chat at 1220-pixel desktop and 390-pixel touch widths, with history reload and clear",
+        "Loopback-only browser UI, browser-local persistence and small text attachments; no native mobile app, images, provider account or cross-device sync"
+      ]
+    },
+    {
+      "id": "region-clasp",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-04",
+      "catalogue_title": "Provider-specific processing region and data terms",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "808c33adeca7c778de38e62d897201a97c6410ed",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/808c33adeca7c778de38e62d897201a97c6410ed/releases/region-clasp/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/808c33adeca7c778de38e62d897201a97c6410ed/releases/region-clasp/DeepThan0sSnap-region-clasp-v0.1.0.zip",
+      "sha256": "d9d07e766d4729419fc5eee76dbca0006a11fae1761b68d78116d65c7e8db4d4",
+      "tests_passed": 13,
+      "verified_workflows": [
+        "Exact endpoint, hosting/processing scope, retention, data-use and lifecycle policy applied to operator-supplied reviewed terms; observed via offline SHA-256-pinned fixture. No provider requests or legal determinations."
+      ]
+    },
+    {
+      "id": "draft-anchor",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-02",
+      "catalogue_title": "Desktop and local-file agent workflows",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "8c2bff5cd6402e78fd017bf20ac7949715cc16e0",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/8c2bff5cd6402e78fd017bf20ac7949715cc16e0/releases/draft-anchor/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8c2bff5cd6402e78fd017bf20ac7949715cc16e0/releases/draft-anchor/DeepThan0sSnap-draft-anchor-v0.1.0.zip",
+      "sha256": "d1fe2dbfc091062478f5d19036f2e4dfe22de6502157110ae8e5c131b65b2496",
+      "tests_passed": 5,
+      "verified_workflows": [
+        "Verified browser-based Linux desktop workflow with real local model, selected-text-only input, explicit review, discard, and download preserving the surrounding source and its encoding"
+      ]
+    },
+    {
+      "id": "thought-dial",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-05",
+      "catalogue_title": "Thinking mode and reasoning-effort control",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "cf7e50d3ff4e69fb911d714d7db18059e6637b62",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/cf7e50d3ff4e69fb911d714d7db18059e6637b62/releases/thought-dial/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cf7e50d3ff4e69fb911d714d7db18059e6637b62/releases/thought-dial/DeepThan0sSnap-thought-dial-v0.1.0.zip",
+      "sha256": "7322a5f743badd9d31f0f2944aa01b2da9ccb6a16ba240bffe3233b88230e947",
+      "tests_passed": 4,
+      "verified_workflows": [
+        "Verified actual pinned Qwen3 modes: off, 32-token brief and 128-token extended settings",
+        "Observed zero, 31 and 127 re-tokenized thinking tokens on the recorded example. The workflow does not transfer profile values across other models or providers."
+      ]
+    },
+    {
+      "id": "context-spindle",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-03",
+      "catalogue_title": "Long-context inference",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "471833783a19076f8025f9b4bc5dfe67751597a0",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/471833783a19076f8025f9b4bc5dfe67751597a0/releases/context-spindle/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/471833783a19076f8025f9b4bc5dfe67751597a0/releases/context-spindle/DeepThan0sSnap-context-spindle-v0.1.0.zip",
+      "sha256": "dbd919b151ac008924e5163dab9e02e7fa7844bb277c8f77b5024cf086c34a74",
+      "tests_passed": 4,
+      "verified_workflows": [
+        "Verified evaluation of all 5,986 input tokens under an 8,192-token context, rejecting the same input at 4,096 instead of truncating it",
+        "Text-only Qwen3 CPU inference; 64 tokens reserved for the example output. No hosted million-token or image-bearing route."
+      ]
+    },
+    {
+      "id": "panelquilt",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-01",
+      "catalogue_title": "Plugin-based agent harness",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "706b814e74c0f8250dbcf8ebdfe7ae872899bf7a",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/706b814e74c0f8250dbcf8ebdfe7ae872899bf7a/releases/panelquilt/DeepThan0sSnap-panelquilt-v0.1.0.zip",
+      "sha256": "38912ce7c32968345c8db97e13d529fa1a914a448e560095dd94577d203b8e75",
+      "tests_passed": 10,
+      "verified_workflows": [
+        "Reviewed data-only plugin manifests and approved, bounded built-in actions over local document text.",
+        "Local task-text matching and explicit operator-selected actions; no executable plugins or model inference."
+      ]
+    },
+    {
+      "id": "shardloom",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-08",
+      "catalogue_title": "ModelScope checkpoint distribution",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c/releases/shardloom/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9514f5dc067e53c6987b2a4f0d842d1fac9d2b2c/releases/shardloom/DeepThan0sSnap-shardloom-v0.1.0.zip",
+      "sha256": "d718ceb00a20c0c7c05314cd492d1f15904c4a4e282c5019211b118bee6746df",
+      "tests_passed": 12,
+      "verified_workflows": [
+        "Enumerate live public ModelScope manifest, calculate exact staging size, and verify metadata downloads",
+        "Stage local weight fixtures with byte-count, SHA-256, and complete index checks; no live weight download or inference verified"
+      ],
+      "qualification": {
+        "modelscope_repository": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "observed_revision": "master",
+        "public_manifest_files": 56,
+        "manifest_weight_shards": 48,
+        "manifest_bytes": 510310573038,
+        "verified_live_metadata_files": 8,
+        "verified_live_metadata_bytes": 13864726,
+        "full_fixture_transfer": "passed",
+        "live_weight_download": "not performed",
+        "inference": "not performed",
+        "upstream_assets_bundled": false
+      }
+    },
+    {
+      "id": "rostergate",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-04",
+      "catalogue_title": "Experimental scheduling, teams, voice and approval",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "b97d8d110baadc5c40ca8a77d1ed33cca02f234c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b97d8d110baadc5c40ca8a77d1ed33cca02f234c/releases/rostergate/DeepThan0sSnap-rostergate-v0.1.0.zip",
+      "sha256": "dad744775d834f24896eae33932f8c710b0a9e5efb7433af50187fe668a4e0a8",
+      "tests_passed": 10,
+      "verified_workflows": [
+        "Deterministic recurring work queue with team roles, prerequisites and explicit occurrence approvals.",
+        "No voice or execution: local operator-controlled input records generate read-only decisions."
+      ]
+    },
+    {
+      "id": "localember",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-01",
+      "catalogue_title": "Customer-operated open-weight inference",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "08e58207ac7f35009a5e18581602d7c098bcad01",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/08e58207ac7f35009a5e18581602d7c098bcad01/releases/localember/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/08e58207ac7f35009a5e18581602d7c098bcad01/releases/localember/DeepThan0sSnap-localember-v0.1.0.zip",
+      "sha256": "c7732790e57890b0815f5211fc9b6ee6ba04bd6f6ceb1e2b6d459f4fcd86298a",
+      "tests_passed": 11,
+      "verified_workflows": [
+        "Pinned locally loaded open-weight SmolLM2 ONNX model with source SHA-256 verification and CPU-only execution.",
+        "CLI generation and loopback JSON with bounded input, token reports, and exact batch-vs-individual agreement.",
+        "Median 2579.2 ms cold initialization and 1475.4 ms warmed two-prompt latency, three measurements each."
+      ]
+    },
+    {
+      "id": "drafttrace",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-03",
+      "catalogue_title": "Research, coding and agent-loop workflows",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "0a3ee70e8d7150800a1151f390bcca0d1e0bffe3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0a3ee70e8d7150800a1151f390bcca0d1e0bffe3/releases/drafttrace/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0a3ee70e8d7150800a1151f390bcca0d1e0bffe3/releases/drafttrace/DeepThan0sSnap-drafttrace-v0.1.0.zip",
+      "sha256": "f1da8ff5c0510735e4dac35a01aadf55291c4f0882c1cb9760a3373fe0b534a1",
+      "tests_passed": 11,
+      "verified_workflows": [
+        "Pin UTF-8 source snapshots with SHA-256 and locate literal quotes with optional adjacent context.",
+        "Report ambiguous, missing, changed and uncited claims; output JSON or static escaped HTML with source lines.",
+        "Executable fixture: two claims ready for human review, one evidence gap; strict mode exits 1."
+      ]
+    },
+    {
+      "id": "commandloom",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-09",
+      "catalogue_title": "Named coding-product integrations",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "e0d61d93fb8e7639b6a5742f0eb333990acb3a66",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e0d61d93fb8e7639b6a5742f0eb333990acb3a66/releases/commandloom/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e0d61d93fb8e7639b6a5742f0eb333990acb3a66/releases/commandloom/DeepThan0sSnap-commandloom-v0.1.0.zip",
+      "sha256": "543dff815e608e3b5e2e9084965797c429dd57268aefcf5acab77ec6673a91fa",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Generate OpenCode native staged Markdown command packs in .opencode/commands.",
+        "Compile static prompt text and single-scalar YAML metadata; no runtime expansions or changes to existing projects."
+      ]
+    },
+    {
+      "id": "pagebudget",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-02",
+      "catalogue_title": "vLLM serving support",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "40e0a43dd72ef3d6b7638928810a418f56c21a00",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/40e0a43dd72ef3d6b7638928810a418f56c21a00/releases/pagebudget/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/40e0a43dd72ef3d6b7638928810a418f56c21a00/releases/pagebudget/DeepThan0sSnap-pagebudget-v0.1.0.zip",
+      "sha256": "614905d5dfa5baa1ba18d15f92dd926ce846b2e55d2705d16bb6666c7c6cb377",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Calculate one-device dense full-attention key/value payload bytes with explicit K and V dimensions.",
+        "Plan input-ordered maximum token reservations against modeled KV budget and independent context limit.",
+        "Illustrative four requests: two admitted, one rejected for cache budget and one for context length."
+      ]
+    },
+    {
+      "id": "jobtrace",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-07",
+      "catalogue_title": "Hugging Face model distribution and managed jobs",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "852c2d219c2e45ebfe5988e9a005130fa0b6b56c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/852c2d219c2e45ebfe5988e9a005130fa0b6b56c/releases/jobtrace/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/852c2d219c2e45ebfe5988e9a005130fa0b6b56c/releases/jobtrace/DeepThan0sSnap-jobtrace-v0.1.0.zip",
+      "sha256": "272d2bb571bfd793a5341aaf7b4bed306ed5589782617ce1c5d13c83967cde85",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Summarize local JSON job inspection snapshots without echoing commands, secrets, environment, owners, URLs or raw job IDs.",
+        "Compare snapshots and calculate exact elapsed queue and running microseconds where timestamps exist."
+      ]
+    },
+    {
+      "id": "archmatch",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-03",
+      "catalogue_title": "SGLang serving compatibility status",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "243f1ac5b4f41f9d36f143329e9ac9b4754a8acf",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/243f1ac5b4f41f9d36f143329e9ac9b4754a8acf/releases/archmatch/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/243f1ac5b4f41f9d36f143329e9ac9b4754a8acf/releases/archmatch/DeepThan0sSnap-archmatch-v0.1.0.zip",
+      "sha256": "756b6f655dce1581f9a06e7a811901bcae378f34a88dfeed30a9ede6d6bb594d",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Read a local model config and partial evidence manifest as data only.",
+        "Match exact architecture declarations to cited tagged SGLang sources; report no match in supplied evidence, multiple matches and review metadata."
+      ]
+    },
+    {
+      "id": "routeproof",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-06",
+      "catalogue_title": "OpenRouter multi-provider aggregation",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "659c59ae7d1288702939c9e19b0c5f6ed7ee9067",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/659c59ae7d1288702939c9e19b0c5f6ed7ee9067/releases/routeproof/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/659c59ae7d1288702939c9e19b0c5f6ed7ee9067/releases/routeproof/DeepThan0sSnap-routeproof-v0.1.0.zip",
+      "sha256": "f7b750054283aaee0abe94d05e652de91f72ade99cd7ed1f9c6f9b9a76ae2220",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Read local model and provider capability data; distinguish blocked endpoints, absent evidence and missing parameters.",
+        "Emit explicit OpenRouter provider preference fragment or no fragment for empty eligibility."
+      ]
+    },
+    {
+      "id": "fleetmargin",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-10",
+      "catalogue_title": "Amazon SageMaker JumpStart deployment",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "fc08e726e5bfe11d6e4b71da9c59bbfe2018f3c6",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/fc08e726e5bfe11d6e4b71da9c59bbfe2018f3c6/releases/fleetmargin/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc08e726e5bfe11d6e4b71da9c59bbfe2018f3c6/releases/fleetmargin/DeepThan0sSnap-fleetmargin-v0.1.0.zip",
+      "sha256": "b9960c8144a4d5af54c5787f54cac82e1d02a8e687b16bcda71b17918931886d",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Compute before, overlap and after counts for reviewed SageMaker JumpStart blue/green fleet plans by instance type.",
+        "Distinguish over-budget capacity from missing quota input and audit the exact input digest."
+      ]
+    },
+    {
+      "id": "deltareceipt",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-04",
+      "catalogue_title": "Alibaba Cloud Model Studio regional inference",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "85a07c7aa21ca039c060534ef65ebe532af74942",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/85a07c7aa21ca039c060534ef65ebe532af74942/releases/deltareceipt/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/85a07c7aa21ca039c060534ef65ebe532af74942/releases/deltareceipt/DeepThan0sSnap-deltareceipt-v0.1.0.zip",
+      "sha256": "dda8b040975c91a4d05fa94cbab396ec235a0107d9a861b7b76f08c779d2867e",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Verify declared six-region workspace host shape plus exact model and capture ID in local Model Studio text SSE.",
+        "Produce output digest, byte count and reported usage without exposing generated answer text or opening a connection."
+      ]
+    },
+    {
+      "id": "batchjoin",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-03",
+      "catalogue_title": "Google Cloud managed and self-deployment routes",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "24fe4e60ace6fee1bcf91f55bbdee1c10e5cc231",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/24fe4e60ace6fee1bcf91f55bbdee1c10e5cc231/releases/batchjoin/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/24fe4e60ace6fee1bcf91f55bbdee1c10e5cc231/releases/batchjoin/DeepThan0sSnap-batchjoin-v0.1.0.zip",
+      "sha256": "3c75a6b1094a7223588a98148d27bbf89e634618168808abac0a6f812d0a2f22",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Reconcile Vertex AI keyed JSONL exported records with original input without forwarding local contents.",
+        "Report missing/failed keys, duplicates across shards, and foreign outputs with exact input and shard digests."
+      ]
+    },
+    {
+      "id": "tiercompare",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-05",
+      "catalogue_title": "Fireworks serverless and dedicated inference",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "12bcba1b6a881df7db81964804c301fa8c06c865",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/12bcba1b6a881df7db81964804c301fa8c06c865/releases/tiercompare/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/12bcba1b6a881df7db81964804c301fa8c06c865/releases/tiercompare/DeepThan0sSnap-tiercompare-v0.1.0.zip",
+      "sha256": "83d2dbedb98a1ded3b39294dcd299bbb96c199e0786f53f6bb1fe6aec3ee1aaf",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Reject mismatched case, model snapshot and request captures.",
+        "Report matched latency percentiles and per-arm observed token rates with failures kept distinct."
+      ]
+    },
+    {
+      "id": "filterreceipt",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-01",
+      "catalogue_title": "Microsoft Foundry Direct from Azure",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "8661ad5a3229978ae3e8147aed116a4fa2c119bd",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/8661ad5a3229978ae3e8147aed116a4fa2c119bd/releases/filterreceipt/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8661ad5a3229978ae3e8147aed116a4fa2c119bd/releases/filterreceipt/DeepThan0sSnap-filterreceipt-v0.1.0.zip",
+      "sha256": "4fe056139926748325d138a4522ff1bf9a8daa22c3d3d372c0a7c31bf1b53a9a",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Distinguish Foundry prompt blocks, interrupted completions, filter evidence gaps and other service errors.",
+        "Report recognized provider annotations without echoing prompts, completions or raw error text."
+      ]
+    },
+    {
+      "id": "quotawindow",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-02",
+      "catalogue_title": "Microsoft Foundry Fireworks route",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "7a39aeafc233976c8045f7d28273f26eeb3c5385",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/7a39aeafc233976c8045f7d28273f26eeb3c5385/releases/quotawindow/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7a39aeafc233976c8045f7d28273f26eeb3c5385/releases/quotawindow/DeepThan0sSnap-quotawindow-v0.1.0.zip",
+      "sha256": "b61eb302a6ccebf2c0a540304cd8319a41ec089d2b9889eebd56807bad7dfc02",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Audit declared Foundry Fireworks Global Standard and Data Zone Standard allocations separately.",
+        "Replay hypothetical input-token counts in per-deployment rolling 60-second windows bounded by allocation, model ceiling and declared active limit."
+      ]
+    },
+    {
+      "id": "importlayers",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-01",
+      "catalogue_title": "Reasoning, coding and agent tasks",
+      "coverage_state": "initial_functional_coverage",
+      "artifact_commit": "4a13ac3478ec6b8ce353cf31bb74247acf1047b4",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4a13ac3478ec6b8ce353cf31bb74247acf1047b4/releases/importlayers/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4a13ac3478ec6b8ce353cf31bb74247acf1047b4/releases/importlayers/DeepThan0sSnap-importlayers-v0.1.0.zip",
+      "sha256": "9adeb8e9253ff94788465722ec31b5c9bd5414f723bbdcd619f5e17c9226b830",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Map static local Python imports from a caller-supplied module manifest without importing them.",
+        "Explain dependency order, cyclic components and modules blocked by those cycles."
+      ]
+    },
+    {
+      "id": "layoutnote",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4aba859baae516fdd5d367e14bea07ada844a679",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4aba859baae516fdd5d367e14bea07ada844a679/releases/layoutnote/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4aba859baae516fdd5d367e14bea07ada844a679/releases/layoutnote/DeepThan0sSnap-layoutnote-v0.1.0.zip",
+      "sha256": "9bfeeccc1c29a95c34deffd4d2f664d847c4d2081b6248f9a003e908076fd868",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Preserve Tesseract word and line boxes, confidence and stable hierarchy in an offline JSON review.",
+        "Regenerate the bundled real TSV from the original PNG using Tesseract 5.5.0; two lines and four words."
+      ]
+    },
+    {
+      "id": "usagefence",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-03",
+      "catalogue_title": "Consumer-service data collection and model-improvement use",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e5fcee2c94d1c391d50fb1d4c4a8af459cdca0ef",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e5fcee2c94d1c391d50fb1d4c4a8af459cdca0ef/releases/usagefence/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e5fcee2c94d1c391d50fb1d4c4a8af459cdca0ef/releases/usagefence/DeepThan0sSnap-usagefence-v0.1.0.zip",
+      "sha256": "d269bbc78163667733853079b7920ee4266898629212e10fe53a44e8677b6e5a",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Pin reviewed eligibility bytes and reconcile candidate IDs, declared subjects and content hashes.",
+        "Report exact subject/content split collisions, missing eligibility and duplicate records without exposing raw data."
+      ]
+    },
+    {
+      "id": "contractdiff",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-04",
+      "catalogue_title": "Structured output and function/tool calling",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "548442537405db9e2276de80cbf7e2c3fb8137d1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/548442537405db9e2276de80cbf7e2c3fb8137d1/releases/contractdiff/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/548442537405db9e2276de80cbf7e2c3fb8137d1/releases/contractdiff/DeepThan0sSnap-contractdiff-v0.1.0.zip",
+      "sha256": "d6ee017b7b5202cd7d7846f2185b311b010dba535b413fb6a5ea8c20145ca48c",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Report acceptance compatibility in both directions for closed JSON Schema contracts.",
+        "Locate nested property, item cardinality, enum and type changes without executing tools."
+      ]
+    },
+    {
+      "id": "cueforge",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "132f9d6e32f68b20c4e617b94b2a3fcb6ad682e7",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/132f9d6e32f68b20c4e617b94b2a3fcb6ad682e7/releases/cueforge/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/132f9d6e32f68b20c4e617b94b2a3fcb6ad682e7/releases/cueforge/DeepThan0sSnap-cueforge-v0.1.0.zip",
+      "sha256": "6c00c2fafc5c8fb1a070476101331fa8747b9e8b09f2f3fba84fbdfb5713fa4e",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Render VoiceBridge-compatible word timing records as WebVTT, with exact millisecond rounding and escaped caption text.",
+        "Group words into time-bounded captions with balanced lines and silence breaks; confirm output parsing through independent FFmpeg SRT conversion."
+      ]
+    },
+    {
+      "id": "registrycover",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-03",
+      "catalogue_title": "Model discovery and machine-readable metadata",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d8a382c8eb7594d15360d07b09819914de57c27f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d8a382c8eb7594d15360d07b09819914de57c27f/releases/registrycover/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d8a382c8eb7594d15360d07b09819914de57c27f/releases/registrycover/DeepThan0sSnap-registrycover-v0.1.0.zip",
+      "sha256": "3febb112edcb1dc5a55194b10b92b844d3a1ec05de5d75b93bc349c57b016e28",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Compute a minimum model portfolio over up to ten declared workloads in a ModelLedger registry.",
+        "Check modalities, protocol capabilities, and combined context and output token limits while distinguishing missing evidence."
+      ]
+    },
+    {
+      "id": "quotetrace",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-02",
+      "catalogue_title": "Multi-step search, page fetch and URL reading",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a9cd86f5e1991ea6e6ada5a99a49db64f9534fa8",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a9cd86f5e1991ea6e6ada5a99a49db64f9534fa8/releases/quotetrace/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a9cd86f5e1991ea6e6ada5a99a49db64f9534fa8/releases/quotetrace/DeepThan0sSnap-quotetrace-v0.1.0.zip",
+      "sha256": "6815c2a1896ac0963cc15d824c7caef47fa271b4340bd7309cd0930b0d16d26b",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Pin saved research packet bytes, exact UTF-8 quote ranges and recorded parent revisions.",
+        "Verify quote, parent and packet integrity without repeating excerpt text or fetching URLs."
+      ]
+    },
+    {
+      "id": "tensormanifest",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-04",
+      "catalogue_title": "Open-weight model distribution",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de/releases/tensormanifest/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bc9f0ca621fca48c2b4fb1b5a09b4e182b3c60de/releases/tensormanifest/DeepThan0sSnap-tensormanifest-v0.1.0.zip",
+      "sha256": "6468bb87e30682ac5eeef0f23a04ebb4c34057011747e106ccb5f33c00164bdb",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Reconcile declared tensor shapes, indexed data ranges and checkpoint shard roster offline.",
+        "Identify unexpected or missing tensors and optional declared byte totals; optionally stream shard SHA-256 without interpreting tensor values."
+      ]
+    },
+    {
+      "id": "cachepair",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-01",
+      "catalogue_title": "Token, cache and time-of-day pricing",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "1fc88faa84020268ce98b46e2d5ab5580b2d00ca",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1fc88faa84020268ce98b46e2d5ab5580b2d00ca/releases/cachepair/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1fc88faa84020268ce98b46e2d5ab5580b2d00ca/releases/cachepair/DeepThan0sSnap-cachepair-v0.1.0.zip",
+      "sha256": "9ca5087a647379d9dd66c0df4627d3fe0c094262ef84d585acdfe055dbf1d2b4",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Pair recorded DeepSeek-format cache meters by declared request and exact model, revision and route.",
+        "Compare weighted cache hit rates and disclose missing, incomplete and inconsistent pairs without printing prompt content."
+      ]
+    },
+    {
+      "id": "threadpocket",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-02-01",
+      "catalogue_title": "Consumer chat across web and mobile",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "96e568572be75efd84251c37c8eafce465ce7c23",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/96e568572be75efd84251c37c8eafce465ce7c23/releases/threadpocket/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/96e568572be75efd84251c37c8eafce465ce7c23/releases/threadpocket/DeepThan0sSnap-threadpocket-v0.1.0.zip",
+      "sha256": "8e8602bb920d98002a99c794730cc4bb41e2b89d79512362ac83c90e06367a56",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Export operator-supplied consumer-chat records as inert readable HTML or plain text.",
+        "Omit explicit exchanges, retain their original numbering in the included remainder, and encode markup-looking text literally."
+      ]
+    },
+    {
+      "id": "reviewwindow",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-04",
+      "catalogue_title": "Experimental scheduling, teams, voice and approval",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e/releases/reviewwindow/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/115c5c7c6fcdc5efae068a4d7bb9d6f5f5617d5e/releases/reviewwindow/DeepThan0sSnap-reviewwindow-v0.1.0.zip",
+      "sha256": "9f2ee0c27eb439fe06efd85af3db6b5c8f8c17c7fe4acf58182a6282c29a32b3",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Select maximum-priority fixed review candidates inside declared reviewer availability.",
+        "Report excluded windows, their conflicts and lack of available time without booking anything."
+      ]
+    },
+    {
+      "id": "messagespool",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-02",
+      "catalogue_title": "Anthropic Messages API compatibility",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a443bfd1e97b804e2faa0b7ff756c16c46667092",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a443bfd1e97b804e2faa0b7ff756c16c46667092/releases/messagespool/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a443bfd1e97b804e2faa0b7ff756c16c46667092/releases/messagespool/DeepThan0sSnap-messagespool-v0.1.0.zip",
+      "sha256": "9a46f74dffd7f33878275e2fcc9ca554f1481f19094703668f48f6a4e41e90c3",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Validate complete text-only Messages event captures with ordered block and message boundaries.",
+        "Reconstruct exact text digests and report cumulative usage without exposing text by default."
+      ]
+    },
+    {
+      "id": "promptparity",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-04",
+      "catalogue_title": "Prompt encoding and model-specific runtime recipes",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "bfda5f8fab857d83b1ddf258febc1a78c437775d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/bfda5f8fab857d83b1ddf258febc1a78c437775d/releases/promptparity/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bfda5f8fab857d83b1ddf258febc1a78c437775d/releases/promptparity/DeepThan0sSnap-promptparity-v0.1.0.zip",
+      "sha256": "632b37297dc3386da6864ececa6e14e229acbd2c7e7b8c92ed36c899dc2176ed",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Validate RecipeCheck-style capture integrity and compare declared tokenizer revision and budgets.",
+        "Locate the exact differing token span and preserve private prompt/token contents in the output."
+      ]
+    },
+    {
+      "id": "panelmap",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f3989f71d5f9b15ecffbf9768b29ba6408da6151",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f3989f71d5f9b15ecffbf9768b29ba6408da6151/releases/panelmap/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3989f71d5f9b15ecffbf9768b29ba6408da6151/releases/panelmap/DeepThan0sSnap-panelmap-v0.1.0.zip",
+      "sha256": "0edb4b8bf053fdbafec80ee964cef7d8c130b4022e3918776afcda7d0a4595f6",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Compose up to four local images into labeled comparison panels, honoring orientation and aspect ratio.",
+        "Report exact panel coordinates and source/output hashes; independently decode rendered output pixels."
+      ]
+    },
+    {
+      "id": "draftmerge",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-02",
+      "catalogue_title": "Desktop and local-file agent workflows",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "0ecf63932092c1a025863fca90bfbf889be7b07b",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0ecf63932092c1a025863fca90bfbf889be7b07b/releases/draftmerge/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0ecf63932092c1a025863fca90bfbf889be7b07b/releases/draftmerge/DeepThan0sSnap-draftmerge-v0.1.0.zip",
+      "sha256": "729ddde36a784e871c0608fcec7484678b442cf82066448f321c70bd3652fc49",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Merge disjoint reviewed and parallel local line edits into a separate text copy.",
+        "Surface competing changes and repeated context without overwriting prior documents or disclosing text in the receipt."
+      ]
+    },
+    {
+      "id": "retentionclock",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-04",
+      "catalogue_title": "Provider-specific processing region and data terms",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "59bae7c3b1961915d08a0633cae7a158b7cbadcf",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/59bae7c3b1961915d08a0633cae7a158b7cbadcf/releases/retentionclock/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/59bae7c3b1961915d08a0633cae7a158b7cbadcf/releases/retentionclock/DeepThan0sSnap-retentionclock-v0.1.0.zip",
+      "sha256": "465f4a17e28abf498dbd9dc59b98ca3d7d751054a1801dbc5f6d59537497b602",
+      "tests_passed": 6
+    },
+    {
+      "id": "streamreceipt",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-01",
+      "catalogue_title": "OpenAI-format chat and Responses APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a4054cdf36fdc05353851275eb6d4f71d7bbebd1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a4054cdf36fdc05353851275eb6d4f71d7bbebd1/releases/streamreceipt/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a4054cdf36fdc05353851275eb6d4f71d7bbebd1/releases/streamreceipt/DeepThan0sSnap-streamreceipt-v0.1.0.zip",
+      "sha256": "a474500d1ccf962a461afdf8109cc84fe7fcf07431c08ba4c1a78016e20bf584",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Assemble saved OpenAI-format SSE text and distinguish incomplete captures.",
+        "Verify Responses text checkpoints and omit captured text from default output."
+      ]
+    },
+    {
+      "id": "captionrank",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-01",
+      "catalogue_title": "Web and image search",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3e46003916f19c8c88a6971fba1f172f78e2040c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3e46003916f19c8c88a6971fba1f172f78e2040c/releases/captionrank/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3e46003916f19c8c88a6971fba1f172f78e2040c/releases/captionrank/DeepThan0sSnap-captionrank-v0.1.0.zip",
+      "sha256": "0a64c3298b80c796f6a53bb6008e1e2199148eff144929aa1617288568ea08b8",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Rank local image metadata by title, caption and tags with original credits retained.",
+        "Find both matching example records without fetching or opening the referenced images."
+      ]
+    },
+    {
+      "id": "cellframe",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "cf7433e07cd5c9038708bb6d8499dbd921d4f013",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/cf7433e07cd5c9038708bb6d8499dbd921d4f013/releases/cellframe/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cf7433e07cd5c9038708bb6d8499dbd921d4f013/releases/cellframe/DeepThan0sSnap-cellframe-v0.1.0.zip",
+      "sha256": "c205ec7cbc15f6023af6b4f9b03f34966fbec066ad436d055c98611871534211",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Map native OCR word boxes to declared cells without re-opening the source scan.",
+        "Trace low-confidence and crossed-cell words to input TSV rows.",
+        "Recreate archive OCR transcription exactly with Tesseract 5.5.0."
+      ]
+    },
+    {
+      "id": "effortscore",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-05",
+      "catalogue_title": "Thinking mode and reasoning-effort control",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4dc1f08a8287a605a74aa07a45d7ffaa9001f9c6",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4dc1f08a8287a605a74aa07a45d7ffaa9001f9c6/releases/effortscore/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4dc1f08a8287a605a74aa07a45d7ffaa9001f9c6/releases/effortscore/DeepThan0sSnap-effortscore-v0.1.0.zip",
+      "sha256": "cda90194ae59b9989dc0331deee7fabb25382cb95b356811aa88c8fe6ca3b5ae",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Select a configuration from operator-scored paired measurements without using prompts or a model runtime.",
+        "Catch duplicate or unpaired cases and apply exact quality, p95 latency, and mean token limits."
+      ]
+    },
+    {
+      "id": "scanpack",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "6cce320b63185b70867d958faf7238fc379d4555",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6cce320b63185b70867d958faf7238fc379d4555/releases/scanpack/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6cce320b63185b70867d958faf7238fc379d4555/releases/scanpack/DeepThan0sSnap-scanpack-v0.1.0.zip",
+      "sha256": "dc28c8046f9eb76940038c7449ecb06e764085ab1f519637d5d0041586adf4c2",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Replay both native Tesseract 5.5.0 sample pages, yielding three accepted output records and an explicit one-row hold.",
+        "Validate exact headers, typed or required columns, traceable holds, CSV formula-escaping and safe HTML output."
+      ]
+    },
+    {
+      "id": "streamcompare",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-01",
+      "catalogue_title": "OpenAI-format chat and Responses APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23/releases/streamcompare/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2e0ba0f3473c5fa2905608ed4a2f4989ced1ed23/releases/streamcompare/DeepThan0sSnap-streamcompare-v0.1.0.zip",
+      "sha256": "2d4cb5eb4ab747f3f7ddbd772cbf7fb8db16a8445a243c7d09455b70636633cf",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Reconstruct three saved protocol formats and independently verify an exact common UTF-8 digest.",
+        "Run positive, drift, truncation, path and non-disclosure tests against actual CLI fixtures."
+      ]
+    },
+    {
+      "id": "modelintake",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-04",
+      "catalogue_title": "Open-weight model distribution",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "cc8bb1a666c294c9efcbefe435cb5fc47d78c27a",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/cc8bb1a666c294c9efcbefe435cb5fc47d78c27a/releases/modelintake/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cc8bb1a666c294c9efcbefe435cb5fc47d78c27a/releases/modelintake/DeepThan0sSnap-modelintake-v0.1.0.zip",
+      "sha256": "ecc118e9c222a444e56549631ab92979d9c120c0abe325ca2e9eb349021b1b88",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Validate an indexed two-shard fixture and native architecture evidence without loading tensor values or executing code.",
+        "Verify exact original files with a locally approved digest lock; reject a one-byte payload change, missing checks, and unexpected shards."
+      ]
+    },
+    {
+      "id": "citationdesk",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-02",
+      "catalogue_title": "Multi-step search, page fetch and URL reading",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e93308dda91dde78f261c1d71f440a17bd42155a",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e93308dda91dde78f261c1d71f440a17bd42155a/releases/citationdesk/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e93308dda91dde78f261c1d71f440a17bd42155a/releases/citationdesk/DeepThan0sSnap-citationdesk-v0.1.0.zip",
+      "sha256": "243732cc589e3bb2a20bd2e3400db1ae57e451b8443c4afd1e443d09026ae621",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Verify independently pinned source packets, join claim IDs to validated revisions, and flag unverifiable or duplicate references.",
+        "Show a reader-friendly audit without exposing excerpt text, rejecting path traversal and tampered source packets."
+      ]
+    },
+    {
+      "id": "cachecost",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-01",
+      "catalogue_title": "Token, cache and time-of-day pricing",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "44f72d954ef0f7969531e32638a146e105b8189d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/44f72d954ef0f7969531e32638a146e105b8189d/releases/cachecost/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/44f72d954ef0f7969531e32638a146e105b8189d/releases/cachecost/DeepThan0sSnap-cachecost-v0.1.0.zip",
+      "sha256": "f6486ec2cd7ab28bf0912b3ee3d08b42dbe8dbbf79ce06acadaaac4be77832d7",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Validate matching saved request IDs, route, model and input-token count before comparing prices.",
+        "Explain the exact sample as –0.01325 cache, +0.00400 output, +0.01675 time or rate, totaling +0.00750 illustrative USD."
+      ]
+    },
+    {
+      "id": "batchretry",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-03",
+      "catalogue_title": "Google Cloud managed and self-deployment routes",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "b580187b49bfadb2cb6b1f17d3db30c94e8f0f33",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b580187b49bfadb2cb6b1f17d3db30c94e8f0f33/releases/batchretry/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b580187b49bfadb2cb6b1f17d3db30c94e8f0f33/releases/batchretry/DeepThan0sSnap-batchretry-v0.1.0.zip",
+      "sha256": "25f2b9df883930e013e943783dc84d8631ac2a6f00949e9c9c2397cc21beace7",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Verify original input and result digests and identify only operator-eligible failed or missing rows.",
+        "Export the exact reviewed request lines, proving original-byte identity, input drift rejection, and failure on foreign, conflicting or excessive rows."
+      ]
+    },
+    {
+      "id": "captionassembly",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "6bc9ec40f2a84f0758a580e50a3650148083beb9",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6bc9ec40f2a84f0758a580e50a3650148083beb9/releases/captionassembly/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6bc9ec40f2a84f0758a580e50a3650148083beb9/releases/captionassembly/DeepThan0sSnap-captionassembly-v0.1.0.zip",
+      "sha256": "13846fd15ee3f7335aee484afbddf2987437942474d1405c88ab9f2e81ad7b63",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Qualify locally synthesized original speech with fixed, independently observed cue timing and actual digest linkage.",
+        "Produce an aligned WAV and WebVTT from matching saved clips; reject incorrect clip digest and truncated audio, preserving the existing destination."
+      ]
+    },
+    {
+      "id": "contractrollout",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-04",
+      "catalogue_title": "Structured output and function/tool calling",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "62a3ec0e56ecee5348c5840d9bc0174c0bed269d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/62a3ec0e56ecee5348c5840d9bc0174c0bed269d/releases/contractrollout/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/62a3ec0e56ecee5348c5840d9bc0174c0bed269d/releases/contractrollout/DeepThan0sSnap-contractrollout-v0.1.0.zip",
+      "sha256": "c19d39af9b64b0e3566cbc3c075fba34783488242f87f3a08e7dad2cf43041ff",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Validate upward and optional rollback schema compatibility without resolving external references or executing tool requests.",
+        "Detect independently witnessed old-only, new-only and invalid control fixtures, plus expectation or accepted-coverage gaps."
+      ]
+    },
+    {
+      "id": "cachewaves",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-02",
+      "catalogue_title": "vLLM serving support",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "95dc24ff1c2b10bb9de9f6693c89db926ec71287",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/95dc24ff1c2b10bb9de9f6693c89db926ec71287/releases/cachewaves/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/95dc24ff1c2b10bb9de9f6693c89db926ec71287/releases/cachewaves/DeepThan0sSnap-cachewaves-v0.1.0.zip",
+      "sha256": "2a3b607aa37da37f371550f372609773df6ad8f2a62a782187a8c99c45635d77",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Group in-context requests by available computed KV pages and explicit parallel request ceiling, checking every emitted group against the original PageBudget calculator.",
+        "Reproduce three modeled waves, four planned requests and one context-length reject; validate 100 separately computed reservation batches."
+      ]
+    },
+    {
+      "id": "gapgate",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-06",
+      "catalogue_title": "Fill-in-the-middle completion",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d77f4dff9a66d58c06269c5a706fcf29ea32fdb5",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d77f4dff9a66d58c06269c5a706fcf29ea32fdb5/releases/gapgate/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d77f4dff9a66d58c06269c5a706fcf29ea32fdb5/releases/gapgate/DeepThan0sSnap-gapgate-v0.1.0.zip",
+      "sha256": "27f8e721492a769686b187f0291fe97e6a3728cc44690b89722a1d1602786e8d",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Reconstruct exact existing GapFill Python and text saves without invoking a model.",
+        "Detect changed inputs or approval, syntax-invalid text, wrong pins and unsupported references while omitting completion text from the receipt."
+      ]
+    },
+    {
+      "id": "pageledger",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a57e3ad94a947031d8ef67ff8b307b282cfe2912",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a57e3ad94a947031d8ef67ff8b307b282cfe2912/releases/pageledger/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a57e3ad94a947031d8ef67ff8b307b282cfe2912/releases/pageledger/DeepThan0sSnap-pageledger-v0.1.0.zip",
+      "sha256": "ff18de8977b65f0abbb937db97c099d605302e1197669df8bf040584ba78a539",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Read six real units produced by the local DocumentOCR tools from native/scanned PDF, Word, PowerPoint and Excel original fixtures.",
+        "Accept one allowed Word unit update, independently reject an omitted OCR page, duplicate extraction rows, wrong baseline or missing approved change."
+      ]
+    },
+    {
+      "id": "usagestitch",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-02",
+      "catalogue_title": "Ancillary tool and speech pricing",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f8bc6b22ff0ac11466d28867565922a7f798535d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8bc6b22ff0ac11466d28867565922a7f798535d/releases/usagestitch/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8bc6b22ff0ac11466d28867565922a7f798535d/releases/usagestitch/DeepThan0sSnap-usagestitch-v0.1.0.zip",
+      "sha256": "89897494172e3013590029ee981e00a6ea3bfeeb561c6e48073cfc17fdf18116",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Six distinct verified events from eight observed rows; two cross-collector overlaps counted once",
+        "ServiceReceipt verified the demo OCR subtotal USD 0.022500 and ASR USD 0.029000; no provider access"
+      ]
+    },
+    {
+      "id": "draftbatch",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-02",
+      "catalogue_title": "Desktop and local-file agent workflows",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "8d23af1bc7263f1e78edd3bb6bfa71a94a3129ff",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/8d23af1bc7263f1e78edd3bb6bfa71a94a3129ff/releases/draftbatch/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8d23af1bc7263f1e78edd3bb6bfa71a94a3129ff/releases/draftbatch/DeepThan0sSnap-draftbatch-v0.1.0.zip",
+      "sha256": "9ae950d107ca563d8dcce7348f5b4c62e12a7d0032ebf76fece53a856c4d8005",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Two separately reviewed documents preserve both the reviewed wording and independent edits",
+        "Whole-batch hold on one conflict; refusal to overwrite a previous export; no model or network access"
+      ]
+    },
+    {
+      "id": "registryguard",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-03",
+      "catalogue_title": "Model discovery and machine-readable metadata",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "b03a9b287f40900804118d3e17cf59ec8f94300b",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b03a9b287f40900804118d3e17cf59ec8f94300b/releases/registryguard/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b03a9b287f40900804118d3e17cf59ec8f94300b/releases/registryguard/DeepThan0sSnap-registryguard-v0.1.0.zip",
+      "sha256": "6081cb38ad039ca3d7511f8f32726e6cfe04b6602272eb6f8bdea6548017446b",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Detected recognizer protocol regression, gained an illustrative backup for voice and reported why the release was held",
+        "Restoring the recognizer protocol passed the same approved workload policy offline"
+      ]
+    },
+    {
+      "id": "tiergate",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-05",
+      "catalogue_title": "Fireworks serverless and dedicated inference",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4ddf9872cbc660edcf03852bd4d945b9f1c45373",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4ddf9872cbc660edcf03852bd4d945b9f1c45373/releases/tiergate/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ddf9872cbc660edcf03852bd4d945b9f1c45373/releases/tiergate/DeepThan0sSnap-tiergate-v0.1.0.zip",
+      "sha256": "59a20c688e4f0abd42de6866593c6e793b8a637e555cbaa631b327787f992f2f",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Two complete saved cohorts expose distinct dedicated-arm shortfalls in failure and latency rules",
+        "Serverless passes both illustrative cohorts; no real provider benchmark or provider calls"
+      ]
+    },
+    {
+      "id": "regionhandoff",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-04",
+      "catalogue_title": "Provider-specific processing region and data terms",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "34f9dcca93a3ff53ea2dabf97cb2b065fbd131fa",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/34f9dcca93a3ff53ea2dabf97cb2b065fbd131fa/releases/regionhandoff/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/34f9dcca93a3ff53ea2dabf97cb2b065fbd131fa/releases/regionhandoff/DeepThan0sSnap-regionhandoff-v0.1.0.zip",
+      "sha256": "c3770d263b75683da2a2f9ada35ba7ec288491520ad4ae6981fb803188bcd3de",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "First phase passes through December 16 inclusive; next phase held because declared fallback approval expired",
+        "Explicit approved renewal restores readiness in the offline demonstration; no endpoint contacts or routing changes"
+      ]
+    },
+    {
+      "id": "captiondelivery",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3ee6e9f9816c8fe21922c6c08a718e48eee4e5d1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3ee6e9f9816c8fe21922c6c08a718e48eee4e5d1/releases/captiondelivery/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3ee6e9f9816c8fe21922c6c08a718e48eee4e5d1/releases/captiondelivery/DeepThan0sSnap-captiondelivery-v0.1.0.zip",
+      "sha256": "ba7deff1a5faca7a1255603e97d6c89a7b46137ea0c8baa0e614fa746a610104",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Previously verified CaptionAssembly speech pair passed both cues over 41,360 actual PCM frames at 16 kHz",
+        "Analytic negative example held the second cue for audio extent, reading rate and line length"
+      ]
+    },
+    {
+      "id": "changescope",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-01",
+      "catalogue_title": "Reasoning, coding and agent tasks",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "dd09f9c54d4891f1eac267244a9310e939da6ffd",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/dd09f9c54d4891f1eac267244a9310e939da6ffd/releases/changescope/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dd09f9c54d4891f1eac267244a9310e939da6ffd/releases/changescope/DeepThan0sSnap-changescope-v0.1.0.zip",
+      "sha256": "943ef719738f5678cb8e3fe02b3729b79aa99573b47890867d0ff572b10608a0",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Demo maps five declared test labels from three changed modules and both old and current dependency relationships",
+        "Malformed inputs, unresolved new static cycles and missing review mappings are reported without executing sources"
+      ]
+    },
+    {
+      "id": "archroll",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-03",
+      "catalogue_title": "SGLang serving compatibility status",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "84a0243b9a8a51db01609aaceab7506b27b59935",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/84a0243b9a8a51db01609aaceab7506b27b59935/releases/archroll/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/84a0243b9a8a51db01609aaceab7506b27b59935/releases/archroll/DeepThan0sSnap-archroll-v0.1.0.zip",
+      "sha256": "6ab56c2ec980ae8b766f37dce5e116893b57ee15619c9a43be30c19e2c2090ba",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Illustrative partial candidate omits Qwen2 evidence, while a separate Llama config holds for declared quantization",
+        "Verified both a negative and affirmative review path without SGLang execution or model loading"
+      ]
+    },
+    {
+      "id": "quotecarry",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-02",
+      "catalogue_title": "Multi-step search, page fetch and URL reading",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a73789a54619f16a22f257d82a4afe3b9ae68539",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a73789a54619f16a22f257d82a4afe3b9ae68539/releases/quotecarry/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a73789a54619f16a22f257d82a4afe3b9ae68539/releases/quotecarry/DeepThan0sSnap-quotecarry-v0.1.0.zip",
+      "sha256": "3d9d2f1deef743a07cb1051f28b042a40af0af90791f1523d848711958adca50",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "UTF-8 byte range moves to [18,31) and the candidate lock verifies",
+        "Duplicate matches, changed retrieval stage and a missing exact UTF-8 match withhold the candidate"
+      ]
+    },
+    {
+      "id": "threadseal",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-02-01",
+      "catalogue_title": "Consumer chat across web and mobile",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "2b838aed9a4bbad0c81212f63c4ee777c9619f2c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2b838aed9a4bbad0c81212f63c4ee777c9619f2c/releases/threadseal/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2b838aed9a4bbad0c81212f63c4ee777c9619f2c/releases/threadseal/DeepThan0sSnap-threadseal-v0.1.0.zip",
+      "sha256": "ecd00852e4113e34a20501424f1abe92c18e32ca6efa9b873d90ee52d689fed7",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Demo includes only exchanges one and three; the original second exchange is absent from output and receipt",
+        "A changed transcript, changed selection or missing approval cannot produce a new reading copy"
+      ]
+    },
+    {
+      "id": "usagedelta",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-03",
+      "catalogue_title": "Consumer-service data collection and model-improvement use",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a8d30d42d854ddd9e1ff085fa8269cb57564a6c2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a8d30d42d854ddd9e1ff085fa8269cb57564a6c2/releases/usagedelta/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8d30d42d854ddd9e1ff085fa8269cb57564a6c2/releases/usagedelta/DeepThan0sSnap-usagedelta-v0.1.0.zip",
+      "sha256": "7bb5140b5efadd6192c57258eea555542daa87a080ee54955a39ec2b2a22ef2f",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Demo has one newly held row, one cleared hold and two continuing holds with additional reasons",
+        "Both snapshots and the unchanged manifest are checked; no training, dataset changes or consent decision"
+      ]
+    },
+    {
+      "id": "visionreview",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e9ebd2b5d1daeb540a13bcd38d7725618af51fa3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e9ebd2b5d1daeb540a13bcd38d7725618af51fa3/releases/visionreview/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e9ebd2b5d1daeb540a13bcd38d7725618af51fa3/releases/visionreview/DeepThan0sSnap-visionreview-v0.1.0.zip",
+      "sha256": "875887aba123867c22574f1e260d82f8da0e358f46453693abf1f040ff86ccea",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Historical baseline agrees on 3/3 reviewed color labels; edited candidate retains 1/3 with changed and truncated holds",
+        "Invalid image or capture pins, missing replies, duplicate cases and substring-only matches are exposed offline"
+      ]
+    },
+    {
+      "id": "jobbudget",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-07",
+      "catalogue_title": "Hugging Face model distribution and managed jobs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e85ac9457cd76571de1d1b62890b8fb808467f0b",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e85ac9457cd76571de1d1b62890b8fb808467f0b/releases/jobbudget/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e85ac9457cd76571de1d1b62890b8fb808467f0b/releases/jobbudget/DeepThan0sSnap-jobbudget-v0.1.0.zip",
+      "sha256": "7f02f1b28d3cc80fce14dba3ff1ac5cf25414c96ff6d2b4dce4c561f084d05ac",
+      "tests_passed": 8,
+      "verified_workflows": [
+        "A completed sample queued 2 seconds and ran 8 seconds; one active job is over budget and another lacks a start timestamp",
+        "Empty evidence, wrong pins and events after the approved capture time are rejected offline"
+      ]
+    },
+    {
+      "id": "approvalforecast",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-04",
+      "catalogue_title": "Experimental scheduling, teams, voice and approval",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "c8ad7bffce58174f3364cc4a404f6fe7f52f72bd",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c8ad7bffce58174f3364cc4a404f6fe7f52f72bd/releases/approvalforecast/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c8ad7bffce58174f3364cc4a404f6fe7f52f72bd/releases/approvalforecast/DeepThan0sSnap-approvalforecast-v0.1.0.zip",
+      "sha256": "3d52aac4df60dc4a54faff06b57ee0d30fd02dd35ae7b025e9322575eabd53a0",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Existing saved review approval ends five minutes before a declared review would finish; later tasks have missing approvals",
+        "Exact deadline equality verified without changing a plan, approval, or automation"
+      ]
+    },
+    {
+      "id": "shardaudit",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-08",
+      "catalogue_title": "ModelScope checkpoint distribution",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4974b7339dfb24e0658ccb3c2abcfccea5933f04",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4974b7339dfb24e0658ccb3c2abcfccea5933f04/releases/shardaudit/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4974b7339dfb24e0658ccb3c2abcfccea5933f04/releases/shardaudit/DeepThan0sSnap-shardaudit-v0.1.0.zip",
+      "sha256": "71dc9d8e148eaa92b03b59ecbdae8d1169adf8269657546eb8771849ce082a71",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Original inert four-file fixture passed size, digest and index-to-shard mapping checks",
+        "Bad receipt digests, missing or changed files, unlisted entries and nonregular paths do not pass offline verification"
+      ]
+    },
+    {
+      "id": "rankwitness",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-01",
+      "catalogue_title": "Web and image search",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "aec2c7b1bdd0d6fdb248bcaf3b444697bf275821",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/aec2c7b1bdd0d6fdb248bcaf3b444697bf275821/releases/rankwitness/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aec2c7b1bdd0d6fdb248bcaf3b444697bf275821/releases/rankwitness/DeepThan0sSnap-rankwitness-v0.1.0.zip",
+      "sha256": "48f62a7692dd8afde00c7dd84586281c24e72b4d86edcf2f4200d20f9acfe32a",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Compare two saved ranked result lists against declared graded judgments.",
+        "Report rank change only for fully judged pairs, retaining missing judgments and duplicate positions."
+      ]
+    },
+    {
+      "id": "effortguard",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-05",
+      "catalogue_title": "Thinking mode and reasoning-effort control",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "1f3c88bbab30534e726762fbaeb44815491c3538",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1f3c88bbab30534e726762fbaeb44815491c3538/releases/effortguard/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1f3c88bbab30534e726762fbaeb44815491c3538/releases/effortguard/DeepThan0sSnap-effortguard-v0.1.0.zip",
+      "sha256": "85b011206a7658f0f13e6c18b27403a07edb81281b554fa991cbf1ffd0cda926",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Verify exact policies, declared reasoning ranges and output caps without a model or provider.",
+        "Hold missing revisions and insufficient final-answer headroom; validate exact policy SHA-256."
+      ]
+    },
+    {
+      "id": "canarytally",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-10",
+      "catalogue_title": "Amazon SageMaker JumpStart deployment",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "0634e2d3af1fca40a0ab89e26c78933c3b590241",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0634e2d3af1fca40a0ab89e26c78933c3b590241/releases/canarytally/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0634e2d3af1fca40a0ab89e26c78933c3b590241/releases/canarytally/DeepThan0sSnap-canarytally-v0.1.0.zip",
+      "sha256": "6d3329d105bc432ffabcfaf06388f7765f3004dcd33b722ee8650ba3e199b70c",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Compare declared canary shares and thresholds with exact aggregate rates.",
+        "Differentiate missing or extra observations from measured breaches without taking deployment action."
+      ]
+    },
+    {
+      "id": "lifecyclespan",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-05",
+      "catalogue_title": "Model identifier and lifecycle mapping",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "232aa70dac4430c0d529656b4edb041b817f21c2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/232aa70dac4430c0d529656b4edb041b817f21c2/releases/lifecyclespan/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/232aa70dac4430c0d529656b4edb041b817f21c2/releases/lifecyclespan/DeepThan0sSnap-lifecyclespan-v0.1.0.zip",
+      "sha256": "43d0e1d63aa96af0f8dcb68a3c5c016f23a6ee76d5c3e73ff83d682550b58106",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Calculate exact intervals and durations from the pinned, preserved VersionRoute fixture.",
+        "Distinguish aliases, retirements and undocumented gaps; report contiguous active snapshot handoffs."
+      ]
+    },
+    {
+      "id": "redactwitness",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-04",
+      "catalogue_title": "Model safety checks",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "b835a576895ed42436bdcb860f68ac5ea453477f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b835a576895ed42436bdcb860f68ac5ea453477f/releases/redactwitness/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b835a576895ed42436bdcb860f68ac5ea453477f/releases/redactwitness/DeepThan0sSnap-redactwitness-v0.1.0.zip",
+      "sha256": "70e57ecfeaf88725a7347c866e3e3110e7b9a5e0dd9697b181a2953f665992e9",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Bind the reviewed source to exact UTF-8 bytes and verify non-overlapping authorized redaction spans.",
+        "Hold any different output without exposing original or candidate text in the decision."
+      ]
+    },
+    {
+      "id": "ocrscore",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "9d8d8027c04ac1d974565d7112aeb881f24f9378",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9d8d8027c04ac1d974565d7112aeb881f24f9378/releases/ocrscore/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9d8d8027c04ac1d974565d7112aeb881f24f9378/releases/ocrscore/DeepThan0sSnap-ocrscore-v0.1.0.zip",
+      "sha256": "db1dc7a525131543ee69f13cbeaf3930eafbf36cb4b5d4773a6d2c6462b2f908",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Compare saved native OCR to an independent keyed reference.",
+        "Report numeric word-error components and unpaired pages without text."
+      ]
+    },
+    {
+      "id": "routereceipt",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-06-06",
+      "catalogue_title": "OpenRouter multi-provider aggregation",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "42087c36f1ac390f9ae9d80c5ba96d29414f301f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/42087c36f1ac390f9ae9d80c5ba96d29414f301f/releases/routereceipt/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/42087c36f1ac390f9ae9d80c5ba96d29414f301f/releases/routereceipt/DeepThan0sSnap-routereceipt-v0.1.0.zip",
+      "sha256": "a7db338b5c977b05cfeb60055b6e7a71dc28254ccda21a8fc64e9149e5a300f3",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Audit saved served-model and provider evidence against an exact reviewed RouteProof plan without contacting any provider."
+      ]
+    },
+    {
+      "id": "cueslice",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "fc0f80128f0606b504c88988f29d84d617393111",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/fc0f80128f0606b504c88988f29d84d617393111/releases/cueslice/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc0f80128f0606b504c88988f29d84d617393111/releases/cueslice/DeepThan0sSnap-cueslice-v0.1.0.zip",
+      "sha256": "b31fea84fed7d8ee884d245c32bea96e47c5ab371351eb85ab27c7ead1b2b7fc",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Create a playable WAV excerpt and matching clipped WebVTT from saved local speech, with an exact receipt."
+      ]
+    },
+    {
+      "id": "passagetrail",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-02",
+      "catalogue_title": "Multi-step search, page fetch and URL reading",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "dfc9c890ae668c35d701fc9094a3fe8101677908",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/dfc9c890ae668c35d701fc9094a3fe8101677908/releases/passagetrail/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dfc9c890ae668c35d701fc9094a3fe8101677908/releases/passagetrail/DeepThan0sSnap-passagetrail-v0.1.0.zip",
+      "sha256": "fba73d1ceb1e1e3ba423f90ba90c7f96a10665f7ae98c13c5b2e69fce0c31db3",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Search a saved research packet and follow one annotated local reference hop to produce exact, cited paragraphs."
+      ]
+    },
+    {
+      "id": "notebookleaf",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-02",
+      "catalogue_title": "Desktop and local-file agent workflows",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "1d6daf2dcb6a0849578923124d73a960491b63c3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1d6daf2dcb6a0849578923124d73a960491b63c3/releases/notebookleaf/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1d6daf2dcb6a0849578923124d73a960491b63c3/releases/notebookleaf/DeepThan0sSnap-notebookleaf-v0.1.0.zip",
+      "sha256": "5528e0979dc4c80a073d5e2140ab86b07ed6a6f6749f9bc9f9e6da7f3eae9f66",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Create a portable HTML reading copy of chosen notebook narrative cells without executing code or loading resources."
+      ]
+    },
+    {
+      "id": "contractcast",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-04",
+      "catalogue_title": "Structured output and function/tool calling",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "ff19c0ff19443a819399a8ddcf675a65ba08a032",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ff19c0ff19443a819399a8ddcf675a65ba08a032/releases/contractcast/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ff19c0ff19443a819399a8ddcf675a65ba08a032/releases/contractcast/DeepThan0sSnap-contractcast-v0.1.0.zip",
+      "sha256": "869f90113274ba9f79a7609cf8e746b7ee361ffbd4837609216487bf8536dd65",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Convert saved CSV into typed JSONL plus a matching schema, without partial output on invalid input."
+      ]
+    },
+    {
+      "id": "mailleaf",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "c3333001ca86bf783644e80ae628bbc873e97ec2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c3333001ca86bf783644e80ae628bbc873e97ec2/releases/mailleaf/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c3333001ca86bf783644e80ae628bbc873e97ec2/releases/mailleaf/DeepThan0sSnap-mailleaf-v0.1.0.zip",
+      "sha256": "f10d95127794084acbb795c482c863191171b444969d554682f563231fe8a01a",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Read an eligible saved EML as inert HTML without importing its attachments, remote resources or original HTML."
+      ]
+    },
+    {
+      "id": "imagenear",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-01",
+      "catalogue_title": "Web and image search",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d41dd11516cc4e2862a43ec6ed57ad78a5d60dfb",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d41dd11516cc4e2862a43ec6ed57ad78a5d60dfb/releases/imagenear/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d41dd11516cc4e2862a43ec6ed57ad78a5d60dfb/releases/imagenear/DeepThan0sSnap-imagenear-v0.1.0.zip",
+      "sha256": "c2907c7cb5ff9cae0eed1905a5a6383883416deec93bf3017e737a91a6ea10fd",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Search a local collection by picture layout, distinguishing byte-exact copies from visual candidates."
+      ]
+    },
+    {
+      "id": "threadfind",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-02-01",
+      "catalogue_title": "Consumer chat across web and mobile",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "7116ce8a7257437fa0a3f4484c6088c1ba8a0fa7",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/7116ce8a7257437fa0a3f4484c6088c1ba8a0fa7/releases/threadfind/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7116ce8a7257437fa0a3f4484c6088c1ba8a0fa7/releases/threadfind/DeepThan0sSnap-threadfind-v0.1.0.zip",
+      "sha256": "b8bfba0a299a3543ddd198af901b918c0cf0a5fbdbc8d8e5f79c7f198c5248cd",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Search saved conversations across an explicitly selected collection and return stable exchange references."
+      ]
+    },
+    {
+      "id": "contextpack",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-03",
+      "catalogue_title": "Long-context inference",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3bfe50424cfb0bbb869c21e94700936c4cfb8bc2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3bfe50424cfb0bbb869c21e94700936c4cfb8bc2/releases/contextpack/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3bfe50424cfb0bbb869c21e94700936c4cfb8bc2/releases/contextpack/DeepThan0sSnap-contextpack-v0.1.0.zip",
+      "sha256": "c53cfe0f9a58a1bd3464d4086b224efc473bf3786aec8f651d406da659a7a244",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Prepare byte-budgeted long-document context chunks with exact text, offsets and reconstruction digests."
+      ]
+    },
+    {
+      "id": "gridweave",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3cd8a13bc61ae52f94d53b8a584f737a1bfd3179",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3cd8a13bc61ae52f94d53b8a584f737a1bfd3179/releases/gridweave/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3cd8a13bc61ae52f94d53b8a584f737a1bfd3179/releases/gridweave/DeepThan0sSnap-gridweave-v0.1.0.zip",
+      "sha256": "36670a1a747f6c434f9a96ed2f61c09c23805e885a7c36965d143dfb44f07bab",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Export a selected XLSX range as standalone HTML while retaining merges, explicit header relationships and exact formula omission."
+      ]
+    },
+    {
+      "id": "silencefold",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "17694a28ef623a8a88d7b76aa1fe879908c763f3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/17694a28ef623a8a88d7b76aa1fe879908c763f3/releases/silencefold/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17694a28ef623a8a88d7b76aa1fe879908c763f3/releases/silencefold/DeepThan0sSnap-silencefold-v0.1.0.zip",
+      "sha256": "ab68325157a59075cc3f586e5a8888018f2607c1efa921993e9f96c8d4bcdbea",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Shorten sustained quiet in offline PCM audio and map retained frames back to the exact original coordinates."
+      ]
+    },
+    {
+      "id": "pixellocate",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3679c3fd56664dc717e5bc522d30058c70ba8687",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3679c3fd56664dc717e5bc522d30058c70ba8687/releases/pixellocate/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3679c3fd56664dc717e5bc522d30058c70ba8687/releases/pixellocate/DeepThan0sSnap-pixellocate-v0.1.0.zip",
+      "sha256": "b68070d77df01b2c7b1e76eac169972c66bf5e335c70ba4ca46c55675de7512e",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Map saved comparison-sheet answer boxes back to upright source pixels and export exact crops."
+      ]
+    },
+    {
+      "id": "tensordelta",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-04",
+      "catalogue_title": "Open-weight model distribution",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "1e608f546a81fcf8aa7a7158727946501cb64b8f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1e608f546a81fcf8aa7a7158727946501cb64b8f/releases/tensordelta/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1e608f546a81fcf8aa7a7158727946501cb64b8f/releases/tensordelta/DeepThan0sSnap-tensordelta-v0.1.0.zip",
+      "sha256": "dfecce86d7f134ab738e49af9931605ab15bee0ade32e6816117ee88d3fc242b",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Compare two saved SafeTensors snapshots and flag numerical or shape changes before distributing updated open weights."
+      ]
+    },
+    {
+      "id": "threadbranch",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-02-01",
+      "catalogue_title": "Consumer chat across web and mobile",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "74ae577ef07ff2446813948d4af7aca31a039579",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/74ae577ef07ff2446813948d4af7aca31a039579/releases/threadbranch/DeepThan0sSnap-threadbranch-v0.1.0.zip",
+      "sha256": "75744c7c2b03f303000e7d349103a200252d422c683e01547fc8688ea918dc7a",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Recover the exact selected conversation branch from a saved mapping and export readable text or JSON."
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "artifact_commit": "aaa38ac9d4e71435b619a9585926490387c8558e",
+      "sha256": "da6f7b37058768d42287312a46ce2a4402e6268feba173b65e4c2993efcd4a71",
+      "id": "tileblend",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/aaa38ac9d4e71435b619a9585926490387c8558e/releases/tileblend/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aaa38ac9d4e71435b619a9585926490387c8558e/releases/tileblend/TileBlend-v0.1.0.zip",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Merge supplied overlapping grayscale scanline fragments and identify uncovered pixels."
+      ]
+    },
+    {
+      "id": "pagesearch",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-01",
+      "catalogue_title": "Web and image search",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "8a15a217ee5216ab85f89e88b90c88c7db7c261a",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/8a15a217ee5216ab85f89e88b90c88c7db7c261a/releases/pagesearch/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8a15a217ee5216ab85f89e88b90c88c7db7c261a/releases/pagesearch/DeepThan0sSnap-pagesearch-v0.1.0.zip",
+      "sha256": "7ff7f498dc9518917bc083e1bd3188d51cc05565afa4c40f47407a9695fd6ff3",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Search indexed text from explicitly selected local HTML pages and return BM25-ranked excerpts."
+      ]
+    },
+    {
+      "id": "slidescript",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d00d8d225f78dfd0895d9ca0d9cac647ba59f66d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d00d8d225f78dfd0895d9ca0d9cac647ba59f66d/releases/slidescript/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d00d8d225f78dfd0895d9ca0d9cac647ba59f66d/releases/slidescript/DeepThan0sSnap-slidescript-v0.1.0.zip",
+      "sha256": "afcbdb2dda4fd59f629d6ce7ecfa43d11979f1ec118fec2a9ba75a5050de62f0",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Export a standalone rehearsal transcript from a saved PowerPoint deck, retaining declared slide order and optionally including speaker notes."
+      ]
+    },
+    {
+      "id": "docenvelope",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-02",
+      "catalogue_title": "Desktop and local-file agent workflows",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d3493f9d659dc6a1d89120a5540575d2c1ac3aac",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d3493f9d659dc6a1d89120a5540575d2c1ac3aac/releases/docenvelope/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d3493f9d659dc6a1d89120a5540575d2c1ac3aac/releases/docenvelope/DeepThan0sSnap-docenvelope-v0.1.0.zip",
+      "sha256": "1f0df42999b1ffd113f4bc3b24178777bc62e2aa39c83fb4484a24be44aca426",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Create a reproducible document handoff from explicitly listed local paths and verify their exact archived bytes."
+      ]
+    },
+    {
+      "id": "callsplice",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-04",
+      "catalogue_title": "Structured output and function/tool calling",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "b8e02dd41781434a25cc1981a952428103145ba4",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b8e02dd41781434a25cc1981a952428103145ba4/releases/callsplice/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b8e02dd41781434a25cc1981a952428103145ba4/releases/callsplice/DeepThan0sSnap-callsplice-v0.1.0.zip",
+      "sha256": "017cb5a33998086876d1e66c4b1b86b13c10b24ff479ea0bf4230c8d909b5658",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Reassemble interleaved structured tool-call arguments from a saved SSE stream and produce a nonexecuting review."
+      ]
+    },
+    {
+      "id": "voicemeter",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "2556f1de985b96f5fc673effb29364aadda211c2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2556f1de985b96f5fc673effb29364aadda211c2/releases/voicemeter/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2556f1de985b96f5fc673effb29364aadda211c2/releases/voicemeter/DeepThan0sSnap-voicemeter-v0.1.0.zip",
+      "sha256": "e3fced4a88eba6d4dfbf6814f7b1ac01d19f5b38ec29dbed734c6ce6b098e1e3",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Measure per-channel PCM input levels and exact saturation ranges before offline speech processing."
+      ]
+    },
+    {
+      "id": "bookspine",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "595aa435a54699c3577aa67edde22f19d8db4c4d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/595aa435a54699c3577aa67edde22f19d8db4c4d/releases/bookspine/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/595aa435a54699c3577aa67edde22f19d8db4c4d/releases/bookspine/DeepThan0sSnap-bookspine-v0.1.0.zip",
+      "sha256": "157548480620e35d797e0072c02c5478a026a10b56763c8286481ecefd6092f1",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Export a local EPUB as a plain-text reading copy in declared linear spine order."
+      ]
+    },
+    {
+      "id": "spanunion",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-03",
+      "catalogue_title": "Long-context inference",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "b10fa8e1a60fc93385a650826d8bff0e78245cf3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b10fa8e1a60fc93385a650826d8bff0e78245cf3/releases/spanunion/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b10fa8e1a60fc93385a650826d8bff0e78245cf3/releases/spanunion/DeepThan0sSnap-spanunion-v0.1.0.zip",
+      "sha256": "3e4adeb3f287f5fac6821438b707f5cedb0c4453d9c83eccac5751048c6b7f3a",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Consolidate overlapping UTF-8 source ranges into exact shared context and recover any requested excerpt."
+      ]
+    },
+    {
+      "id": "pixelwitness",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "ed1017f181c10395daf4051eb741f5a170f76c85",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ed1017f181c10395daf4051eb741f5a170f76c85/releases/pixelwitness/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ed1017f181c10395daf4051eb741f5a170f76c85/releases/pixelwitness/DeepThan0sSnap-pixelwitness-v0.1.0.zip",
+      "sha256": "0326c21a98ab5ea40fdcc9745c1ca667b6049a070272dcd4723a09fa355f65f7",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Check declared exact RGBA colors in local PNG regions and report observed counts and sample coordinates."
+      ]
+    },
+    {
+      "id": "frametariff",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-02",
+      "catalogue_title": "Ancillary tool and speech pricing",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "01df1ba8ac08007600332013c7322dcb9cfeafbd",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/01df1ba8ac08007600332013c7322dcb9cfeafbd/releases/frametariff/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/01df1ba8ac08007600332013c7322dcb9cfeafbd/releases/frametariff/DeepThan0sSnap-frametariff-v0.1.0.zip",
+      "sha256": "f6aa1e7e2374fd17833ad18988953de3e5dc9351062a0cf8df90018fa2f5ea02",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Compare per-clip and pooled rounding scenarios using verified local PCM audio length and a declared fictional or user-supplied tariff."
+      ]
+    },
+    {
+      "id": "messagetape",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-02",
+      "catalogue_title": "Anthropic Messages API compatibility",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "30d33b1f55b37a02f89b614001924270df1a462b",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/30d33b1f55b37a02f89b614001924270df1a462b/releases/messagetape/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/30d33b1f55b37a02f89b614001924270df1a462b/releases/messagetape/DeepThan0sSnap-messagetape-v0.1.0.zip",
+      "sha256": "a17dcda678756747cabfc2f579e102d63257f75a52f8d4e2b659b9ff7ac35a40",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Translate the supported text subset of local saved Chat Completions and Anthropic Messages requests without submitting them."
+      ]
+    },
+    {
+      "id": "notebookscrub",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-02",
+      "catalogue_title": "Desktop and local-file agent workflows",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "2fc1ad0547d680bc889abe645e8e36bd28722d3a",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2fc1ad0547d680bc889abe645e8e36bd28722d3a/releases/notebookscrub/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2fc1ad0547d680bc889abe645e8e36bd28722d3a/releases/notebookscrub/DeepThan0sSnap-notebookscrub-v0.1.0.zip",
+      "sha256": "29a064efec6e195728e546cb71241d68badcb79c3e663db74bb8f5ebc87675e1",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Create a separate local notebook review copy without generated outputs, execution counts, attachments or metadata."
+      ]
+    },
+    {
+      "id": "batchlatency",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-02",
+      "catalogue_title": "vLLM serving support",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "6c557f031e9da507624a49fb1491187ea5e57fd0",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6c557f031e9da507624a49fb1491187ea5e57fd0/releases/batchlatency/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6c557f031e9da507624a49fb1491187ea5e57fd0/releases/batchlatency/DeepThan0sSnap-batchlatency-v0.1.0.zip",
+      "sha256": "374377b8c4d58910f10b6003c89a00915258ab3628c992d8bdb755a061aaa6cd",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Compare matched saved serving benchmarks with independent first-token and inter-token p95 regression guards."
+      ]
+    },
+    {
+      "id": "symbolatlas",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-01",
+      "catalogue_title": "Reasoning, coding and agent tasks",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a7d1cb60615d4c822b4f9e7a6a574b44bdd95343",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a7d1cb60615d4c822b4f9e7a6a574b44bdd95343/releases/symbolatlas/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a7d1cb60615d4c822b4f9e7a6a574b44bdd95343/releases/symbolatlas/DeepThan0sSnap-symbolatlas-v0.1.0.zip",
+      "sha256": "b2ba0ab4d64e0ea02f19bed895fab7a8292e67a699dfbbb28ddb2d310c8f8fe3",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Index Python definitions and recover their exact source lines without importing target code."
+      ]
+    },
+    {
+      "id": "channelextract",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "db801450706652c1b95f4aba70a603f46f014048",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/db801450706652c1b95f4aba70a603f46f014048/releases/channelextract/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/db801450706652c1b95f4aba70a603f46f014048/releases/channelextract/DeepThan0sSnap-channelextract-v0.1.0.zip",
+      "sha256": "0a48b3bf5b8ade7bf33491f31de9a8de98f3c4670940535c3b9746eda5b213b2",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Copy one explicitly selected stereo WAV channel to original-rate mono for local speech preparation without mixing or resampling."
+      ]
+    },
+    {
+      "id": "weightedtileblend",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a944d79c2f0c11ee3eaaa1e4fbe6d5b73c1de120",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a944d79c2f0c11ee3eaaa1e4fbe6d5b73c1de120/releases/weightedtileblend/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a944d79c2f0c11ee3eaaa1e4fbe6d5b73c1de120/releases/weightedtileblend/DeepThan0sSnap-weightedtileblend-v0.1.0.zip",
+      "sha256": "07d2daa711a5af92e66467efcf8a2c2bd445989270b9401d6c2b7181801fcbbd",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Blend aligned grayscale fragments using supplied integer weights."
+      ]
+    },
+    {
+      "id": "tablejoin",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f3ed0280561abda0c2e36ab0fa5397161084c679",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f3ed0280561abda0c2e36ab0fa5397161084c679/releases/tablejoin/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3ed0280561abda0c2e36ab0fa5397161084c679/releases/tablejoin/DeepThan0sSnap-tablejoin-v0.1.0.zip",
+      "sha256": "ce49e8d8569fbb3c493a687316770ce233f94ba156ebf9fdc19805d03263bfec",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Join declared CSV extraction pages into one table with digest, exact repeated-header, duplicate-key and line provenance checks."
+      ]
+    },
+    {
+      "id": "cardbridge",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-03",
+      "catalogue_title": "Model discovery and machine-readable metadata",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "aa289200da86094cf2ac596b4666a31bcf2ecb47",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/aa289200da86094cf2ac596b4666a31bcf2ecb47/releases/cardbridge/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aa289200da86094cf2ac596b4666a31bcf2ecb47/releases/cardbridge/DeepThan0sSnap-cardbridge-v0.1.0.zip",
+      "sha256": "0ebf8244332e0978b5a384075c9cf019bc7f22c0300c9b51f90d0e284489637e",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Compile hash-pinned local Markdown model cards into a machine-readable discovery registry with explicit missing declarations."
+      ]
+    },
+    {
+      "id": "exportprojection",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-03",
+      "catalogue_title": "Consumer-service data collection and model-improvement use",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "25220ff47c05638fdcdb19934643c292a017898c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/25220ff47c05638fdcdb19934643c292a017898c/releases/exportprojection/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/25220ff47c05638fdcdb19934643c292a017898c/releases/exportprojection/DeepThan0sSnap-exportprojection-v0.1.0.zip",
+      "sha256": "271ee3ab41423f623a04300d994a4ed9bdac42f7e17b767e49a94ed353c2ad90",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Produce an offline minimized JSONL copy from hash-pinned source records using an explicit typed JSON Pointer allowlist."
+      ]
+    },
+    {
+      "id": "opaquepatch",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "14b55f3d6899762f35b31974eece87c66d47d930",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/14b55f3d6899762f35b31974eece87c66d47d930/releases/opaquepatch/DeepThan0sSnap-opaquepatch-v0.1.0.zip",
+      "sha256": "e6e6c70370320f878ee6c1f32e12130015a7f7c7fce429bd514540e9da4554db",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Create a verified PNG copy with explicitly selected upright regions replaced by opaque color and original metadata removed."
+      ]
+    },
+    {
+      "id": "tiledisagreement",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "68c2de37b4c2d3d61d1e5eedef92e57e6aca176c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/68c2de37b4c2d3d61d1e5eedef92e57e6aca176c/releases/tiledisagreement/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/68c2de37b4c2d3d61d1e5eedef92e57e6aca176c/releases/tiledisagreement/DeepThan0sSnap-tiledisagreement-v0.1.0.zip",
+      "sha256": "52cd2c28d97aa872ffb8d05204af6232e9e1efb62140be384131412a20a439cd",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Report per-pixel sample counts and grayscale ranges before blending."
+      ]
+    },
+    {
+      "id": "noteanchor",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "6eb80c03dff3e1a189d7f160d3a012c2191c2bb7",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip",
+      "sha256": "93a77ef13ba7a0715f8fe223e1b0805247b2fa3223d3da47ddf7613d85362f87",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Export saved DOCX paragraphs and their footnotes to standalone HTML with linked references and back-links."
+      ]
+    },
+    {
+      "id": "tilegapruns",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "5071b31dbc8141a2e2f95ce8db5c6e08d5cc081b",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/5071b31dbc8141a2e2f95ce8db5c6e08d5cc081b/releases/tilegapruns/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/5071b31dbc8141a2e2f95ce8db5c6e08d5cc081b/releases/tilegapruns/DeepThan0sSnap-tilegapruns-v0.1.0.zip",
+      "sha256": "b287273909b716e3acdd1e56ba85aa5656d2f11d80fc1cec128c19f324fb2f80",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Identify contiguous gaps in supplied tile coverage."
+      ]
+    },
+    {
+      "id": "visionharbor",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d63c286bca1221fb00129135dfe55e184c5efa13",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip",
+      "sha256": "4aa851d1270dd7ffe399d766240104edf86878b6e27af3c20927639b621673f6",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI."
+      ]
+    },
+    {
+      "id": "tileholeboxes",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "736ae9ea10b9cef8de81b4f906d926e6ee97cbad",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/736ae9ea10b9cef8de81b4f906d926e6ee97cbad/releases/tileholeboxes/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/736ae9ea10b9cef8de81b4f906d926e6ee97cbad/releases/tileholeboxes/DeepThan0sSnap-tileholeboxes-v0.1.0.zip",
+      "sha256": "c289e9371bf085ac7ea3c9a73b0c5422d91e1aa399d2a840c15cff375c595272",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Locate four-connected gaps in a rectangular image coverage map."
+      ]
+    },
+    {
+      "id": "tilesafecrop",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "261d3f8f816aca6de2249e123b07212c7d279727",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/261d3f8f816aca6de2249e123b07212c7d279727/releases/tilesafecrop/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/261d3f8f816aca6de2249e123b07212c7d279727/releases/tilesafecrop/DeepThan0sSnap-tilesafecrop-v0.1.0.zip",
+      "sha256": "c1bd36f47fb0afc2bd1e8d9ac9119518cf396b5aaad01ca0d4174501db91f4c8",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the largest rectangular image crop with complete pixel coverage."
+      ]
+    },
+    {
+      "id": "citeharbor",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-04-02",
+      "catalogue_title": "Desktop and local-file agent workflows",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4ead76d79cc38b0027bbc9a51cc61023d3fd4692",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip",
+      "sha256": "f2dc43299e6d68d2b1cdfb354be3f58b5191d07e5e876df4aa9497c447c46104",
+      "tests_passed": 27,
+      "verified_workflows": [
+        "Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer."
+      ]
+    },
+    {
+      "id": "tilerepaircrop",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "385ccb5cce6f50b6d2fe60a0831541d76ba461b0",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/385ccb5cce6f50b6d2fe60a0831541d76ba461b0/releases/tilerepaircrop/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/385ccb5cce6f50b6d2fe60a0831541d76ba461b0/releases/tilerepaircrop/DeepThan0sSnap-tilerepaircrop-v0.1.0.zip",
+      "sha256": "07de95e7c0c2f6449d9efe954eb189d482b96b6c8f8e5afad3663146166c0456",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the largest image crop within a specified budget of uncovered pixels."
+      ]
+    },
+    {
+      "id": "tileaspectcrop",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "171a4adfaf67d8775de2eb1c2ae9cbd5f8461ab2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/171a4adfaf67d8775de2eb1c2ae9cbd5f8461ab2/releases/tileaspectcrop/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/171a4adfaf67d8775de2eb1c2ae9cbd5f8461ab2/releases/tileaspectcrop/DeepThan0sSnap-tileaspectcrop-v0.1.0.zip",
+      "sha256": "1ea4e063975630bc6051263bbc6c46a2182e7650694c5c9a4ff8155536b06d9a",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Select the largest exact-aspect crop within a missing-pixel budget."
+      ]
+    },
+    {
+      "id": "voicetrack",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d845b7e2639324a5c0a09dc77de3ebc85068301f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d845b7e2639324a5c0a09dc77de3ebc85068301f/releases/voicetrack/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d845b7e2639324a5c0a09dc77de3ebc85068301f/releases/voicetrack/DeepThan0sSnap-voicetrack-v0.1.0.zip",
+      "sha256": "bdd25a46791cbaa0f707ea67099694a560871cd34043e048900fc3262d0515e5",
+      "tests_passed": 24,
+      "verified_workflows": [
+        "Synthesize a timed English cue sheet locally with exact frame placement, silent gaps and checksum-verified recovery of individual cues."
+      ]
+    },
+    {
+      "id": "tilefocuscrop",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "9cbac62060b0e6dc33e8f3322fa9d52431310e9f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9cbac62060b0e6dc33e8f3322fa9d52431310e9f/releases/tilefocuscrop/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9cbac62060b0e6dc33e8f3322fa9d52431310e9f/releases/tilefocuscrop/DeepThan0sSnap-tilefocuscrop-v0.1.0.zip",
+      "sha256": "7313d177edfd3819ff984379b8ad8fcd69928fc3df834f6ec11c7d28b80296c3",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Place a fixed-size image crop around a required subject region while minimizing missing pixels."
+      ]
+    },
+    {
+      "id": "tilestablecrop",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a7e2901159eeaa982b66d73c540dc6e5ffdb1921",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a7e2901159eeaa982b66d73c540dc6e5ffdb1921/releases/tilestablecrop/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a7e2901159eeaa982b66d73c540dc6e5ffdb1921/releases/tilestablecrop/DeepThan0sSnap-tilestablecrop-v0.1.0.zip",
+      "sha256": "4a89fcaf110489dacab7c55346eadcc8e3e2a6bf8d1af27efdc148b30d90f629",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Choose one fixed image crop that minimizes the worst missing-pixel count across aligned frames."
+      ]
+    },
+    {
+      "id": "tilepan",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3510ced8a89e599b336c270741333687e62b1cc1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3510ced8a89e599b336c270741333687e62b1cc1/releases/tilepan/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3510ced8a89e599b336c270741333687e62b1cc1/releases/tilepan/DeepThan0sSnap-tilepan-v0.1.0.zip",
+      "sha256": "88b2562258711e8f000775944e405b5e0e2cb48f3db968beebe0bd2e52b6aa14",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Choose a full-height crop path across aligned frames with a cost for horizontal motion."
+      ]
+    },
+    {
+      "id": "tiletrack",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a35ee78ea29daf79893c9500d37172f6eda89fd3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a35ee78ea29daf79893c9500d37172f6eda89fd3/releases/tiletrack/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a35ee78ea29daf79893c9500d37172f6eda89fd3/releases/tiletrack/DeepThan0sSnap-tiletrack-v0.1.0.zip",
+      "sha256": "872405a3b78e0496c2aa9ad8adf09dbffa23d46f94e30f3ff55a4363117eb006",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Track a rectangular crop in two dimensions while balancing missing pixels against motion."
+      ]
+    },
+    {
+      "id": "turnread",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "9d2e9cc121eaecf63cefb10b1e36277b2fbbba7c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9d2e9cc121eaecf63cefb10b1e36277b2fbbba7c/releases/turnread/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9d2e9cc121eaecf63cefb10b1e36277b2fbbba7c/releases/turnread/DeepThan0sSnap-turnread-v0.1.0.zip",
+      "sha256": "de6b7467fb145bad96fca9cc82b86b14716327d3eccefe82ba706f4d106febef",
+      "tests_passed": 14,
+      "verified_workflows": [
+        "Correct right-angle orientation on local printed scans, keep unreadable pages in order, and create a standalone HTML review with page-source checksums."
+      ]
+    },
+    {
+      "id": "irisdesk",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-07-01",
+      "catalogue_title": "Customer-operated open-weight inference",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "726cdd445e695037d54d41e5b0870093d5614ba8",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/726cdd445e695037d54d41e5b0870093d5614ba8/releases/irisdesk/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/726cdd445e695037d54d41e5b0870093d5614ba8/releases/irisdesk/DeepThan0sSnap-irisdesk-v0.1.0.zip",
+      "sha256": "aad4c22abd5673215fed009660b31dbcd322d903fec59ab4bb408c29182bf27a",
+      "tests_passed": 9,
+      "verified_workflows": [
+        "Train and use an offline open-weight Iris classifier, including checksum-bound CSV inference with explicit out-of-range withholding."
+      ]
+    },
+    {
+      "id": "tilespeed",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "cd1831112ba314d77e5bbd65f755d37a414218dd",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/cd1831112ba314d77e5bbd65f755d37a414218dd/releases/tilespeed/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cd1831112ba314d77e5bbd65f755d37a414218dd/releases/tilespeed/DeepThan0sSnap-tilespeed-v0.1.0.zip",
+      "sha256": "55621f1a4870960392836e0fe099ed657441d15f6daae3e67c9c18e15162c7fc",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Track a crop through aligned frames under separate horizontal and vertical speed limits."
+      ]
+    },
+    {
+      "id": "billtrace",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-08-01",
+      "catalogue_title": "Token, cache and time-of-day pricing",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d38d551b3f6c11c9b1c9b787859dbc5fbc71842c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d38d551b3f6c11c9b1c9b787859dbc5fbc71842c/releases/billtrace/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d38d551b3f6c11c9b1c9b787859dbc5fbc71842c/releases/billtrace/DeepThan0sSnap-billtrace-v0.1.0.zip",
+      "sha256": "2718675a2f82b1d2568cca5852283324609e1952ac2deb9c1cd3e38196acca08",
+      "tests_passed": 8,
+      "verified_workflows": [
+        "Reconcile saved USD invoice lines against metered token events and published-rate inputs, rounding once per line and tracing discrepancies."
+      ]
+    },
+    {
+      "id": "tilepeak",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "ac4818dbc705392e268f16770215e900187a4395",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ac4818dbc705392e268f16770215e900187a4395/releases/tilepeak/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ac4818dbc705392e268f16770215e900187a4395/releases/tilepeak/DeepThan0sSnap-tilepeak-v0.1.0.zip",
+      "sha256": "ff2469b38d79f24870e55d84a3bb67e98ddc3838026b22a1f6deb64455c29ea2",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize the worst single-frame crop defect under horizontal and vertical movement limits."
+      ]
+    },
+    {
+      "id": "captionrun",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "7f10c50969b662b028487341167ef9498a774cce",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/7f10c50969b662b028487341167ef9498a774cce/releases/captionrun/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7f10c50969b662b028487341167ef9498a774cce/releases/captionrun/DeepThan0sSnap-captionrun-v0.1.0.zip",
+      "sha256": "e5789dad3c9bbbb367c2f138ad492ebfb6f1a83d76d47bde4c6cdc6eab174619",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Transcribe a local English PCM WAV into WebVTT captions, timestamped transcript and a checksum-bound review ZIP."
+      ]
+    },
+    {
+      "id": "cellline",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d0e89fe8d107b1b4559c9aba5901fdc42684fa3f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d0e89fe8d107b1b4559c9aba5901fdc42684fa3f/releases/cellline/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d0e89fe8d107b1b4559c9aba5901fdc42684fa3f/releases/cellline/DeepThan0sSnap-cellline-v0.1.0.zip",
+      "sha256": "bb783164f4445b1492dbb7dbfe3af168ca86c39aa913d98032d97da10c31f637",
+      "tests_passed": 5,
+      "verified_workflows": [
+        "Trace local workbook formula references across worksheets, expand bounded ranges, and flag cycles and unresolved outside references without calculating formulas."
+      ]
+    },
+    {
+      "id": "tileguard",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f90b39e11eb3016f7975191b6edc18dda1babd1a",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f90b39e11eb3016f7975191b6edc18dda1babd1a/releases/tileguard/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f90b39e11eb3016f7975191b6edc18dda1babd1a/releases/tileguard/DeepThan0sSnap-tileguard-v0.1.0.zip",
+      "sha256": "b4b973e3d3ab357a7107f54abad2dff8c80570e2951a7b358aae19a608a33b93",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize total crop holes while enforcing a hard per-frame defect ceiling and movement bounds."
+      ]
+    },
+    {
+      "id": "toolreceipt",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-03-02",
+      "catalogue_title": "Anthropic Messages API compatibility",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip",
+      "sha256": "2e3db82982a31a218589fff4a55c06ee61422751e5785615b5a04e16f92019bd",
+      "tests_passed": 7,
+      "verified_workflows": [
+        "Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads."
+      ]
+    },
+    {
+      "id": "tileradius",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "35724e1c1a8f929180e9987379ca0c161e50a519",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/35724e1c1a8f929180e9987379ca0c161e50a519/releases/tileradius/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/35724e1c1a8f929180e9987379ca0c161e50a519/releases/tileradius/DeepThan0sSnap-tileradius-v0.1.0.zip",
+      "sha256": "c3db86af04df2c151c47beef1b292bba8eff5d6096deb06e1a22c1ff3fb5e7e5",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the smallest motion allowance that keeps every crop below a supplied defect ceiling or at it."
+      ]
+    },
+    {
+      "id": "tileallowance",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f8c596397218f84caadd25e449e8b068a7e57781",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8c596397218f84caadd25e449e8b068a7e57781/releases/tileallowance/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8c596397218f84caadd25e449e8b068a7e57781/releases/tileallowance/DeepThan0sSnap-tileallowance-v0.1.0.zip",
+      "sha256": "173cca381d0380ae0b4bbe625bad7254606cd2a3977459cc66b089725bef207c",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find minimum crop motion under both a per-frame hole limit and a total hole budget."
+      ]
+    },
+    {
+      "id": "tilefrontier",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e4b1cf7ea50ab3f8d0f67fcabe7304e624c5a32d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e4b1cf7ea50ab3f8d0f67fcabe7304e624c5a32d/releases/tilefrontier/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e4b1cf7ea50ab3f8d0f67fcabe7304e624c5a32d/releases/tilefrontier/DeepThan0sSnap-tilefrontier-v0.1.0.zip",
+      "sha256": "cfe03a7b9f828f839546867de8191fc5f205a7accfe5320c9266f5ebf6fc5b32",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "List every motion allowance that improves total crop coverage, with a path for each choice."
+      ]
+    },
+    {
+      "id": "tileanchor",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "aaff872f02a2f5e56eee4afc53daccc2b97bd407",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/aaff872f02a2f5e56eee4afc53daccc2b97bd407/releases/tileanchor/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aaff872f02a2f5e56eee4afc53daccc2b97bd407/releases/tileanchor/DeepThan0sSnap-tileanchor-v0.1.0.zip",
+      "sha256": "fdfb2878d0dca64e5d7c32e088bd28b7b5ae2b4fa104a570fbc2fe515782e753",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Keep a chosen pixel inside each crop while minimizing motion and missing coverage."
+      ]
+    },
+    {
+      "id": "tilebox",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a71d73074f0c6165fc77a7356a4211a50ae4a2c7",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a71d73074f0c6165fc77a7356a4211a50ae4a2c7/releases/tilebox/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a71d73074f0c6165fc77a7356a4211a50ae4a2c7/releases/tilebox/DeepThan0sSnap-tilebox-v0.1.0.zip",
+      "sha256": "7f001eeb6c32150cb2ad75fc54593633f8e6b493a9310572a92aeef4366fbfd2",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Preserve whole annotated rectangles across a crop sequence while minimizing motion and missing coverage."
+      ]
+    },
+    {
+      "id": "tileexclusion",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "9f5f7422dea0530f3663972b15b4d2681fd6f1ea",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9f5f7422dea0530f3663972b15b4d2681fd6f1ea/releases/tileexclusion/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9f5f7422dea0530f3663972b15b4d2681fd6f1ea/releases/tileexclusion/DeepThan0sSnap-tileexclusion-v0.1.0.zip",
+      "sha256": "2f9754d1b1c6c864f0c4d700cce197c691d6b3d43ebc3c31be64938322975105",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find low-motion crop paths that avoid annotated rectangular regions in each frame."
+      ]
+    },
+    {
+      "id": "tilezones",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "c657d82991afa3ebe9f5373bf86a2f36dca36de9",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c657d82991afa3ebe9f5373bf86a2f36dca36de9/releases/tilezones/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c657d82991afa3ebe9f5373bf86a2f36dca36de9/releases/tilezones/DeepThan0sSnap-tilezones-v0.1.0.zip",
+      "sha256": "eee2ef6916e9bda2837ec16ad16705fc40031f2b4ef3e25b27baef61fa0dd20d",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Avoid any number of overlapping exclusion rectangles while planning stable crop paths."
+      ]
+    },
+    {
+      "id": "tilecompose",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4e9a857c657717fcf7e581314601fcca81ac3757",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4e9a857c657717fcf7e581314601fcca81ac3757/releases/tilecompose/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4e9a857c657717fcf7e581314601fcca81ac3757/releases/tilecompose/DeepThan0sSnap-tilecompose-v0.1.0.zip",
+      "sha256": "ae99140ce9721aa8feedec9a1b960cefd7e09ed0d62d3fc17da9d4e91f397895",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Keep required regions fully visible while avoiding excluded regions along a crop path."
+      ]
+    },
+    {
+      "id": "tilestride",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "2c89fed557dcae7410d1513f6b855d2e956dcbed",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2c89fed557dcae7410d1513f6b855d2e956dcbed/releases/tilestride/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2c89fed557dcae7410d1513f6b855d2e956dcbed/releases/tilestride/DeepThan0sSnap-tilestride-v0.1.0.zip",
+      "sha256": "62dda469c2f88daa7414366f537be796c407258199eb87816dd8994528b7aedb",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find stable crop paths with grid-aligned origins, required content and excluded regions."
+      ]
+    },
+    {
+      "id": "tilephase",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "bef123d9a8fcf89614a2fac4a796bf9638d1da73",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/bef123d9a8fcf89614a2fac4a796bf9638d1da73/releases/tilephase/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bef123d9a8fcf89614a2fac4a796bf9638d1da73/releases/tilephase/DeepThan0sSnap-tilephase-v0.1.0.zip",
+      "sha256": "692465a22a1b5c96ebe02128abf090732ce8e217831db9d88b00f6e11636e19e",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find stable crops on shifted pixel grids while enforcing inclusion and exclusion zones."
+      ]
+    },
+    {
+      "id": "tileoffsets",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e7f7295338e46858bc3e83b51ac842e9ba434bf1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e7f7295338e46858bc3e83b51ac842e9ba434bf1/releases/tileoffsets/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e7f7295338e46858bc3e83b51ac842e9ba434bf1/releases/tileoffsets/DeepThan0sSnap-tileoffsets-v0.1.0.zip",
+      "sha256": "60ffc01c523858f959a520619775aa069c30e15128f7ef321bf6bff8b516872c",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Plan stable image crops when the sampling grid shifts from frame to frame."
+      ]
+    },
+    {
+      "id": "tilelattice",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "17d9ee277f00871fb1b365772dc7e117c06e503e",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/17d9ee277f00871fb1b365772dc7e117c06e503e/releases/tilelattice/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/17d9ee277f00871fb1b365772dc7e117c06e503e/releases/tilelattice/DeepThan0sSnap-tilelattice-v0.1.0.zip",
+      "sha256": "37ddd3b98cd396c981ca113cf4c21ba893bd0c0c76f1570eeae87e57ddaf4ae2",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Plan stable crops across frames with different horizontal and vertical grid spacings and offsets."
+      ]
+    },
+    {
+      "id": "tilebudgets",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "72a65bbca13ad923d03d52e24e84141c57f01ab8",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/72a65bbca13ad923d03d52e24e84141c57f01ab8/releases/tilebudgets/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/72a65bbca13ad923d03d52e24e84141c57f01ab8/releases/tilebudgets/DeepThan0sSnap-tilebudgets-v0.1.0.zip",
+      "sha256": "72bd67eb3efab0bab205a8b64c437c87f2f2595f5c8f44fe649ace054b49db3a",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Plan crop paths with frame-specific missing-pixel ceilings and moving sampling grids."
+      ]
+    },
+    {
+      "id": "tiletempo",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "800b807b1578afbcd6523971ce5c9131e20396aa",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/800b807b1578afbcd6523971ce5c9131e20396aa/releases/tiletempo/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/800b807b1578afbcd6523971ce5c9131e20396aa/releases/tiletempo/DeepThan0sSnap-tiletempo-v0.1.0.zip",
+      "sha256": "0dae20fb3dd1a71fcbb485ae01d75dfd2f7214a9e3c1b36b831b7012377ae4b2",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find minimum-speed crop paths for irregularly timed frames with moving grids and hole ceilings."
+      ]
+    },
+    {
+      "id": "tileaxis",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "61f0af4a08b15804d1f331be5f4862c3460685f2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/61f0af4a08b15804d1f331be5f4862c3460685f2/releases/tileaxis/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/61f0af4a08b15804d1f331be5f4862c3460685f2/releases/tileaxis/DeepThan0sSnap-tileaxis-v0.1.0.zip",
+      "sha256": "e5cb464f1a20daac7d03944922f799f9005dea108f17d1a46b7451020e672c0d",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Choose timed crop paths with independently scaled horizontal and vertical speed limits."
+      ]
+    },
+    {
+      "id": "tilecuts",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d276e11b8676a70639b96ca1d498a7a5c7c4476f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d276e11b8676a70639b96ca1d498a7a5c7c4476f/releases/tilecuts/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d276e11b8676a70639b96ca1d498a7a5c7c4476f/releases/tilecuts/DeepThan0sSnap-tilecuts-v0.1.0.zip",
+      "sha256": "dd5807de3a4d9662857d0fb992f4a17995c3a9fcb55e6196ff69e1a2812d8076",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Optimize timed crop paths across shot boundaries without charging camera motion across cuts."
+      ]
+    },
+    {
+      "id": "tilehold",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f7379677ce102cdcee4735875f7ae9a99f9231bd",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f7379677ce102cdcee4735875f7ae9a99f9231bd/releases/tilehold/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f7379677ce102cdcee4735875f7ae9a99f9231bd/releases/tilehold/DeepThan0sSnap-tilehold-v0.1.0.zip",
+      "sha256": "05baf8ad5e2e33652bf0cce21a128a62a9734fb4fa7becc80658fd50c9788dba",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Freeze crop coordinates across selected frame transitions while optimizing motion elsewhere."
+      ]
+    },
+    {
+      "id": "tileslew",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3909b9e3dadf9f0ea47da89c872a22f577cbc3cb",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3909b9e3dadf9f0ea47da89c872a22f577cbc3cb/releases/tileslew/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3909b9e3dadf9f0ea47da89c872a22f577cbc3cb/releases/tileslew/DeepThan0sSnap-tileslew-v0.1.0.zip",
+      "sha256": "1147fe57318d744158a3c25900cdf95a503706305f4341a3543cf348d4e687a1",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Limit horizontal and vertical crop displacement separately at every transition, including scene cuts."
+      ]
+    },
+    {
+      "id": "tilepriority",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "14e280cd329de72cc5dd09dc30f5687cbed8e68e",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/14e280cd329de72cc5dd09dc30f5687cbed8e68e/releases/tilepriority/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/14e280cd329de72cc5dd09dc30f5687cbed8e68e/releases/tilepriority/DeepThan0sSnap-tilepriority-v0.1.0.zip",
+      "sha256": "324da8c18de539c820bcf66fd7e1cbc8ec481588087c079cca2630860f32ecbe",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Prioritize key frames when selecting crop paths while keeping physical hole limits per frame."
+      ]
+    },
+    {
+      "id": "tilesalience",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "ba22374fa2d670d50dc2e902168c4171682b5b80",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ba22374fa2d670d50dc2e902168c4171682b5b80/releases/tilesalience/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ba22374fa2d670d50dc2e902168c4171682b5b80/releases/tilesalience/DeepThan0sSnap-tilesalience-v0.1.0.zip",
+      "sha256": "8cc2a334fa01c7416cc29f8d4d69b20e654fb5165a216b5b054228eada1bd0b3",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Balance missing pixels against excluded visual importance when planning a moving image crop."
+      ]
+    },
+    {
+      "id": "tilemotion",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e342c5aee49ebbb86125ad23a3fbdb8c62a5598d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e342c5aee49ebbb86125ad23a3fbdb8c62a5598d/releases/tilemotion/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e342c5aee49ebbb86125ad23a3fbdb8c62a5598d/releases/tilemotion/DeepThan0sSnap-tilemotion-v0.1.0.zip",
+      "sha256": "4720c9871f705521afac6867e155e06225ff290248b3294939e0b47cfd1d19cd",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Plan moving crops with separate horizontal and vertical travel penalties and hard movement limits."
+      ]
+    },
+    {
+      "id": "tileguide",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d25a2664298464c60a6aceccf3aaa0db3d584343",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d25a2664298464c60a6aceccf3aaa0db3d584343/releases/tileguide/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d25a2664298464c60a6aceccf3aaa0db3d584343/releases/tileguide/DeepThan0sSnap-tileguide-v0.1.0.zip",
+      "sha256": "71918c0552d0c0b6f2da9e8c163f61ed8ccfca37f97558108ebe2545144727b7",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Steer moving image crops with soft keyframes while preserving hard crop and speed constraints."
+      ]
+    },
+    {
+      "id": "tilelatitude",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4bcde8a689d295cfb8738e1164a13ea9e96b8673",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4bcde8a689d295cfb8738e1164a13ea9e96b8673/releases/tilelatitude/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4bcde8a689d295cfb8738e1164a13ea9e96b8673/releases/tilelatitude/DeepThan0sSnap-tilelatitude-v0.1.0.zip",
+      "sha256": "6dbb673c3bb920184e8265a438bd3b4114143316288d7043d5327513c2fc9df9",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Allow rectangular keyframe tolerances in moving crops to reduce unnecessary repositioning."
+      ]
+    },
+    {
+      "id": "tilefence",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d5e4d6e67ff9fe4a8dc0a140f925a929ce91cbc7",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d5e4d6e67ff9fe4a8dc0a140f925a929ce91cbc7/releases/tilefence/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d5e4d6e67ff9fe4a8dc0a140f925a929ce91cbc7/releases/tilefence/DeepThan0sSnap-tilefence-v0.1.0.zip",
+      "sha256": "568c93d9b67cb2efba5059f65ea37a604048c878f1b48cf8190fc21e99fec18b",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Restrict moving crop origins to hard frame-specific rectangles alongside soft guide preferences."
+      ]
+    },
+    {
+      "id": "tileislands",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f11323269f28c0fff8e0139d3c74ad6cab448695",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f11323269f28c0fff8e0139d3c74ad6cab448695/releases/tileislands/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f11323269f28c0fff8e0139d3c74ad6cab448695/releases/tileislands/DeepThan0sSnap-tileislands-v0.1.0.zip",
+      "sha256": "16197c61f0576a493b7e378f8e4b8a43ecc709bc4df3771c2f5b33d57207a16f",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Plan moving crops across disconnected allowed origin regions with exact motion limits."
+      ]
+    },
+    {
+      "id": "tilecorridor",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f2416a389e65a14124af79d2c974067e7b8163af",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f2416a389e65a14124af79d2c974067e7b8163af/releases/tilecorridor/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f2416a389e65a14124af79d2c974067e7b8163af/releases/tilecorridor/DeepThan0sSnap-tilecorridor-v0.1.0.zip",
+      "sha256": "9572048102943aa5c0cb556d5d4764b51859b0a40eec089519836971adc5a31e",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Constrain moving crop origins to slanted strips using exact integer coordinates."
+      ]
+    },
+    {
+      "id": "tileslack",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "b945a67bc6a181d91ec397c0981cf1a0f5ff6fac",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b945a67bc6a181d91ec397c0981cf1a0f5ff6fac/releases/tileslack/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b945a67bc6a181d91ec397c0981cf1a0f5ff6fac/releases/tileslack/DeepThan0sSnap-tileslack-v0.1.0.zip",
+      "sha256": "39ea0c23badf26c53bb2b5d3bd8fa26120b80da4b504556e3859ed95e5d99447",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the least widening of crop corridors that meets both speed and loss limits."
+      ]
+    },
+    {
+      "id": "tilepace",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "032cac4550cde391f3a4162cfaa5490f71d597ab",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/032cac4550cde391f3a4162cfaa5490f71d597ab/releases/tilepace/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/032cac4550cde391f3a4162cfaa5490f71d597ab/releases/tilepace/DeepThan0sSnap-tilepace-v0.1.0.zip",
+      "sha256": "f7d07a8c0bf55a8d4acda6f58ffe9525b877d99f3fd9042685e15404dbc674b7",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize crop movement speed before corridor expansion while respecting a loss limit."
+      ]
+    },
+    {
+      "id": "tilepacecost",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "c73fbf983a070cfcf8efc46e71e6693e739e5f3b",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c73fbf983a070cfcf8efc46e71e6693e739e5f3b/releases/tilepacecost/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c73fbf983a070cfcf8efc46e71e6693e739e5f3b/releases/tilepacecost/DeepThan0sSnap-tilepacecost-v0.1.0.zip",
+      "sha256": "436e75126f7cca3df226c68d490bd7103eb660cedcc268dff074c549761aecc0",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Choose a crop path by jointly pricing speed and corridor expansion."
+      ]
+    },
+    {
+      "id": "tilelossprice",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "2fa6407b7520197b5a5f28de24e31c38d40c14e5",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2fa6407b7520197b5a5f28de24e31c38d40c14e5/releases/tilelossprice/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2fa6407b7520197b5a5f28de24e31c38d40c14e5/releases/tilelossprice/DeepThan0sSnap-tilelossprice-v0.1.0.zip",
+      "sha256": "93d4c4da9ec9e766816ace50dfc7925a3cc3fc29f4a856260a824b3cdd85e716",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Price crop loss alongside movement speed and guide corridor widening."
+      ]
+    },
+    {
+      "id": "tilechargelimit",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "032d0eb7974814c145cfb0ad89d55f15428dc30d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/032d0eb7974814c145cfb0ad89d55f15428dc30d/releases/tilechargelimit/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/032d0eb7974814c145cfb0ad89d55f15428dc30d/releases/tilechargelimit/DeepThan0sSnap-tilechargelimit-v0.1.0.zip",
+      "sha256": "006f576b4adfe41db0288370fd3d7613ae4627c9e37171acb19bfd58f965a0b9",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the best affordable crop path by visiting only corridor admission thresholds."
+      ]
+    },
+    {
+      "id": "tilewidthladder",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "6be6fbe7b0f9db0c206b2ca4ef3610e3711e63e8",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6be6fbe7b0f9db0c206b2ca4ef3610e3711e63e8/releases/tilewidthladder/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6be6fbe7b0f9db0c206b2ca4ef3610e3711e63e8/releases/tilewidthladder/DeepThan0sSnap-tilewidthladder-v0.1.0.zip",
+      "sha256": "e57d8d45a8b8f508c73fda12ca87ca910e530dbf46e4f37e8ed50484d0203a4e",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Choose an affordable crop path when each successive widening unit costs more."
+      ]
+    },
+    {
+      "id": "tilequalityfirst",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e74599bed589073455a6676a4095e0531e28ece8",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e74599bed589073455a6676a4095e0531e28ece8/releases/tilequalityfirst/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e74599bed589073455a6676a4095e0531e28ece8/releases/tilequalityfirst/DeepThan0sSnap-tilequalityfirst-v0.1.0.zip",
+      "sha256": "3e8241e7294f69f7716858064b3fb692990900780e0f4ce302738b4032824704",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize crop loss within a fixed charge budget before breaking ties by cost and motion."
+      ]
+    },
+    {
+      "id": "tilemotionprice",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "dcf53f86af5ff0ea16d0dd9d74f92087d41e6b67",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/dcf53f86af5ff0ea16d0dd9d74f92087d41e6b67/releases/tilemotionprice/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/dcf53f86af5ff0ea16d0dd9d74f92087d41e6b67/releases/tilemotionprice/DeepThan0sSnap-tilemotionprice-v0.1.0.zip",
+      "sha256": "5cbfb7782a99a9a8847b58cd8096981fa093bd1c179e246cf33ca370c79a3d9a",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Balance crop loss against linear and quadratic penalties for peak motion under an independent charge ceiling."
+      ]
+    },
+    {
+      "id": "tilechargecurve",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "369cbc3ab295137e6920b2dc19419ff544dc1342",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/369cbc3ab295137e6920b2dc19419ff544dc1342/releases/tilechargecurve/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/369cbc3ab295137e6920b2dc19419ff544dc1342/releases/tilechargecurve/DeepThan0sSnap-tilechargecurve-v0.1.0.zip",
+      "sha256": "10d06a99f96c1db133fee2b51601cf1f9371fa08abdff73ed800e3289943712e",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Identify the charge thresholds where the preferred crop path or motion penalty changes."
+      ]
+    },
+    {
+      "id": "tilechargemass",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "c7808ffe3341b6f9ef498ec5f0a03919e121e066",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c7808ffe3341b6f9ef498ec5f0a03919e121e066/releases/tilechargemass/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c7808ffe3341b6f9ef498ec5f0a03919e121e066/releases/tilechargemass/DeepThan0sSnap-tilechargemass-v0.1.0.zip",
+      "sha256": "3d3f66eee2d8b09b1878eea80a8f54a20fa4ae288d9de90f1ed49b939ba85d9e",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Measure the distribution of chosen crop speeds across weighted charge ranges."
+      ]
+    },
+    {
+      "id": "tilechargequantiles",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "9ce001ec2b032e2f3092bf755293bd01e79a60f2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9ce001ec2b032e2f3092bf755293bd01e79a60f2/releases/tilechargequantiles/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9ce001ec2b032e2f3092bf755293bd01e79a60f2/releases/tilechargequantiles/DeepThan0sSnap-tilechargequantiles-v0.1.0.zip",
+      "sha256": "114cb62324a94b9cde2767a45ab28573c1d01c4890e66a0c5d73160e3c2059fb",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Compute exact selected peak pace quantiles both across all weighted outcomes and among feasible plans."
+      ]
+    },
+    {
+      "id": "tilechargetailmean",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "edeafc8c5c9a8d00b5e9783589c462f7153c3546",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/edeafc8c5c9a8d00b5e9783589c462f7153c3546/releases/tilechargetailmean/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/edeafc8c5c9a8d00b5e9783589c462f7153c3546/releases/tilechargetailmean/DeepThan0sSnap-tilechargetailmean-v0.1.0.zip",
+      "sha256": "ec7c359bbccfea82e10ec7aece27eb06512edd613dd955908f6be7e0051f2ade",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Compute exact upper-tail means of selected peak pace over weighted scenarios, including partial boundary weights."
+      ]
+    },
+    {
+      "id": "tilechargeoverrun",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "02da3cd6af34449ad1686b4c0664e40f87657e27",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/02da3cd6af34449ad1686b4c0664e40f87657e27/releases/tilechargeoverrun/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/02da3cd6af34449ad1686b4c0664e40f87657e27/releases/tilechargeoverrun/DeepThan0sSnap-tilechargeoverrun-v0.1.0.zip",
+      "sha256": "fd159f2648213e56c8b86a675af8fefd691bca4806698c623824c27f36c29eb9",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Measure threshold failures and weighted excess for selected peak pace, separating infeasible scenarios."
+      ]
+    },
+    {
+      "id": "tilechargelimitfit",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "0a207d78ca81d865d1774c79e6f37d2cb4584bfc",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0a207d78ca81d865d1774c79e6f37d2cb4584bfc/releases/tilechargelimitfit/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0a207d78ca81d865d1774c79e6f37d2cb4584bfc/releases/tilechargelimitfit/DeepThan0sSnap-tilechargelimitfit-v0.1.0.zip",
+      "sha256": "041820c61c9d74aed4007f069877f8987eaa072f31aa0faad271fa5b2d43235a",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the lowest limit on selected peak pace meeting both a failure-weight budget and a finite excess budget."
+      ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargeshift",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "44800012c89da51041482840f5191329ceb65838",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/44800012c89da51041482840f5191329ceb65838/releases/tilechargeshift/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/44800012c89da51041482840f5191329ceb65838/releases/tilechargeshift/DeepThan0sSnap-tilechargeshift-v0.1.0.zip",
+      "sha256": "1ea799352159eef57fe32d9cb8d3b7a579d226518f1f605d282db3ea1eccddbc",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Stress-test selected peak pace limits by redistributing bounded weight among observed feasible outcomes."
+      ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargeexcessmargin",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "6946609d51477127c91b17fe54094c4d69b112c6",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6946609d51477127c91b17fe54094c4d69b112c6/releases/tilechargeexcessmargin/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6946609d51477127c91b17fe54094c4d69b112c6/releases/tilechargeexcessmargin/DeepThan0sSnap-tilechargeexcessmargin-v0.1.0.zip",
+      "sha256": "2c9f9806bed2aed6ffe7657810e1e5015347705d61e4f830829717284dba67d1",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Calculate the minimum scenario weight transfer that pushes weighted excess above budget for selected peak pace."
+      ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargereliefplan",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a8bc27baecad44002ee1510404376daf5126894f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a8bc27baecad44002ee1510404376daf5126894f/releases/tilechargereliefplan/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8bc27baecad44002ee1510404376daf5126894f/releases/tilechargereliefplan/DeepThan0sSnap-tilechargereliefplan-v0.1.0.zip",
+      "sha256": "143f8070e2b52e9cc1c25e08cd7620beada2c5e8526f916b182fee56e775d4a1",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the smallest redistribution meeting both failure and excess budgets for selected peak pace."
+      ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargecappedrelief",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "af57a3d009d659968a44e6610b6b3096bfa7e1df",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/af57a3d009d659968a44e6610b6b3096bfa7e1df/releases/tilechargecappedrelief/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/af57a3d009d659968a44e6610b6b3096bfa7e1df/releases/tilechargecappedrelief/DeepThan0sSnap-tilechargecappedrelief-v0.1.0.zip",
+      "sha256": "a3c0cfb536694d25da08addebf2c8c26d593bb54e46cbd62afe40153795068b4",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize scenario weight transfers under destination caps and two budgets for selected peak pace."
+      ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargeroomfloor",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d0b62e30d53b674a9defb9b616cf46d6f28cadd1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d0b62e30d53b674a9defb9b616cf46d6f28cadd1/releases/tilechargeroomfloor/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d0b62e30d53b674a9defb9b616cf46d6f28cadd1/releases/tilechargeroomfloor/DeepThan0sSnap-tilechargeroomfloor-v0.1.0.zip",
+      "sha256": "5181a37235c009638e9bce6662e0bdcddfe0022a8a69d251ed89bfdc924f87b0",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find minimum receiving capacity per outcome for selected crop speed under joint failure, excess and transfer limits."
+      ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargeroomplan",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "12c68b25d0697109e8ac59eb4a6c81f52d43b60e",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/12c68b25d0697109e8ac59eb4a6c81f52d43b60e/releases/tilechargeroomplan/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/12c68b25d0697109e8ac59eb4a6c81f52d43b60e/releases/tilechargeroomplan/DeepThan0sSnap-tilechargeroomplan-v0.1.0.zip",
+      "sha256": "9c7ec6e8b2af1033bf7af6b21f641f29a5c1aa62d9f1354e0981f543abb31930",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize receiving capacity then weight moved for selected crop speeds under failure and excess limits."
+      ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargebudgetgap",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3f41a52b131eae0d19f0876c429e477c4f7aa8b5",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3f41a52b131eae0d19f0876c429e477c4f7aa8b5/releases/tilechargebudgetgap/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3f41a52b131eae0d19f0876c429e477c4f7aa8b5/releases/tilechargebudgetgap/DeepThan0sSnap-tilechargebudgetgap-v0.1.0.zip",
+      "sha256": "6b5331766a89fa206cdd20a01b9e8b7da399ff6d5f33ef22303c5bb812898984",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Measure the smallest simultaneous failure and excess budget increases for selected crop speeds under fixed transfer and receiving limits."
+      ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargegapshares",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d1cfddc94be8e7a0b250e4f12aa5a4b98b0d2562",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d1cfddc94be8e7a0b250e4f12aa5a4b98b0d2562/releases/tilechargegapshares/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d1cfddc94be8e7a0b250e4f12aa5a4b98b0d2562/releases/tilechargegapshares/DeepThan0sSnap-tilechargegapshares-v0.1.0.zip",
+      "sha256": "bce623c4b52abc7b76887a8cb18e5b3e132be723870600c4e666cd4e26f7d359",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Separate transfer and receiving constraints in failure and excess shortfalls for selected crop speeds."
+      ]
+    }
+  ]
+}
