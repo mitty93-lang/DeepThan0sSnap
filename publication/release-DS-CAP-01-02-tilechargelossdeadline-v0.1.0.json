@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossdeadline",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "ad8cd3784e5480dc3a095cb39a8ba8aeebf45858",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ad8cd3784e5480dc3a095cb39a8ba8aeebf45858/releases/tilechargelossdeadline/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ad8cd3784e5480dc3a095cb39a8ba8aeebf45858/releases/tilechargelossdeadline/DeepThan0sSnap-tilechargelossdeadline-v0.1.0.zip",
+  "sha256": "49c1082e3310b435ce6918a1d5932a88704e5bac4df29d077bccd931df31ea76",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find the earliest round meeting an exact reliability target after a fixed number of missed capacity increments for selected crop speeds."
+  ],
+  "archive_bytes": 111372
+}

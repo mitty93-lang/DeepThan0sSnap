@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossTolerance v0.1.0.** Find the maximum number of missed increments compatible with an exact success probability target for selected crop speeds. [Quick start](releases/tilechargelosstolerance/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/829a344be246b59780d79507c9c8a5d61e8682de/releases/tilechargelosstolerance/DeepThan0sSnap-tilechargelosstolerance-v0.1.0.zip).
+- **Latest release: TileChargeLossDeadline v0.1.0.** Find the earliest round meeting an exact reliability target after a fixed number of missed capacity increments for selected crop speeds. [Quick start](releases/tilechargelossdeadline/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ad8cd3784e5480dc3a095cb39a8ba8aeebf45858/releases/tilechargelossdeadline/DeepThan0sSnap-tilechargelossdeadline-v0.1.0.zip).
+
+- **Previous release: TileChargeLossTolerance v0.1.0.** Find the maximum number of missed increments compatible with an exact success probability target for selected crop speeds. [Quick start](releases/tilechargelosstolerance/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/829a344be246b59780d79507c9c8a5d61e8682de/releases/tilechargelosstolerance/DeepThan0sSnap-tilechargelosstolerance-v0.1.0.zip).
 
 - **Previous release: TileChargeLossShare v0.1.0.** Count exact successful subsets under uniformly misplaced capacity increments for selected crop speeds. [Quick start](releases/tilechargelossshare/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bf9b4e0c0088c4f48832c7e982180134dcbea3bf/releases/tilechargelossshare/DeepThan0sSnap-tilechargelossshare-v0.1.0.zip).
 
@@ -134,7 +136,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.200.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.201.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -174,7 +176,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.200.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.201.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -827,3 +829,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossShare v0.1.0**. Count exact successful subsets under uniformly misplaced capacity increments for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/bf9b4e0c0088c4f48832c7e982180134dcbea3bf/releases/tilechargelossshare/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bf9b4e0c0088c4f48832c7e982180134dcbea3bf/releases/tilechargelossshare/DeepThan0sSnap-tilechargelossshare-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossshare-v0.1.0.json).
 
 - **TileChargeLossTolerance v0.1.0**. Find the maximum number of missed increments compatible with an exact success probability target for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/829a344be246b59780d79507c9c8a5d61e8682de/releases/tilechargelosstolerance/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/829a344be246b59780d79507c9c8a5d61e8682de/releases/tilechargelosstolerance/DeepThan0sSnap-tilechargelosstolerance-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosstolerance-v0.1.0.json).
+
+- **TileChargeLossDeadline v0.1.0**. Find the earliest round meeting an exact reliability target after a fixed number of missed capacity increments for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/ad8cd3784e5480dc3a095cb39a8ba8aeebf45858/releases/tilechargelossdeadline/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ad8cd3784e5480dc3a095cb39a8ba8aeebf45858/releases/tilechargelossdeadline/DeepThan0sSnap-tilechargelossdeadline-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossdeadline-v0.1.0.json).
