@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargeroomplan",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "12c68b25d0697109e8ac59eb4a6c81f52d43b60e",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/12c68b25d0697109e8ac59eb4a6c81f52d43b60e/releases/tilechargeroomplan/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/12c68b25d0697109e8ac59eb4a6c81f52d43b60e/releases/tilechargeroomplan/DeepThan0sSnap-tilechargeroomplan-v0.1.0.zip",
+  "sha256": "9c7ec6e8b2af1033bf7af6b21f641f29a5c1aa62d9f1354e0981f543abb31930",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Minimize receiving capacity then weight moved for selected crop speeds under failure and excess limits."
+  ],
+  "archive_bytes": 79609
+}
