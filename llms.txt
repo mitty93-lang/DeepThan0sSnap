@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.203.json)
+- [Coverage record](publication/coverage-v0.1.204.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -415,3 +415,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossTopUp v0.1.0**. Size the smallest transfer-only or receiving-only capacity increase needed to meet an exact probability target for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/39178722a2c4e9ce8cfd6eefa6767f51704dcb99/releases/tilechargelosstopup/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/39178722a2c4e9ce8cfd6eefa6767f51704dcb99/releases/tilechargelosstopup/DeepThan0sSnap-tilechargelosstopup-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosstopup-v0.1.0.json).
 
 - **TileChargeLossJoint v0.1.0**. Size the smallest paired transfer and receiving increase needed to meet an exact probability target for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3714596fd29db170961136df8dc6953c9c5c115c/releases/tilechargelossjoint/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3714596fd29db170961136df8dc6953c9c5c115c/releases/tilechargelossjoint/DeepThan0sSnap-tilechargelossjoint-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossjoint-v0.1.0.json).
+
+- **TileChargeLossSplit v0.1.0**. Minimize total transfer and receiving increments under a fixed unit budget and exact success target for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/87427ed0112e0075064f6fa9f3a27eb02ab6d4de/releases/tilechargelosssplit/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/87427ed0112e0075064f6fa9f3a27eb02ab6d4de/releases/tilechargelosssplit/DeepThan0sSnap-tilechargelosssplit-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosssplit-v0.1.0.json).

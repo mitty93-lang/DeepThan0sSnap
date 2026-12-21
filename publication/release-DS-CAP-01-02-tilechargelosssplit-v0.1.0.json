@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelosssplit",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "87427ed0112e0075064f6fa9f3a27eb02ab6d4de",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/87427ed0112e0075064f6fa9f3a27eb02ab6d4de/releases/tilechargelosssplit/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/87427ed0112e0075064f6fa9f3a27eb02ab6d4de/releases/tilechargelosssplit/DeepThan0sSnap-tilechargelosssplit-v0.1.0.zip",
+  "sha256": "043331ad8ba892d632cc0622fe8b29a578213151a32a63f855e2815b37b5b2ed",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Minimize total transfer and receiving increments under a fixed unit budget and exact success target for selected crop speeds."
+  ],
+  "archive_bytes": 122653
+}
