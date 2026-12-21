@@ -3033,6 +3033,22 @@
       "verified_workflows": [
         "Minimize total transfer and receiving increments under a fixed unit budget and exact success target for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelosstariff",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "fbc1629989507bba57c3a4b530eb083f78f29002",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/fbc1629989507bba57c3a4b530eb083f78f29002/releases/tilechargelosstariff/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fbc1629989507bba57c3a4b530eb083f78f29002/releases/tilechargelosstariff/DeepThan0sSnap-tilechargelosstariff-v0.1.0.zip",
+      "sha256": "3d5faed23e15e8b75a5e8c4a6685e1a9cff13b9a91c9fc5a5bd6d6bf0e88ce32",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize weighted transfer and receiving costs under a spending cap and exact success target for selected crop speeds."
+      ]
     }
   ]
 }
