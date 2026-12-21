@@ -2985,6 +2985,22 @@
       "verified_workflows": [
         "Find the earliest round meeting an exact reliability target after a fixed number of missed capacity increments for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelosstopup",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "39178722a2c4e9ce8cfd6eefa6767f51704dcb99",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/39178722a2c4e9ce8cfd6eefa6767f51704dcb99/releases/tilechargelosstopup/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/39178722a2c4e9ce8cfd6eefa6767f51704dcb99/releases/tilechargelosstopup/DeepThan0sSnap-tilechargelosstopup-v0.1.0.zip",
+      "sha256": "ca9a0b1c7e27a7c962c68f9cc47b083e6db755efc7b7c6c5ee6fa7cfe9bae240",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Size the smallest transfer-only or receiving-only capacity increase needed to meet an exact probability target for selected crop speeds."
+      ]
     }
   ]
 }

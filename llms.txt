@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.201.json)
+- [Coverage record](publication/coverage-v0.1.202.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -411,3 +411,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossTolerance v0.1.0**. Find the maximum number of missed increments compatible with an exact success probability target for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/829a344be246b59780d79507c9c8a5d61e8682de/releases/tilechargelosstolerance/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/829a344be246b59780d79507c9c8a5d61e8682de/releases/tilechargelosstolerance/DeepThan0sSnap-tilechargelosstolerance-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosstolerance-v0.1.0.json).
 
 - **TileChargeLossDeadline v0.1.0**. Find the earliest round meeting an exact reliability target after a fixed number of missed capacity increments for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/ad8cd3784e5480dc3a095cb39a8ba8aeebf45858/releases/tilechargelossdeadline/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ad8cd3784e5480dc3a095cb39a8ba8aeebf45858/releases/tilechargelossdeadline/DeepThan0sSnap-tilechargelossdeadline-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossdeadline-v0.1.0.json).
+
+- **TileChargeLossTopUp v0.1.0**. Size the smallest transfer-only or receiving-only capacity increase needed to meet an exact probability target for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/39178722a2c4e9ce8cfd6eefa6767f51704dcb99/releases/tilechargelosstopup/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/39178722a2c4e9ce8cfd6eefa6767f51704dcb99/releases/tilechargelosstopup/DeepThan0sSnap-tilechargelosstopup-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosstopup-v0.1.0.json).
