@@ -3001,6 +3001,22 @@
       "verified_workflows": [
         "Size the smallest transfer-only or receiving-only capacity increase needed to meet an exact probability target for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossjoint",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3714596fd29db170961136df8dc6953c9c5c115c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3714596fd29db170961136df8dc6953c9c5c115c/releases/tilechargelossjoint/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3714596fd29db170961136df8dc6953c9c5c115c/releases/tilechargelossjoint/DeepThan0sSnap-tilechargelossjoint-v0.1.0.zip",
+      "sha256": "5d7d06ff449fe711ffa2dce504e20d05ec9170acd909a41afa1b30cbc593edf1",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Size the smallest paired transfer and receiving increase needed to meet an exact probability target for selected crop speeds."
+      ]
     }
   ]
 }
