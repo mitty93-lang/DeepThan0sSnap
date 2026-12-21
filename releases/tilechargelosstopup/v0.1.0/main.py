@@ -1,0 +1,1310 @@
+# SPDX-License-Identifier: LicenseRef-NULLIFY-Attribution-1.0
+import json
+import sys
+
+
+def solve(data):
+    if type(data) is not dict or 'charge_loss_topup' not in data:
+        return deadline_request(data)
+    base=dict(data)
+    qs=base.pop('charge_loss_topup')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_deadline')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'charge_mass' not in base
+            or any('charge_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=11 or any(type(v) is not int or v<0 for v in q)
+                or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[topup(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def topup(rows,weight,missing,q):
+    n,b,p,d=q[7:]
+    def counts(axis,extra):
+        spec=q[:9]
+        spec[axis]+=extra
+        return loss_share(n,b,loss_window(rows,weight,missing,spec))
+    def meets(pair):
+        return pair[0]*d>=pair[1]*p
+    base=counts(3,0)
+    if meets(base):
+        return [base,[0,None,base],[0,None,base]]
+    def minimum(axis):
+        low,high=0,max(0,weight-q[axis])
+        failed=base
+        passed=counts(axis,high)
+        if not meets(passed):
+            return [None,passed,None]
+        while high-low>1:
+            mid=(low+high)//2
+            pair=counts(axis,mid)
+            if meets(pair):
+                high,passed=mid,pair
+            else:
+                low,failed=mid,pair
+        return [high,failed,passed]
+    return [base,minimum(3),minimum(4)]
+
+
+def deadline_request(data):
+    if type(data) is not dict or 'charge_loss_deadline' not in data:
+        return tolerance_request(data)
+    base=dict(data)
+    qs=base.pop('charge_loss_deadline')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'charge_mass' not in base
+            or any('charge_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=11 or any(type(v) is not int or v<0 for v in q)
+                or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[deadline(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def deadline(rows,weight,missing,q):
+    cap,b,p,d=q[-4:]
+    low,high=(b+1)//2-1,cap+1
+    failed=passed=None
+    while high-low>1:
+        n=(low+high)//2
+        pair=loss_share(n,b,loss_window(rows,weight,missing,q[:7]+[n,b]))
+        if pair[0]*d>=pair[1]*p:
+            high,passed=n,pair
+        else:
+            low,failed=n,pair
+    return [high if passed is not None else None,failed,passed]
+
+
+def tolerance_request(data):
+    if type(data) is not dict or 'charge_loss_tolerance' not in data:
+        return share_request(data)
+    base=dict(data)
+    qs=base.pop('charge_loss_tolerance')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'charge_mass' not in base
+            or any('charge_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=10 or any(type(v) is not int or v<0 for v in q)
+                or q[7]>2048 or not 0<q[8]<=q[9]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[tolerance(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def tolerance(rows,weight,missing,q):
+    n,p,d=q[-3:]
+    lo,hi=-1,2*n+1
+    passed=failed=None
+    while hi-lo>1:
+        b=(lo+hi)//2
+        interval=loss_window(rows,weight,missing,q[:8]+[b])
+        pair=loss_share(n,b,interval)
+        if pair[0]*d>=pair[1]*p:
+            lo,passed=b,pair
+        else:
+            hi,failed=b,pair
+    return [lo,passed,failed]
+
+
+def share_request(data):
+    if type(data) is not dict or 'charge_loss_share' not in data:
+        return window_request(data)
+    request=dict(data)
+    qs=request.pop('charge_loss_share')
+    if 'charge_loss_window' in request or type(qs) is not list or len(qs)>256:
+        raise ValueError()
+    for q in qs:
+        if type(q) is not list or len(q)!=9 or type(q[7]) is not int or q[7]>2048:
+            raise ValueError()
+    request['charge_loss_window']=qs
+    total,groups=window_request(request)
+    return [total,[[bad,[loss_share(*q[-2:],w) for q,w in zip(qs,windows)]] for bad,windows in groups]]
+
+
+def loss_share(n,b,window):
+    from math import comb
+    denominator=comb(2*n,b)
+    if window is None:
+        return [0,denominator]
+    lo,hi=window
+    term=comb(n,lo)*comb(n,b-lo)
+    count=term
+    for x in range(lo,hi):
+        term=term*(n-x)*(b-x)//((x+1)*(n-b+x+1))
+        count+=term
+    return [count,denominator]
+
+
+def window_request(data):
+    if type(data) is not dict or 'charge_loss_window' not in data:
+        return loss_request(data)
+    base=dict(data)
+    queries=base.pop('charge_loss_window')
+    if (type(queries) is not list or not queries or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=9 or any(type(x) is not int or x<0 for x in q) or q[8]>2*q[7]:
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[loss_window(rows,total-missing,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def loss_window(rows,weight,missing,q):
+    t,f,e,k,r,dk,dr,n,b=q
+    left,right=max(0,b-n),min(n,b)
+    def cost(x):
+        u,v=budget_gap(rows,weight,missing,[t,f,e,k+(n-x)*dk,r+(n-b+x)*dr])[2:]
+        return u+v
+    lo,hi=left,right
+    while lo<hi:
+        mid=(lo+hi)//2
+        if cost(mid)<=cost(mid+1):
+            hi=mid
+        else:
+            lo=mid+1
+    if cost(lo):
+        return None
+    first=lo
+    hi=right
+    while lo<hi:
+        mid=(lo+hi+1)//2
+        if cost(mid):
+            hi=mid-1
+        else:
+            lo=mid
+    return [first,lo]
+
+
+def loss_request(data):
+    if type(data) is not dict or 'charge_loss_budget' not in data:
+        return resilient_request(data)
+    base=dict(data)
+    queries=base.pop('charge_loss_budget')
+    if (type(queries) is not list or not queries or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=8 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[loss_budget(rows,total-missing,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def loss_budget(rows,weight,missing,q):
+    t,f,e,k,r,dk,dr,n=q
+    def failure(b):
+        a=min(n,b)
+        for x,y in ((a,b-a),(b-a,a)):
+            u,v=budget_gap(rows,weight,missing,[t,f,e,k+(n-x)*dk,r+(n-y)*dr])[2:]
+            if u or v:
+                return [x,y,u,v]
+        return None
+    if failure(0):
+        return None
+    if not failure(2*n):
+        return [2*n,None]
+    lo,hi=0,2*n
+    while hi-lo>1:
+        mid=(hi+lo)//2
+        if failure(mid):
+            hi=mid
+        else:
+            lo=mid
+    return [lo,failure(hi)]
+
+
+def resilient_request(data):
+    if type(data) is not dict or 'charge_resilient' not in data:
+        return rounds_request(data)
+    base=dict(data)
+    queries=base.pop('charge_resilient')
+    if (type(queries) is not list or not queries or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=8 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[resilient(rows,total-missing,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def resilient(rows,weight,missing,q):
+    t,f,e,k,r,dk,dr,b=q
+    def worst(n):
+        a=min(b,n)
+        c=min(n,b-a)
+        def gaps(x,y):
+            return budget_gap(rows,weight,missing,[t,f,e,k+(n-x)*dk,r+(n-y)*dr])[2:]
+        return list(map(max,gaps(a,c),gaps(c,a)))
+    if not any(worst(0)):
+        return [0,None]
+    lo,hi=1,weight+b
+    if any(worst(hi)):
+        return None
+    while lo<hi:
+        mid=(lo+hi)//2
+        if any(worst(mid)):
+            lo=mid+1
+        else:
+            hi=mid
+    return [lo,worst(lo-1)]
+
+
+def rounds_request(data):
+    if type(data) is not dict or 'charge_rounds' not in data:
+        return shares_request(data)
+    base=dict(data)
+    queries=base.pop('charge_rounds')
+    if (type(queries) is not list or not queries or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=7 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[upgrade_rounds(rows,total-missing,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def upgrade_rounds(rows,weight,missing,q):
+    limit,f,e,k,r,dk,dr=q
+    def gaps(n):
+        return budget_gap(rows,weight,missing,[limit,f,e,k+n*dk,r+n*dr])[2:]
+    lo,hi=0,weight
+    if any(gaps(hi)):
+        return None
+    while lo<hi:
+        mid=(lo+hi)//2
+        if any(gaps(mid)):
+            lo=mid+1
+        else:
+            hi=mid
+    return [lo,k+lo*dk,r+lo*dr,gaps(lo-1) if lo else None]
+
+
+def shares_request(data):
+    if type(data) is not dict or 'charge_shares' not in data:
+        return gap_request(data)
+    base=dict(data)
+    queries=base.pop('charge_shares')
+    if (type(queries) is not list or not queries or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=5 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[gap_shares(rows,total-missing,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def gap_shares(rows,weight,missing,q):
+    limit,f,e,k,r=q
+    def gaps(moves,space):
+        return budget_gap(rows,weight,missing,[limit,f,e,moves,space])[2:]
+    base=gaps(k,r)
+    move=gaps(weight,r)
+    receive=gaps(k,weight)
+    free=gaps(weight,weight)
+    return [[a,b,c,d,a-b+c-d,a-c+b-d] for a,b,c,d in zip(base,move,receive,free)]
+
+
+def gap_request(data):
+    if type(data) is not dict or 'charge_gap' not in data:
+        return plan_request(data)
+    base=dict(data)
+    queries=base.pop('charge_gap')
+    if (type(queries) is not list or not queries or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=5 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[budget_gap(rows,total-missing,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def budget_gap(rows,remaining,missing,q):
+    limit,allowed,cap,movable,room=q
+    slots=excess=0
+    last=limit
+    failed=missing
+    for value,w in rows:
+        if value>limit:
+            tail=max(0,remaining-min(slots,movable))
+            if last==limit:
+                failed+=tail
+            excess+=(value-last)*tail
+            last=value
+        remaining-=w
+        slots+=room
+    return [failed,excess,max(0,failed-allowed),max(0,excess-cap)]
+
+
+def plan_request(data):
+    if type(data) is not dict or 'charge_plan' not in data:
+        return room_request(data)
+    base=dict(data)
+    queries=base.pop('charge_plan')
+    if (type(queries) is not list or not queries or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=4 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[room_plan(rows,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def room_plan(rows,missing,query):
+    floor=room_minimum(rows,missing,query)
+    if floor is None:
+        return None
+    room=floor[0]
+    limit,allowed,cap,budget=query
+    failed=missing+sum(w for x,w in rows if x>limit)
+    excess=sum(w*max(0,x-limit) for x,w in rows)
+    i,j=0,len(rows)-1
+    supply=rows[j][1] if rows else 0
+    space=room
+    moved=0
+    moves=[]
+    while failed>allowed or excess>cap:
+        if i>=j or not space or moved>=budget:
+            raise ArithmeticError('capacity certificate disagreement')
+        low,high=rows[i][0],rows[j][0]
+        gain=high-max(low,limit)
+        if gain<=0 or (failed>allowed and low>limit):
+            raise ArithmeticError('unreachable budget')
+        take=min(supply,space,budget-moved,max(failed-allowed,(excess-cap+gain-1)//gain))
+        moves.append([high,low,take])
+        if low<=limit:failed-=take
+        excess-=gain*take
+        moved+=take
+        supply-=take
+        space-=take
+        if supply==0:
+            j-=1
+            supply=rows[j][1]
+        if space==0:
+            i+=1
+            space=room
+    return [room,moved,failed,excess,moves]
+
+
+
+
+def room_minimum(rows,missing,query):
+    def valid(x):
+        return type(x) is int and x>=0
+    if not (type(rows) is list and valid(missing) and type(query) is list and len(query)==4 and all(map(valid,query))):
+        raise ValueError
+    prev=-1
+    total=0
+    for row in rows:
+        if not (type(row) is list and len(row)==2 and all(map(valid,row)) and row[0]>prev and row[1]>0):
+            raise ValueError
+        prev=row[0]
+        total+=row[1]
+    if total+missing==0:
+        raise ValueError
+    limit,allowed,cap,k=query
+    d=0
+    tail=total
+    for x,w in rows:
+        if x>limit:break
+        d+=1
+        tail-=w
+    need=max(0,missing+tail-allowed)
+    if need>min(k,tail) or (need and not d):
+        return None
+    room=(need+d-1)//d if d else 0
+    def segments():
+        last=limit
+        remaining=tail
+        for j in range(d,len(rows)):
+            x,w=rows[j]
+            yield x-last,remaining,j
+            remaining-=w
+            last=x
+    base=sum(width*max(0,t-k) for width,t,j in segments())
+    if base>cap:return None
+    numerator=base-cap
+    denominator=0
+    for width,t,j in segments():
+        numerator+=width*min(t,k)
+        denominator+=width*j
+        if numerator>0:
+            if not denominator:return None
+            room=max(room,(numerator+denominator-1)//denominator)
+    return [room,missing+max(0,tail-min(k,d*room)),
+            sum(width*max(0,t-min(k,j*room)) for width,t,j in segments())]
+
+
+def room_request(data):
+    if type(data) is not dict or 'charge_room' not in data:
+        return capped_request(data)
+    base=dict(data)
+    queries=base.pop('charge_room')
+    if (type(queries) is not list or not queries or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=4 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        def floor(limit,allowed,cap,movable):
+            weight=total-missing
+            def evaluate(room):
+                remaining=weight
+                slots=loss=0
+                prev=limit
+                failure=None
+                for value,w in rows:
+                    if value>limit:
+                        tail=max(0,remaining-min(movable,slots))
+                        if failure is None:
+                            failure=missing+tail
+                        loss+=(value-prev)*tail
+                        prev=value
+                    remaining-=w
+                    slots+=room
+                if failure is None:
+                    failure=missing
+                if failure<=allowed and loss<=cap:
+                    return [room,failure,loss]
+                return None
+            lo,hi=0,min(weight,movable)
+            if evaluate(hi) is None:
+                return None
+            while lo<hi:
+                mid=(lo+hi)//2
+                if evaluate(mid) is None:
+                    lo=mid+1
+                else:
+                    hi=mid
+            return evaluate(lo)
+        results.append([missing,[floor(*q) for q in queries]])
+    return [total,results]
+
+
+def capped_request(data):
+    if type(data) is not dict or 'charge_capped' not in data:
+        return repair_request(data)
+    base=dict(data)
+    queries=base.pop('charge_capped')
+    if (type(queries) is not list or not queries or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair'))):
+        raise ValueError()
+    for args in queries:
+        if type(args) is not list or len(args)!=4 or any(type(t) is not int or t<0 for t in args):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        def plan(limit,allowed,cap,room):
+            failed=missing+sum(w for v,w in rows if v>limit)
+            loss=sum(max(0,v-limit)*w for v,w in rows)
+            moves=[]
+            moved=left=0
+            right=len(rows)-1
+            available=rows[right][1] if rows else 0
+            space=room
+            while failed>allowed or loss>cap:
+                if not room or left>=right:
+                    return None
+                low=rows[left][0]
+                high=rows[right][0]
+                saving=high-max(low,limit)
+                if saving<=0 or (failed>allowed and low>limit):
+                    return None
+                need=max(failed-allowed,(loss-cap+saving-1)//saving)
+                take=min(available,space,need)
+                moves.append([high,low,take])
+                moved+=take
+                if low<=limit:
+                    failed-=take
+                loss-=take*saving
+                available-=take
+                space-=take
+                if not available:
+                    right-=1
+                    available=rows[right][1]
+                if not space:
+                    left+=1
+                    space=room
+            return [moved,failed,loss,moves]
+        results.append([missing,[plan(*args) for args in queries]])
+    return [total,results]
+
+
+def repair_request(data):
+    if type(data) is not dict or 'charge_repair' not in data:
+        return margin_request(data)
+    base=dict(data)
+    queries=base.pop('charge_repair')
+    if (type(queries) is not list or not queries or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin'))):
+        raise ValueError()
+    for args in queries:
+        if type(args) is not list or len(args)!=3 or any(type(t) is not int or t<0 for t in args):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        def plan(limit,allowed,cap):
+            failed=missing+sum(w for v,w in rows if v>limit)
+            loss=sum(max(0,v-limit)*w for v,w in rows)
+            low=rows[0][0] if rows else 0
+            if missing>allowed or (low>limit and total>allowed):
+                return None
+            moves=[]
+            moved=0
+            for value,weight in reversed(rows):
+                if failed<=allowed and loss<=cap:
+                    break
+                saving=value-max(low,limit)
+                if saving<=0:
+                    break
+                take=min(weight,max(failed-allowed,(loss-cap+saving-1)//saving))
+                if low<=limit:
+                    failed-=take
+                loss-=take*saving
+                moved+=take
+                moves.append([value,low,take])
+            if failed>allowed or loss>cap:
+                return None
+            return [moved,failed,loss,moves]
+        results.append([missing,[plan(*args) for args in queries]])
+    return [total,results]
+
+
+def margin_request(data):
+    if type(data) is not dict or 'charge_margin' not in data:
+        return shift_request(data)
+    base=dict(data)
+    queries=base.pop('charge_margin')
+    if (type(queries) is not list or not queries or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail','fit','shift'))):
+        raise ValueError()
+    for pair in queries:
+        if type(pair) is not list or len(pair)!=2 or any(type(t) is not int or t<0 for t in pair):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        def margin(limit,cap):
+            loss=sum(max(0,v-limit)*w for v,w in rows)
+            if loss>cap:
+                return [0,None,loss]
+            peak=max(0,rows[-1][0]-limit) if rows else 0
+            moved=0
+            for v,w in rows:
+                gain=peak-max(0,v-limit)
+                if gain<=0:
+                    break
+                if loss+w*gain>cap:
+                    steps=(cap-loss)//gain+1
+                    after=loss+steps*gain
+                    return [moved+steps,after-gain,after]
+                moved+=w
+                loss+=w*gain
+            return [None,loss,None]
+        results.append([missing,[margin(*pair) for pair in queries]])
+    return [total,results]
+
+
+def shift_request(data):
+    if type(data) is not dict or 'charge_shift' not in data:
+        return fit_request(data)
+    base=dict(data)
+    queries=base.pop('charge_shift')
+    if (type(queries) is not list or not queries or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail','fit'))):
+        raise ValueError()
+    for pair in queries:
+        if type(pair) is not list or len(pair)!=2 or any(type(t) is not int or t<0 for t in pair):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        answers=[]
+        for limit,budget in queries:
+            highest=rows[-1][0] if rows else 0
+            failed=missing
+            excess=0
+            remaining=budget
+            for value,weight in rows:
+                move=min(weight,remaining) if value<highest else 0
+                remaining-=move
+                if value>limit:
+                    failed+=weight-move
+                    excess+=(weight-move)*(value-limit)
+                if highest>limit:
+                    failed+=move
+                    excess+=move*(highest-limit)
+            answers.append([failed,excess,budget-remaining])
+        results.append([missing,answers])
+    return [total,results]
+
+
+def fit_request(data):
+    if type(data) is not dict or 'charge_fit' not in data:
+        return overrun(data)
+    base=dict(data)
+    budgets=base.pop('charge_fit')
+    if (type(budgets) is not list or not budgets or 'charge_mass' not in base
+            or any('charge_'+k in base for k in ('overrun','quantiles','tail'))):
+        raise ValueError()
+    for pair in budgets:
+        if type(pair) is not list or len(pair)!=2 or any(type(t) is not int or t<0 for t in pair):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        knots=[0]+[v for v,w in rows if v>0]
+        mass=[0]*len(knots)
+        excess=[0]*len(knots)
+        for j in range(len(knots)-2,-1,-1):
+            mass[j]=mass[j+1]+rows[j-len(knots)+1][1]
+            excess[j]=excess[j+1]+(knots[j+1]-knots[j])*mass[j]
+        def fit(count,loss):
+            if count<missing:
+                return None
+            lo,hi=-1,len(knots)-1
+            while hi-lo>1:
+                mid=(lo+hi)//2
+                if missing+mass[mid]<=count and excess[mid]<=loss:
+                    hi=mid
+                else:
+                    lo=mid
+            if lo<0 or missing+mass[lo]>count:
+                return knots[hi]
+            return knots[lo]+(excess[lo]-loss+mass[lo]-1)//mass[lo]
+        results.append([missing,[fit(*pair) for pair in budgets]])
+    return [total,results]
+
+
+def overrun(data):
+    if type(data) is not dict or 'charge_overrun' not in data:
+        return tail_mean(data)
+    from bisect import bisect_right
+    base=dict(data)
+    limits=base.pop('charge_overrun')
+    if (type(limits) is not list or not limits or any(type(t) is not int or t<0 for t in limits)
+            or 'charge_mass' not in base or 'charge_quantiles' in base or 'charge_tail' in base):
+        raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        values=[v for v,w in rows]
+        mass=[0]*(len(rows)+1)
+        cost=[0]*(len(rows)+1)
+        for j in range(len(rows)-1,-1,-1):
+            v,w=rows[j]
+            mass[j]=mass[j+1]+w
+            cost[j]=cost[j+1]+v*w
+        answers=[]
+        for t in limits:
+            j=bisect_right(values,t)
+            answers.append([missing+mass[j],mass[j],cost[j]-t*mass[j]])
+        results.append([missing,answers])
+    return [total,results]
+
+
+def tail_mean(data):
+    if type(data) is not dict or 'charge_tail' not in data:
+        return quantiles(data)
+    from math import gcd
+    base=dict(data)
+    levels=base.pop('charge_tail')
+    if type(levels) is not list or not levels or 'charge_mass' not in base or 'charge_quantiles' in base:
+        raise ValueError()
+    for pair in levels:
+        if (type(pair) is not list or len(pair)!=2 or any(type(v) is not int for v in pair)
+                or not 0<pair[0]<=pair[1]):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        observed=total-missing
+        def mean(p,q):
+            if not observed:
+                return None
+            needed=remaining=observed*p
+            cost=0
+            for value,w in reversed(rows):
+                take=min(remaining,w*q)
+                cost+=take*value
+                remaining-=take
+                if not remaining:
+                    break
+            factor=gcd(cost,needed)
+            return [cost//factor,needed//factor]
+        pairs=[]
+        for p,q in levels:
+            result=mean(p,q)
+            pairs.append([None if missing else result,result])
+        results.append([missing,pairs])
+    return [total,results]
+
+
+def quantiles(data):
+    if type(data) is not dict or 'charge_quantiles' not in data:
+        return distribution(data)
+    from bisect import bisect_left
+    base=dict(data)
+    levels=base.pop('charge_quantiles')
+    if type(levels) is not list or not levels or 'charge_mass' not in base:
+        raise ValueError()
+    for pair in levels:
+        if (type(pair) is not list or len(pair)!=2 or any(type(v) is not int for v in pair)
+                or not 0<pair[0]<=pair[1]):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        cumulative=[]
+        observed=0
+        for value,w in rows:
+            observed+=w
+            cumulative.append(observed)
+        def quantile(n,p,q):
+            if not n:
+                return None
+            rank=(n*p+q-1)//q
+            pos=bisect_left(cumulative,rank)
+            return rows[pos][0] if pos<len(rows) else None
+        results.append([missing,[[quantile(total,p,q),quantile(observed,p,q)] for p,q in levels]])
+    return [total,results]
+
+
+def distribution(data):
+    if type(data) is not dict or 'charge_mass' not in data:
+        return partition(data)
+    from bisect import bisect_right
+    base=dict(data)
+    bands=base.pop('charge_mass')
+    top=base.get('charge_limit')
+    if base.get('charge_curve') is not True or type(top) is not int or type(bands) is not list or not bands:
+        raise ValueError()
+    changes={}
+    for band in bands:
+        if (type(band) is not list or len(band)!=3 or any(type(v) is not int for v in band)
+                or not 0<=band[0]<=band[1]<=top or band[2]<1):
+            raise ValueError()
+        lo,hi,w=band
+        changes[lo]=changes.get(lo,0)+w
+        changes[hi+1]=changes.get(hi+1,0)-w
+    ticks=sorted(changes)
+    prefix=[]
+    weight=total=last=0
+    for tick in ticks:
+        total+=(tick-last)*weight
+        weight+=changes[tick]
+        prefix.append((total,weight))
+        last=tick
+    def before(x):
+        j=bisect_right(ticks,x)-1
+        if j<0:
+            return 0
+        area,height=prefix[j]
+        return area+(x-ticks[j])*height
+    rows=partition(base)
+    hist=[{} for _ in range(1)]
+    missing=[0]*len(hist)
+    for lo,hi,plan in rows:
+        mass=before(hi+1)-before(lo)
+        if not mass:
+            continue
+        for j,item in enumerate([plan]):
+            if item is None:
+                missing[j]+=mass
+            else:
+                value=item[1]
+                hist[j][value]=hist[j].get(value,0)+mass
+    return [total,[[bad,[[v,h[v]] for v in sorted(h)]] for bad,h in zip(missing,hist)]]
+
+
+def partition(data):
+    if type(data) is not dict or 'charge_curve' not in data:
+        return point(data)
+    base=dict(data)
+    if base.pop('charge_curve') is not True or 'motion_price' not in base or 'quality_first' not in base:
+        raise ValueError()
+    high=base.get('charge_limit')
+    if type(high) is not int or high<0:
+        raise ValueError()
+    def at(value):
+        return point(dict(base, charge_limit=value))
+    left=at(0)
+    pending=[(0,high,left,at(high) if high else left)]
+    result=[]
+    while pending:
+        lo,hi,a,b=pending.pop()
+        if a==b:
+            if result and result[-1][2]==a:
+                result[-1][1]=hi
+            else:
+                result.append([lo,hi,a])
+        else:
+            mid=(lo+hi)//2
+            pending.append((mid+1,hi,b if mid+1==hi else at(mid+1),b))
+            pending.append((lo,mid,a,a if mid==lo else at(mid)))
+    return result
+
+
+def point(data):
+    if type(data) is not dict or 'loss_price' not in data:
+        return priced(data)
+    fee=data['loss_price']
+    if type(fee) is not int or fee<1 or 'pace_cost' not in data:
+        raise ValueError()
+    base={k:v for k,v in data.items() if k!='loss_price'}
+    ceiling=base.pop('charge_limit',-1)
+    if 'charge_limit' in data and (type(ceiling) is not int or ceiling<0 or 'crop' not in base):
+        raise ValueError()
+    step=base.pop('width_step',0)
+    if type(step) is not int or step<0 or ('width_step' in data and 'charge_limit' not in data):
+        raise ValueError()
+    motion_price=base.pop('motion_price',[0,0])
+    if type(motion_price) is not list or len(motion_price)!=2 or any(type(v) is not int or v<0 for v in motion_price):
+        raise ValueError()
+    if motion_price!=[0,0] and 'quality_first' not in base:
+        raise ValueError()
+    quality='quality_first' in base
+    if quality and (base.pop('quality_first') is not True or ceiling<0):
+        raise ValueError()
+    initial=priced(base)
+    if initial is None:
+        return None
+    maximum,speed,loss=base['slack']
+    a,b=base['pace_cost']
+    source={k:v for k,v in base.items() if k not in ('pace_cost','pace_limit','slack')}
+    best=None
+    levels={0}
+    if 'crop' in source:
+        for frame,strip in zip(source['crop'][3],source['corridors']):
+            if strip is None:
+                continue
+            u,v,low,high=strip
+            for y,line in enumerate(frame):
+                for x in range(len(line)):
+                    point=u*x+v*y
+                    needed=max(0,low-point,point-high)
+                    if needed<=maximum:
+                        levels.add(needed)
+    result=None
+    for width in sorted(levels) if 'crop' in source else range(maximum+1):
+        if best is not None and width*b+step*width*(width-1)//2>(ceiling if quality else best[0]):
+            break
+        strips=[None if r is None else [r[0],r[1],r[2]-width,r[3]+width] for r in source['corridors']]
+        for row in frontier(dict(source,corridors=strips)):
+            rate,cost,path=row
+            if rate<=min(speed,base['pace_limit']) and cost<=loss:
+                key=(a*rate+b*width+fee*cost+step*width*(width-1)//2,rate,width,cost)
+                charge=key[0]
+                if quality:
+                    if charge>ceiling:
+                        continue
+                    key=(cost+motion_price[0]*rate+motion_price[1]*rate*rate,cost,charge,rate,width)
+                if best is None or key<best:
+                    best=key
+                    result=[charge,rate,[width,row]]
+        if all(r is None for r in strips):
+            break
+    return result if result is not None and (ceiling<0 or result[0]<=ceiling) else None
+
+
+def priced(data):
+    if type(data) is not dict or 'pace_cost' not in data:
+        return cheapest_speed(data)
+    prices=data['pace_cost']
+    if type(prices) is not list or len(prices)!=2 or any(type(v) is not int or v<1 for v in prices):
+        raise ValueError()
+    base={k:v for k,v in data.items() if k!='pace_cost'}
+    if 'pace_limit' not in base:
+        raise ValueError()
+    start=cheapest_speed(base)
+    if start is None:
+        return None
+    width,limit,loss=base['slack']
+    rest={k:v for k,v in base.items() if k!='pace_limit'}
+    best=None
+    for speed in range(start[0],min(limit,base['pace_limit'])+1):
+        if best is not None and prices[0]*speed>=best[0]:
+            break
+        row=previous(dict(rest,slack=[width,speed,loss]))
+        if row is None:
+            continue
+        cost=speed*prices[0]+row[0]*prices[1]
+        if best is None or cost<best[0]:
+            best=[cost,speed,row]
+    return best
+
+
+def cheapest_speed(data):
+    if type(data) is not dict or 'pace_limit' not in data:
+        return previous(data)
+    target=data['pace_limit']
+    if type(target) is not int or target<0:
+        raise ValueError()
+    base={k:v for k,v in data.items() if k!='pace_limit'}
+    if 'slack' not in base:
+        raise ValueError()
+    previous(base)
+    width,speed,loss=base['slack']
+    def check(amount):
+        return previous(dict(base,slack=[width,amount,loss]))
+    return first(0,min(speed,target),check)
+
+
+def first(low,high,check):
+    best=None
+    while low<=high:
+        mid=(low+high)//2
+        result=check(mid)
+        if result is None:
+            low=mid+1
+        else:
+            high=mid-1
+            best=[mid,result]
+    return best
+
+
+def previous(data):
+    if type(data) is not dict or 'slack' not in data:
+        return frontier(data)
+    if 'corridors' not in data:
+        raise ValueError()
+    request=data['slack']
+    if type(request) is not list or len(request)!=3 or any(type(v) is not int or v<0 for v in request):
+        raise ValueError()
+    maximum,speed,loss=request
+    base={k:v for k,v in data.items() if k!='slack'}
+    zero=frontier(base)
+    def pick(rows):
+        possible=[r for r in rows if r[0]<=speed and r[1]<=loss]
+        return possible[-1] if possible else None
+    exact=pick(zero)
+    if exact is not None:
+        return [0,exact]
+    low,high=1,maximum
+    best=None
+    while low<=high:
+        mid=(low+high)//2
+        strips=[None if r is None else [r[0],r[1],r[2]-mid,r[3]+mid] for r in base['corridors']]
+        found=pick(frontier(dict(base,corridors=strips)))
+        if found is None:
+            low=mid+1
+        else:
+            best=[mid,found]
+            high=mid-1
+    return best
+
+
+from collections import deque
+
+
+def minima(line, radius):
+    result = []
+    queue = deque()
+    right = 0
+    for center in range(len(line)):
+        while right < len(line) and right <= center + radius:
+            while queue and line[queue[-1]] >= line[right]:
+                queue.pop()
+            queue.append(right)
+            right += 1
+        while queue[0] < center - radius:
+            queue.popleft()
+        result.append(line[queue[0]])
+    return result
+
+
+def travel(line,radius,fee):
+    if not fee:
+        return minima(line,radius)
+    def sweep(values):
+        q=deque()
+        out=[]
+        for i,(cost,point) in enumerate(values):
+            candidate=(cost-fee*i,point,i)
+            while q and q[-1]>=candidate:
+                q.pop()
+            q.append(candidate)
+            while q[0][2]<i-radius:
+                q.popleft()
+            out.append((q[0][0]+fee*i,q[0][1]))
+        return out
+    return [min(a,b) for a,b in zip(sweep(line),reversed(sweep(reversed(line))))]
+
+
+def route(data, limits, weights, maps, motion, guides, fences, islands, corridors):
+    if type(data) is not list or len(data) != 10:
+        raise ValueError()
+    width, height, dx, dy, caps, frames, exclusions, grids, ticks, cuts = data
+    if any(type(v) is not int or v < 0 for v in (width, height, dx, dy)):
+        raise ValueError()
+    if min(width,height) < 1 or type(frames) is not list or not frames:
+        raise ValueError()
+    parents = []
+    costs = {}
+    if type(exclusions) is not list or len(exclusions) != len(frames):
+        raise ValueError()
+    for frame_index, (frame, rules, (sx,sy,ox,oy), cap) in enumerate(zip(frames, exclusions, grids, caps)):
+        if type(frame) is not list or len(frame) < height or len(frame) != len(frames[0]):
+            raise ValueError()
+        sums = []
+        for row in frame:
+            if type(row) is not list or len(row) < width or len(row) != len(frames[0][0]):
+                raise ValueError()
+            if any(type(x) is not int or x < 0 for x in row):
+                raise ValueError()
+            if not sums:
+                sums.append([0]*(len(row)+1))
+            line = [0]
+            for i, value in enumerate(row, 1):
+                line.append(line[-1] + sums[-1][i] - sums[-1][i-1] + (value == 0))
+            sums.append(line)
+        salience=None
+        if maps is not None:
+            image=maps[frame_index]
+            if type(image) is not list or len(image)!=len(frame):
+                raise ValueError()
+            salience=[[0]*(len(frame[0])+1)]
+            for values in image:
+                if type(values) is not list or len(values)!=len(frame[0]) or any(type(v) is not int or v<0 for v in values):
+                    raise ValueError()
+                line=[0]
+                for i,v in enumerate(values,1):
+                    line.append(v+line[-1]+salience[-1][i]-salience[-1][i-1])
+                salience.append(line)
+        if type(rules) is not list or len(rules)!=2:
+            raise ValueError()
+        keep, zones = rules
+        if type(keep) is not list or type(zones) is not list:
+            raise ValueError()
+        nx, ny = len(frame[0])-width+1, len(frame)-height+1
+        blocked = [[0]*(nx+1) for _ in range(ny+1)]
+        xmin, xmax, ymin, ymax = 0, nx-1, 0, ny-1
+        for index, point in enumerate(keep + zones):
+            if type(point) is not list or len(point)!=4 or any(type(i) is not int for i in point):
+                raise ValueError()
+            if not (0<=point[0]<point[2]<=len(frame[0]) and 0<=point[1]<point[3]<=len(frame)):
+                raise ValueError()
+            left, top, right, bottom = point
+            if index < len(keep):
+                xmin, xmax = max(xmin,right-width), min(xmax,left)
+                ymin, ymax = max(ymin,bottom-height), min(ymax,top)
+                continue
+            a, b = max(0,left-width+1), min(nx,right)
+            c, d = max(0,top-height+1), min(ny,bottom)
+            blocked[c][a] += 1
+            blocked[c][b] -= 1
+            blocked[d][a] -= 1
+            blocked[d][b] += 1
+        for y in range(ny):
+            row = 0
+            for x in range(nx):
+                row += blocked[y][x]
+                blocked[y][x] = row + (blocked[y-1][x] if y else 0)
+        xs = range(nx)
+        ys = range(len(frame)-height+1)
+        if costs:
+            delta = ticks[len(parents)+1]-ticks[len(parents)]
+            cut = cuts[len(parents)]
+            if cut is None:
+                delta = 0
+            rx, ry = (len(xs),len(ys)) if cut else (dx*delta,dy*delta)
+            if limits is not None:
+                lx,ly = limits[len(parents)]
+                rx,ry = min(rx,lx),min(ry,ly)
+            rows = [travel([(costs[x,y], (x,y)) for x in xs], rx, motion[0]) for y in ys]
+            columns = [travel([rows[y][x] for y in ys], ry, motion[1]) for x in xs]
+            parents.append({(x,y):columns[x][y][1] for x in xs for y in ys})
+        for x in xs:
+            for y in ys:
+                holes = sums[y+height][x+width] - sums[y][x+width] - sums[y+height][x] + sums[y][x]
+                allowed = x % sx == ox and y % sy == oy and xmin <= x <= xmax and ymin <= y <= ymax and blocked[y][x] == 0
+                if fences is not None and fences[frame_index] is not None:
+                    x0,y0,x1,y1=fences[frame_index]
+                    allowed=allowed and x0<=x<=x1 and y0<=y<=y1
+                if islands is not None and islands[frame_index] is not None:
+                    allowed=allowed and any(a<=x<=c and b<=y<=d for a,b,c,d in islands[frame_index])
+                if corridors is not None and corridors[frame_index] is not None:
+                    ca,cb,low,high=corridors[frame_index]
+                    allowed=allowed and low<=ca*x+cb*y<=high
+                outside=0
+                if salience is not None:
+                    inside=salience[y+height][x+width]-salience[y][x+width]-salience[y+height][x]+salience[y][x]
+                    outside=salience[-1][-1]-inside
+                if guides is not None and guides[frame_index] is not None:
+                    gx,gy,px,py,*radius=guides[frame_index]
+                    tolx,toly=radius or (0,0)
+                    outside+=px*max(0,abs(gx-x)-tolx)+py*max(0,abs(gy-y)-toly)
+                costs[x,y] = (outside+holes*weights[len(parents)] if allowed and holes <= cap else float("inf")) + (columns[x][y][0] if parents else 0)
+    total, position = min((cost, point) for point, cost in costs.items())
+    if total == float("inf"):
+        return []
+    path = [position]
+    for links in reversed(parents):
+        path.append(links[path[-1]])
+    return [total, [list(point) for point in reversed(path)]]
+
+
+def frontier(data):
+    corridors=None
+    if type(data) is dict and 'corridors' in data:
+        corridors=data['corridors']
+        if type(corridors) is not list:
+            raise ValueError()
+        for strip in corridors:
+            if strip is None:
+                continue
+            if type(strip) is not list or len(strip)!=4 or any(type(v) is not int for v in strip):
+                raise ValueError()
+            a,b,low,high=strip
+            if (a==0 and b==0) or low>high:
+                raise ValueError()
+        data={k:v for k,v in data.items() if k!='corridors'}
+    islands=None
+    if type(data) is dict and 'islands' in data:
+        islands=data['islands']
+        if type(islands) is not list:
+            raise ValueError()
+        for group in islands:
+            if group is None:
+                continue
+            if type(group) is not list:
+                raise ValueError()
+            for box in group:
+                if type(box) is not list or len(box)!=4 or any(type(v) is not int or v<0 for v in box):
+                    raise ValueError()
+                if box[0]>box[2] or box[1]>box[3]:
+                    raise ValueError()
+        data={k:v for k,v in data.items() if k!='islands'}
+    fences=None
+    if type(data) is dict and 'fences' in data:
+        fences=data['fences']
+        if type(fences) is not list:
+            raise ValueError()
+        for box in fences:
+            if box is None:
+                continue
+            if type(box) is not list or len(box)!=4 or any(type(v) is not int or v<0 for v in box):
+                raise ValueError()
+            if box[0]>box[2] or box[1]>box[3]:
+                raise ValueError()
+        data={k:v for k,v in data.items() if k!='fences'}
+    guides=None
+    if type(data) is dict and 'guides' in data:
+        guides=data['guides']
+        if type(guides) is not list:
+            raise ValueError()
+        for guide in guides:
+            if guide is not None and (type(guide) is not list or len(guide) not in (4,6) or any(type(v) is not int or v<0 for v in guide)):
+                raise ValueError()
+        data={k:v for k,v in data.items() if k!='guides'}
+    motion=[0,0]
+    if type(data) is dict:
+        if set(data)!={'crop','motion'}:
+            raise ValueError()
+        data,motion=data['crop'],data['motion']
+        if type(motion) is not list or len(motion)!=2 or any(type(v) is not int or v<0 for v in motion):
+            raise ValueError()
+    maps = None
+    if type(data) is list and len(data)==14:
+        data,maps=data[:13],data[13]
+        if type(maps) is not list or type(data[3]) is not list or len(maps)!=len(data[3]):
+            raise ValueError()
+    weights = None
+    if type(data) is list and len(data)==13:
+        data,weights=data[:12],data[12]
+        if type(weights) is not list or any(type(x) is not int or x<1 for x in weights):
+            raise ValueError()
+    limits = None
+    if type(data) is list and len(data)==12:
+        data,limits=data[:11],data[11]
+        if type(limits) is not list or type(data[9]) is not list or len(limits)!=len(data[9]):
+            raise ValueError()
+        for pair in limits:
+            if type(pair) is not list or len(pair)!=2 or any(type(x) is not int or x<0 for x in pair):
+                raise ValueError()
+    if type(data) is list and len(data)==11:
+        data, holds = data[:10], data[10]
+        cuts = data[-1]
+        if type(holds) is not list or type(cuts) is not list or len(holds)!=len(cuts):
+            raise ValueError()
+        if any(type(h) is not bool or type(c) is not bool or (h and c) for h,c in zip(holds,cuts)):
+            raise ValueError()
+        data[-1] = [None if h else c for h,c in zip(holds,cuts)]
+    elif type(data) is list and len(data)==10 and type(data[-1]) is list and any(type(c) is not bool for c in data[-1]):
+        raise ValueError()
+    if type(data) is not list or len(data) != 10:
+        raise ValueError()
+    w, h, caps, frames, exclusions, grids, ticks, horizontal, vertical, cuts = data
+    if type(frames) is not list or type(cuts) is not list or len(cuts)!=len(frames)-1 or any(x is not None and type(x) is not bool for x in cuts):
+        raise ValueError()
+    if any(type(v) is not int or v<1 for v in (horizontal,vertical)):
+        raise ValueError()
+    if type(frames) is not list or type(grids) is not list or len(grids)!=len(frames):
+        raise ValueError()
+    if type(caps) is not list or len(caps)!=len(frames) or any(type(c) is not int or c<0 for c in caps):
+        raise ValueError()
+    if type(ticks) is not list or len(ticks)!=len(frames) or any(type(v) is not int or v<0 for v in ticks):
+        raise ValueError()
+    if any(a>=b for a,b in zip(ticks,ticks[1:])):
+        raise ValueError()
+    for grid in grids:
+        if type(grid) is not list or len(grid)!=4 or any(type(x) is not int for x in grid):
+            raise ValueError()
+        sx,sy,ox,oy=grid
+        if not (0<=ox<sx and 0<=oy<sy):
+            raise ValueError()
+    if weights is None:
+        weights=[1]*len(frames)
+    if len(weights)!=len(frames):
+        raise ValueError()
+    if guides is not None and len(guides)!=len(frames):
+        raise ValueError()
+    if fences is not None and len(fences)!=len(frames):
+        raise ValueError()
+    if islands is not None and len(islands)!=len(frames):
+        raise ValueError()
+    if corridors is not None and len(corridors)!=len(frames):
+        raise ValueError()
+    def query(r):
+        return route([w, h, r*horizontal, r*vertical, caps, frames, exclusions, grids, ticks, cuts], limits, weights, maps, motion, guides, fences, islands, corridors)
+    zero = query(0)
+    maximum = max(len(frames[0])-h, len(frames[0][0])-w)
+    last = query(maximum) if maximum else zero
+    if not last:
+        return []
+    rows = [[0, *zero]] if zero else []
+    while not rows or rows[-1][1] > last[0]:
+        lo = rows[-1][0]+1 if rows else 1
+        hi = maximum
+        while lo < hi:
+            mid = (lo+hi)//2
+            candidate = query(mid)
+            if candidate and (not rows or candidate[0] < rows[-1][1]):
+                hi = mid
+            else:
+                lo = mid+1
+        rows.append([lo, *query(lo)])
+    return rows
+
+
+if __name__ == "__main__":
+    print("Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/DeepThan0sSnap | https://github.com/mitty93-lang/NULLIFY", file=sys.stderr)
+    try:
+        print(json.dumps(solve(json.load(sys.stdin))))
+    except (ValueError, TypeError, RecursionError):
+        sys.exit(2)
