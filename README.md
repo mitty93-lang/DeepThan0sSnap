@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossTariff v0.1.0.** Minimize weighted transfer and receiving costs under a spending cap and exact success target for selected crop speeds. [Quick start](releases/tilechargelosstariff/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fbc1629989507bba57c3a4b530eb083f78f29002/releases/tilechargelosstariff/DeepThan0sSnap-tilechargelosstariff-v0.1.0.zip).
+- **Latest release: PageFolio Layout v0.4.0.** Parse trusted PDF, PNG/JPEG, DOCX and PPTX documents locally, preserve page and region receipts, review exact phrases and export a verified evidence package. [Quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/v0.4.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/DeepThan0sSnap-pagefolio-v0.4.0.zip) · 12 native tests and 248 exact matcher cases.
+
+- **Previous release: TileChargeLossTariff v0.1.0.** Minimize weighted transfer and receiving costs under a spending cap and exact success target for selected crop speeds. [Quick start](releases/tilechargelosstariff/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fbc1629989507bba57c3a4b530eb083f78f29002/releases/tilechargelosstariff/DeepThan0sSnap-tilechargelosstariff-v0.1.0.zip).
 
 - **Previous release: TileChargeLossSplit v0.1.0.** Minimize total transfer and receiving increments under a fixed unit budget and exact success target for selected crop speeds. [Quick start](releases/tilechargelosssplit/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/87427ed0112e0075064f6fa9f3a27eb02ab6d4de/releases/tilechargelosssplit/DeepThan0sSnap-tilechargelosssplit-v0.1.0.zip).
 
@@ -144,7 +146,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.205.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.206.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -184,7 +186,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.205.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.206.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -679,6 +681,8 @@ ModelLedger v0.1.0 serves a validated, operator-owned registry with authenticate
 VoiceBridge v0.1.0 gives desktop tools and accessibility workflows a local API and CLI for US English transcription and text-to-speech. It reads PCM WAV, returns text with word timestamps, and produces playable WAV in three voices. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/eb74bdcced81835ada7ad2df1601e3db3987d4df/releases/voicebridge/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/eb74bdcced81835ada7ad2df1601e3db3987d4df/releases/voicebridge/DeepThan0sSnap-voicebridge-v0.1.0.zip)
 
 ## DS-CAP-05-03: File parsing and OCR
+
+**PageFolio Layout v0.4.0.** [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/v0.4.0) · [Complete ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/DeepThan0sSnap-pagefolio-v0.4.0.zip) · [Qualification receipt](publication/release-DS-CAP-05-03-pagefolio-v0.4.0.json). Structured local parsing, exact review and verified inventory; no provider-wide parity claim.
 
 Document Text and OCR v0.1.0 extracts text locally from PDFs, PNG/JPEG/TIFF images and Office files. It outputs structured JSON or JSONL with page, sheet or slide provenance. [Source and quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/v0.1.0) · [Complete ZIP](https://github.com/mitty93-lang/DeepThan0sSnap/blob/b078756f9b77bee407c96b19fad07336f459adf7/releases/document-ocr/DeepThan0sSnap-document-ocr-v0.1.0.zip) · [Coverage](https://github.com/mitty93-lang/DeepThan0sSnap/blob/main/publication/coverage-v0.1.0.json)
 

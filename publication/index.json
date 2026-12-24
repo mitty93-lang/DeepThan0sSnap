@@ -3049,6 +3049,22 @@
       "verified_workflows": [
         "Minimize weighted transfer and receiving costs under a spending cap and exact success target for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "pagefolio",
+      "version": "0.4.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f8bffb16298160b90deedd8ccc4aa0f6f2bba222",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/v0.4.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/DeepThan0sSnap-pagefolio-v0.4.0.zip",
+      "sha256": "128ad74fcca3fca4a8ca8b8bc382c251aaaf5dee2e662990dae09ad1ba8b2779",
+      "tests_passed": 12,
+      "verified_workflows": [
+        "Offline local native PDF/image OCR and DOCX/PPTX layout-region parsing, source/section/region receipt, exact phrase retrieval, bound review notes and complete verified HTML/JSON evidence archive."
+      ]
     }
   ]
 }

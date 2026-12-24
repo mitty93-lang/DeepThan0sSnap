@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.205.json)
+- [Coverage record](publication/coverage-v0.1.206.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -419,3 +419,7 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossSplit v0.1.0**. Minimize total transfer and receiving increments under a fixed unit budget and exact success target for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/87427ed0112e0075064f6fa9f3a27eb02ab6d4de/releases/tilechargelosssplit/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/87427ed0112e0075064f6fa9f3a27eb02ab6d4de/releases/tilechargelosssplit/DeepThan0sSnap-tilechargelosssplit-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosssplit-v0.1.0.json).
 
 - **TileChargeLossTariff v0.1.0**. Minimize weighted transfer and receiving costs under a spending cap and exact success target for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fbc1629989507bba57c3a4b530eb083f78f29002/releases/tilechargelosstariff/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fbc1629989507bba57c3a4b530eb083f78f29002/releases/tilechargelosstariff/DeepThan0sSnap-tilechargelosstariff-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosstariff-v0.1.0.json).
+
+- [DS-CAP-05-03: PageFolio Layout source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/v0.4.0)
+- [DS-CAP-05-03: PageFolio Layout ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/DeepThan0sSnap-pagefolio-v0.4.0.zip)
+- [DS-CAP-05-03: PageFolio Layout receipt](publication/release-DS-CAP-05-03-pagefolio-v0.4.0.json)

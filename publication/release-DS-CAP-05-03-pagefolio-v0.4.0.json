@@ -1,0 +1,32 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "pagefolio",
+  "version": "0.4.0",
+  "catalogue_id": "DS-CAP-05-03",
+  "catalogue_title": "File parsing and OCR",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "f8bffb16298160b90deedd8ccc4aa0f6f2bba222",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/v0.4.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/DeepThan0sSnap-pagefolio-v0.4.0.zip",
+  "sha256": "128ad74fcca3fca4a8ca8b8bc382c251aaaf5dee2e662990dae09ad1ba8b2779",
+  "tests_passed": 12,
+  "verified_workflows": [
+    "Offline local native PDF/image OCR and DOCX/PPTX layout-region parsing, source/section/region receipt, exact phrase retrieval, bound review notes and complete verified HTML/JSON evidence archive."
+  ],
+  "base_commit": "81c974b0aa8ad97de7a02fde99ca939b329222ec",
+  "zip_bytes": 39695,
+  "embedded_checksums": 20,
+  "legacy_payload_checksums": 8,
+  "prior_native_scripts_passed": 3,
+  "independent_matcher_cases": 248,
+  "isolated_acceptance": {
+    "fixture": "Four original fictional sources: mixed two-page PDF, PNG, DOCX table/paragraphs and ordered PPTX.",
+    "result": "6 sections, 15 regions, two exact OCR hits, one pinned note; complete evidence ZIP verified.",
+    "negative": "External/macro Office input, source hash mismatch, cross-region search, stored tamper/deletion/orphan/note loss and partial export rejected.",
+    "output_sha256": {
+      "review.zip": "236ff88d631aaa93b322a5194ad4ba4f74418aeb419c898cfb4b778f2768a7c1"
+    },
+    "canonical_archive_validator": "PASS; legacy manifest retained exact as SHA256SUMS.legacy to avoid ambiguity."
+  },
+  "remaining_coverage": "Trusted local text-first documents only. No proprietary AI runtime, semantic Q&A, full office layout recognition, model weights, browser visual qualification, or provider-wide parity."
+}
