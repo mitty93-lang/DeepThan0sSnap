@@ -1,0 +1,65 @@
+{
+  "base_commit": "8b443789f1b2b1913806dcb47383a7c7cd252767",
+  "catalogue_id": "DS-CAP-04-02",
+  "demo": {
+    "comparison": [
+      {
+        "after_index": 2,
+        "before_index": null,
+        "cell": "new",
+        "changes": [
+          "added"
+        ]
+      },
+      {
+        "after_index": 1,
+        "before_index": 0,
+        "cell": "overview",
+        "changes": [
+          "moved"
+        ]
+      },
+      {
+        "after_index": 0,
+        "before_index": 1,
+        "cell": "steps",
+        "changes": [
+          "changed",
+          "moved"
+        ]
+      }
+    ],
+    "handoff": {
+      "bytes": 1393,
+      "confirmation": "ae5c28fe22ffe9be95422b7aae6636cfee450e61134be87d9d2933f805ad72ed",
+      "documents": 1,
+      "sha256": "667c4b5cbc38042f4faaa75e4bf48fc51f581f5b81a6f131016fd3c5f01ace89"
+    },
+    "search_hits": 1,
+    "verified": {
+      "confirmation": "ae5c28fe22ffe9be95422b7aae6636cfee450e61134be87d9d2933f805ad72ed",
+      "documents": 1,
+      "sha256": "667c4b5cbc38042f4faaa75e4bf48fc51f581f5b81a6f131016fd3c5f01ace89",
+      "status": "verified"
+    },
+    "workspace": {
+      "inventory_sha256": "1de67157c622eb56dc9178c086f407e1fdb750234b4dd6120aa3912a9cf16930",
+      "notes": 1,
+      "revisions": 2,
+      "status": "verified"
+    }
+  },
+  "exact_diff_reference_cases": 100,
+  "independent_review_corrections": [
+    "Global unique note IDs in the range 1\u20132048 across all selected documents.",
+    "Strict ascending per-document note order and total 2048 count limit; gaps and cross-document nonchronological selection allowed.",
+    "Canonical export manifest size capped at 3 MiB, matching producer.",
+    "Rehashed multi-document duplicate-ID, reversed order, out-of-range ID, oversized manifest and excess total note cases all refused.",
+    "Detached archive enforces one canonical notebook spelling per casefold identity across all selected revisions; rehashed alias fixture refused after same-name positive case."
+  ],
+  "product": "Notebook Review Workspace",
+  "scope": "Offline fictional notebook Markdown only; explicit selection and review, no code execution, no provider parity.",
+  "tests_passed": 16,
+  "tests_total": 16,
+  "version": "0.1.0"
+}
