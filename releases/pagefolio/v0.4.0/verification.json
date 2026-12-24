@@ -1,0 +1,57 @@
+{
+  "catalogue": "DS-CAP-05-03",
+  "demo": {
+    "export": {
+      "bytes": 5094,
+      "documents": 4,
+      "notes": 1,
+      "sections": 6,
+      "sha256": "236ff88d631aaa93b322a5194ad4ba4f74418aeb419c898cfb4b778f2768a7c1"
+    },
+    "imports": [
+      {
+        "bytes": 18009,
+        "doc": "20e6bedd89755bb744b98efed4d09f722939bff2b3410c57f78e9be0d86abab1",
+        "kind": "pdf",
+        "regions": 7,
+        "sections": 2,
+        "title": "pdf"
+      },
+      {
+        "bytes": 16181,
+        "doc": "61572987977e761b6311d83d6bb0eab7ead82b21ffb1bc6876c0fb614395a7c9",
+        "kind": "image",
+        "regions": 2,
+        "sections": 1,
+        "title": "png"
+      },
+      {
+        "bytes": 599,
+        "doc": "e791be245e8306058384c67d39d39be4958da752db06fcf5a374a30bf58bbfad",
+        "kind": "docx",
+        "regions": 4,
+        "sections": 1,
+        "title": "docx"
+      },
+      {
+        "bytes": 1737,
+        "doc": "2e9b03d6dc829a9b627a3e65f8272347806ec36253d5d82cdcdff43b4bf0db00",
+        "kind": "pptx",
+        "regions": 2,
+        "sections": 2,
+        "title": "pptx"
+      }
+    ],
+    "ocr_hits": 2
+  },
+  "independent_matcher_cases": 248,
+  "integrity_revision": "Schema 2, complete ingestion-time ordered document/section/region inventory and explicit note inventory; independent missing/partial/orphan/altered/missing-schema and modified-export regressions",
+  "legacy_native_scripts_passed": 3,
+  "native_tests_passed": 12,
+  "native_tests_total": 12,
+  "prior_zip_sha256": "25e3bebfe85d853abaacfc3bdc3ffe561fdd275249d72b36da74a68d4796b108",
+  "product": "PageFolio Layout",
+  "qualification": "trusted synthetic native document parsing, OCR, persistent CLI review, deterministic local evidence package; no browser-rendering or provider model qualification",
+  "repo_base": "81c974b0aa8ad97de7a02fde99ca939b329222ec",
+  "version": "0.4.0"
+}
