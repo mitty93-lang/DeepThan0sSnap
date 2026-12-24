@@ -1,0 +1,46 @@
+{
+  "base_commit": "78849d11c0a82309dfd649daf67ae723d98f9697",
+  "catalogue_id": "DS-CAP-05-05",
+  "demo": {
+    "delivery": {
+      "bytes": 1192,
+      "revision": 2,
+      "sha256": "f8b2f11cd9636ef9cc6dd8f748e482146ffa80f54cb5a169b294496c4c03f82a"
+    },
+    "final_ready": true,
+    "initial_ready": false,
+    "revision": 2,
+    "verify": {
+      "cues": 2,
+      "revision": 2,
+      "sha256": "f8b2f11cd9636ef9cc6dd8f748e482146ffa80f54cb5a169b294496c4c03f82a",
+      "status": "verified"
+    },
+    "workspace": {
+      "inventory_sha256": "f06540dd058c359afe44ea10997462a20bea923c279c2bcf448357a683b15bbd",
+      "revisions": 2,
+      "status": "verified"
+    }
+  },
+  "ffprobe_native_packets": [
+    {
+      "duration_ms": 1600,
+      "start_ms": 0
+    },
+    {
+      "duration_ms": 1500,
+      "start_ms": 2000
+    }
+  ],
+  "independent_audit_cases": 36,
+  "independent_review_corrections": [
+    "Require exact four regular unencrypted plain text members; special files, symlinks, directories, archive comments and extra fields rejected.",
+    "Re-encode deterministic canonical ZIP from exact regenerated receipt and subtitle bytes, reject opaque prepend/trailer, alternate transport or malformed members.",
+    "Actual rehashed symlink, special/directory modes, trailer, prefix and archive comment fixtures rejected."
+  ],
+  "product": "Caption Review Studio",
+  "scope": "Offline selected caption text and saved timestamp metadata; declared extent only. No generated audio, STT/TTS execution or media audio qualification.",
+  "tests_passed": 15,
+  "tests_total": 15,
+  "version": "0.1.0"
+}
