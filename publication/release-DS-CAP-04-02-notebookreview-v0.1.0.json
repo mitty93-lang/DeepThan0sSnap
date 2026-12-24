@@ -1,0 +1,31 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "notebookreview",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-04-02",
+  "catalogue_title": "Desktop and local-file agent workflows",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "8d91bce6a5c6b8c851fe4d4e0af97c065539bb97",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/8d91bce6a5c6b8c851fe4d4e0af97c065539bb97/releases/notebookreview/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8d91bce6a5c6b8c851fe4d4e0af97c065539bb97/releases/notebookreview/DeepThan0sSnap-notebookreview-v0.1.0.zip",
+  "sha256": "b4988ce0ae3dc43244e3a04621b3d98e4fb61cd5b24e1f96469d7c9a101aca8b",
+  "tests_passed": 16,
+  "verified_workflows": [
+    "Offline selected Markdown-only notebook revision, exact cell-bound notes, stable-ID comparison and search, digest-confirmed escaped HTML/JSON reading-copy export and detached strict replay."
+  ],
+  "base_commit": "8b443789f1b2b1913806dcb47383a7c7cd252767",
+  "zip_bytes": 31583,
+  "embedded_checksums": 20,
+  "original_upstream_files_verified": 9,
+  "independent_diff_cases": 100,
+  "isolated_acceptance": {
+    "fixture": "Two original fictional Markdown/code/output-marker notebooks; selected Markdown only.",
+    "result": "Two revisions, one pinned annotation, one search hit, exact deterministic 1,393-byte detached reading-copy handoff verified.",
+    "negative": "Malformed source, wrong pin, code selection, old confirmation, changed sealed inventory and rechecksummed invalid HTML, duplicate global note ID, note range/order, manifest and count bounds, cross-revision case alias all rejected.",
+    "output_sha256": {
+      "reading.zip": "667c4b5cbc38042f4faaa75e4bf48fc51f581f5b81a6f131016fd3c5f01ace89"
+    },
+    "independent_review": "PASS from fresh exact extraction; exact deterministic rebuild and nine upstream Git blob matches."
+  },
+  "remaining_coverage": "Local CLI and inert HTML reading copies only. No notebook execution, graphical browser, live agent, cloud model, proprietary provider parity or network integration."
+}

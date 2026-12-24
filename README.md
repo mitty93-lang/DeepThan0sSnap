@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: PageFolio Layout v0.4.0.** Parse trusted PDF, PNG/JPEG, DOCX and PPTX documents locally, preserve page and region receipts, review exact phrases and export a verified evidence package. [Quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/v0.4.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/DeepThan0sSnap-pagefolio-v0.4.0.zip) · 12 native tests and 248 exact matcher cases.
+- **Latest release: Notebook Review Workspace v0.1.0.** Review explicitly chosen Markdown narrative cells in persistent local notebook revisions, annotate exact cells, compare and search selected text, export a digest-confirmed inert reading copy and verify it independently. [Quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/8d91bce6a5c6b8c851fe4d4e0af97c065539bb97/releases/notebookreview/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8d91bce6a5c6b8c851fe4d4e0af97c065539bb97/releases/notebookreview/DeepThan0sSnap-notebookreview-v0.1.0.zip) · 16 native tests and 100 exact diff reference comparisons.
+
+- **Previous release: PageFolio Layout v0.4.0.** Parse trusted PDF, PNG/JPEG, DOCX and PPTX documents locally, preserve page and region receipts, review exact phrases and export a verified evidence package. [Quick start](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/v0.4.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/DeepThan0sSnap-pagefolio-v0.4.0.zip) · 12 native tests and 248 exact matcher cases.
 
 - **Previous release: TileChargeLossTariff v0.1.0.** Minimize weighted transfer and receiving costs under a spending cap and exact success target for selected crop speeds. [Quick start](releases/tilechargelosstariff/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fbc1629989507bba57c3a4b530eb083f78f29002/releases/tilechargelosstariff/DeepThan0sSnap-tilechargelosstariff-v0.1.0.zip).
 
@@ -146,7 +148,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.206.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.207.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -186,7 +188,7 @@ Trace local workbook formula references across worksheets, expand bounded ranges
 
 ## DS-CAP-03-02: ToolReceipt
 
-Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.206.json).
+Audit saved client tool calls and results by ID, retaining message positions without running tools or exposing saved payloads. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fb6f45453d7df8a731e4e4fc74fb9f9dbc81bcbe/releases/toolreceipt/DeepThan0sSnap-toolreceipt-v0.1.0.zip) · [Coverage](publication/coverage-v0.1.207.json).
 
 ## DS-CAP-05-03: NoteAnchor
 
@@ -851,3 +853,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossSplit v0.1.0**. Minimize total transfer and receiving increments under a fixed unit budget and exact success target for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/87427ed0112e0075064f6fa9f3a27eb02ab6d4de/releases/tilechargelosssplit/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/87427ed0112e0075064f6fa9f3a27eb02ab6d4de/releases/tilechargelosssplit/DeepThan0sSnap-tilechargelosssplit-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosssplit-v0.1.0.json).
 
 - **TileChargeLossTariff v0.1.0**. Minimize weighted transfer and receiving costs under a spending cap and exact success target for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fbc1629989507bba57c3a4b530eb083f78f29002/releases/tilechargelosstariff/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fbc1629989507bba57c3a4b530eb083f78f29002/releases/tilechargelosstariff/DeepThan0sSnap-tilechargelosstariff-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosstariff-v0.1.0.json).
+
+- **Notebook Review Workspace v0.1.0**. Offline local versioned selected Markdown-only narrative comparison, search, bound review notes and digest-confirmed inert reading handoff; no notebook execution or provider claim. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/8d91bce6a5c6b8c851fe4d4e0af97c065539bb97/releases/notebookreview/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8d91bce6a5c6b8c851fe4d4e0af97c065539bb97/releases/notebookreview/DeepThan0sSnap-notebookreview-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-04-02-notebookreview-v0.1.0.json).
