@@ -1,0 +1,31 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "captionreview",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-05",
+  "catalogue_title": "Speech-to-text and text-to-speech APIs",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "182e4a56d3dfe503c0f11118d8b33040ed5d9bb3",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/182e4a56d3dfe503c0f11118d8b33040ed5d9bb3/releases/captionreview/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/182e4a56d3dfe503c0f11118d8b33040ed5d9bb3/releases/captionreview/DeepThan0sSnap-captionreview-v0.1.0.zip",
+  "sha256": "1af2658f4367dab878fbf86d37a195e57e644d45ec8f8112d35816610f3bcaa3",
+  "tests_passed": 15,
+  "verified_workflows": [
+    "Offline supplied caption and timestamp review only: pinned plain WebVTT or word timing JSON, explicit preview and approved revision, sealed local history, declared timing/reading-quality holds, canonical deterministic VTT/SRT text delivery and detached verification. No audio processing or generation."
+  ],
+  "base_commit": "78849d11c0a82309dfd649daf67ae723d98f9697",
+  "zip_bytes": 27725,
+  "embedded_checksums": 19,
+  "original_upstream_files_verified": 8,
+  "independent_integer_audit_cases": 36,
+  "isolated_acceptance": {
+    "fixture": "Original fictional supplied WebVTT and saved word-timing JSON, no audio files.",
+    "result": "Initially held 500 ms cue, explicitly revised to 1600 ms; revision 2 ready, second cue retained. Actual local FFprobe subtitle packet start/duration pairs in both text formats: 0/1600 ms, 2000/1500 ms. Exact canonical 1192-byte delivery verified.",
+    "negative": "Wrong source/approval, stale revision, timing and reading-rule holds, inventory tamper, rechecksummed false audit, symlink/special/duplicate entry, opaque prefix/trailer/comment or alternate transport all rejected.",
+    "output_sha256": {
+      "delivery.zip": "f8b2f11cd9636ef9cc6dd8f748e482146ffa80f54cb5a169b294496c4c03f82a"
+    },
+    "independent_review": "PASS fresh 15-test extraction, exact deterministic rebuild and eight upstream blob matches; seven independently constructed malformed transport cases held."
+  },
+  "remaining_coverage": "Declared timeline and existing caption-text review only. No audio generation, speech recognition or synthesis, audio synchronization, media processing, viewer/browser rendering or provider parity. Canonical ZIP verification expects compatible producer encoding."
+}

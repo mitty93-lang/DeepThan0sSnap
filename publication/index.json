@@ -3081,6 +3081,22 @@
       "verified_workflows": [
         "Offline selected Markdown-only notebook revision, exact cell-bound notes, stable-ID comparison and search, digest-confirmed escaped HTML/JSON reading-copy export and detached strict replay."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "captionreview",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "182e4a56d3dfe503c0f11118d8b33040ed5d9bb3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/182e4a56d3dfe503c0f11118d8b33040ed5d9bb3/releases/captionreview/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/182e4a56d3dfe503c0f11118d8b33040ed5d9bb3/releases/captionreview/DeepThan0sSnap-captionreview-v0.1.0.zip",
+      "sha256": "1af2658f4367dab878fbf86d37a195e57e644d45ec8f8112d35816610f3bcaa3",
+      "tests_passed": 15,
+      "verified_workflows": [
+        "Offline supplied caption and timestamp review only: pinned plain WebVTT or word timing JSON, explicit preview and approved revision, sealed local history, declared timing/reading-quality holds, canonical deterministic VTT/SRT text delivery and detached verification. No audio processing or generation."
+      ]
     }
   ]
 }
