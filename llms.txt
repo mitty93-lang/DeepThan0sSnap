@@ -435,3 +435,6 @@ Working open-source software built from the project's supplied AI capability cat
 
 - [DS-CAP-05-05: ChapterTranscript Studio source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3c307ffeb724bebc8dbe92798d8d3ff71a6dd6e2/releases/chaptertranscript/v0.1.0) (authorized local plain caption chapters only; not STT/TTS or model processing)
 - [DS-CAP-05-05: ChapterTranscript Studio ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3c307ffeb724bebc8dbe92798d8d3ff71a6dd6e2/releases/chaptertranscript/DeepThan0sSnap-chaptertranscript-v0.1.0.zip)
+
+- [DS-CAP-05-03: PageFolio Concordance Desk source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a8ab9f1023bd2b7d6d34100e16804c777d778f32/releases/pagefolio-concordance/v0.1.0) (selected local document phrase evidence matrix)
+- [DS-CAP-05-03: PageFolio Concordance Desk ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8ab9f1023bd2b7d6d34100e16804c777d778f32/releases/pagefolio-concordance/DeepThan0sSnap-pagefolio-concordance-v0.1.0.zip)

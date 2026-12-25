@@ -1,0 +1,40 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "pagefolio-concordance",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-03",
+  "catalogue_title": "File parsing and OCR",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "a8ab9f1023bd2b7d6d34100e16804c777d778f32",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a8ab9f1023bd2b7d6d34100e16804c777d778f32/releases/pagefolio-concordance/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8ab9f1023bd2b7d6d34100e16804c777d778f32/releases/pagefolio-concordance/DeepThan0sSnap-pagefolio-concordance-v0.1.0.zip",
+  "sha256": "a6e4a3d3b228a2199fc20a9f9ba86d575a8bd6a94796ff60736bdccd1df62127",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Offline selected document-by-phrase evidence matrix from caller-pinned PageFolio source archive: explicit document and channel choices, exact native match counts with distinct zero/no-channel states, source/section/region/word-range pins, separate preview and confirmation, literal escaped HTML and JSON, source-aware byte-exact replay. Actual native fictional PDF/PNG/DOCX/PPTX setup, including OCR and embedded channels. No raw source images, review notes, unselected words, new model inference, or provider parity."
+  ],
+  "base_commit": "9fdcdb175ed4cfdf9e5d41bd9392f25fc88fb792",
+  "artifact_tree": "b9173563fa1a0240d940cdd57f43c93d81ccd55e",
+  "zip_bytes": 37554,
+  "embedded_checksums": 17,
+  "crc_entries": 18,
+  "catalogue_snapshot": {
+    "commit": "9fdcdb175ed4cfdf9e5d41bd9392f25fc88fb792",
+    "file_blob": "158e1a4c3b054f928731d7390048ec6cca2449e0",
+    "path": "releases/intake/v0.1.0/snapshot-v1.0.0.json"
+  },
+  "original_parent": {
+    "commit": "cd69cbfab08e8f72f6d0f85915dbc00e6e58f10a",
+    "sha256": "f2587ab179f5d0613c9c0f711e8c92bfd11ae876f242f9f3671f23c91f77f84b",
+    "native_parent_commit": "f8bffb16298160b90deedd8ccc4aa0f6f2bba222",
+    "native_parent_sha256": "128ad74fcca3fca4a8ca8b8bc382c251aaaf5dee2e662990dae09ad1ba8b2779"
+  },
+  "isolated_acceptance": {
+    "fixture": "Four native synthetic documents; 16 cells, four exact phrase hits, 12 no-match cells. Separate channels distinguish no eligible region from no match.",
+    "packet_sha256": "32925718cf55e7c922aea1b205f26ed579c742377a1a2b4601ca6820b924f07b",
+    "native_tests": 6,
+    "independent_review": "PASS exact candidate, native source and rights, deterministic archive."
+  },
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "remaining_coverage": "Selected native parsed/OCR phrase evidence, not provider parity, general OCR accuracy or multimodal model inference."
+}

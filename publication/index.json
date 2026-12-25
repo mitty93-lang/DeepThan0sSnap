@@ -3129,6 +3129,22 @@
       "verified_workflows": [
         "Offline chapter-organized reading transcript from caller-pinned authorized plain WebVTT: explicit ordered inclusive cue ranges and omitted cue accounting, exact source timing/line order, reviewed escaped static HTML navigation and literal TXT, selected-only report and exact source-aware replay. Original fictional captions only; no transcription, audio processing, recognition, model, remote media or provider parity."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "pagefolio-concordance",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-03",
+      "catalogue_title": "File parsing and OCR",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a8ab9f1023bd2b7d6d34100e16804c777d778f32",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a8ab9f1023bd2b7d6d34100e16804c777d778f32/releases/pagefolio-concordance/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8ab9f1023bd2b7d6d34100e16804c777d778f32/releases/pagefolio-concordance/DeepThan0sSnap-pagefolio-concordance-v0.1.0.zip",
+      "sha256": "a6e4a3d3b228a2199fc20a9f9ba86d575a8bd6a94796ff60736bdccd1df62127",
+      "tests_passed": 6,
+      "verified_workflows": [
+        "Offline selected document-by-phrase evidence matrix from caller-pinned PageFolio source archive: explicit document and channel choices, exact native match counts with distinct zero/no-channel states, source/section/region/word-range pins, separate preview and confirmation, literal escaped HTML and JSON, source-aware byte-exact replay. Actual native fictional PDF/PNG/DOCX/PPTX setup, including OCR and embedded channels. No raw source images, review notes, unselected words, new model inference, or provider parity."
+      ]
     }
   ]
 }
