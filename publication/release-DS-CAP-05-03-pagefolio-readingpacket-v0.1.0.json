@@ -1,0 +1,34 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "pagefolio-readingpacket",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-03",
+  "catalogue_title": "File parsing and OCR",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "cd69cbfab08e8f72f6d0f85915dbc00e6e58f10a",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/cd69cbfab08e8f72f6d0f85915dbc00e6e58f10a/releases/pagefolio-readingpacket/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cd69cbfab08e8f72f6d0f85915dbc00e6e58f10a/releases/pagefolio-readingpacket/DeepThan0sSnap-pagefolio-readingpacket-v0.1.0.zip",
+  "sha256": "f2587ab179f5d0613c9c0f711e8c92bfd11ae876f242f9f3671f23c91f77f84b",
+  "tests_passed": 6,
+  "verified_workflows": [
+    "Offline explicit selected reading packet from a caller-pinned complete PageFolio v0.4.0 evidence archive: exact source, section, region and word-range provenance, user preview/confirmation, escaped HTML and selected JSON, skip unselected words and all notes, deterministic source-aware replay. Actual native synthetic PDF/PNG/DOCX/PPTX setup with selected DOCX embedded and PNG OCR words."
+  ],
+  "base_commit": "7853d2d1bf66e58af80eb46283da005be2995a2a",
+  "artifact_tree": "6a4d7f098629db1c7e953601db34b1975944e6de",
+  "zip_bytes": 33577,
+  "embedded_checksums": 15,
+  "crc_entries": 16,
+  "original_selected_upstream_files_verified": 7,
+  "original_parent": {
+    "commit": "f8bffb16298160b90deedd8ccc4aa0f6f2bba222",
+    "sha256": "128ad74fcca3fca4a8ca8b8bc382c251aaaf5dee2e662990dae09ad1ba8b2779",
+    "selected_manifest_sha256": "bf2a05d15238d437a5b0f434f018390088200940c83c6205d8643a4b5a18ccdb"
+  },
+  "isolated_acceptance": {
+    "fixture": "Four original synthetic PDF/PNG/DOCX/PPTX imports via native PageFolio, no user documents.",
+    "result": "Selected Blue cell (embedded DOCX) then Winter Harbor (native PNG OCR); reverse order verified, other words and notes excluded. Actual parent archive SHA 1404c30a3f89ab764161e0da53e1b2f8c2d3ab18235152aba662970e3fd2ee45; verified selected packet 2003 bytes, SHA ffc531059efe494019b4a6eb7605d3ca75207fdaf2f051aef515b91699cee93d. Native original source expectation corrected to embedded; no parent code changed.",
+    "negative": "Wrong source/section/region/range, bool, duplicates/overlap, stale confirmation, occupied output, rehashed incomplete parent inventory, symlink parent, altered transport, literal title and strict package manifest omission/nonregular cases.",
+    "independent_review": "PASS for exact 33,577-byte candidate, deterministic rebuild and native selection scope."
+  },
+  "remaining_coverage": "Only explicit selection from existing authenticated-by-caller-hash local PageFolio export. No new model, audio, full OCR accuracy claim, real document, browser/device integration or provider parity."
+}

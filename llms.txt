@@ -5,7 +5,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.208.json)
+- [Coverage record](publication/coverage-v0.1.209.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -429,3 +429,6 @@ Working open-source software built from the project's supplied AI capability cat
 
 - [DS-CAP-05-05: Caption Review Studio source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/182e4a56d3dfe503c0f11118d8b33040ed5d9bb3/releases/captionreview/v0.1.0) (offline saved captions and timings only)
 - [DS-CAP-05-05: Caption Review Studio ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/182e4a56d3dfe503c0f11118d8b33040ed5d9bb3/releases/captionreview/DeepThan0sSnap-captionreview-v0.1.0.zip)
+
+- [DS-CAP-05-03: PageFolio Reading Packet Studio source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cd69cbfab08e8f72f6d0f85915dbc00e6e58f10a/releases/pagefolio-readingpacket/v0.1.0) (selected local document excerpts only)
+- [DS-CAP-05-03: PageFolio Reading Packet Studio ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cd69cbfab08e8f72f6d0f85915dbc00e6e58f10a/releases/pagefolio-readingpacket/DeepThan0sSnap-pagefolio-readingpacket-v0.1.0.zip)
