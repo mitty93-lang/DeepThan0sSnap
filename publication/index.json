@@ -3113,6 +3113,22 @@
       "verified_workflows": [
         "Offline explicit selected reading packet from a caller-pinned complete PageFolio v0.4.0 evidence archive: exact source, section, region and word-range provenance, user preview/confirmation, escaped HTML and selected JSON, skip unselected words and all notes, deterministic source-aware replay. Actual native synthetic PDF/PNG/DOCX/PPTX setup with selected DOCX embedded and PNG OCR words."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0 and MIT",
+      "id": "chaptertranscript",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-05-05",
+      "catalogue_title": "Speech-to-text and text-to-speech APIs",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3c307ffeb724bebc8dbe92798d8d3ff71a6dd6e2",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3c307ffeb724bebc8dbe92798d8d3ff71a6dd6e2/releases/chaptertranscript/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3c307ffeb724bebc8dbe92798d8d3ff71a6dd6e2/releases/chaptertranscript/DeepThan0sSnap-chaptertranscript-v0.1.0.zip",
+      "sha256": "a7ae59c7472640a9d1757bf6ba9b06c0a21dfd88e270e136d2e16e8b641a086d",
+      "tests_passed": 5,
+      "verified_workflows": [
+        "Offline chapter-organized reading transcript from caller-pinned authorized plain WebVTT: explicit ordered inclusive cue ranges and omitted cue accounting, exact source timing/line order, reviewed escaped static HTML navigation and literal TXT, selected-only report and exact source-aware replay. Original fictional captions only; no transcription, audio processing, recognition, model, remote media or provider parity."
+      ]
     }
   ]
 }

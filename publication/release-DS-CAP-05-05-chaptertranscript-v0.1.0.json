@@ -1,0 +1,42 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0 and MIT",
+  "id": "chaptertranscript",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-05-05",
+  "catalogue_title": "Speech-to-text and text-to-speech APIs",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "3c307ffeb724bebc8dbe92798d8d3ff71a6dd6e2",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3c307ffeb724bebc8dbe92798d8d3ff71a6dd6e2/releases/chaptertranscript/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3c307ffeb724bebc8dbe92798d8d3ff71a6dd6e2/releases/chaptertranscript/DeepThan0sSnap-chaptertranscript-v0.1.0.zip",
+  "sha256": "a7ae59c7472640a9d1757bf6ba9b06c0a21dfd88e270e136d2e16e8b641a086d",
+  "tests_passed": 5,
+  "verified_workflows": [
+    "Offline chapter-organized reading transcript from caller-pinned authorized plain WebVTT: explicit ordered inclusive cue ranges and omitted cue accounting, exact source timing/line order, reviewed escaped static HTML navigation and literal TXT, selected-only report and exact source-aware replay. Original fictional captions only; no transcription, audio processing, recognition, model, remote media or provider parity."
+  ],
+  "base_commit": "781ecb170eb1f62fc5df902fe4ab5ccb0112e6d1",
+  "artifact_tree": "57de5b39b5c9b45430a8de0d1b325e5be44a696b",
+  "zip_bytes": 23324,
+  "embedded_checksums": 20,
+  "crc_entries": 21,
+  "catalogue_snapshot": {
+    "commit": "182e4a56d3dfe503c0f11118d8b33040ed5d9bb3",
+    "file_blob": "158e1a4c3b054f928731d7390048ec6cca2449e0",
+    "path": "releases/intake/v0.1.0/snapshot-v1.0.0.json"
+  },
+  "original_parent": {
+    "commit": "182e4a56d3dfe503c0f11118d8b33040ed5d9bb3",
+    "sha256": "1af2658f4367dab878fbf86d37a195e57e644d45ec8f8112d35816610f3bcaa3",
+    "captionreview_source_sha256": "2d963abb04811ca53017d1fd132436838195dd84218625259edec49cc5c8c12d",
+    "captiondelivery_source_sha256": "0cecc9756278e1440bb0bc22faa7ae4666d60b8ffd57f3939fbf25eda61a3ec9"
+  },
+  "isolated_acceptance": {
+    "fixture": "Original fictional five-cue plain WebVTT, 4 selected in two author-declared chapters, one omitted; no actual media.",
+    "review_pin": "6c6fec710ed6b6013f6d6b779948c5a6cdac0ffce2efe1d45622f957c2f8057d",
+    "packet_sha256": "669760930a20980e867de8bec91b755c31f1e5e75e7f860196889fe3beda332b",
+    "native_tests": 5,
+    "independent_reference_cases": 88,
+    "independent_review": "PASS exact R2 corrected canonical catalogue commit/blob; deterministic package and rights."
+  },
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "remaining_coverage": "Text-only explicit organization of existing authorized caption text into static reading chapters; no audio, speech recognition/synthesis, OCR/model, real user data or provider feature parity."
+}
