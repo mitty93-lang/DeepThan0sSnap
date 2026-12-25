@@ -1,0 +1,10 @@
+# Exact original provenance
+
+DS-CAP-05-03 — File parsing and OCR.
+Parent PageFolio Layout v0.4.0, canonical commit f8bffb16298160b90deedd8ccc4aa0f6f2bba222, original ZIP 39,695 B SHA-256 128ad74fcca3fca4a8ca8b8bc382c251aaaf5dee2e662990dae09ad1ba8b2779. Original full archive CRC and every original SHA256SUMS entry verified; parent manifest SHA 2a6bbb6170bd2f2f3dc1a20c4510069b1738c1d9f6a097ee77ccab4254c52362. Immutable public version document: https://github.com/mitty93-lang/DeepThan0sSnap/blob/f8bffb16298160b90deedd8ccc4aa0f6f2bba222/releases/pagefolio/v0.4.0/README.md
+
+Selected exact unmodified native layout.py, fixtures.py, legacy/folio.py, legacy/office.py and original rights/NOTICE in upstream; selected SHA256SUMS digest bf2a05d15238d437a5b0f434f018390088200940c83c6205d8643a4b5a18ccdb. No parent ZIP or original data in the distributable. Native parent functions imported locally only after selected source pin verification. Original source preserved unchanged. New explicit selected reading packet adds no inference or actual user data. Credit: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+Concordance Desk uses the exact independently qualified Reading Packet Studio v0.1.0 local source validator and demonstration setup from artifact commit cd69cbfab08e8f72f6d0f85915dbc00e6e58f10a, parent archive SHA f2587ab179f5d0613c9c0f711e8c92bfd11ae876f242f9f3671f23c91f77f84b. reading_packet.py and native_demo.py (original demo.py) are exact originals; the new tool does not invoke the reading-packet export path. Native matching delegates to original layout.matches. No original model assets included.
+
+Reading Packet original full transport independently rechecked: 33,577 bytes, CRC16, 15 exact manifest hashes. Exact original reading_packet.py SHA f86ea6ec70bf4581c548303c3c27f418dc8d7dd8eb794f5f50bf9c49dc841ea7; original demo.py renamed native_demo.py SHA 8b920546eaa7b172f35aae4e0656cf1170c522bae455e58e6f1dbc04d353fe91. Both are fixed in the new packaging provenance check. Canonical catalogue snapshot-v1.0.0.json Git blob 158e1a4c3b054f928731d7390048ec6cca2449e0; DS-CAP-05-03 exact label File parsing and OCR.
