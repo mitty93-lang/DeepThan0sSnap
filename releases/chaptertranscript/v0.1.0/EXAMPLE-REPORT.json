@@ -1,0 +1,68 @@
+{
+  "chapters": [
+    {
+      "cues": [
+        {
+          "end_ms": 2000,
+          "id": "cue-1",
+          "lines": [
+            "Welcome to the paper model."
+          ],
+          "start_ms": 0
+        },
+        {
+          "end_ms": 4000,
+          "id": "cue-2",
+          "lines": [
+            "The first card is <blue>.",
+            "Fold the paper."
+          ],
+          "start_ms": 2500
+        }
+      ],
+      "end_ms": 4000,
+      "first": 1,
+      "id": "first",
+      "last": 2,
+      "start_ms": 0,
+      "title": "First card"
+    },
+    {
+      "cues": [
+        {
+          "end_ms": 9000,
+          "id": "cue-4",
+          "lines": [
+            "The second card is green."
+          ],
+          "start_ms": 7000
+        },
+        {
+          "end_ms": 11000,
+          "id": "cue-5",
+          "lines": [
+            "End of the demonstration."
+          ],
+          "start_ms": 9500
+        }
+      ],
+      "end_ms": 11000,
+      "first": 4,
+      "id": "second",
+      "last": 5,
+      "start_ms": 7000,
+      "title": "Second card"
+    }
+  ],
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "omitted_cues": [
+    3
+  ],
+  "plan_sha256": "8a1219c5f99281abb68ec3966bb3e39895cdcfb0458151dfda49fd88c751094d",
+  "review_pin": "6c6fec710ed6b6013f6d6b779948c5a6cdac0ffce2efe1d45622f957c2f8057d",
+  "schema": "deepthan0ssnap.chaptertranscript.v1.report",
+  "selected_cues": 4,
+  "source_cues": 5,
+  "source_sha256": "b1543af847239c09c9c019e5ae43a25efe24f8106792e4f0d3a50fc5a903558a",
+  "title": "Paper model demonstration"
+}

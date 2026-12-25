@@ -1,0 +1,22 @@
+{
+  "schema": "deepthan0ssnap.chaptertranscript.v1",
+  "title": "Paper model demonstration",
+  "source_sha256": "b1543af847239c09c9c019e5ae43a25efe24f8106792e4f0d3a50fc5a903558a",
+  "chapters": [
+    {
+      "id": "first",
+      "title": "First card",
+      "first": 1,
+      "last": 2
+    },
+    {
+      "id": "second",
+      "title": "Second card",
+      "first": 4,
+      "last": 5
+    }
+  ],
+  "omitted": [
+    3
+  ]
+}
