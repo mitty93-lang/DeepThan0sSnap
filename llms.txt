@@ -438,3 +438,5 @@ Working open-source software built from the project's supplied AI capability cat
 
 - [DS-CAP-05-03: PageFolio Concordance Desk source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a8ab9f1023bd2b7d6d34100e16804c777d778f32/releases/pagefolio-concordance/v0.1.0) (selected local document phrase evidence matrix)
 - [DS-CAP-05-03: PageFolio Concordance Desk ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a8ab9f1023bd2b7d6d34100e16804c777d778f32/releases/pagefolio-concordance/DeepThan0sSnap-pagefolio-concordance-v0.1.0.zip)
+
+- **TileChargeLossHedge v0.1.0**. Choose a single capacity plan minimizing worst-case cost across two price quotes while meeting an exact success target for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4cc4e1fb2652e201717c816a7730cac387449567/releases/tilechargelosshedge/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4cc4e1fb2652e201717c816a7730cac387449567/releases/tilechargelosshedge/DeepThan0sSnap-tilechargelosshedge-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosshedge-v0.1.0.json).

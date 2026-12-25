@@ -3145,6 +3145,22 @@
       "verified_workflows": [
         "Offline selected document-by-phrase evidence matrix from caller-pinned PageFolio source archive: explicit document and channel choices, exact native match counts with distinct zero/no-channel states, source/section/region/word-range pins, separate preview and confirmation, literal escaped HTML and JSON, source-aware byte-exact replay. Actual native fictional PDF/PNG/DOCX/PPTX setup, including OCR and embedded channels. No raw source images, review notes, unselected words, new model inference, or provider parity."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelosshedge",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4cc4e1fb2652e201717c816a7730cac387449567",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4cc4e1fb2652e201717c816a7730cac387449567/releases/tilechargelosshedge/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4cc4e1fb2652e201717c816a7730cac387449567/releases/tilechargelosshedge/DeepThan0sSnap-tilechargelosshedge-v0.1.0.zip",
+      "sha256": "a1a465929e9f54673d83c81c36f30baf79ad6cb01a56880b1dd0117ace31778a",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Choose a single capacity plan minimizing worst-case cost across two price quotes while meeting an exact success target for selected crop speeds."
+      ]
     }
   ]
 }

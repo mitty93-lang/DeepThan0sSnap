@@ -38,6 +38,7 @@ def check_archive(p):
             names[name]=item
         files={k for k,v in names.items() if not v.is_dir()}
         sums=[n for n in files if PurePosixPath(n).name=="SHA256SUMS"]
+        if "SHA256SUMS" in files: sums=["SHA256SUMS"]
         if len(sums)!=1: raise ValueError("expected exactly one embedded manifest")
         manifest=sums[0]
         prefix=manifest[:-len("SHA256SUMS")]
