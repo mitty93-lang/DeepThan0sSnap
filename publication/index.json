@@ -3193,6 +3193,22 @@
       "verified_workflows": [
         "Minimize the worst proportional premium over each quote’s individual optimum for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossfrontier",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d18521e5dfc7fc0b99b9c3146db08e60c89c0c0a",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d18521e5dfc7fc0b99b9c3146db08e60c89c0c0a/releases/tilechargelossfrontier/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d18521e5dfc7fc0b99b9c3146db08e60c89c0c0a/releases/tilechargelossfrontier/DeepThan0sSnap-tilechargelossfrontier-v0.1.0.zip",
+      "sha256": "e0bdc886a3ac3e277d25fb86e49745e1bd1e27521f4267272c99c162d15f104e",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "List every nondominated pair of quote costs with a concrete upgrade plan for selected crop speeds."
+      ]
     }
   ]
 }
