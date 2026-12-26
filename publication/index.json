@@ -3273,6 +3273,22 @@
       "verified_workflows": [
         "Choose selected crop speeds when only the higher-weight quote is known and measure the value of that information."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossaccuracy",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "16998180b51369a93a06c6ccfec2833087b76a43",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/16998180b51369a93a06c6ccfec2833087b76a43/releases/tilechargelossaccuracy/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/16998180b51369a93a06c6ccfec2833087b76a43/releases/tilechargelossaccuracy/DeepThan0sSnap-tilechargelossaccuracy-v0.1.0.zip",
+      "sha256": "ac081295f743cec01da08dad5a78f7c27c0d5ee69b504fd33ce71275cf249b6d",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the exact signal accuracies at which to switch plans for selected crop speeds."
+      ]
     }
   ]
 }
