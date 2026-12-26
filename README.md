@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossBid v0.1.0.** Decide whether a noisy report is worth its fee before choosing selected crop speeds. [Quick start](releases/tilechargelossbid/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9c15b0116cf323fac251e7d7f8e5fead98885d04/releases/tilechargelossbid/DeepThan0sSnap-tilechargelossbid-v0.1.0.zip).
+- **Latest release: TileChargeLossRecheck v0.1.0.** Decide when a second noisy report is worth its fee for selected crop speeds. [Quick start](releases/tilechargelossrecheck/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/24e96c64247f30ee2a88f1912334ab6dfb79dd3d/releases/tilechargelossrecheck/DeepThan0sSnap-tilechargelossrecheck-v0.1.0.zip).
+
+- **Previous release: TileChargeLossBid v0.1.0.** Decide whether a noisy report is worth its fee before choosing selected crop speeds. [Quick start](releases/tilechargelossbid/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9c15b0116cf323fac251e7d7f8e5fead98885d04/releases/tilechargelossbid/DeepThan0sSnap-tilechargelossbid-v0.1.0.zip).
 
 - **Previous release: TileChargeLossAccuracy v0.1.0.** Find the exact signal accuracies at which to switch plans for selected crop speeds. [Quick start](releases/tilechargelossaccuracy/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/16998180b51369a93a06c6ccfec2833087b76a43/releases/tilechargelossaccuracy/DeepThan0sSnap-tilechargelossaccuracy-v0.1.0.zip).
 
@@ -908,3 +910,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossAccuracy v0.1.0**. Find the exact signal accuracies at which to switch plans for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/16998180b51369a93a06c6ccfec2833087b76a43/releases/tilechargelossaccuracy/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/16998180b51369a93a06c6ccfec2833087b76a43/releases/tilechargelossaccuracy/DeepThan0sSnap-tilechargelossaccuracy-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossaccuracy-v0.1.0.json).
 
 - **TileChargeLossBid v0.1.0**. Decide whether a noisy report is worth its fee before choosing selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/9c15b0116cf323fac251e7d7f8e5fead98885d04/releases/tilechargelossbid/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9c15b0116cf323fac251e7d7f8e5fead98885d04/releases/tilechargelossbid/DeepThan0sSnap-tilechargelossbid-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossbid-v0.1.0.json).
+
+- **TileChargeLossRecheck v0.1.0**. Decide when a second noisy report is worth its fee for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/24e96c64247f30ee2a88f1912334ab6dfb79dd3d/releases/tilechargelossrecheck/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/24e96c64247f30ee2a88f1912334ab6dfb79dd3d/releases/tilechargelossrecheck/DeepThan0sSnap-tilechargelossrecheck-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossrecheck-v0.1.0.json).

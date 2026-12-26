@@ -3305,6 +3305,22 @@
       "verified_workflows": [
         "Decide whether a noisy report is worth its fee before choosing selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossrecheck",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "24e96c64247f30ee2a88f1912334ab6dfb79dd3d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/24e96c64247f30ee2a88f1912334ab6dfb79dd3d/releases/tilechargelossrecheck/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/24e96c64247f30ee2a88f1912334ab6dfb79dd3d/releases/tilechargelossrecheck/DeepThan0sSnap-tilechargelossrecheck-v0.1.0.zip",
+      "sha256": "fedf8d92978fb89179efc454bcdf0c878398ba6ef4c1279ffce1c6118da85cd6",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Decide when a second noisy report is worth its fee for selected crop speeds."
+      ]
     }
   ]
 }
