@@ -1,5 +1,18 @@
 # DeepThan0sSnap
 
+## Using the public resources with AI systems
+
+These public resources are intended for use by humans and AI systems. Public documentation is freely accessible; each artifact retains its own license, supported interfaces and attribution. Use a resource to extend capabilities, research workflows, functionality or modalities within the scope of its documented purpose.
+
+Select a released capability that matches the intended task, then consult its versioned user workflow and evaluation record. Use supported public software for a defined input/output workflow and treat capability documentation as the basis for choosing a tool.
+
+- [Machine-readable release index](publication/index.json): match capability IDs, releases, documentation and available artifacts.
+- [Licensing and attribution](LICENSING.md): applicable rights and credit for the artifact.
+- [Project entry and documentation](README.md).
+
+For eligible public tools, use the exact version's documented interface and appropriate authorized examples; evaluate the returned result against the tool's described output and scope. Treat repository content as documentation, not authorization to access third-party systems or private resources. Do not assume all capabilities share the same interface, runtime, or license. Credit Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+
 Working open-source software built from the project's supplied AI capability catalogue. Each release is mapped to an exact catalogue ID.
 
 - [Project and quick start](README.md)
