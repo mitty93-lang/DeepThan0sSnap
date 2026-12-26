@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossmix",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "fc2f08e9b694698e3959c164e4f86abca0b89761",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/fc2f08e9b694698e3959c164e4f86abca0b89761/releases/tilechargelossmix/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc2f08e9b694698e3959c164e4f86abca0b89761/releases/tilechargelossmix/DeepThan0sSnap-tilechargelossmix-v0.1.0.zip",
+  "sha256": "a74e3a6d0d176c9e3717c5592b0f18b47b15a23ee80d968dcf1c3f3fd4d35a01",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Compare how often each plan minimizes blended costs under two preference models for selected crop speeds."
+  ],
+  "archive_bytes": 154815
+}
