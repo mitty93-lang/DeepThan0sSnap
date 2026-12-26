@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossRecheck v0.1.0.** Decide when a second noisy report is worth its fee for selected crop speeds. [Quick start](releases/tilechargelossrecheck/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/24e96c64247f30ee2a88f1912334ab6dfb79dd3d/releases/tilechargelossrecheck/DeepThan0sSnap-tilechargelossrecheck-v0.1.0.zip).
+- **Latest release: TileChargeLossCopyRisk v0.1.0.** Measure how duplicated reports change the value of rechecking selected crop speeds. [Quick start](releases/tilechargelosscopyrisk/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/45d72ad3d29c9b32ab205236a052049514d5af0d/releases/tilechargelosscopyrisk/DeepThan0sSnap-tilechargelosscopyrisk-v0.1.0.zip).
+
+- **Previous release: TileChargeLossRecheck v0.1.0.** Decide when a second noisy report is worth its fee for selected crop speeds. [Quick start](releases/tilechargelossrecheck/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/24e96c64247f30ee2a88f1912334ab6dfb79dd3d/releases/tilechargelossrecheck/DeepThan0sSnap-tilechargelossrecheck-v0.1.0.zip).
 
 - **Previous release: TileChargeLossBid v0.1.0.** Decide whether a noisy report is worth its fee before choosing selected crop speeds. [Quick start](releases/tilechargelossbid/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9c15b0116cf323fac251e7d7f8e5fead98885d04/releases/tilechargelossbid/DeepThan0sSnap-tilechargelossbid-v0.1.0.zip).
 
@@ -912,3 +914,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossBid v0.1.0**. Decide whether a noisy report is worth its fee before choosing selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/9c15b0116cf323fac251e7d7f8e5fead98885d04/releases/tilechargelossbid/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9c15b0116cf323fac251e7d7f8e5fead98885d04/releases/tilechargelossbid/DeepThan0sSnap-tilechargelossbid-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossbid-v0.1.0.json).
 
 - **TileChargeLossRecheck v0.1.0**. Decide when a second noisy report is worth its fee for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/24e96c64247f30ee2a88f1912334ab6dfb79dd3d/releases/tilechargelossrecheck/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/24e96c64247f30ee2a88f1912334ab6dfb79dd3d/releases/tilechargelossrecheck/DeepThan0sSnap-tilechargelossrecheck-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossrecheck-v0.1.0.json).
+
+- **TileChargeLossCopyRisk v0.1.0**. Measure how duplicated reports change the value of rechecking selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/45d72ad3d29c9b32ab205236a052049514d5af0d/releases/tilechargelosscopyrisk/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/45d72ad3d29c9b32ab205236a052049514d5af0d/releases/tilechargelosscopyrisk/DeepThan0sSnap-tilechargelosscopyrisk-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosscopyrisk-v0.1.0.json).

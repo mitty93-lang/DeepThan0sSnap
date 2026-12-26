@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelosscopyrisk",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "45d72ad3d29c9b32ab205236a052049514d5af0d",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/45d72ad3d29c9b32ab205236a052049514d5af0d/releases/tilechargelosscopyrisk/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/45d72ad3d29c9b32ab205236a052049514d5af0d/releases/tilechargelosscopyrisk/DeepThan0sSnap-tilechargelosscopyrisk-v0.1.0.zip",
+  "sha256": "7303dec8a53771a0511c9c37fde38d5ff3f3220886ae7915856eede6bfe34b50",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Measure how duplicated reports change the value of rechecking selected crop speeds."
+  ],
+  "archive_bytes": 280920
+}
