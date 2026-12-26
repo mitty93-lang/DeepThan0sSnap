@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossweights",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "3bb9d9b94fd48d3fd093df603b8428f6d73b8fdd",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3bb9d9b94fd48d3fd093df603b8428f6d73b8fdd/releases/tilechargelossweights/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3bb9d9b94fd48d3fd093df603b8428f6d73b8fdd/releases/tilechargelossweights/DeepThan0sSnap-tilechargelossweights-v0.1.0.zip",
+  "sha256": "9b6b8bfd4b0d4748ce58f05d899b93794432da562b8c73df7f098d752d49fc0f",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find the exact quote weights that select each feasible cost tradeoff for selected crop speeds."
+  ],
+  "archive_bytes": 146823
+}
