@@ -3257,6 +3257,22 @@
       "verified_workflows": [
         "Measure the expected savings from waiting for the quote weight before choosing selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelosssignal",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "807a1e08f16acc7021dad01e7c71b0a9c3b6c951",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/807a1e08f16acc7021dad01e7c71b0a9c3b6c951/releases/tilechargelosssignal/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/807a1e08f16acc7021dad01e7c71b0a9c3b6c951/releases/tilechargelosssignal/DeepThan0sSnap-tilechargelosssignal-v0.1.0.zip",
+      "sha256": "c5c90c76f79a36a075503fb8f7c6d0c927fe0f941307058c8f70be4a516bd58f",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Choose selected crop speeds when only the higher-weight quote is known and measure the value of that information."
+      ]
     }
   ]
 }
