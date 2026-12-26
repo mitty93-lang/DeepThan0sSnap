@@ -3289,6 +3289,22 @@
       "verified_workflows": [
         "Find the exact signal accuracies at which to switch plans for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossbid",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "9c15b0116cf323fac251e7d7f8e5fead98885d04",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9c15b0116cf323fac251e7d7f8e5fead98885d04/releases/tilechargelossbid/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9c15b0116cf323fac251e7d7f8e5fead98885d04/releases/tilechargelossbid/DeepThan0sSnap-tilechargelossbid-v0.1.0.zip",
+      "sha256": "470d048764104b269533690191faae2fe018f3cefb923111e913d56c0d74b12c",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Decide whether a noisy report is worth its fee before choosing selected crop speeds."
+      ]
     }
   ]
 }
