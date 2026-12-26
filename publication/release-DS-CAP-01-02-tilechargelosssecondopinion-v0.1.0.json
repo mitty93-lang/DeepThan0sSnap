@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelosssecondopinion",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "d9ae4b62bf820f0a572723c0bb395fc531364bff",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d9ae4b62bf820f0a572723c0bb395fc531364bff/releases/tilechargelosssecondopinion/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d9ae4b62bf820f0a572723c0bb395fc531364bff/releases/tilechargelosssecondopinion/DeepThan0sSnap-tilechargelosssecondopinion-v0.1.0.zip",
+  "sha256": "c81c298c28476db0934259c524a6957f17eda795dad292517042b376c5cf40d8",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Price a second opinion with different accuracy, cost and possible copying for selected crop speeds."
+  ],
+  "archive_bytes": 310970
+}
