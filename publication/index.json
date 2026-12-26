@@ -3177,6 +3177,22 @@
       "verified_workflows": [
         "Minimize the largest extra cost relative to each quote’s own optimal capacity plan for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossratio",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "bdb24d6aa7987fdbbd60387c994705201d2f0566",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/bdb24d6aa7987fdbbd60387c994705201d2f0566/releases/tilechargelossratio/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bdb24d6aa7987fdbbd60387c994705201d2f0566/releases/tilechargelossratio/DeepThan0sSnap-tilechargelossratio-v0.1.0.zip",
+      "sha256": "09dbfb0832b1a3b6e291da65a6bef6ce49c1ca5cc35d22b94acd95f870d970e3",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize the worst proportional premium over each quote’s individual optimum for selected crop speeds."
+      ]
     }
   ]
 }
