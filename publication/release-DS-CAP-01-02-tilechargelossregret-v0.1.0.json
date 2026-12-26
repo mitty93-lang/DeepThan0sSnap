@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossregret",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "65a5194136ebaee0ab78c62fce47db74be18821c",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/65a5194136ebaee0ab78c62fce47db74be18821c/releases/tilechargelossregret/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/65a5194136ebaee0ab78c62fce47db74be18821c/releases/tilechargelossregret/DeepThan0sSnap-tilechargelossregret-v0.1.0.zip",
+  "sha256": "7592bc1591aef8384c3d25773eeb38c7afae5ccc423f86716b0397e8407c2151",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Minimize the largest extra cost relative to each quote’s own optimal capacity plan for selected crop speeds."
+  ],
+  "archive_bytes": 133199
+}
