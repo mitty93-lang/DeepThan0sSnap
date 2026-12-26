@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossvalue",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "38636c076cde3b7a73a8f25d46ed52ba9dbb1b8c",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/38636c076cde3b7a73a8f25d46ed52ba9dbb1b8c/releases/tilechargelossvalue/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/38636c076cde3b7a73a8f25d46ed52ba9dbb1b8c/releases/tilechargelossvalue/DeepThan0sSnap-tilechargelossvalue-v0.1.0.zip",
+  "sha256": "932aac617c7260305fb0ebab825335048823b35d44489b770b974df60168874d",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Measure the expected savings from waiting for the quote weight before choosing selected crop speeds."
+  ],
+  "archive_bytes": 164465
+}
