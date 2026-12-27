@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossmigration",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "4fdf940b6835f82dafeaf33dd656a4a5f5c75422",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4fdf940b6835f82dafeaf33dd656a4a5f5c75422/releases/tilechargelossmigration/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4fdf940b6835f82dafeaf33dd656a4a5f5c75422/releases/tilechargelossmigration/DeepThan0sSnap-tilechargelossmigration-v0.1.0.zip",
+  "sha256": "a0672de9c3fa924f2a4aef3164ba7210dd9405dbd445dff51935a7f8177b79f5",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Optimize net saving with restricted source moves and destination-specific costs for selected crop speeds."
+  ],
+  "archive_bytes": 366599
+}
