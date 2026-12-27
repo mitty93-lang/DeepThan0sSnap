@@ -3481,6 +3481,22 @@
       "verified_workflows": [
         "Limit the decline in net saving relative to the current assignment separately for each outage in selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossallowancemap",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "68e6668d004c876434ca253667b8e92494a0c7f0",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/68e6668d004c876434ca253667b8e92494a0c7f0/releases/tilechargelossallowancemap/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/68e6668d004c876434ca253667b8e92494a0c7f0/releases/tilechargelossallowancemap/DeepThan0sSnap-tilechargelossallowancemap-v0.1.0.zip",
+      "sha256": "adc243b444b7872656aa80a78347bb752cc239513f51779fe310a1df034ec76c",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find every exact per-outage allowance where the preferred order changes for selected crop speeds."
+      ]
     }
   ]
 }
