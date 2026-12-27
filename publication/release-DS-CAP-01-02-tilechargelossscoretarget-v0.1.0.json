@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossscoretarget",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "0e4310a938c48f38c2c8bcec56c6efe5d9602551",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0e4310a938c48f38c2c8bcec56c6efe5d9602551/releases/tilechargelossscoretarget/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0e4310a938c48f38c2c8bcec56c6efe5d9602551/releases/tilechargelossscoretarget/DeepThan0sSnap-tilechargelossscoretarget-v0.1.0.zip",
+  "sha256": "ade1094cfb61ab8b1d147eecbcf48a73c4cb5812da5a83f0997751ac177b70c7",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find the least per-outage allowance needed to reach a specified net score for selected crop speeds."
+  ],
+  "archive_bytes": 556397
+}
