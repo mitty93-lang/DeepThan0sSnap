@@ -3545,6 +3545,22 @@
       "verified_workflows": [
         "Find the smallest penalty per excess move that preserves each feasible move cap for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelosscaprepair",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "7b0ca72c162f79da6b7ae5c58524865d1b91910c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/7b0ca72c162f79da6b7ae5c58524865d1b91910c/releases/tilechargelosscaprepair/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7b0ca72c162f79da6b7ae5c58524865d1b91910c/releases/tilechargelosscaprepair/DeepThan0sSnap-tilechargelosscaprepair-v0.1.0.zip",
+      "sha256": "db52a70e70a0a49e8eafaabbdd171c3500ee440cc5f9db247b30a10e22483347",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Compare minimum changes to move limits, score goals and outage allowances for selected crop speeds."
+      ]
     }
   ]
 }
