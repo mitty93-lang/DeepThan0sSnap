@@ -3561,6 +3561,22 @@
       "verified_workflows": [
         "Compare minimum changes to move limits, score goals and outage allowances for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelosssharedbudget",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "22629545683a0240192d071a7864fd12bab7edca",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/22629545683a0240192d071a7864fd12bab7edca/releases/tilechargelosssharedbudget/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/22629545683a0240192d071a7864fd12bab7edca/releases/tilechargelosssharedbudget/DeepThan0sSnap-tilechargelosssharedbudget-v0.1.0.zip",
+      "sha256": "9c901f509d21110a4ea82519ef1f9c01c427b6c14d10bc7231dea06b73cd66af",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find minimal shared budgets across both models for selected crop speeds."
+      ]
     }
   ]
 }

@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossCapRepair v0.1.0.** Compare minimum changes to move limits, score goals and outage allowances for selected crop speeds. [Quick start](releases/tilechargelosscaprepair/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7b0ca72c162f79da6b7ae5c58524865d1b91910c/releases/tilechargelosscaprepair/DeepThan0sSnap-tilechargelosscaprepair-v0.1.0.zip).
+- **Latest release: TileChargeLossSharedBudget v0.1.0.** Find minimal shared budgets across both models for selected crop speeds. [Quick start](releases/tilechargelosssharedbudget/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/22629545683a0240192d071a7864fd12bab7edca/releases/tilechargelosssharedbudget/DeepThan0sSnap-tilechargelosssharedbudget-v0.1.0.zip).
+
+- **Previous release: TileChargeLossCapRepair v0.1.0.** Compare minimum changes to move limits, score goals and outage allowances for selected crop speeds. [Quick start](releases/tilechargelosscaprepair/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7b0ca72c162f79da6b7ae5c58524865d1b91910c/releases/tilechargelosscaprepair/DeepThan0sSnap-tilechargelosscaprepair-v0.1.0.zip).
 
 - **Previous release: TileChargeLossSoftCap v0.1.0.** Find the smallest penalty per excess move that preserves each feasible move cap for selected crop speeds. [Quick start](releases/tilechargelosssoftcap/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/055298e55e1801196afe92a9ecfe0bff90452bf8/releases/tilechargelosssoftcap/DeepThan0sSnap-tilechargelosssoftcap-v0.1.0.zip).
 
@@ -208,7 +210,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.237.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.238.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -340,7 +342,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.237.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.238.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -972,3 +974,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossSoftCap v0.1.0**. Find the smallest penalty per excess move that preserves each feasible move cap for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/055298e55e1801196afe92a9ecfe0bff90452bf8/releases/tilechargelosssoftcap/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/055298e55e1801196afe92a9ecfe0bff90452bf8/releases/tilechargelosssoftcap/DeepThan0sSnap-tilechargelosssoftcap-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosssoftcap-v0.1.0.json).
 
 - **TileChargeLossCapRepair v0.1.0**. Compare minimum changes to move limits, score goals and outage allowances for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/7b0ca72c162f79da6b7ae5c58524865d1b91910c/releases/tilechargelosscaprepair/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7b0ca72c162f79da6b7ae5c58524865d1b91910c/releases/tilechargelosscaprepair/DeepThan0sSnap-tilechargelosscaprepair-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosscaprepair-v0.1.0.json).
+
+- **TileChargeLossSharedBudget v0.1.0**. Find minimal shared budgets across both models for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/22629545683a0240192d071a7864fd12bab7edca/releases/tilechargelosssharedbudget/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/22629545683a0240192d071a7864fd12bab7edca/releases/tilechargelosssharedbudget/DeepThan0sSnap-tilechargelosssharedbudget-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosssharedbudget-v0.1.0.json).
