@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelosseventguard",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "2f1c22cd54701dd008e42ba2d2b1710e1211114a",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2f1c22cd54701dd008e42ba2d2b1710e1211114a/releases/tilechargelosseventguard/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2f1c22cd54701dd008e42ba2d2b1710e1211114a/releases/tilechargelosseventguard/DeepThan0sSnap-tilechargelosseventguard-v0.1.0.zip",
+  "sha256": "d019e16f439d4ab0471fa8d77342922f0b4e2a79c6755a4d3d524af1cfcbbf7b",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Limit the decline in net saving relative to the current assignment separately for each outage in selected crop speeds."
+  ],
+  "archive_bytes": 462764
+}
