@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossdependencies",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "3ddc51b98fbb81872f615cd69d2e9c8561d24903",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3ddc51b98fbb81872f615cd69d2e9c8561d24903/releases/tilechargelossdependencies/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3ddc51b98fbb81872f615cd69d2e9c8561d24903/releases/tilechargelossdependencies/DeepThan0sSnap-tilechargelossdependencies-v0.1.0.zip",
+  "sha256": "5cd49e00d9e5fe1b9ac0f0e0be9147d1b9d81654168001486d531f272e07366e",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Calculate the effect of shared dependency failures on selected crop speeds."
+  ],
+  "archive_bytes": 316897
+}
