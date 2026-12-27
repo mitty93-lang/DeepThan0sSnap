@@ -3449,6 +3449,22 @@
       "verified_workflows": [
         "Choose a minimum-risk assignment under user-defined simultaneous dependency outages and movement costs for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossriskmix",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "41539ef5ee5b3534a53ac5ed25cb12c422878dbb",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/41539ef5ee5b3534a53ac5ed25cb12c422878dbb/releases/tilechargelossriskmix/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/41539ef5ee5b3534a53ac5ed25cb12c422878dbb/releases/tilechargelossriskmix/DeepThan0sSnap-tilechargelossriskmix-v0.1.0.zip",
+      "sha256": "b9ca29b98c3c22ce7de1435c316dd17bba51b85ac45fdc117134a382113d1871",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Balance weighted average savings and worst-case savings under simultaneous outages for selected crop speeds."
+      ]
     }
   ]
 }
