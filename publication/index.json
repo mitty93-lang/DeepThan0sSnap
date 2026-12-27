@@ -3369,6 +3369,22 @@
       "verified_workflows": [
         "Choose an affordable follow-up after seeing the first result for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossoutage",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "a0ba97a10e38b99b3b342ef8400e59700e83e074",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/a0ba97a10e38b99b3b342ef8400e59700e83e074/releases/tilechargelossoutage/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a0ba97a10e38b99b3b342ef8400e59700e83e074/releases/tilechargelossoutage/DeepThan0sSnap-tilechargelossoutage-v0.1.0.zip",
+      "sha256": "e8cca71e9982e73963cc6301b822086a2dfc57e8a4b020605075ea77b9599a48",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Measure the guaranteed expected saving after follow-up source outages for selected crop speeds."
+      ]
     }
   ]
 }

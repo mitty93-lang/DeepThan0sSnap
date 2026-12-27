@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.225.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.226.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -479,3 +479,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossSecondOpinion v0.1.0**. Price a second opinion with different accuracy, cost and possible copying for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d9ae4b62bf820f0a572723c0bb395fc531364bff/releases/tilechargelosssecondopinion/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d9ae4b62bf820f0a572723c0bb395fc531364bff/releases/tilechargelosssecondopinion/DeepThan0sSnap-tilechargelosssecondopinion-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosssecondopinion-v0.1.0.json).
 
 - **TileChargeLossSourceMenu v0.1.0**. Choose an affordable follow-up after seeing the first result for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/38f79566bccde3a6a06b1585559200a45efe28a6/releases/tilechargelosssourcemenu/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/38f79566bccde3a6a06b1585559200a45efe28a6/releases/tilechargelosssourcemenu/DeepThan0sSnap-tilechargelosssourcemenu-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosssourcemenu-v0.1.0.json).
+
+- **TileChargeLossOutage v0.1.0**. Measure the guaranteed expected saving after follow-up source outages for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a0ba97a10e38b99b3b342ef8400e59700e83e074/releases/tilechargelossoutage/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a0ba97a10e38b99b3b342ef8400e59700e83e074/releases/tilechargelossoutage/DeepThan0sSnap-tilechargelossoutage-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossoutage-v0.1.0.json).
