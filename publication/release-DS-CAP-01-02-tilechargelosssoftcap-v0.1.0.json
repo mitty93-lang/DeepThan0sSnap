@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelosssoftcap",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "055298e55e1801196afe92a9ecfe0bff90452bf8",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/055298e55e1801196afe92a9ecfe0bff90452bf8/releases/tilechargelosssoftcap/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/055298e55e1801196afe92a9ecfe0bff90452bf8/releases/tilechargelosssoftcap/DeepThan0sSnap-tilechargelosssoftcap-v0.1.0.zip",
+  "sha256": "69b226c4b087c3b7d30a1ae89a888130497d118064d9041dff25a076924662ce",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find the smallest penalty per excess move that preserves each feasible move cap for selected crop speeds."
+  ],
+  "archive_bytes": 454757
+}
