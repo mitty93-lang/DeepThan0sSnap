@@ -3353,6 +3353,22 @@
       "verified_workflows": [
         "Price a second opinion with different accuracy, cost and possible copying for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelosssourcemenu",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "38f79566bccde3a6a06b1585559200a45efe28a6",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/38f79566bccde3a6a06b1585559200a45efe28a6/releases/tilechargelosssourcemenu/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/38f79566bccde3a6a06b1585559200a45efe28a6/releases/tilechargelosssourcemenu/DeepThan0sSnap-tilechargelosssourcemenu-v0.1.0.zip",
+      "sha256": "2259896c9402dbc8e6fa0b5587960b875b3335ff90b6ae0b1cd2d1ea4554c06f",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Choose an affordable follow-up after seeing the first result for selected crop speeds."
+      ]
     }
   ]
 }
