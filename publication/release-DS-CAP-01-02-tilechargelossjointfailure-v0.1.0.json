@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossjointfailure",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "de5c1a1887c40f7c0a71e426b130dedf5bee32d3",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/de5c1a1887c40f7c0a71e426b130dedf5bee32d3/releases/tilechargelossjointfailure/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/de5c1a1887c40f7c0a71e426b130dedf5bee32d3/releases/tilechargelossjointfailure/DeepThan0sSnap-tilechargelossjointfailure-v0.1.0.zip",
+  "sha256": "d4bdf9a15a2535b7ba62d990d99f3baf9904278d18897a8ac0c48c778885cf47",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Choose a minimum-risk assignment under user-defined simultaneous dependency outages and movement costs for selected crop speeds."
+  ],
+  "archive_bytes": 393160
+}
