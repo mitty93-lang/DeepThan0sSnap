@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.227.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.228.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -483,3 +483,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossOutage v0.1.0**. Measure the guaranteed expected saving after follow-up source outages for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/a0ba97a10e38b99b3b342ef8400e59700e83e074/releases/tilechargelossoutage/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/a0ba97a10e38b99b3b342ef8400e59700e83e074/releases/tilechargelossoutage/DeepThan0sSnap-tilechargelossoutage-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossoutage-v0.1.0.json).
 
 - **TileChargeLossDependencies v0.1.0**. Calculate the effect of shared dependency failures on selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3ddc51b98fbb81872f615cd69d2e9c8561d24903/releases/tilechargelossdependencies/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3ddc51b98fbb81872f615cd69d2e9c8561d24903/releases/tilechargelossdependencies/DeepThan0sSnap-tilechargelossdependencies-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossdependencies-v0.1.0.json).
+
+- **TileChargeLossPlacement v0.1.0**. Choose a source assignment under one dependency failure and a relocation limit for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/1cef23a08e43d3febfd982f0ac1355686f1e5f1c/releases/tilechargelossplacement/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1cef23a08e43d3febfd982f0ac1355686f1e5f1c/releases/tilechargelossplacement/DeepThan0sSnap-tilechargelossplacement-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossplacement-v0.1.0.json).

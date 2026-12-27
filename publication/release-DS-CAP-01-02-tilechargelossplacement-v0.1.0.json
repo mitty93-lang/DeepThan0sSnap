@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossplacement",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "1cef23a08e43d3febfd982f0ac1355686f1e5f1c",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1cef23a08e43d3febfd982f0ac1355686f1e5f1c/releases/tilechargelossplacement/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1cef23a08e43d3febfd982f0ac1355686f1e5f1c/releases/tilechargelossplacement/DeepThan0sSnap-tilechargelossplacement-v0.1.0.zip",
+  "sha256": "659cf50f0eafbe893453394556b0be8e745d55e7faf73225d6e4f3c03f5355e9",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Choose a source assignment under one dependency failure and a relocation limit for selected crop speeds."
+  ],
+  "archive_bytes": 333410
+}
