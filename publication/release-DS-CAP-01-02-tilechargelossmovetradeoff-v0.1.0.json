@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossmovetradeoff",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "648f161025967f7440e03ef7d629c0777d6ee84e",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/648f161025967f7440e03ef7d629c0777d6ee84e/releases/tilechargelossmovetradeoff/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/648f161025967f7440e03ef7d629c0777d6ee84e/releases/tilechargelossmovetradeoff/DeepThan0sSnap-tilechargelossmovetradeoff-v0.1.0.zip",
+  "sha256": "b20709d2a6105aab51e65bfa80e291c9100fac5efa3c9ae8f8a85987e2ffb7a9",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Compare minimum moves and outage allowances for a net score target in selected crop speeds."
+  ],
+  "archive_bytes": 431622
+}
