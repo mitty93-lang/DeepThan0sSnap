@@ -3641,6 +3641,22 @@
       "verified_workflows": [
         "Plan a consistent opening sequence with fallback orders for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossprefixfork",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "79e7f6f8a1c2a3e7e105e101500d762fe309b903",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/79e7f6f8a1c2a3e7e105e101500d762fe309b903/releases/tilechargelossprefixfork/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/79e7f6f8a1c2a3e7e105e101500d762fe309b903/releases/tilechargelossprefixfork/DeepThan0sSnap-tilechargelossprefixfork-v0.1.0.zip",
+      "sha256": "babed050719ea9587c389f10d825fe99fca7b563ac27ea7f6667d27e962cbf8e",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the longest shared opening retaining two distinct next choices per model for selected crop speeds."
+      ]
     }
   ]
 }
