@@ -3721,6 +3721,22 @@
       "verified_workflows": [
         "Compare decision deadlines across required numbers of shared next actions for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkstart",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d9693298b92d2edb9b59bad5e92d77944108be0c",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d9693298b92d2edb9b59bad5e92d77944108be0c/releases/tilechargelossforkstart/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d9693298b92d2edb9b59bad5e92d77944108be0c/releases/tilechargelossforkstart/DeepThan0sSnap-tilechargelossforkstart-v0.1.0.zip",
+      "sha256": "72d567afdc0fd7f58e63c8840f4646cf966253b9c0daf636755d4d10688ec3ee",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Start before learning the required choice count while preserving optimal guarantees for selected crop speeds."
+      ]
     }
   ]
 }
