@@ -3577,6 +3577,22 @@
       "verified_workflows": [
         "Find minimal shared budgets across both models for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossfixedorder",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "85cc5ced73caa1cf67698846c0e277a51dc99c04",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/85cc5ced73caa1cf67698846c0e277a51dc99c04/releases/tilechargelossfixedorder/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/85cc5ced73caa1cf67698846c0e277a51dc99c04/releases/tilechargelossfixedorder/DeepThan0sSnap-tilechargelossfixedorder-v0.1.0.zip",
+      "sha256": "096701c934e9c79eabd7fae36b6011014b6f8ea5ad825ff7ddafe567d79c1a15",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Choose one order before either model is known for selected crop speeds."
+      ]
     }
   ]
 }
