@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkcost",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "2df38643de8b38c9e851eb22799df95454ffa734",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2df38643de8b38c9e851eb22799df95454ffa734/releases/tilechargelossforkcost/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2df38643de8b38c9e851eb22799df95454ffa734/releases/tilechargelossforkcost/DeepThan0sSnap-tilechargelossforkcost-v0.1.0.zip",
+  "sha256": "b8dd04288a84d3a581fc308d8a0e664412c18cf119e6af9c3141069137dea7d2",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Measure the cost of committing to each first source for selected crop speeds."
+  ],
+  "archive_bytes": 626847
+}
