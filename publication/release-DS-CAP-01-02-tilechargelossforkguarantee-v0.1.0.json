@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkguarantee",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "8fefc57333dc1bd7c6369333ffc0c064c2649e6a",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/8fefc57333dc1bd7c6369333ffc0c064c2649e6a/releases/tilechargelossforkguarantee/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8fefc57333dc1bd7c6369333ffc0c064c2649e6a/releases/tilechargelossforkguarantee/DeepThan0sSnap-tilechargelossforkguarantee-v0.1.0.zip",
+  "sha256": "de9d51cbc9464900ac335ae6df43ae4a1e1eb2465cbca31990410bbfbfe4d830",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Maximize model-independent steps with at least two next actions for selected crop speeds."
+  ],
+  "archive_bytes": 273760
+}

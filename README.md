@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossForkHorizon v0.1.0.** Compute the latest model decision for each shared next action for selected crop speeds. [Quick start](releases/tilechargelossforkhorizon/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/516a29ec21678749c98536ed4d708767408398fb/releases/tilechargelossforkhorizon/DeepThan0sSnap-tilechargelossforkhorizon-v0.1.0.zip).
+- **Latest release: TileChargeLossForkGuarantee v0.1.0.** Maximize model-independent steps with at least two next actions for selected crop speeds. [Quick start](releases/tilechargelossforkguarantee/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8fefc57333dc1bd7c6369333ffc0c064c2649e6a/releases/tilechargelossforkguarantee/DeepThan0sSnap-tilechargelossforkguarantee-v0.1.0.zip).
+
+- **Previous release: TileChargeLossForkHorizon v0.1.0.** Compute the latest model decision for each shared next action for selected crop speeds. [Quick start](releases/tilechargelossforkhorizon/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/516a29ec21678749c98536ed4d708767408398fb/releases/tilechargelossforkhorizon/DeepThan0sSnap-tilechargelossforkhorizon-v0.1.0.zip).
 
 - **Previous release: TileChargeLossSharedFork v0.1.0.** Find two next actions usable before model selection for selected crop speeds. [Quick start](releases/tilechargelosssharedfork/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bb7f0b9e9c325f2a1d18be340c98fb775c089c21/releases/tilechargelosssharedfork/DeepThan0sSnap-tilechargelosssharedfork-v0.1.0.zip).
 
@@ -224,7 +226,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.245.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.246.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -356,7 +358,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.245.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.246.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -1004,3 +1006,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossSharedFork v0.1.0**. Find two next actions usable before model selection for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/bb7f0b9e9c325f2a1d18be340c98fb775c089c21/releases/tilechargelosssharedfork/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/bb7f0b9e9c325f2a1d18be340c98fb775c089c21/releases/tilechargelosssharedfork/DeepThan0sSnap-tilechargelosssharedfork-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelosssharedfork-v0.1.0.json).
 
 - **TileChargeLossForkHorizon v0.1.0**. Compute the latest model decision for each shared next action for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/516a29ec21678749c98536ed4d708767408398fb/releases/tilechargelossforkhorizon/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/516a29ec21678749c98536ed4d708767408398fb/releases/tilechargelossforkhorizon/DeepThan0sSnap-tilechargelossforkhorizon-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkhorizon-v0.1.0.json).
+
+- **TileChargeLossForkGuarantee v0.1.0**. Maximize model-independent steps with at least two next actions for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/8fefc57333dc1bd7c6369333ffc0c064c2649e6a/releases/tilechargelossforkguarantee/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8fefc57333dc1bd7c6369333ffc0c064c2649e6a/releases/tilechargelossforkguarantee/DeepThan0sSnap-tilechargelossforkguarantee-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkguarantee-v0.1.0.json).
