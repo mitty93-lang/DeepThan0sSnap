@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.254.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.255.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -537,3 +537,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossForkSeries v0.1.0**. Minimize cumulative loss when the same source cannot start across repeated choice counts for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/5b7557a6e77345404a8e6cde6bc9b1afd0d3cba3/releases/tilechargelossforkseries/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/5b7557a6e77345404a8e6cde6bc9b1afd0d3cba3/releases/tilechargelossforkseries/DeepThan0sSnap-tilechargelossforkseries-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkseries-v0.1.0.json).
 
 - **TileChargeLossForkSwitch v0.1.0**. Plan repeated rounds with a bounded number of changes to the unavailable first source for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/3af108b51cc3d8b4ff8359de9256d401d3b7d079/releases/tilechargelossforkswitch/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3af108b51cc3d8b4ff8359de9256d401d3b7d079/releases/tilechargelossforkswitch/DeepThan0sSnap-tilechargelossforkswitch-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkswitch-v0.1.0.json).
+
+- **TileChargeLossForkHedge v0.1.0**. Prepare one opening shortlist before the change limit is known for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/1a300ef5c93f0aa5dfbc2107f124c7e4ff25e1aa/releases/tilechargelossforkhedge/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1a300ef5c93f0aa5dfbc2107f124c7e4ff25e1aa/releases/tilechargelossforkhedge/DeepThan0sSnap-tilechargelossforkhedge-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkhedge-v0.1.0.json).
