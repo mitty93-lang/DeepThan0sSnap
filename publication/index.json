@@ -3865,6 +3865,22 @@
       "verified_workflows": [
         "Find the smallest preparation meeting every informed three-source benchmark for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkoptions",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "c9479532f44c46e2dba77345ee9fecb2fed61cb5",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c9479532f44c46e2dba77345ee9fecb2fed61cb5/releases/tilechargelossforkoptions/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c9479532f44c46e2dba77345ee9fecb2fed61cb5/releases/tilechargelossforkoptions/DeepThan0sSnap-tilechargelossforkoptions-v0.1.0.zip",
+      "sha256": "ddf6d2ac25740dbf4881c1b77efede4b3e15830172003fbeb978d32a88478545",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Identify indispensable sources and all irreducible backup preparations for selected crop speeds."
+      ]
     }
   ]
 }
