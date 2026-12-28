@@ -3849,6 +3849,22 @@
       "verified_workflows": [
         "Prepare one opening shortlist before the change limit is known for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkcover",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "8b0b2da02236885d478e19762c392fe3037083a8",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/8b0b2da02236885d478e19762c392fe3037083a8/releases/tilechargelossforkcover/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8b0b2da02236885d478e19762c392fe3037083a8/releases/tilechargelossforkcover/DeepThan0sSnap-tilechargelossforkcover-v0.1.0.zip",
+      "sha256": "46bc582815c91602bce0ecabd998354e0544c398cb4868268798ad7c5c292ac6",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the smallest preparation meeting every informed three-source benchmark for selected crop speeds."
+      ]
     }
   ]
 }
