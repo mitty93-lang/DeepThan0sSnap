@@ -3801,6 +3801,22 @@
       "verified_workflows": [
         "Plan for one temporarily unavailable first source with up to three prepared options for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkseries",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "5b7557a6e77345404a8e6cde6bc9b1afd0d3cba3",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/5b7557a6e77345404a8e6cde6bc9b1afd0d3cba3/releases/tilechargelossforkseries/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/5b7557a6e77345404a8e6cde6bc9b1afd0d3cba3/releases/tilechargelossforkseries/DeepThan0sSnap-tilechargelossforkseries-v0.1.0.zip",
+      "sha256": "fcf0ab1101112e27853e608bd7e1bebdd8565c598363e697835fd09d6d30e115",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize cumulative loss when the same source cannot start across repeated choice counts for selected crop speeds."
+      ]
     }
   ]
 }
