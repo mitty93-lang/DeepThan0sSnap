@@ -3673,6 +3673,22 @@
       "verified_workflows": [
         "Find two next actions usable before model selection for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkhorizon",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "516a29ec21678749c98536ed4d708767408398fb",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/516a29ec21678749c98536ed4d708767408398fb/releases/tilechargelossforkhorizon/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/516a29ec21678749c98536ed4d708767408398fb/releases/tilechargelossforkhorizon/DeepThan0sSnap-tilechargelossforkhorizon-v0.1.0.zip",
+      "sha256": "5e9f804f57c341c24590a799f239a3e6b311ae09ac85b2f488ff19f317bd693e",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Compute the latest model decision for each shared next action for selected crop speeds."
+      ]
     }
   ]
 }
