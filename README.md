@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossPrefixChoice v0.1.0.** Find the longest initial order common to two feasible plans for selected crop speeds. [Quick start](releases/tilechargelossprefixchoice/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f09a24e0192ee94fd9c31f17f69ce5d69ddc2ec1/releases/tilechargelossprefixchoice/DeepThan0sSnap-tilechargelossprefixchoice-v0.1.0.zip).
+- **Latest release: TileChargeLossPrefixReserve v0.1.0.** Keep the most fallback orders under either model for selected crop speeds. [Quick start](releases/tilechargelossprefixreserve/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e2e61b5f427ed9124e49304f3c69ccdef1de6b0e/releases/tilechargelossprefixreserve/DeepThan0sSnap-tilechargelossprefixreserve-v0.1.0.zip).
+
+- **Previous release: TileChargeLossPrefixChoice v0.1.0.** Find the longest initial order common to two feasible plans for selected crop speeds. [Quick start](releases/tilechargelossprefixchoice/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f09a24e0192ee94fd9c31f17f69ce5d69ddc2ec1/releases/tilechargelossprefixchoice/DeepThan0sSnap-tilechargelossprefixchoice-v0.1.0.zip).
 
 - **Previous release: TileChargeLossFixedOrder v0.1.0.** Choose one order before either model is known for selected crop speeds. [Quick start](releases/tilechargelossfixedorder/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/85cc5ced73caa1cf67698846c0e277a51dc99c04/releases/tilechargelossfixedorder/DeepThan0sSnap-tilechargelossfixedorder-v0.1.0.zip).
 
@@ -214,7 +216,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.240.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.241.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -346,7 +348,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.240.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.241.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -984,3 +986,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossFixedOrder v0.1.0**. Choose one order before either model is known for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/85cc5ced73caa1cf67698846c0e277a51dc99c04/releases/tilechargelossfixedorder/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/85cc5ced73caa1cf67698846c0e277a51dc99c04/releases/tilechargelossfixedorder/DeepThan0sSnap-tilechargelossfixedorder-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossfixedorder-v0.1.0.json).
 
 - **TileChargeLossPrefixChoice v0.1.0**. Find the longest initial order common to two feasible plans for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f09a24e0192ee94fd9c31f17f69ce5d69ddc2ec1/releases/tilechargelossprefixchoice/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f09a24e0192ee94fd9c31f17f69ce5d69ddc2ec1/releases/tilechargelossprefixchoice/DeepThan0sSnap-tilechargelossprefixchoice-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossprefixchoice-v0.1.0.json).
+
+- **TileChargeLossPrefixReserve v0.1.0**. Keep the most fallback orders under either model for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e2e61b5f427ed9124e49304f3c69ccdef1de6b0e/releases/tilechargelossprefixreserve/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e2e61b5f427ed9124e49304f3c69ccdef1de6b0e/releases/tilechargelossprefixreserve/DeepThan0sSnap-tilechargelossprefixreserve-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossprefixreserve-v0.1.0.json).

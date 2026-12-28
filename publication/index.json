@@ -3609,6 +3609,22 @@
       "verified_workflows": [
         "Find the longest initial order common to two feasible plans for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossprefixreserve",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e2e61b5f427ed9124e49304f3c69ccdef1de6b0e",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e2e61b5f427ed9124e49304f3c69ccdef1de6b0e/releases/tilechargelossprefixreserve/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e2e61b5f427ed9124e49304f3c69ccdef1de6b0e/releases/tilechargelossprefixreserve/DeepThan0sSnap-tilechargelossprefixreserve-v0.1.0.zip",
+      "sha256": "5abe8ba844cadc2d10bd220b2d195fbad24fb6f64eb74e5bb267857b41b00349",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Keep the most fallback orders under either model for selected crop speeds."
+      ]
     }
   ]
 }

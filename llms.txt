@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.240.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.241.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -509,3 +509,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossFixedOrder v0.1.0**. Choose one order before either model is known for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/85cc5ced73caa1cf67698846c0e277a51dc99c04/releases/tilechargelossfixedorder/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/85cc5ced73caa1cf67698846c0e277a51dc99c04/releases/tilechargelossfixedorder/DeepThan0sSnap-tilechargelossfixedorder-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossfixedorder-v0.1.0.json).
 
 - **TileChargeLossPrefixChoice v0.1.0**. Find the longest initial order common to two feasible plans for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f09a24e0192ee94fd9c31f17f69ce5d69ddc2ec1/releases/tilechargelossprefixchoice/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f09a24e0192ee94fd9c31f17f69ce5d69ddc2ec1/releases/tilechargelossprefixchoice/DeepThan0sSnap-tilechargelossprefixchoice-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossprefixchoice-v0.1.0.json).
+
+- **TileChargeLossPrefixReserve v0.1.0**. Keep the most fallback orders under either model for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e2e61b5f427ed9124e49304f3c69ccdef1de6b0e/releases/tilechargelossprefixreserve/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e2e61b5f427ed9124e49304f3c69ccdef1de6b0e/releases/tilechargelossprefixreserve/DeepThan0sSnap-tilechargelossprefixreserve-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossprefixreserve-v0.1.0.json).
