@@ -3593,6 +3593,22 @@
       "verified_workflows": [
         "Choose one order before either model is known for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossprefixchoice",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f09a24e0192ee94fd9c31f17f69ce5d69ddc2ec1",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f09a24e0192ee94fd9c31f17f69ce5d69ddc2ec1/releases/tilechargelossprefixchoice/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f09a24e0192ee94fd9c31f17f69ce5d69ddc2ec1/releases/tilechargelossprefixchoice/DeepThan0sSnap-tilechargelossprefixchoice-v0.1.0.zip",
+      "sha256": "cb5d9a8ca4c94abb8225d435690ea4cd5f88d49a8c07c07f9380951814cc8b53",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the longest initial order common to two feasible plans for selected crop speeds."
+      ]
     }
   ]
 }
