@@ -3737,6 +3737,22 @@
       "verified_workflows": [
         "Start before learning the required choice count while preserving optimal guarantees for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkrange",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "8fa097fcaa9470df45e3c589064924439214991f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/8fa097fcaa9470df45e3c589064924439214991f/releases/tilechargelossforkrange/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8fa097fcaa9470df45e3c589064924439214991f/releases/tilechargelossforkrange/DeepThan0sSnap-tilechargelossforkrange-v0.1.0.zip",
+      "sha256": "0a8c810bdc408029f81a631e20fa00afcc805735ef69ce4369dd41dc5cf8a2d7",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Plan shared steps when only a range of choice counts is known for selected crop speeds."
+      ]
     }
   ]
 }
