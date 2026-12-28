@@ -3705,6 +3705,22 @@
       "verified_workflows": [
         "Maximize model-independent steps with at least two next actions for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkwidth",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "1ee9652956640acbd6237da010b74ccf4b803cdf",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1ee9652956640acbd6237da010b74ccf4b803cdf/releases/tilechargelossforkwidth/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1ee9652956640acbd6237da010b74ccf4b803cdf/releases/tilechargelossforkwidth/DeepThan0sSnap-tilechargelossforkwidth-v0.1.0.zip",
+      "sha256": "2bbd950440119f625cc9296f3ce0ead82cd976ebcdf518d55426713282af9f58",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Compare decision deadlines across required numbers of shared next actions for selected crop speeds."
+      ]
     }
   ]
 }
