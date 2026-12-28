@@ -3817,6 +3817,22 @@
       "verified_workflows": [
         "Minimize cumulative loss when the same source cannot start across repeated choice counts for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkswitch",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3af108b51cc3d8b4ff8359de9256d401d3b7d079",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3af108b51cc3d8b4ff8359de9256d401d3b7d079/releases/tilechargelossforkswitch/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3af108b51cc3d8b4ff8359de9256d401d3b7d079/releases/tilechargelossforkswitch/DeepThan0sSnap-tilechargelossforkswitch-v0.1.0.zip",
+      "sha256": "263b63b3d0bbb08bbe3aa5fb2aa1088336ef36d40bd4ff7dacdbb3a4f829011d",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Plan repeated rounds with a bounded number of changes to the unavailable first source for selected crop speeds."
+      ]
     }
   ]
 }
