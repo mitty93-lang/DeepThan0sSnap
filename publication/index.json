@@ -3785,6 +3785,22 @@
       "verified_workflows": [
         "Select up to two candidate openings before the required choice count is known for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkstandby",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e4c0cc949ddf3e0b05ac89b6f4255d694a306c58",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e4c0cc949ddf3e0b05ac89b6f4255d694a306c58/releases/tilechargelossforkstandby/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e4c0cc949ddf3e0b05ac89b6f4255d694a306c58/releases/tilechargelossforkstandby/DeepThan0sSnap-tilechargelossforkstandby-v0.1.0.zip",
+      "sha256": "ecebc0781fd887a58e92a1e04a234ccf20349ee48535f3649c587b364d012239",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Plan for one temporarily unavailable first source with up to three prepared options for selected crop speeds."
+      ]
     }
   ]
 }

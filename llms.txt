@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.251.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.252.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -531,3 +531,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossForkCost v0.1.0**. Measure the cost of committing to each first source for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/2df38643de8b38c9e851eb22799df95454ffa734/releases/tilechargelossforkcost/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2df38643de8b38c9e851eb22799df95454ffa734/releases/tilechargelossforkcost/DeepThan0sSnap-tilechargelossforkcost-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkcost-v0.1.0.json).
 
 - **TileChargeLossForkBackup v0.1.0**. Select up to two candidate openings before the required choice count is known for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/85d1fd8cf5fc07a314cf554ae0fa26b1edac7c9a/releases/tilechargelossforkbackup/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/85d1fd8cf5fc07a314cf554ae0fa26b1edac7c9a/releases/tilechargelossforkbackup/DeepThan0sSnap-tilechargelossforkbackup-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkbackup-v0.1.0.json).
+
+- **TileChargeLossForkStandby v0.1.0**. Plan for one temporarily unavailable first source with up to three prepared options for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e4c0cc949ddf3e0b05ac89b6f4255d694a306c58/releases/tilechargelossforkstandby/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e4c0cc949ddf3e0b05ac89b6f4255d694a306c58/releases/tilechargelossforkstandby/DeepThan0sSnap-tilechargelossforkstandby-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkstandby-v0.1.0.json).
