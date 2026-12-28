@@ -3625,6 +3625,22 @@
       "verified_workflows": [
         "Keep the most fallback orders under either model for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossprefixpath",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "52070aa4fb0ac5f01e3f7366e03c322f7e95418b",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/52070aa4fb0ac5f01e3f7366e03c322f7e95418b/releases/tilechargelossprefixpath/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/52070aa4fb0ac5f01e3f7366e03c322f7e95418b/releases/tilechargelossprefixpath/DeepThan0sSnap-tilechargelossprefixpath-v0.1.0.zip",
+      "sha256": "8f6f4f3f3fd4ddbe591b2791a213508cbc5bc02166f72149c07dcf50a8d876ef",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Plan a consistent opening sequence with fallback orders for selected crop speeds."
+      ]
     }
   ]
 }
