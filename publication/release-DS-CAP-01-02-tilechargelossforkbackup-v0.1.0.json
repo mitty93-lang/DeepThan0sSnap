@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkbackup",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "85d1fd8cf5fc07a314cf554ae0fa26b1edac7c9a",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/85d1fd8cf5fc07a314cf554ae0fa26b1edac7c9a/releases/tilechargelossforkbackup/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/85d1fd8cf5fc07a314cf554ae0fa26b1edac7c9a/releases/tilechargelossforkbackup/DeepThan0sSnap-tilechargelossforkbackup-v0.1.0.zip",
+  "sha256": "8eaa1585006c675279f0f6e7f0f1c0d3450bef7facc928ca16403d415d1955ca",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Select up to two candidate openings before the required choice count is known for selected crop speeds."
+  ],
+  "archive_bytes": 678692
+}
