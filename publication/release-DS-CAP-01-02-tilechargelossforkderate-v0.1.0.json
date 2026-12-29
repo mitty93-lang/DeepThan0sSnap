@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkderate",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "67e5d7aa9186d9a927c0063913f685336d8afe3d",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/67e5d7aa9186d9a927c0063913f685336d8afe3d/releases/tilechargelossforkderate/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/67e5d7aa9186d9a927c0063913f685336d8afe3d/releases/tilechargelossforkderate/DeepThan0sSnap-tilechargelossforkderate-v0.1.0.zip",
+  "sha256": "59d9915af9a08606fd59d931b4b78c001f7e43c459424df72d06c7ae9990ed2b",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Maintain deadline coverage after one transition slot is lost for selected crop speeds."
+  ],
+  "archive_bytes": 1545003
+}
