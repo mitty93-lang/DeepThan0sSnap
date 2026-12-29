@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforksafeguard",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "23c23b2ffffe9e1af93f4cb0d493d7dfc4186fc6",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/23c23b2ffffe9e1af93f4cb0d493d7dfc4186fc6/releases/tilechargelossforksafeguard/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/23c23b2ffffe9e1af93f4cb0d493d7dfc4186fc6/releases/tilechargelossforksafeguard/DeepThan0sSnap-tilechargelossforksafeguard-v0.1.0.zip",
+  "sha256": "d2cc7c53a2537ef10123ce0a5062f1d52f518dacf0443347257cc5b44c421f40",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Minimize advance reservations to withstand unavailable opening sources for selected crop speeds."
+  ],
+  "archive_bytes": 880891
+}
