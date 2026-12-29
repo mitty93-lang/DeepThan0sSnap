@@ -3977,6 +3977,22 @@
       "verified_workflows": [
         "Select up to two reservation alternatives before demand is known for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkspan",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "ccaf254c1d69816c2624ffaf867365713f06096b",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ccaf254c1d69816c2624ffaf867365713f06096b/releases/tilechargelossforkspan/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ccaf254c1d69816c2624ffaf867365713f06096b/releases/tilechargelossforkspan/DeepThan0sSnap-tilechargelossforkspan-v0.1.0.zip",
+      "sha256": "e2b04b0acdac19345a73621dbacfb9cb82c881e8a2fb5f629504c43c96f95da8",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the smallest menu attaining every interval optimum for selected crop speeds."
+      ]
     }
   ]
 }

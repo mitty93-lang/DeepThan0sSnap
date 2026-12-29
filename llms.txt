@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.263.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.264.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -555,3 +555,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossForkShared v0.1.0**. Choose one shared reservation across uncertain demand intervals for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/7bf0eed8342992f5a7b80e4bf868f6d86d9afa11/releases/tilechargelossforkshared/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7bf0eed8342992f5a7b80e4bf868f6d86d9afa11/releases/tilechargelossforkshared/DeepThan0sSnap-tilechargelossforkshared-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkshared-v0.1.0.json).
 
 - **TileChargeLossForkDuo v0.1.0**. Select up to two reservation alternatives before demand is known for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/548d16b3c31decceb33f59f0c4ec313b7738077e/releases/tilechargelossforkduo/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/548d16b3c31decceb33f59f0c4ec313b7738077e/releases/tilechargelossforkduo/DeepThan0sSnap-tilechargelossforkduo-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkduo-v0.1.0.json).
+
+- **TileChargeLossForkSpan v0.1.0**. Find the smallest menu attaining every interval optimum for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/ccaf254c1d69816c2624ffaf867365713f06096b/releases/tilechargelossforkspan/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ccaf254c1d69816c2624ffaf867365713f06096b/releases/tilechargelossforkspan/DeepThan0sSnap-tilechargelossforkspan-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkspan-v0.1.0.json).
