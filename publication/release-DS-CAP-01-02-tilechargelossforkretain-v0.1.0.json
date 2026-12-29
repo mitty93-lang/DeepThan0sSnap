@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkretain",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "2188456cc0caa5b49ec44f347f85dea5442ca528",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/2188456cc0caa5b49ec44f347f85dea5442ca528/releases/tilechargelossforkretain/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2188456cc0caa5b49ec44f347f85dea5442ca528/releases/tilechargelossforkretain/DeepThan0sSnap-tilechargelossforkretain-v0.1.0.zip",
+  "sha256": "9d817390197f932b90b6d33d9df47f3ae270a4f1f742d4fcdb04f85ffde04287",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Evaluate each installed fallback with one optional addition for selected crop speeds."
+  ],
+  "archive_bytes": 1316306
+}
