@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossForkSpare v0.1.0.** Preselect one fallback for any single option withdrawal for selected crop speeds. [Quick start](releases/tilechargelossforkspare/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ec1786a3aa187ea700225abe7a50a4a444294385/releases/tilechargelossforkspare/DeepThan0sSnap-tilechargelossforkspare-v0.1.0.zip).
+- **Latest release: TileChargeLossForkPool v0.1.0.** Minimize fallback inventory at the adaptive peak loss limit for selected crop speeds. [Quick start](releases/tilechargelossforkpool/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/393dd2493872f61f61b3614a65674da981363620/releases/tilechargelossforkpool/DeepThan0sSnap-tilechargelossforkpool-v0.1.0.zip).
+
+- **Previous release: TileChargeLossForkSpare v0.1.0.** Preselect one fallback for any single option withdrawal for selected crop speeds. [Quick start](releases/tilechargelossforkspare/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ec1786a3aa187ea700225abe7a50a4a444294385/releases/tilechargelossforkspare/DeepThan0sSnap-tilechargelossforkspare-v0.1.0.zip).
 
 - **Previous release: TileChargeLossForkSwap v0.1.0.** Replace a withdrawn reservation while minimizing worst interval shortfall for selected crop speeds. [Quick start](releases/tilechargelossforkswap/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aada5ba4e3fd64d019d53156ec631703461d24c7/releases/tilechargelossforkswap/DeepThan0sSnap-tilechargelossforkswap-v0.1.0.zip).
 
@@ -266,7 +268,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.266.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.267.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -398,7 +400,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.266.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.267.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -1088,3 +1090,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossForkSwap v0.1.0**. Replace a withdrawn reservation while minimizing worst interval shortfall for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/aada5ba4e3fd64d019d53156ec631703461d24c7/releases/tilechargelossforkswap/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aada5ba4e3fd64d019d53156ec631703461d24c7/releases/tilechargelossforkswap/DeepThan0sSnap-tilechargelossforkswap-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkswap-v0.1.0.json).
 
 - **TileChargeLossForkSpare v0.1.0**. Preselect one fallback for any single option withdrawal for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/ec1786a3aa187ea700225abe7a50a4a444294385/releases/tilechargelossforkspare/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ec1786a3aa187ea700225abe7a50a4a444294385/releases/tilechargelossforkspare/DeepThan0sSnap-tilechargelossforkspare-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkspare-v0.1.0.json).
+
+- **TileChargeLossForkPool v0.1.0**. Minimize fallback inventory at the adaptive peak loss limit for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/393dd2493872f61f61b3614a65674da981363620/releases/tilechargelossforkpool/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/393dd2493872f61f61b3614a65674da981363620/releases/tilechargelossforkpool/DeepThan0sSnap-tilechargelossforkpool-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkpool-v0.1.0.json).

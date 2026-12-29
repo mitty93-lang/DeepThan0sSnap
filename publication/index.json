@@ -4025,6 +4025,22 @@
       "verified_workflows": [
         "Preselect one fallback for any single option withdrawal for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkpool",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "393dd2493872f61f61b3614a65674da981363620",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/393dd2493872f61f61b3614a65674da981363620/releases/tilechargelossforkpool/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/393dd2493872f61f61b3614a65674da981363620/releases/tilechargelossforkpool/DeepThan0sSnap-tilechargelossforkpool-v0.1.0.zip",
+      "sha256": "3700e34ff88cde4a44ebb87761fe3a6cfa4e93eac1ea66e0e78069d98dd86090",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize fallback inventory at the adaptive peak loss limit for selected crop speeds."
+      ]
     }
   ]
 }
