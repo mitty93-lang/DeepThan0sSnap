@@ -3913,6 +3913,22 @@
       "verified_workflows": [
         "Minimize advance reservations to withstand unavailable opening sources for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkcoverage",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "c9e0bb98369feffb1c7f60f52aba4ad61e6ed1da",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c9e0bb98369feffb1c7f60f52aba4ad61e6ed1da/releases/tilechargelossforkcoverage/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c9e0bb98369feffb1c7f60f52aba4ad61e6ed1da/releases/tilechargelossforkcoverage/DeepThan0sSnap-tilechargelossforkcoverage-v0.1.0.zip",
+      "sha256": "a534224690d07330bbe292f445670bbc8badbab3c7a07d6bf59e4c599bed094c",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Maximize outage coverage under a reservation budget for selected crop speeds."
+      ]
     }
   ]
 }

@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.259.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.260.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -547,3 +547,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossForkRestore v0.1.0**. Find every minimum restoration of unavailable opening sources for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/5013fbab01021a7337038d1b90f5562e420d82a7/releases/tilechargelossforkrestore/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/5013fbab01021a7337038d1b90f5562e420d82a7/releases/tilechargelossforkrestore/DeepThan0sSnap-tilechargelossforkrestore-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkrestore-v0.1.0.json).
 
 - **TileChargeLossForkSafeguard v0.1.0**. Minimize advance reservations to withstand unavailable opening sources for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/23c23b2ffffe9e1af93f4cb0d493d7dfc4186fc6/releases/tilechargelossforksafeguard/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/23c23b2ffffe9e1af93f4cb0d493d7dfc4186fc6/releases/tilechargelossforksafeguard/DeepThan0sSnap-tilechargelossforksafeguard-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforksafeguard-v0.1.0.json).
+
+- **TileChargeLossForkCoverage v0.1.0**. Maximize outage coverage under a reservation budget for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c9e0bb98369feffb1c7f60f52aba4ad61e6ed1da/releases/tilechargelossforkcoverage/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c9e0bb98369feffb1c7f60f52aba4ad61e6ed1da/releases/tilechargelossforkcoverage/DeepThan0sSnap-tilechargelossforkcoverage-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkcoverage-v0.1.0.json).
