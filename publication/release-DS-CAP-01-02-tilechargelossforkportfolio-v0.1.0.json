@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkportfolio",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "0bb8ae856201695eee3e60607db7b8f1a5de9aee",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0bb8ae856201695eee3e60607db7b8f1a5de9aee/releases/tilechargelossforkportfolio/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0bb8ae856201695eee3e60607db7b8f1a5de9aee/releases/tilechargelossforkportfolio/DeepThan0sSnap-tilechargelossforkportfolio-v0.1.0.zip",
+  "sha256": "2e873a501fb37b4dc19a2c6610ebcdd7bea636bf7189c0715fba7b2a283867fb",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Choose one reservation before the outage size is known for selected crop speeds."
+  ],
+  "archive_bytes": 1033696
+}
