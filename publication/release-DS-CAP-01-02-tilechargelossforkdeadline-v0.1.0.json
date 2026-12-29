@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkdeadline",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "4bc14e6636598cef0c4460690d57be233626306a",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4bc14e6636598cef0c4460690d57be233626306a/releases/tilechargelossforkdeadline/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4bc14e6636598cef0c4460690d57be233626306a/releases/tilechargelossforkdeadline/DeepThan0sSnap-tilechargelossforkdeadline-v0.1.0.zip",
+  "sha256": "6c417d29d01cd9007c28c9b773ec88cd3a80424d196c43aca6a8702a632d8fb7",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Choose shared transition capacity for a completion deadline for selected crop speeds."
+  ],
+  "archive_bytes": 1509588
+}
