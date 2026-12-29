@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkspare",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "ec1786a3aa187ea700225abe7a50a4a444294385",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ec1786a3aa187ea700225abe7a50a4a444294385/releases/tilechargelossforkspare/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ec1786a3aa187ea700225abe7a50a4a444294385/releases/tilechargelossforkspare/DeepThan0sSnap-tilechargelossforkspare-v0.1.0.zip",
+  "sha256": "8e715283b281420510acbad25e179f4ff23645036fe3aa005d779b2d5a2fab3c",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Preselect one fallback for any single option withdrawal for selected crop speeds."
+  ],
+  "archive_bytes": 1209343
+}
