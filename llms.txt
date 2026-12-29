@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.271.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.272.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -571,3 +571,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossForkEdit v0.1.0**. Find the lowest loss within each change limit for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/1463d429c79d1cd57f7399a9071f0a2946d80733/releases/tilechargelossforkedit/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1463d429c79d1cd57f7399a9071f0a2946d80733/releases/tilechargelossforkedit/DeepThan0sSnap-tilechargelossforkedit-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkedit-v0.1.0.json).
 
 - **TileChargeLossForkBridge v0.1.0**. Plan feasible single changes and atomic replacements for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/0f22942fb2c55192d6b8b08c13d2a9b4eab0279d/releases/tilechargelossforkbridge/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0f22942fb2c55192d6b8b08c13d2a9b4eab0279d/releases/tilechargelossforkbridge/DeepThan0sSnap-tilechargelossforkbridge-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkbridge-v0.1.0.json).
+
+- **TileChargeLossForkLimits v0.1.0**. Compare insertion and removal capacities against transition length for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/373e6129bfbd7435fdf58a3490e68a8bd794ac0e/releases/tilechargelossforklimits/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/373e6129bfbd7435fdf58a3490e68a8bd794ac0e/releases/tilechargelossforklimits/DeepThan0sSnap-tilechargelossforklimits-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforklimits-v0.1.0.json).

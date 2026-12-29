@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforklimits",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "373e6129bfbd7435fdf58a3490e68a8bd794ac0e",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/373e6129bfbd7435fdf58a3490e68a8bd794ac0e/releases/tilechargelossforklimits/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/373e6129bfbd7435fdf58a3490e68a8bd794ac0e/releases/tilechargelossforklimits/DeepThan0sSnap-tilechargelossforklimits-v0.1.0.zip",
+  "sha256": "c80bb6797f1811ca88c9b6bfd239d05f3491a57066087445a45eb6fb4dedbcd5",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Compare insertion and removal capacities against transition length for selected crop speeds."
+  ],
+  "archive_bytes": 1467544
+}
