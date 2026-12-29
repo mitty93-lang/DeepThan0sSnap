@@ -4185,6 +4185,22 @@
       "verified_workflows": [
         "Minimize unequal insertion and removal costs under one unknown slot loss for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkratio",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "b47bc3b240c8fa89ea69f9e2bda85b98161376ad",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b47bc3b240c8fa89ea69f9e2bda85b98161376ad/releases/tilechargelossforkratio/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b47bc3b240c8fa89ea69f9e2bda85b98161376ad/releases/tilechargelossforkratio/DeepThan0sSnap-tilechargelossforkratio-v0.1.0.zip",
+      "sha256": "919574f4ab0579fe9d7f13abbab5125741fd3c5f100196d32406837dac91b4f4",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find exact slot price breakpoints for maximum reachable coverage after one loss for selected crop speeds."
+      ]
     }
   ]
 }

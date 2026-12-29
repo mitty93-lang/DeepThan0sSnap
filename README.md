@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossForkPrice v0.1.0.** Minimize unequal insertion and removal costs under one unknown slot loss for selected crop speeds. [Quick start](releases/tilechargelossforkprice/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/76f0f4c6ebeb4586b884c8b4a0cbe15e429540f7/releases/tilechargelossforkprice/DeepThan0sSnap-tilechargelossforkprice-v0.1.0.zip).
+- **Latest release: TileChargeLossForkRatio v0.1.0.** Find exact slot price breakpoints for maximum reachable coverage after one loss for selected crop speeds. [Quick start](releases/tilechargelossforkratio/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b47bc3b240c8fa89ea69f9e2bda85b98161376ad/releases/tilechargelossforkratio/DeepThan0sSnap-tilechargelossforkratio-v0.1.0.zip).
+
+- **Previous release: TileChargeLossForkPrice v0.1.0.** Minimize unequal insertion and removal costs under one unknown slot loss for selected crop speeds. [Quick start](releases/tilechargelossforkprice/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/76f0f4c6ebeb4586b884c8b4a0cbe15e429540f7/releases/tilechargelossforkprice/DeepThan0sSnap-tilechargelossforkprice-v0.1.0.zip).
 
 - **Previous release: TileChargeLossForkBlind v0.1.0.** Commit to a route before learning which transition slot is lost for selected crop speeds. [Quick start](releases/tilechargelossforkblind/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c8d9e03574d190438339ed612c3146c515670318/releases/tilechargelossforkblind/DeepThan0sSnap-tilechargelossforkblind-v0.1.0.zip).
 
@@ -286,7 +288,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.276.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.277.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -418,7 +420,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.276.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.277.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -1128,3 +1130,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossForkBlind v0.1.0**. Commit to a route before learning which transition slot is lost for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c8d9e03574d190438339ed612c3146c515670318/releases/tilechargelossforkblind/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c8d9e03574d190438339ed612c3146c515670318/releases/tilechargelossforkblind/DeepThan0sSnap-tilechargelossforkblind-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkblind-v0.1.0.json).
 
 - **TileChargeLossForkPrice v0.1.0**. Minimize unequal insertion and removal costs under one unknown slot loss for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/76f0f4c6ebeb4586b884c8b4a0cbe15e429540f7/releases/tilechargelossforkprice/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/76f0f4c6ebeb4586b884c8b4a0cbe15e429540f7/releases/tilechargelossforkprice/DeepThan0sSnap-tilechargelossforkprice-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkprice-v0.1.0.json).
+
+- **TileChargeLossForkRatio v0.1.0**. Find exact slot price breakpoints for maximum reachable coverage after one loss for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b47bc3b240c8fa89ea69f9e2bda85b98161376ad/releases/tilechargelossforkratio/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b47bc3b240c8fa89ea69f9e2bda85b98161376ad/releases/tilechargelossforkratio/DeepThan0sSnap-tilechargelossforkratio-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkratio-v0.1.0.json).
