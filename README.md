@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossForkRetain v0.1.0.** Evaluate each installed fallback with one optional addition for selected crop speeds. [Quick start](releases/tilechargelossforkretain/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2188456cc0caa5b49ec44f347f85dea5442ca528/releases/tilechargelossforkretain/DeepThan0sSnap-tilechargelossforkretain-v0.1.0.zip).
+- **Latest release: TileChargeLossForkEdit v0.1.0.** Find the lowest loss within each change limit for selected crop speeds. [Quick start](releases/tilechargelossforkedit/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1463d429c79d1cd57f7399a9071f0a2946d80733/releases/tilechargelossforkedit/DeepThan0sSnap-tilechargelossforkedit-v0.1.0.zip).
+
+- **Previous release: TileChargeLossForkRetain v0.1.0.** Evaluate each installed fallback with one optional addition for selected crop speeds. [Quick start](releases/tilechargelossforkretain/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2188456cc0caa5b49ec44f347f85dea5442ca528/releases/tilechargelossforkretain/DeepThan0sSnap-tilechargelossforkretain-v0.1.0.zip).
 
 - **Previous release: TileChargeLossForkCurve v0.1.0.** Measure combined loss at each fallback inventory limit for selected crop speeds. [Quick start](releases/tilechargelossforkcurve/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cf38d4f43a26dadb3382980444afa296ac2b1df6/releases/tilechargelossforkcurve/DeepThan0sSnap-tilechargelossforkcurve-v0.1.0.zip).
 
@@ -272,7 +274,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.269.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.270.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -404,7 +406,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.269.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.270.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -1100,3 +1102,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossForkCurve v0.1.0**. Measure combined loss at each fallback inventory limit for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/cf38d4f43a26dadb3382980444afa296ac2b1df6/releases/tilechargelossforkcurve/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cf38d4f43a26dadb3382980444afa296ac2b1df6/releases/tilechargelossforkcurve/DeepThan0sSnap-tilechargelossforkcurve-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkcurve-v0.1.0.json).
 
 - **TileChargeLossForkRetain v0.1.0**. Evaluate each installed fallback with one optional addition for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/2188456cc0caa5b49ec44f347f85dea5442ca528/releases/tilechargelossforkretain/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/2188456cc0caa5b49ec44f347f85dea5442ca528/releases/tilechargelossforkretain/DeepThan0sSnap-tilechargelossforkretain-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkretain-v0.1.0.json).
+
+- **TileChargeLossForkEdit v0.1.0**. Find the lowest loss within each change limit for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/1463d429c79d1cd57f7399a9071f0a2946d80733/releases/tilechargelossforkedit/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1463d429c79d1cd57f7399a9071f0a2946d80733/releases/tilechargelossforkedit/DeepThan0sSnap-tilechargelossforkedit-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkedit-v0.1.0.json).

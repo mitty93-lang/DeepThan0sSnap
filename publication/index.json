@@ -4073,6 +4073,22 @@
       "verified_workflows": [
         "Evaluate each installed fallback with one optional addition for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkedit",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "1463d429c79d1cd57f7399a9071f0a2946d80733",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1463d429c79d1cd57f7399a9071f0a2946d80733/releases/tilechargelossforkedit/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1463d429c79d1cd57f7399a9071f0a2946d80733/releases/tilechargelossforkedit/DeepThan0sSnap-tilechargelossforkedit-v0.1.0.zip",
+      "sha256": "4bb243f4ef8a6612206f5da75f833005d604eab37cb2d5a7ec81ee72af8c28c3",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the lowest loss within each change limit for selected crop speeds."
+      ]
     }
   ]
 }
