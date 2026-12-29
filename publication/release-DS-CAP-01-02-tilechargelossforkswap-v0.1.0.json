@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkswap",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "aada5ba4e3fd64d019d53156ec631703461d24c7",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/aada5ba4e3fd64d019d53156ec631703461d24c7/releases/tilechargelossforkswap/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/aada5ba4e3fd64d019d53156ec631703461d24c7/releases/tilechargelossforkswap/DeepThan0sSnap-tilechargelossforkswap-v0.1.0.zip",
+  "sha256": "55298b6d41e239a54674b244d31ffc5d81fc31abce06be3da71e10b64dccdbd5",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Replace a withdrawn reservation while minimizing worst interval shortfall for selected crop speeds."
+  ],
+  "archive_bytes": 1180804
+}
