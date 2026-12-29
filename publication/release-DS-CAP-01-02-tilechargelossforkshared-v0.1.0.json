@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkshared",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "7bf0eed8342992f5a7b80e4bf868f6d86d9afa11",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/7bf0eed8342992f5a7b80e4bf868f6d86d9afa11/releases/tilechargelossforkshared/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7bf0eed8342992f5a7b80e4bf868f6d86d9afa11/releases/tilechargelossforkshared/DeepThan0sSnap-tilechargelossforkshared-v0.1.0.zip",
+  "sha256": "8002e1c5c12c60546fd55afe7b915a587f3bc74d22dca3c13677dbec75ddb802",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Choose one shared reservation across uncertain demand intervals for selected crop speeds."
+  ],
+  "archive_bytes": 1094292
+}
