@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkblind",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "c8d9e03574d190438339ed612c3146c515670318",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c8d9e03574d190438339ed612c3146c515670318/releases/tilechargelossforkblind/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c8d9e03574d190438339ed612c3146c515670318/releases/tilechargelossforkblind/DeepThan0sSnap-tilechargelossforkblind-v0.1.0.zip",
+  "sha256": "0335e8a7fa45ce3e0ecc38769fe1e9a8449bd99712b25ac14ccd25c3379be962",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Commit to a route before learning which transition slot is lost for selected crop speeds."
+  ],
+  "archive_bytes": 1583059
+}

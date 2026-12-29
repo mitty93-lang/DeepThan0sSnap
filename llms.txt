@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.274.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.275.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -577,3 +577,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossForkDeadline v0.1.0**. Choose shared transition capacity for a completion deadline for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4bc14e6636598cef0c4460690d57be233626306a/releases/tilechargelossforkdeadline/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4bc14e6636598cef0c4460690d57be233626306a/releases/tilechargelossforkdeadline/DeepThan0sSnap-tilechargelossforkdeadline-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkdeadline-v0.1.0.json).
 
 - **TileChargeLossForkDerate v0.1.0**. Maintain deadline coverage after one transition slot is lost for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/67e5d7aa9186d9a927c0063913f685336d8afe3d/releases/tilechargelossforkderate/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/67e5d7aa9186d9a927c0063913f685336d8afe3d/releases/tilechargelossforkderate/DeepThan0sSnap-tilechargelossforkderate-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkderate-v0.1.0.json).
+
+- **TileChargeLossForkBlind v0.1.0**. Commit to a route before learning which transition slot is lost for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c8d9e03574d190438339ed612c3146c515670318/releases/tilechargelossforkblind/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c8d9e03574d190438339ed612c3146c515670318/releases/tilechargelossforkblind/DeepThan0sSnap-tilechargelossforkblind-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkblind-v0.1.0.json).
