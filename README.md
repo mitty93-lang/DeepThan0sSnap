@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossForkOptions v0.1.0.** Identify indispensable sources and all irreducible backup preparations for selected crop speeds. [Quick start](releases/tilechargelossforkoptions/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c9479532f44c46e2dba77345ee9fecb2fed61cb5/releases/tilechargelossforkoptions/DeepThan0sSnap-tilechargelossforkoptions-v0.1.0.zip).
+- **Latest release: TileChargeLossForkRestore v0.1.0.** Find every minimum restoration of unavailable opening sources for selected crop speeds. [Quick start](releases/tilechargelossforkrestore/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/5013fbab01021a7337038d1b90f5562e420d82a7/releases/tilechargelossforkrestore/DeepThan0sSnap-tilechargelossforkrestore-v0.1.0.zip).
+
+- **Previous release: TileChargeLossForkOptions v0.1.0.** Identify indispensable sources and all irreducible backup preparations for selected crop speeds. [Quick start](releases/tilechargelossforkoptions/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c9479532f44c46e2dba77345ee9fecb2fed61cb5/releases/tilechargelossforkoptions/DeepThan0sSnap-tilechargelossforkoptions-v0.1.0.zip).
 
 - **Previous release: TileChargeLossForkCover v0.1.0.** Find the smallest preparation meeting every informed three-source benchmark for selected crop speeds. [Quick start](releases/tilechargelossforkcover/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8b0b2da02236885d478e19762c392fe3037083a8/releases/tilechargelossforkcover/DeepThan0sSnap-tilechargelossforkcover-v0.1.0.zip).
 
@@ -248,7 +250,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.257.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.258.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -380,7 +382,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.257.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.258.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -1052,3 +1054,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossForkCover v0.1.0**. Find the smallest preparation meeting every informed three-source benchmark for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/8b0b2da02236885d478e19762c392fe3037083a8/releases/tilechargelossforkcover/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8b0b2da02236885d478e19762c392fe3037083a8/releases/tilechargelossforkcover/DeepThan0sSnap-tilechargelossforkcover-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkcover-v0.1.0.json).
 
 - **TileChargeLossForkOptions v0.1.0**. Identify indispensable sources and all irreducible backup preparations for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c9479532f44c46e2dba77345ee9fecb2fed61cb5/releases/tilechargelossforkoptions/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c9479532f44c46e2dba77345ee9fecb2fed61cb5/releases/tilechargelossforkoptions/DeepThan0sSnap-tilechargelossforkoptions-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkoptions-v0.1.0.json).
+
+- **TileChargeLossForkRestore v0.1.0**. Find every minimum restoration of unavailable opening sources for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/5013fbab01021a7337038d1b90f5562e420d82a7/releases/tilechargelossforkrestore/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/5013fbab01021a7337038d1b90f5562e420d82a7/releases/tilechargelossforkrestore/DeepThan0sSnap-tilechargelossforkrestore-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkrestore-v0.1.0.json).

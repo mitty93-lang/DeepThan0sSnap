@@ -3881,6 +3881,22 @@
       "verified_workflows": [
         "Identify indispensable sources and all irreducible backup preparations for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkrestore",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "5013fbab01021a7337038d1b90f5562e420d82a7",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/5013fbab01021a7337038d1b90f5562e420d82a7/releases/tilechargelossforkrestore/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/5013fbab01021a7337038d1b90f5562e420d82a7/releases/tilechargelossforkrestore/DeepThan0sSnap-tilechargelossforkrestore-v0.1.0.zip",
+      "sha256": "ff5f71713cd416876b0c1c53f5223d61c4560bda2e369eeda10517b92cb02844",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find every minimum restoration of unavailable opening sources for selected crop speeds."
+      ]
     }
   ]
 }
