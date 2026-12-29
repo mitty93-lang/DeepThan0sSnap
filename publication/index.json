@@ -3961,6 +3961,22 @@
       "verified_workflows": [
         "Choose one shared reservation across uncertain demand intervals for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkduo",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "548d16b3c31decceb33f59f0c4ec313b7738077e",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/548d16b3c31decceb33f59f0c4ec313b7738077e/releases/tilechargelossforkduo/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/548d16b3c31decceb33f59f0c4ec313b7738077e/releases/tilechargelossforkduo/DeepThan0sSnap-tilechargelossforkduo-v0.1.0.zip",
+      "sha256": "c46497e29a15c1efcdd991f2329367b137bad4cde601cd54567d0b4b55e966a4",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Select up to two reservation alternatives before demand is known for selected crop speeds."
+      ]
     }
   ]
 }
