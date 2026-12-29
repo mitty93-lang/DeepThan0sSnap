@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkcurve",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "cf38d4f43a26dadb3382980444afa296ac2b1df6",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/cf38d4f43a26dadb3382980444afa296ac2b1df6/releases/tilechargelossforkcurve/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/cf38d4f43a26dadb3382980444afa296ac2b1df6/releases/tilechargelossforkcurve/DeepThan0sSnap-tilechargelossforkcurve-v0.1.0.zip",
+  "sha256": "ffd8046a272bfd11902d6d95357312540d31c752ee110719ca4351e0c759fcf5",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Measure combined loss at each fallback inventory limit for selected crop speeds."
+  ],
+  "archive_bytes": 1273239
+}
