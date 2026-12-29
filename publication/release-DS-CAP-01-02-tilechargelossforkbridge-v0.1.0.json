@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkbridge",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "0f22942fb2c55192d6b8b08c13d2a9b4eab0279d",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/0f22942fb2c55192d6b8b08c13d2a9b4eab0279d/releases/tilechargelossforkbridge/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/0f22942fb2c55192d6b8b08c13d2a9b4eab0279d/releases/tilechargelossforkbridge/DeepThan0sSnap-tilechargelossforkbridge-v0.1.0.zip",
+  "sha256": "86db04ffbd39f48035bc17ee032ddacfce934c8875b395e86ca5a2556ba4e9d2",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Plan feasible single changes and atomic replacements for selected crop speeds."
+  ],
+  "archive_bytes": 1421647
+}
