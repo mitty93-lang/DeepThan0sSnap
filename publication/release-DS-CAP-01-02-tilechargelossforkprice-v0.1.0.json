@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkprice",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "76f0f4c6ebeb4586b884c8b4a0cbe15e429540f7",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/76f0f4c6ebeb4586b884c8b4a0cbe15e429540f7/releases/tilechargelossforkprice/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/76f0f4c6ebeb4586b884c8b4a0cbe15e429540f7/releases/tilechargelossforkprice/DeepThan0sSnap-tilechargelossforkprice-v0.1.0.zip",
+  "sha256": "2a9b1e51bc263853f2d647928dff04b2950eb0f9b1772ae38f29f49da7ee5046",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Minimize unequal insertion and removal costs under one unknown slot loss for selected crop speeds."
+  ],
+  "archive_bytes": 1627207
+}
