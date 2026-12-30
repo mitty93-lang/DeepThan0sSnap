@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkquota",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "d191857f3344bd41f78c8e3d68f2c7170ee4a874",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d191857f3344bd41f78c8e3d68f2c7170ee4a874/releases/tilechargelossforkquota/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d191857f3344bd41f78c8e3d68f2c7170ee4a874/releases/tilechargelossforkquota/DeepThan0sSnap-tilechargelossforkquota-v0.1.0.zip",
+  "sha256": "668bf3507a16fe8ff5535b72b5d9a06042c49d34b9eb1441d5177b0e397a0d1d",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Compute exact slot price intervals at every coverage quota after one slot loss for selected crop speeds."
+  ],
+  "archive_bytes": 1661287
+}
