@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkturn",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "898cad1ecf06c82296874dc1ae3ab3664c3dfc37",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/898cad1ecf06c82296874dc1ae3ab3664c3dfc37/releases/tilechargelossforkturn/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/898cad1ecf06c82296874dc1ae3ab3664c3dfc37/releases/tilechargelossforkturn/DeepThan0sSnap-tilechargelossforkturn-v0.1.0.zip",
+  "sha256": "9f3b8b3695ef7a8cee3bf6003fef50350ea11eaee4e32fbc80d31279a1ad3b3c",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Bound how many initially covered starts may be dropped under a spending cap for selected crop speeds."
+  ],
+  "archive_bytes": 1747217
+}
