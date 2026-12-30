@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.290.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.291.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -609,3 +609,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossForkShock v0.1.0**. Choose withdrawals under a limit on simultaneous cost increases for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/7e451367c2263cbf7e00496c713bb40e6d8c759f/releases/tilechargelossforkshock/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7e451367c2263cbf7e00496c713bb40e6d8c759f/releases/tilechargelossforkshock/DeepThan0sSnap-tilechargelossforkshock-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkshock-v0.1.0.json).
 
 - **TileChargeLossForkLinked v0.1.0**. Plan withdrawals when groups of costs rise together for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4f61a3e80fefe904f11ed697a69dfb365b927aec/releases/tilechargelossforklinked/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4f61a3e80fefe904f11ed697a69dfb365b927aec/releases/tilechargelossforklinked/DeepThan0sSnap-tilechargelossforklinked-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforklinked-v0.1.0.json).
+
+- **TileChargeLossForkTariff v0.1.0**. Choose withdrawals when groups have unequal activation costs for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/59c6860fe00011fce0893dd56afedc1c5902b961/releases/tilechargelossforktariff/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/59c6860fe00011fce0893dd56afedc1c5902b961/releases/tilechargelossforktariff/DeepThan0sSnap-tilechargelossforktariff-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforktariff-v0.1.0.json).

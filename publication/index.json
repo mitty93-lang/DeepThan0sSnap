@@ -4409,6 +4409,22 @@
       "verified_workflows": [
         "Plan withdrawals when groups of costs rise together for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforktariff",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "59c6860fe00011fce0893dd56afedc1c5902b961",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/59c6860fe00011fce0893dd56afedc1c5902b961/releases/tilechargelossforktariff/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/59c6860fe00011fce0893dd56afedc1c5902b961/releases/tilechargelossforktariff/DeepThan0sSnap-tilechargelossforktariff-v0.1.0.zip",
+      "sha256": "4058658b5a8e5032c5ec881ba07ebad7311b54eff844386d24f78e8c3edab216",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Choose withdrawals when groups have unequal activation costs for selected crop speeds."
+      ]
     }
   ]
 }

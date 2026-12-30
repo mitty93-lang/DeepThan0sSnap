@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossForkLinked v0.1.0.** Plan withdrawals when groups of costs rise together for selected crop speeds. [Quick start](releases/tilechargelossforklinked/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4f61a3e80fefe904f11ed697a69dfb365b927aec/releases/tilechargelossforklinked/DeepThan0sSnap-tilechargelossforklinked-v0.1.0.zip).
+- **Latest release: TileChargeLossForkTariff v0.1.0.** Choose withdrawals when groups have unequal activation costs for selected crop speeds. [Quick start](releases/tilechargelossforktariff/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/59c6860fe00011fce0893dd56afedc1c5902b961/releases/tilechargelossforktariff/DeepThan0sSnap-tilechargelossforktariff-v0.1.0.zip).
+
+- **Previous release: TileChargeLossForkLinked v0.1.0.** Plan withdrawals when groups of costs rise together for selected crop speeds. [Quick start](releases/tilechargelossforklinked/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4f61a3e80fefe904f11ed697a69dfb365b927aec/releases/tilechargelossforklinked/DeepThan0sSnap-tilechargelossforklinked-v0.1.0.zip).
 
 - **Previous release: TileChargeLossForkShock v0.1.0.** Choose withdrawals under a limit on simultaneous cost increases for selected crop speeds. [Quick start](releases/tilechargelossforkshock/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7e451367c2263cbf7e00496c713bb40e6d8c759f/releases/tilechargelossforkshock/DeepThan0sSnap-tilechargelossforkshock-v0.1.0.zip).
 
@@ -314,7 +316,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.290.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.291.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -446,7 +448,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.290.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.291.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -1184,3 +1186,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossForkShock v0.1.0**. Choose withdrawals under a limit on simultaneous cost increases for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/7e451367c2263cbf7e00496c713bb40e6d8c759f/releases/tilechargelossforkshock/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7e451367c2263cbf7e00496c713bb40e6d8c759f/releases/tilechargelossforkshock/DeepThan0sSnap-tilechargelossforkshock-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkshock-v0.1.0.json).
 
 - **TileChargeLossForkLinked v0.1.0**. Plan withdrawals when groups of costs rise together for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4f61a3e80fefe904f11ed697a69dfb365b927aec/releases/tilechargelossforklinked/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4f61a3e80fefe904f11ed697a69dfb365b927aec/releases/tilechargelossforklinked/DeepThan0sSnap-tilechargelossforklinked-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforklinked-v0.1.0.json).
+
+- **TileChargeLossForkTariff v0.1.0**. Choose withdrawals when groups have unequal activation costs for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/59c6860fe00011fce0893dd56afedc1c5902b961/releases/tilechargelossforktariff/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/59c6860fe00011fce0893dd56afedc1c5902b961/releases/tilechargelossforktariff/DeepThan0sSnap-tilechargelossforktariff-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforktariff-v0.1.0.json).
