@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkparticipation",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "6d373195579e30e2d0c1e0bdcf7fd50ca972fc7d",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6d373195579e30e2d0c1e0bdcf7fd50ca972fc7d/releases/tilechargelossforkparticipation/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6d373195579e30e2d0c1e0bdcf7fd50ca972fc7d/releases/tilechargelossforkparticipation/DeepThan0sSnap-tilechargelossforkparticipation-v0.1.0.zip",
+  "sha256": "99a6b77a8e7ea2c29ceffbcc3b9f22ac4cb9040dea467747c815648bb0bac8df",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Count how often each requirement appears across all smallest conflicts for selected crop speeds."
+  ],
+  "archive_bytes": 1823991
+}
