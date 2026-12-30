@@ -4361,6 +4361,22 @@
       "verified_workflows": [
         "Find all least-cost withdrawals of incompatible starting requirements for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkstability",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f987a2f0511a5212bed5bc11bdb0cf276640b26d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f987a2f0511a5212bed5bc11bdb0cf276640b26d/releases/tilechargelossforkstability/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f987a2f0511a5212bed5bc11bdb0cf276640b26d/releases/tilechargelossforkstability/DeepThan0sSnap-tilechargelossforkstability-v0.1.0.zip",
+      "sha256": "49593b65dff12a92a88c96e1d8edc07e235951d4a6e40d61bfae757f5af22b24",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize worst-case regret when withdrawal costs vary independently for selected crop speeds."
+      ]
     }
   ]
 }
