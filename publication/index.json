@@ -4345,6 +4345,22 @@
       "verified_workflows": [
         "Count how often each requirement appears across all smallest conflicts for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkrepair",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "1468b509ad98edc2e95055f65d9706bb1612a8aa",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/1468b509ad98edc2e95055f65d9706bb1612a8aa/releases/tilechargelossforkrepair/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1468b509ad98edc2e95055f65d9706bb1612a8aa/releases/tilechargelossforkrepair/DeepThan0sSnap-tilechargelossforkrepair-v0.1.0.zip",
+      "sha256": "5ee39eec379178db926b9308e6da41d57d53d3f5091797ca7d71c856906fbd61",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find all least-cost withdrawals of incompatible starting requirements for selected crop speeds."
+      ]
     }
   ]
 }

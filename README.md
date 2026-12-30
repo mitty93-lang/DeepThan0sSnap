@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossForkParticipation v0.1.0.** Count how often each requirement appears across all smallest conflicts for selected crop speeds. [Quick start](releases/tilechargelossforkparticipation/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6d373195579e30e2d0c1e0bdcf7fd50ca972fc7d/releases/tilechargelossforkparticipation/DeepThan0sSnap-tilechargelossforkparticipation-v0.1.0.zip).
+- **Latest release: TileChargeLossForkRepair v0.1.0.** Find all least-cost withdrawals of incompatible starting requirements for selected crop speeds. [Quick start](releases/tilechargelossforkrepair/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1468b509ad98edc2e95055f65d9706bb1612a8aa/releases/tilechargelossforkrepair/DeepThan0sSnap-tilechargelossforkrepair-v0.1.0.zip).
+
+- **Previous release: TileChargeLossForkParticipation v0.1.0.** Count how often each requirement appears across all smallest conflicts for selected crop speeds. [Quick start](releases/tilechargelossforkparticipation/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6d373195579e30e2d0c1e0bdcf7fd50ca972fc7d/releases/tilechargelossforkparticipation/DeepThan0sSnap-tilechargelossforkparticipation-v0.1.0.zip).
 
 - **Previous release: TileChargeLossForkLeast v0.1.0.** Find a smallest conflicting set and count minimum conflicts under fixed limits for selected crop speeds. [Quick start](releases/tilechargelossforkleast/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/29e0d11525e3a9231e70dd5becd37586bf6c1b65/releases/tilechargelossforkleast/DeepThan0sSnap-tilechargelossforkleast-v0.1.0.zip).
 
@@ -306,7 +308,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.286.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.287.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -438,7 +440,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.286.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.287.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -1168,3 +1170,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossForkLeast v0.1.0**. Find a smallest conflicting set and count minimum conflicts under fixed limits for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/29e0d11525e3a9231e70dd5becd37586bf6c1b65/releases/tilechargelossforkleast/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/29e0d11525e3a9231e70dd5becd37586bf6c1b65/releases/tilechargelossforkleast/DeepThan0sSnap-tilechargelossforkleast-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkleast-v0.1.0.json).
 
 - **TileChargeLossForkParticipation v0.1.0**. Count how often each requirement appears across all smallest conflicts for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6d373195579e30e2d0c1e0bdcf7fd50ca972fc7d/releases/tilechargelossforkparticipation/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6d373195579e30e2d0c1e0bdcf7fd50ca972fc7d/releases/tilechargelossforkparticipation/DeepThan0sSnap-tilechargelossforkparticipation-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkparticipation-v0.1.0.json).
+
+- **TileChargeLossForkRepair v0.1.0**. Find all least-cost withdrawals of incompatible starting requirements for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/1468b509ad98edc2e95055f65d9706bb1612a8aa/releases/tilechargelossforkrepair/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1468b509ad98edc2e95055f65d9706bb1612a8aa/releases/tilechargelossforkrepair/DeepThan0sSnap-tilechargelossforkrepair-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkrepair-v0.1.0.json).

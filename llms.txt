@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.286.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.287.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -601,3 +601,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossForkLeast v0.1.0**. Find a smallest conflicting set and count minimum conflicts under fixed limits for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/29e0d11525e3a9231e70dd5becd37586bf6c1b65/releases/tilechargelossforkleast/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/29e0d11525e3a9231e70dd5becd37586bf6c1b65/releases/tilechargelossforkleast/DeepThan0sSnap-tilechargelossforkleast-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkleast-v0.1.0.json).
 
 - **TileChargeLossForkParticipation v0.1.0**. Count how often each requirement appears across all smallest conflicts for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6d373195579e30e2d0c1e0bdcf7fd50ca972fc7d/releases/tilechargelossforkparticipation/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6d373195579e30e2d0c1e0bdcf7fd50ca972fc7d/releases/tilechargelossforkparticipation/DeepThan0sSnap-tilechargelossforkparticipation-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkparticipation-v0.1.0.json).
+
+- **TileChargeLossForkRepair v0.1.0**. Find all least-cost withdrawals of incompatible starting requirements for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/1468b509ad98edc2e95055f65d9706bb1612a8aa/releases/tilechargelossforkrepair/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/1468b509ad98edc2e95055f65d9706bb1612a8aa/releases/tilechargelossforkrepair/DeepThan0sSnap-tilechargelossforkrepair-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkrepair-v0.1.0.json).
