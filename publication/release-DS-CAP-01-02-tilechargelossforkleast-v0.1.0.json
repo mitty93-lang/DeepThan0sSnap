@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkleast",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "29e0d11525e3a9231e70dd5becd37586bf6c1b65",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/29e0d11525e3a9231e70dd5becd37586bf6c1b65/releases/tilechargelossforkleast/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/29e0d11525e3a9231e70dd5becd37586bf6c1b65/releases/tilechargelossforkleast/DeepThan0sSnap-tilechargelossforkleast-v0.1.0.zip",
+  "sha256": "2bbcd297efcf56675eaa8bbde94bbcf33cd2973619e2e4ce42e577ebf64a162c",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find a smallest conflicting set and count minimum conflicts under fixed limits for selected crop speeds."
+  ],
+  "archive_bytes": 1808935
+}
