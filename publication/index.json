@@ -4249,6 +4249,22 @@
       "verified_workflows": [
         "Limit total reservation cost while minimizing worst excess under uncertain slot prices for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkkeep",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "e7e23939df8de2082de60de30d2006f9412b455f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/e7e23939df8de2082de60de30d2006f9412b455f/releases/tilechargelossforkkeep/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e7e23939df8de2082de60de30d2006f9412b455f/releases/tilechargelossforkkeep/DeepThan0sSnap-tilechargelossforkkeep-v0.1.0.zip",
+      "sha256": "be5a50a9e22f1fbbaf35872b63a8f97415119d09c31197e86b4a71c2d3cfabe7",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Preserve covered starts when raising spending caps for selected crop speeds."
+      ]
     }
   ]
 }
