@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkmargin",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "141870cb9f472a94e06e4d118557007a0d5d7c3a",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/141870cb9f472a94e06e4d118557007a0d5d7c3a/releases/tilechargelossforkmargin/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/141870cb9f472a94e06e4d118557007a0d5d7c3a/releases/tilechargelossforkmargin/DeepThan0sSnap-tilechargelossforkmargin-v0.1.0.zip",
+  "sha256": "8b7de62b102a59c576cde6d5e0de288e8750e89c746c739b4071ae91f88bab03",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Minimize worst excess reservation cost across uncertain slot prices for selected crop speeds."
+  ],
+  "archive_bytes": 1679658
+}
