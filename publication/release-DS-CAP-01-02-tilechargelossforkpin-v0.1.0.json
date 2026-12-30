@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkpin",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "f67b8160f5bdd0cb0b283a4e7c2a227f396998ab",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f67b8160f5bdd0cb0b283a4e7c2a227f396998ab/releases/tilechargelossforkpin/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f67b8160f5bdd0cb0b283a4e7c2a227f396998ab/releases/tilechargelossforkpin/DeepThan0sSnap-tilechargelossforkpin-v0.1.0.zip",
+  "sha256": "a3b0c25073296253c1d5f55e7209e169e2a6ba70df1dda767326951820b2e7d0",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Require specific starting configurations under spending and turnover limits for selected crop speeds."
+  ],
+  "archive_bytes": 1773727
+}

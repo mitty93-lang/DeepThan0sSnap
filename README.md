@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossForkTurn v0.1.0.** Bound how many initially covered starts may be dropped under a spending cap for selected crop speeds. [Quick start](releases/tilechargelossforkturn/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/898cad1ecf06c82296874dc1ae3ab3664c3dfc37/releases/tilechargelossforkturn/DeepThan0sSnap-tilechargelossforkturn-v0.1.0.zip).
+- **Latest release: TileChargeLossForkPin v0.1.0.** Require specific starting configurations under spending and turnover limits for selected crop speeds. [Quick start](releases/tilechargelossforkpin/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f67b8160f5bdd0cb0b283a4e7c2a227f396998ab/releases/tilechargelossforkpin/DeepThan0sSnap-tilechargelossforkpin-v0.1.0.zip).
+
+- **Previous release: TileChargeLossForkTurn v0.1.0.** Bound how many initially covered starts may be dropped under a spending cap for selected crop speeds. [Quick start](releases/tilechargelossforkturn/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/898cad1ecf06c82296874dc1ae3ab3664c3dfc37/releases/tilechargelossforkturn/DeepThan0sSnap-tilechargelossforkturn-v0.1.0.zip).
 
 - **Previous release: TileChargeLossForkKeep v0.1.0.** Preserve covered starts when raising spending caps for selected crop speeds. [Quick start](releases/tilechargelossforkkeep/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e7e23939df8de2082de60de30d2006f9412b455f/releases/tilechargelossforkkeep/DeepThan0sSnap-tilechargelossforkkeep-v0.1.0.zip).
 
@@ -298,7 +300,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.282.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.283.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -430,7 +432,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.282.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.283.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -1152,3 +1154,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossForkKeep v0.1.0**. Preserve covered starts when raising spending caps for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e7e23939df8de2082de60de30d2006f9412b455f/releases/tilechargelossforkkeep/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e7e23939df8de2082de60de30d2006f9412b455f/releases/tilechargelossforkkeep/DeepThan0sSnap-tilechargelossforkkeep-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkkeep-v0.1.0.json).
 
 - **TileChargeLossForkTurn v0.1.0**. Bound how many initially covered starts may be dropped under a spending cap for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/898cad1ecf06c82296874dc1ae3ab3664c3dfc37/releases/tilechargelossforkturn/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/898cad1ecf06c82296874dc1ae3ab3664c3dfc37/releases/tilechargelossforkturn/DeepThan0sSnap-tilechargelossforkturn-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkturn-v0.1.0.json).
+
+- **TileChargeLossForkPin v0.1.0**. Require specific starting configurations under spending and turnover limits for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f67b8160f5bdd0cb0b283a4e7c2a227f396998ab/releases/tilechargelossforkpin/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f67b8160f5bdd0cb0b283a4e7c2a227f396998ab/releases/tilechargelossforkpin/DeepThan0sSnap-tilechargelossforkpin-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkpin-v0.1.0.json).

@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.282.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.283.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -593,3 +593,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossForkKeep v0.1.0**. Preserve covered starts when raising spending caps for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/e7e23939df8de2082de60de30d2006f9412b455f/releases/tilechargelossforkkeep/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/e7e23939df8de2082de60de30d2006f9412b455f/releases/tilechargelossforkkeep/DeepThan0sSnap-tilechargelossforkkeep-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkkeep-v0.1.0.json).
 
 - **TileChargeLossForkTurn v0.1.0**. Bound how many initially covered starts may be dropped under a spending cap for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/898cad1ecf06c82296874dc1ae3ab3664c3dfc37/releases/tilechargelossforkturn/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/898cad1ecf06c82296874dc1ae3ab3664c3dfc37/releases/tilechargelossforkturn/DeepThan0sSnap-tilechargelossforkturn-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkturn-v0.1.0.json).
+
+- **TileChargeLossForkPin v0.1.0**. Require specific starting configurations under spending and turnover limits for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f67b8160f5bdd0cb0b283a4e7c2a227f396998ab/releases/tilechargelossforkpin/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f67b8160f5bdd0cb0b283a4e7c2a227f396998ab/releases/tilechargelossforkpin/DeepThan0sSnap-tilechargelossforkpin-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkpin-v0.1.0.json).
