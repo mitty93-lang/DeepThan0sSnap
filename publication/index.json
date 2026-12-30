@@ -4297,6 +4297,22 @@
       "verified_workflows": [
         "Require specific starting configurations under spending and turnover limits for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkcore",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "44536a8952d70391a1c794ed8b664f9b6ffe3597",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/44536a8952d70391a1c794ed8b664f9b6ffe3597/releases/tilechargelossforkcore/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/44536a8952d70391a1c794ed8b664f9b6ffe3597/releases/tilechargelossforkcore/DeepThan0sSnap-tilechargelossforkcore-v0.1.0.zip",
+      "sha256": "a8a562b599be25a1432e4a0c852f79853687b5e835682d2cea7a456e2f7998c1",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Explain infeasible coverage requirements with independently checkable witnesses for selected crop speeds."
+      ]
     }
   ]
 }
