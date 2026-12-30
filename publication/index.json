@@ -4393,6 +4393,22 @@
       "verified_workflows": [
         "Choose withdrawals under a limit on simultaneous cost increases for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforklinked",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4f61a3e80fefe904f11ed697a69dfb365b927aec",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4f61a3e80fefe904f11ed697a69dfb365b927aec/releases/tilechargelossforklinked/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4f61a3e80fefe904f11ed697a69dfb365b927aec/releases/tilechargelossforklinked/DeepThan0sSnap-tilechargelossforklinked-v0.1.0.zip",
+      "sha256": "befd691a91672d0a67aff75695600cb8c6b5ec558bb4277c81eb89441c950ac8",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Plan withdrawals when groups of costs rise together for selected crop speeds."
+      ]
     }
   ]
 }
