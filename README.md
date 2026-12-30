@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossForkMargin v0.1.0.** Minimize worst excess reservation cost across uncertain slot prices for selected crop speeds. [Quick start](releases/tilechargelossforkmargin/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/141870cb9f472a94e06e4d118557007a0d5d7c3a/releases/tilechargelossforkmargin/DeepThan0sSnap-tilechargelossforkmargin-v0.1.0.zip).
+- **Latest release: TileChargeLossForkCeiling v0.1.0.** Limit total reservation cost while minimizing worst excess under uncertain slot prices for selected crop speeds. [Quick start](releases/tilechargelossforkceiling/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7d9325140589c586dfbe171101dbce73b71a125c/releases/tilechargelossforkceiling/DeepThan0sSnap-tilechargelossforkceiling-v0.1.0.zip).
+
+- **Previous release: TileChargeLossForkMargin v0.1.0.** Minimize worst excess reservation cost across uncertain slot prices for selected crop speeds. [Quick start](releases/tilechargelossforkmargin/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/141870cb9f472a94e06e4d118557007a0d5d7c3a/releases/tilechargelossforkmargin/DeepThan0sSnap-tilechargelossforkmargin-v0.1.0.zip).
 
 - **Previous release: TileChargeLossForkQuota v0.1.0.** Compute exact slot price intervals at every coverage quota after one slot loss for selected crop speeds. [Quick start](releases/tilechargelossforkquota/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d191857f3344bd41f78c8e3d68f2c7170ee4a874/releases/tilechargelossforkquota/DeepThan0sSnap-tilechargelossforkquota-v0.1.0.zip).
 
@@ -292,7 +294,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.279.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.280.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -424,7 +426,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.279.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.280.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -1140,3 +1142,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossForkQuota v0.1.0**. Compute exact slot price intervals at every coverage quota after one slot loss for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d191857f3344bd41f78c8e3d68f2c7170ee4a874/releases/tilechargelossforkquota/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d191857f3344bd41f78c8e3d68f2c7170ee4a874/releases/tilechargelossforkquota/DeepThan0sSnap-tilechargelossforkquota-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkquota-v0.1.0.json).
 
 - **TileChargeLossForkMargin v0.1.0**. Minimize worst excess reservation cost across uncertain slot prices for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/141870cb9f472a94e06e4d118557007a0d5d7c3a/releases/tilechargelossforkmargin/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/141870cb9f472a94e06e4d118557007a0d5d7c3a/releases/tilechargelossforkmargin/DeepThan0sSnap-tilechargelossforkmargin-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkmargin-v0.1.0.json).
+
+- **TileChargeLossForkCeiling v0.1.0**. Limit total reservation cost while minimizing worst excess under uncertain slot prices for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/7d9325140589c586dfbe171101dbce73b71a125c/releases/tilechargelossforkceiling/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7d9325140589c586dfbe171101dbce73b71a125c/releases/tilechargelossforkceiling/DeepThan0sSnap-tilechargelossforkceiling-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkceiling-v0.1.0.json).
