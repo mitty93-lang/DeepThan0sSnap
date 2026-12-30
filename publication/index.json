@@ -4377,6 +4377,22 @@
       "verified_workflows": [
         "Minimize worst-case regret when withdrawal costs vary independently for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkshock",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "7e451367c2263cbf7e00496c713bb40e6d8c759f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/7e451367c2263cbf7e00496c713bb40e6d8c759f/releases/tilechargelossforkshock/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/7e451367c2263cbf7e00496c713bb40e6d8c759f/releases/tilechargelossforkshock/DeepThan0sSnap-tilechargelossforkshock-v0.1.0.zip",
+      "sha256": "f64471eb89fe854ef739642efc99b4773f0eab0efe42105b48044f03fb0d2464",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Choose withdrawals under a limit on simultaneous cost increases for selected crop speeds."
+      ]
     }
   ]
 }
