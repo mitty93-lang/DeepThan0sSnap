@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: TileChargeLossForkFallback v0.1.0.** Minimize effort with interchangeable backup services for selected crop speeds. [Quick start](releases/tilechargelossforkfallback/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3867c5e41ce75be973d1e75e08361ded5236f23/releases/tilechargelossforkfallback/DeepThan0sSnap-tilechargelossforkfallback-v0.1.0.zip).
+- **Latest release: TileChargeLossForkThroughput v0.1.0.** Minimize effort with backup capacity and live service requirements for selected crop speeds. [Quick start](releases/tilechargelossforkthroughput/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc8de769b61369ed68b1ddfba2d5bdc42ece033c/releases/tilechargelossforkthroughput/DeepThan0sSnap-tilechargelossforkthroughput-v0.1.0.zip).
+
+- **Previous release: TileChargeLossForkFallback v0.1.0.** Minimize effort with interchangeable backup services for selected crop speeds. [Quick start](releases/tilechargelossforkfallback/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3867c5e41ce75be973d1e75e08361ded5236f23/releases/tilechargelossforkfallback/DeepThan0sSnap-tilechargelossforkfallback-v0.1.0.zip).
 
 - **Previous release: TileChargeLossForkCascade v0.1.0.** Minimize effort under overlapping dependency outages for selected crop speeds. [Quick start](releases/tilechargelossforkcascade/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d8729397ca2234d9563b7d0af26a13d4f380e5fa/releases/tilechargelossforkcascade/DeepThan0sSnap-tilechargelossforkcascade-v0.1.0.zip).
 
@@ -332,7 +334,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.299.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.300.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -464,7 +466,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.299.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.300.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -1220,3 +1222,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **TileChargeLossForkCascade v0.1.0**. Minimize effort under overlapping dependency outages for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d8729397ca2234d9563b7d0af26a13d4f380e5fa/releases/tilechargelossforkcascade/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d8729397ca2234d9563b7d0af26a13d4f380e5fa/releases/tilechargelossforkcascade/DeepThan0sSnap-tilechargelossforkcascade-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkcascade-v0.1.0.json).
 
 - **TileChargeLossForkFallback v0.1.0**. Minimize effort with interchangeable backup services for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f3867c5e41ce75be973d1e75e08361ded5236f23/releases/tilechargelossforkfallback/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3867c5e41ce75be973d1e75e08361ded5236f23/releases/tilechargelossforkfallback/DeepThan0sSnap-tilechargelossforkfallback-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkfallback-v0.1.0.json).
+
+- **TileChargeLossForkThroughput v0.1.0**. Minimize effort with backup capacity and live service requirements for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/fc8de769b61369ed68b1ddfba2d5bdc42ece033c/releases/tilechargelossforkthroughput/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc8de769b61369ed68b1ddfba2d5bdc42ece033c/releases/tilechargelossforkthroughput/DeepThan0sSnap-tilechargelossforkthroughput-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkthroughput-v0.1.0.json).

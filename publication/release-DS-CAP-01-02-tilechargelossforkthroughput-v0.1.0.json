@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkthroughput",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "fc8de769b61369ed68b1ddfba2d5bdc42ece033c",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/fc8de769b61369ed68b1ddfba2d5bdc42ece033c/releases/tilechargelossforkthroughput/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/fc8de769b61369ed68b1ddfba2d5bdc42ece033c/releases/tilechargelossforkthroughput/DeepThan0sSnap-tilechargelossforkthroughput-v0.1.0.zip",
+  "sha256": "373db62d0829a51a8ee64c9bdea173907348d6d05e71c0c4d3c297c32f8590f8",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Minimize effort with backup capacity and live service requirements for selected crop speeds."
+  ],
+  "archive_bytes": 1026136
+}
