@@ -1,0 +1,1375 @@
+[
+  [
+    {
+      "charge_cascade": {
+        "options": [
+          {
+            "routes": [
+              1,
+              null,
+              null,
+              1,
+              1,
+              null
+            ],
+            "covered": [
+              0,
+              3,
+              4
+            ],
+            "peak": 0,
+            "dropped": [
+              0
+            ]
+          },
+          {
+            "routes": [
+              null,
+              1,
+              null,
+              1,
+              null,
+              null
+            ],
+            "covered": [
+              1,
+              3
+            ],
+            "peak": 3,
+            "dropped": []
+          },
+          {
+            "routes": [
+              1,
+              null,
+              null,
+              1,
+              1,
+              1
+            ],
+            "covered": [
+              0,
+              3,
+              4,
+              5
+            ],
+            "peak": 3,
+            "dropped": [
+              0
+            ]
+          },
+          {
+            "routes": [
+              1,
+              1,
+              null,
+              1,
+              null,
+              null
+            ],
+            "covered": [
+              0,
+              1,
+              3
+            ],
+            "peak": 1,
+            "dropped": [
+              0,
+              1
+            ]
+          },
+          {
+            "routes": [
+              1,
+              1,
+              null,
+              null,
+              1,
+              null
+            ],
+            "covered": [
+              0,
+              1,
+              4
+            ],
+            "peak": 0,
+            "dropped": []
+          },
+          {
+            "routes": [
+              1,
+              null,
+              1,
+              1,
+              1,
+              null
+            ],
+            "covered": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "peak": 3,
+            "dropped": []
+          },
+          {
+            "routes": [
+              null,
+              null,
+              1,
+              null,
+              null,
+              1
+            ],
+            "covered": [
+              2,
+              5
+            ],
+            "peak": 1,
+            "dropped": []
+          }
+        ],
+        "bounds": {
+          "0": [
+            1,
+            3
+          ],
+          "1": [
+            3,
+            3
+          ],
+          "2": [
+            1,
+            4
+          ],
+          "3": [
+            1,
+            8
+          ],
+          "4": [
+            3,
+            8
+          ],
+          "5": [
+            1,
+            6
+          ]
+        },
+        "mandatory": [],
+        "cap": 3,
+        "drops": 2,
+        "groups": {
+          "0": 2,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 3,
+          "5": 0
+        },
+        "fees": {
+          "0": 3,
+          "1": 2,
+          "2": 2,
+          "3": 3
+        },
+        "limit": 11,
+        "target": 1,
+        "costs": {
+          "0": 1,
+          "1": 2,
+          "2": 5,
+          "3": 10
+        },
+        "failures": 1,
+        "domains": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 1
+        },
+        "extra": {
+          "0": [
+            99
+          ],
+          "1": [
+            99
+          ],
+          "2": [
+            99
+          ],
+          "3": [
+            99
+          ]
+        }
+      }
+    },
+    {
+      "status": "bounded",
+      "maximum": 2,
+      "plans": [
+        {
+          "withdraw": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "options": [
+            6
+          ],
+          "through": null,
+          "failure": {
+            "spend": 0,
+            "raised": [],
+            "rival": [
+              2,
+              3,
+              5
+            ],
+            "regret": 5
+          },
+          "minimal_breaches": [
+            []
+          ],
+          "stabilizers": [],
+          "minimum_effort": null,
+          "optimal_sets": [],
+          "unavoidable": [],
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [],
+            "lost": []
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [],
+            "outages": []
+          },
+          "cascade_effort": null,
+          "cascade_sets": [],
+          "cascade_obstruction": {
+            "breach": [],
+            "outages": [
+              99
+            ]
+          }
+        },
+        {
+          "withdraw": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "options": [
+            1
+          ],
+          "through": null,
+          "failure": {
+            "spend": 0,
+            "raised": [],
+            "rival": [
+              2,
+              3,
+              5
+            ],
+            "regret": 3
+          },
+          "minimal_breaches": [
+            []
+          ],
+          "stabilizers": [],
+          "minimum_effort": null,
+          "optimal_sets": [],
+          "unavoidable": [],
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [],
+            "lost": []
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [],
+            "outages": []
+          },
+          "cascade_effort": null,
+          "cascade_sets": [],
+          "cascade_obstruction": {
+            "breach": [],
+            "outages": [
+              99
+            ]
+          }
+        },
+        {
+          "withdraw": [
+            1,
+            2
+          ],
+          "options": [
+            2
+          ],
+          "through": 1,
+          "failure": {
+            "spend": 2,
+            "raised": [
+              2
+            ],
+            "rival": [
+              1,
+              5
+            ],
+            "regret": 3
+          },
+          "minimal_breaches": [
+            [
+              2
+            ]
+          ],
+          "stabilizers": [
+            [
+              2
+            ]
+          ],
+          "minimum_effort": 5,
+          "optimal_sets": [
+            [
+              2
+            ]
+          ],
+          "unavoidable": null,
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [
+              2
+            ],
+            "lost": [
+              2
+            ]
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [
+              2
+            ],
+            "outages": [
+              1
+            ]
+          },
+          "cascade_effort": null,
+          "cascade_sets": [],
+          "cascade_obstruction": {
+            "breach": [
+              2
+            ],
+            "outages": [
+              99
+            ]
+          }
+        },
+        {
+          "withdraw": [
+            1,
+            2,
+            5
+          ],
+          "options": [
+            0
+          ],
+          "through": null,
+          "failure": {
+            "spend": 0,
+            "raised": [],
+            "rival": [
+              2,
+              3,
+              5
+            ],
+            "regret": 2
+          },
+          "minimal_breaches": [
+            []
+          ],
+          "stabilizers": [],
+          "minimum_effort": null,
+          "optimal_sets": [],
+          "unavoidable": [],
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [],
+            "lost": []
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [],
+            "outages": []
+          },
+          "cascade_effort": null,
+          "cascade_sets": [],
+          "cascade_obstruction": {
+            "breach": [],
+            "outages": [
+              99
+            ]
+          }
+        },
+        {
+          "withdraw": [
+            1,
+            5
+          ],
+          "options": [
+            5
+          ],
+          "through": 2,
+          "failure": {
+            "spend": 3,
+            "raised": [
+              0
+            ],
+            "rival": [
+              1,
+              2
+            ],
+            "regret": 5
+          },
+          "minimal_breaches": [
+            [
+              0
+            ]
+          ],
+          "stabilizers": [
+            [
+              0
+            ]
+          ],
+          "minimum_effort": 1,
+          "optimal_sets": [
+            [
+              0
+            ]
+          ],
+          "unavoidable": null,
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [
+              0
+            ],
+            "lost": [
+              0
+            ]
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [
+              0
+            ],
+            "outages": [
+              0
+            ]
+          },
+          "cascade_effort": null,
+          "cascade_sets": [],
+          "cascade_obstruction": {
+            "breach": [
+              0
+            ],
+            "outages": [
+              99
+            ]
+          }
+        },
+        {
+          "withdraw": [
+            2,
+            3,
+            5
+          ],
+          "options": [
+            4
+          ],
+          "through": 1,
+          "failure": {
+            "spend": 2,
+            "raised": [
+              2
+            ],
+            "rival": [
+              1,
+              5
+            ],
+            "regret": 2
+          },
+          "minimal_breaches": [
+            [
+              0
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "stabilizers": [
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "minimum_effort": 16,
+          "optimal_sets": [
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "unavoidable": null,
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [
+              0
+            ],
+            "lost": [
+              0
+            ]
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [
+              0
+            ],
+            "outages": [
+              0
+            ]
+          },
+          "cascade_effort": null,
+          "cascade_sets": [],
+          "cascade_obstruction": {
+            "breach": [
+              0
+            ],
+            "outages": [
+              99
+            ]
+          }
+        },
+        {
+          "withdraw": [
+            2,
+            4,
+            5
+          ],
+          "options": [
+            3
+          ],
+          "through": null,
+          "failure": {
+            "spend": 0,
+            "raised": [],
+            "rival": [
+              2,
+              3,
+              5
+            ],
+            "regret": 2
+          },
+          "minimal_breaches": [
+            []
+          ],
+          "stabilizers": [],
+          "minimum_effort": null,
+          "optimal_sets": [],
+          "unavoidable": [],
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [],
+            "lost": []
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [],
+            "outages": []
+          },
+          "cascade_effort": null,
+          "cascade_sets": [],
+          "cascade_obstruction": {
+            "breach": [],
+            "outages": [
+              99
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "charge_cascade": {
+        "options": [
+          {
+            "routes": [
+              1,
+              null,
+              null,
+              1,
+              1,
+              null
+            ],
+            "covered": [
+              0,
+              3,
+              4
+            ],
+            "peak": 0,
+            "dropped": [
+              0
+            ]
+          },
+          {
+            "routes": [
+              null,
+              1,
+              null,
+              1,
+              null,
+              null
+            ],
+            "covered": [
+              1,
+              3
+            ],
+            "peak": 3,
+            "dropped": []
+          },
+          {
+            "routes": [
+              1,
+              null,
+              null,
+              1,
+              1,
+              1
+            ],
+            "covered": [
+              0,
+              3,
+              4,
+              5
+            ],
+            "peak": 3,
+            "dropped": [
+              0
+            ]
+          },
+          {
+            "routes": [
+              1,
+              1,
+              null,
+              1,
+              null,
+              null
+            ],
+            "covered": [
+              0,
+              1,
+              3
+            ],
+            "peak": 1,
+            "dropped": [
+              0,
+              1
+            ]
+          },
+          {
+            "routes": [
+              1,
+              1,
+              null,
+              null,
+              1,
+              null
+            ],
+            "covered": [
+              0,
+              1,
+              4
+            ],
+            "peak": 0,
+            "dropped": []
+          },
+          {
+            "routes": [
+              1,
+              null,
+              1,
+              1,
+              1,
+              null
+            ],
+            "covered": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "peak": 3,
+            "dropped": []
+          },
+          {
+            "routes": [
+              null,
+              null,
+              1,
+              null,
+              null,
+              1
+            ],
+            "covered": [
+              2,
+              5
+            ],
+            "peak": 1,
+            "dropped": []
+          }
+        ],
+        "bounds": {
+          "0": [
+            1,
+            3
+          ],
+          "1": [
+            3,
+            3
+          ],
+          "2": [
+            1,
+            4
+          ],
+          "3": [
+            1,
+            8
+          ],
+          "4": [
+            3,
+            8
+          ],
+          "5": [
+            1,
+            6
+          ]
+        },
+        "mandatory": [],
+        "cap": 3,
+        "drops": 2,
+        "groups": {
+          "0": 2,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 3,
+          "5": 0
+        },
+        "fees": {
+          "0": 3,
+          "1": 2,
+          "2": 2,
+          "3": 3
+        },
+        "limit": 11,
+        "target": -1,
+        "costs": {
+          "0": 1,
+          "1": 2,
+          "2": 5,
+          "3": 10
+        },
+        "failures": 1,
+        "domains": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 1
+        },
+        "extra": {
+          "0": [
+            99
+          ],
+          "1": [
+            99
+          ],
+          "2": [
+            99
+          ],
+          "3": [
+            99
+          ]
+        }
+      }
+    },
+    null
+  ],
+  [
+    {
+      "charge_domains": {
+        "options": [
+          {
+            "routes": [
+              1,
+              null,
+              null,
+              1,
+              1,
+              null
+            ],
+            "covered": [
+              0,
+              3,
+              4
+            ],
+            "peak": 0,
+            "dropped": [
+              0
+            ]
+          },
+          {
+            "routes": [
+              null,
+              1,
+              null,
+              1,
+              null,
+              null
+            ],
+            "covered": [
+              1,
+              3
+            ],
+            "peak": 3,
+            "dropped": []
+          },
+          {
+            "routes": [
+              1,
+              null,
+              null,
+              1,
+              1,
+              1
+            ],
+            "covered": [
+              0,
+              3,
+              4,
+              5
+            ],
+            "peak": 3,
+            "dropped": [
+              0
+            ]
+          },
+          {
+            "routes": [
+              1,
+              1,
+              null,
+              1,
+              null,
+              null
+            ],
+            "covered": [
+              0,
+              1,
+              3
+            ],
+            "peak": 1,
+            "dropped": [
+              0,
+              1
+            ]
+          },
+          {
+            "routes": [
+              1,
+              1,
+              null,
+              null,
+              1,
+              null
+            ],
+            "covered": [
+              0,
+              1,
+              4
+            ],
+            "peak": 0,
+            "dropped": []
+          },
+          {
+            "routes": [
+              1,
+              null,
+              1,
+              1,
+              1,
+              null
+            ],
+            "covered": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "peak": 3,
+            "dropped": []
+          },
+          {
+            "routes": [
+              null,
+              null,
+              1,
+              null,
+              null,
+              1
+            ],
+            "covered": [
+              2,
+              5
+            ],
+            "peak": 1,
+            "dropped": []
+          }
+        ],
+        "bounds": {
+          "0": [
+            1,
+            3
+          ],
+          "1": [
+            3,
+            3
+          ],
+          "2": [
+            1,
+            4
+          ],
+          "3": [
+            1,
+            8
+          ],
+          "4": [
+            3,
+            8
+          ],
+          "5": [
+            1,
+            6
+          ]
+        },
+        "mandatory": [],
+        "cap": 3,
+        "drops": 2,
+        "groups": {
+          "0": 2,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 3,
+          "5": 0
+        },
+        "fees": {
+          "0": 3,
+          "1": 2,
+          "2": 2,
+          "3": 3
+        },
+        "limit": 11,
+        "target": 1,
+        "costs": {
+          "0": 1,
+          "1": 2,
+          "2": 5,
+          "3": 10
+        },
+        "failures": 1,
+        "domains": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 1
+        }
+      }
+    },
+    {
+      "status": "bounded",
+      "maximum": 2,
+      "plans": [
+        {
+          "withdraw": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "options": [
+            6
+          ],
+          "through": null,
+          "failure": {
+            "spend": 0,
+            "raised": [],
+            "rival": [
+              2,
+              3,
+              5
+            ],
+            "regret": 5
+          },
+          "minimal_breaches": [
+            []
+          ],
+          "stabilizers": [],
+          "minimum_effort": null,
+          "optimal_sets": [],
+          "unavoidable": [],
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [],
+            "lost": []
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [],
+            "outages": []
+          }
+        },
+        {
+          "withdraw": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "options": [
+            1
+          ],
+          "through": null,
+          "failure": {
+            "spend": 0,
+            "raised": [],
+            "rival": [
+              2,
+              3,
+              5
+            ],
+            "regret": 3
+          },
+          "minimal_breaches": [
+            []
+          ],
+          "stabilizers": [],
+          "minimum_effort": null,
+          "optimal_sets": [],
+          "unavoidable": [],
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [],
+            "lost": []
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [],
+            "outages": []
+          }
+        },
+        {
+          "withdraw": [
+            1,
+            2
+          ],
+          "options": [
+            2
+          ],
+          "through": 1,
+          "failure": {
+            "spend": 2,
+            "raised": [
+              2
+            ],
+            "rival": [
+              1,
+              5
+            ],
+            "regret": 3
+          },
+          "minimal_breaches": [
+            [
+              2
+            ]
+          ],
+          "stabilizers": [
+            [
+              2
+            ]
+          ],
+          "minimum_effort": 5,
+          "optimal_sets": [
+            [
+              2
+            ]
+          ],
+          "unavoidable": null,
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [
+              2
+            ],
+            "lost": [
+              2
+            ]
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [
+              2
+            ],
+            "outages": [
+              1
+            ]
+          }
+        },
+        {
+          "withdraw": [
+            1,
+            2,
+            5
+          ],
+          "options": [
+            0
+          ],
+          "through": null,
+          "failure": {
+            "spend": 0,
+            "raised": [],
+            "rival": [
+              2,
+              3,
+              5
+            ],
+            "regret": 2
+          },
+          "minimal_breaches": [
+            []
+          ],
+          "stabilizers": [],
+          "minimum_effort": null,
+          "optimal_sets": [],
+          "unavoidable": [],
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [],
+            "lost": []
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [],
+            "outages": []
+          }
+        },
+        {
+          "withdraw": [
+            1,
+            5
+          ],
+          "options": [
+            5
+          ],
+          "through": 2,
+          "failure": {
+            "spend": 3,
+            "raised": [
+              0
+            ],
+            "rival": [
+              1,
+              2
+            ],
+            "regret": 5
+          },
+          "minimal_breaches": [
+            [
+              0
+            ]
+          ],
+          "stabilizers": [
+            [
+              0
+            ]
+          ],
+          "minimum_effort": 1,
+          "optimal_sets": [
+            [
+              0
+            ]
+          ],
+          "unavoidable": null,
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [
+              0
+            ],
+            "lost": [
+              0
+            ]
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [
+              0
+            ],
+            "outages": [
+              0
+            ]
+          }
+        },
+        {
+          "withdraw": [
+            2,
+            3,
+            5
+          ],
+          "options": [
+            4
+          ],
+          "through": 1,
+          "failure": {
+            "spend": 2,
+            "raised": [
+              2
+            ],
+            "rival": [
+              1,
+              5
+            ],
+            "regret": 2
+          },
+          "minimal_breaches": [
+            [
+              0
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "stabilizers": [
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "minimum_effort": 16,
+          "optimal_sets": [
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "unavoidable": null,
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [
+              0
+            ],
+            "lost": [
+              0
+            ]
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [
+              0
+            ],
+            "outages": [
+              0
+            ]
+          }
+        },
+        {
+          "withdraw": [
+            2,
+            4,
+            5
+          ],
+          "options": [
+            3
+          ],
+          "through": null,
+          "failure": {
+            "spend": 0,
+            "raised": [],
+            "rival": [
+              2,
+              3,
+              5
+            ],
+            "regret": 2
+          },
+          "minimal_breaches": [
+            []
+          ],
+          "stabilizers": [],
+          "minimum_effort": null,
+          "optimal_sets": [],
+          "unavoidable": [],
+          "resilient_effort": null,
+          "resilient_sets": [],
+          "obstruction": {
+            "breach": [],
+            "lost": []
+          },
+          "domain_effort": null,
+          "domain_sets": [],
+          "domain_obstruction": {
+            "breach": [],
+            "outages": []
+          }
+        }
+      ]
+    }
+  ]
+]
