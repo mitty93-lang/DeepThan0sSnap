@@ -4473,6 +4473,22 @@
       "verified_workflows": [
         "Find the smallest sets of groups to hold at baseline to meet each regret target for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkeffort",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "9f1b0c570f5b091d3867634ff8a2cb8a6e7129d4",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/9f1b0c570f5b091d3867634ff8a2cb8a6e7129d4/releases/tilechargelossforkeffort/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9f1b0c570f5b091d3867634ff8a2cb8a6e7129d4/releases/tilechargelossforkeffort/DeepThan0sSnap-tilechargelossforkeffort-v0.1.0.zip",
+      "sha256": "a4673b733319ddf592f23347269709aff08b01698aef564299e3edb02c65d17a",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize intervention effort with unavailable groups and unequal costs for selected crop speeds."
+      ]
     }
   ]
 }
