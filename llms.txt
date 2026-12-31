@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.298.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.299.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -625,3 +625,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossForkDomains v0.1.0**. Minimize effort under shared dependency outages for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/8c57110692497dea8401f6166df8df6c9d9b316f/releases/tilechargelossforkdomains/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8c57110692497dea8401f6166df8df6c9d9b316f/releases/tilechargelossforkdomains/DeepThan0sSnap-tilechargelossforkdomains-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkdomains-v0.1.0.json).
 
 - **TileChargeLossForkCascade v0.1.0**. Minimize effort under overlapping dependency outages for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/d8729397ca2234d9563b7d0af26a13d4f380e5fa/releases/tilechargelossforkcascade/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d8729397ca2234d9563b7d0af26a13d4f380e5fa/releases/tilechargelossforkcascade/DeepThan0sSnap-tilechargelossforkcascade-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkcascade-v0.1.0.json).
+
+- **TileChargeLossForkFallback v0.1.0**. Minimize effort with interchangeable backup services for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f3867c5e41ce75be973d1e75e08361ded5236f23/releases/tilechargelossforkfallback/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3867c5e41ce75be973d1e75e08361ded5236f23/releases/tilechargelossforkfallback/DeepThan0sSnap-tilechargelossforkfallback-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkfallback-v0.1.0.json).
