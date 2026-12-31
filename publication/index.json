@@ -4441,6 +4441,22 @@
       "verified_workflows": [
         "Find every activation budget that changes optimal withdrawals or regret for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkreach",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "72ee5b62f9304e4c28cb6ba66597ec79db74d047",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/72ee5b62f9304e4c28cb6ba66597ec79db74d047/releases/tilechargelossforkreach/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/72ee5b62f9304e4c28cb6ba66597ec79db74d047/releases/tilechargelossforkreach/DeepThan0sSnap-tilechargelossforkreach-v0.1.0.zip",
+      "sha256": "d51b375277f16342593fb5ebdaadba9618e69a7e04f1d7643cfd40684f1d4479",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the first budget that can breach each fixed withdrawal plan’s regret target for selected crop speeds."
+      ]
     }
   ]
 }
