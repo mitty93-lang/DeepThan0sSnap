@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkbreakpoints",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "b017a4492b718274aeb150cf0e0a3fc1b5bdf0a9",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b017a4492b718274aeb150cf0e0a3fc1b5bdf0a9/releases/tilechargelossforkbreakpoints/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b017a4492b718274aeb150cf0e0a3fc1b5bdf0a9/releases/tilechargelossforkbreakpoints/DeepThan0sSnap-tilechargelossforkbreakpoints-v0.1.0.zip",
+  "sha256": "8337ab4ba46dbd4206852a12a99785d6fb990ad7442c4ec06d93d95d3f5f159e",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find every activation budget that changes optimal withdrawals or regret for selected crop speeds."
+  ],
+  "archive_bytes": 1411954
+}
