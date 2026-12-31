@@ -4457,6 +4457,22 @@
       "verified_workflows": [
         "Find the first budget that can breach each fixed withdrawal plan’s regret target for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkshield",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "f3c485436e543a98119b2f4df403c045c9ec687e",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f3c485436e543a98119b2f4df403c045c9ec687e/releases/tilechargelossforkshield/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f3c485436e543a98119b2f4df403c045c9ec687e/releases/tilechargelossforkshield/DeepThan0sSnap-tilechargelossforkshield-v0.1.0.zip",
+      "sha256": "bdccc904ae0960d03d7be79a30604c42b72cbf3a642819dae639165e90575aa0",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the smallest sets of groups to hold at baseline to meet each regret target for selected crop speeds."
+      ]
     }
   ]
 }
