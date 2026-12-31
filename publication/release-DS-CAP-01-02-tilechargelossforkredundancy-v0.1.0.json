@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkredundancy",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "4e673eaeee74bd3c3fcf34a1dfd7e7d4710abec7",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4e673eaeee74bd3c3fcf34a1dfd7e7d4710abec7/releases/tilechargelossforkredundancy/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4e673eaeee74bd3c3fcf34a1dfd7e7d4710abec7/releases/tilechargelossforkredundancy/DeepThan0sSnap-tilechargelossforkredundancy-v0.1.0.zip",
+  "sha256": "00a5ddb41c565e74d395f002fd973aed78f525d61fba4e70b62e86abe03c861e",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Minimize upfront effort while tolerating failed interventions for selected crop speeds."
+  ],
+  "archive_bytes": 991280
+}
