@@ -4521,6 +4521,22 @@
       "verified_workflows": [
         "Minimize effort under shared dependency outages for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkcascade",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "d8729397ca2234d9563b7d0af26a13d4f380e5fa",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/d8729397ca2234d9563b7d0af26a13d4f380e5fa/releases/tilechargelossforkcascade/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d8729397ca2234d9563b7d0af26a13d4f380e5fa/releases/tilechargelossforkcascade/DeepThan0sSnap-tilechargelossforkcascade-v0.1.0.zip",
+      "sha256": "c533d254006a083d1078512df6e606b27aba4dbfe5667d1af6d163a06f6f88cc",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize effort under overlapping dependency outages for selected crop speeds."
+      ]
     }
   ]
 }
