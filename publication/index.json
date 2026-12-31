@@ -4505,6 +4505,22 @@
       "verified_workflows": [
         "Minimize upfront effort while tolerating failed interventions for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkdomains",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "8c57110692497dea8401f6166df8df6c9d9b316f",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/8c57110692497dea8401f6166df8df6c9d9b316f/releases/tilechargelossforkdomains/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8c57110692497dea8401f6166df8df6c9d9b316f/releases/tilechargelossforkdomains/DeepThan0sSnap-tilechargelossforkdomains-v0.1.0.zip",
+      "sha256": "964092bb9f4764ea258b5b72f9cc9c85d1d69919becd29355faed6ac9ea152f1",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize effort under shared dependency outages for selected crop speeds."
+      ]
     }
   ]
 }

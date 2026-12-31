@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.296.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.297.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -621,3 +621,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossForkEffort v0.1.0**. Minimize intervention effort with unavailable groups and unequal costs for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/9f1b0c570f5b091d3867634ff8a2cb8a6e7129d4/releases/tilechargelossforkeffort/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/9f1b0c570f5b091d3867634ff8a2cb8a6e7129d4/releases/tilechargelossforkeffort/DeepThan0sSnap-tilechargelossforkeffort-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkeffort-v0.1.0.json).
 
 - **TileChargeLossForkRedundancy v0.1.0**. Minimize upfront effort while tolerating failed interventions for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4e673eaeee74bd3c3fcf34a1dfd7e7d4710abec7/releases/tilechargelossforkredundancy/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4e673eaeee74bd3c3fcf34a1dfd7e7d4710abec7/releases/tilechargelossforkredundancy/DeepThan0sSnap-tilechargelossforkredundancy-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkredundancy-v0.1.0.json).
+
+- **TileChargeLossForkDomains v0.1.0**. Minimize effort under shared dependency outages for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/8c57110692497dea8401f6166df8df6c9d9b316f/releases/tilechargelossforkdomains/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/8c57110692497dea8401f6166df8df6c9d9b316f/releases/tilechargelossforkdomains/DeepThan0sSnap-tilechargelossforkdomains-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkdomains-v0.1.0.json).
