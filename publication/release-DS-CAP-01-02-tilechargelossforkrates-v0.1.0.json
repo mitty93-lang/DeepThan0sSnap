@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforkrates",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "ce86bfc4b29e5ba604c3e9779d0b0c2f7e88c826",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/ce86bfc4b29e5ba604c3e9779d0b0c2f7e88c826/releases/tilechargelossforkrates/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ce86bfc4b29e5ba604c3e9779d0b0c2f7e88c826/releases/tilechargelossforkrates/DeepThan0sSnap-tilechargelossforkrates-v0.1.0.zip",
+  "sha256": "aa29d220114243f5154f44528d603a6eceba12ea7aa74ff1820adada2abd81d5",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Compare service setup and unit charges against effort for capacity expansion for selected crop speeds."
+  ],
+  "archive_bytes": 1047521
+}

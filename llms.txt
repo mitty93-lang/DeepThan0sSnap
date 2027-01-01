@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.302.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.303.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -633,3 +633,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **TileChargeLossForkHeadroom v0.1.0**. Minimize shared service capacity additions before effort for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/990788ab55aa12d357b9cd43284bae24f92f9bcd/releases/tilechargelossforkheadroom/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/990788ab55aa12d357b9cd43284bae24f92f9bcd/releases/tilechargelossforkheadroom/DeepThan0sSnap-tilechargelossforkheadroom-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkheadroom-v0.1.0.json).
 
 - **TileChargeLossForkTradeoff v0.1.0**. Compare extra capacity against effort under an expansion budget for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/f9458c25a3a3b06ac1d130e2c05109e376e405a7/releases/tilechargelossforktradeoff/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f9458c25a3a3b06ac1d130e2c05109e376e405a7/releases/tilechargelossforktradeoff/DeepThan0sSnap-tilechargelossforktradeoff-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforktradeoff-v0.1.0.json).
+
+- **TileChargeLossForkRates v0.1.0**. Compare service setup and unit charges against effort for capacity expansion for selected crop speeds. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/ce86bfc4b29e5ba604c3e9779d0b0c2f7e88c826/releases/tilechargelossforkrates/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/ce86bfc4b29e5ba604c3e9779d0b0c2f7e88c826/releases/tilechargelossforkrates/DeepThan0sSnap-tilechargelossforkrates-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-tilechargelossforkrates-v0.1.0.json).
