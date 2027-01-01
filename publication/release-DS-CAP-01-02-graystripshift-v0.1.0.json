@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "graystripshift",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "02c41dcfa99007d83bfd24608cf92f62ce98d706",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/02c41dcfa99007d83bfd24608cf92f62ce98d706/releases/graystripshift/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/02c41dcfa99007d83bfd24608cf92f62ce98d706/releases/graystripshift/DeepThan0sSnap-graystripshift-v0.1.0.zip",
+  "sha256": "ffe0442308286bf38f22482f824a105f5db44933e0fc18a180295be8fbd1100f",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Jointly estimate vertical displacement, horizontal overlap and brightness offset for grayscale tiles."
+  ],
+  "archive_bytes": 12245
+}
