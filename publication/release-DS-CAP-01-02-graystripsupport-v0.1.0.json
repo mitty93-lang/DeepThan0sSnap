@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "graystripsupport",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "235d46183a9b413512a5de5781f0abc1aa5ed0ef",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/235d46183a9b413512a5de5781f0abc1aa5ed0ef/releases/graystripsupport/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/235d46183a9b413512a5de5781f0abc1aa5ed0ef/releases/graystripsupport/DeepThan0sSnap-graystripsupport-v0.1.0.zip",
+  "sha256": "bd4e9083de99522694bcd1e979e16c95a94e70bfcaabe1cfca45053b53158e9c",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Measure how a minimum shared row count changes grayscale tile alignment."
+  ],
+  "archive_bytes": 13264
+}
