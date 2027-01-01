@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "graystripconsensus",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "c9a1b64082484db5cb73bc84686330daa64aad35",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/c9a1b64082484db5cb73bc84686330daa64aad35/releases/graystripconsensus/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c9a1b64082484db5cb73bc84686330daa64aad35/releases/graystripconsensus/DeepThan0sSnap-graystripconsensus-v0.1.0.zip",
+  "sha256": "4dfaf64b74fc23d959d4bfa8a9179beaf517b140f4fbb1420f33b72c2ec416c7",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find overlapping grayscale strips with the greatest number of entire rows in agreement after brightness adjustment."
+  ],
+  "archive_bytes": 12724
+}
