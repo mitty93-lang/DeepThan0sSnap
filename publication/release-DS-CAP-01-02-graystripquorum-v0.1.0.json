@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "graystripquorum",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "b87f0595800c524ee79da408398627ea4db499d1",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b87f0595800c524ee79da408398627ea4db499d1/releases/graystripquorum/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b87f0595800c524ee79da408398627ea4db499d1/releases/graystripquorum/DeepThan0sSnap-graystripquorum-v0.1.0.zip",
+  "sha256": "26abbd8b7ab361bc9de6440e92e0bc1ea644773540b5990a1c4c10530b299b86",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Align grayscale strips by the count of rows meeting a minimum pixel agreement requirement."
+  ],
+  "archive_bytes": 13349
+}
