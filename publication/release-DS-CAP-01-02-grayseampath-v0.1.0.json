@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "grayseampath",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "6b0ae81269b9bf4307e704a9a088e683bf9c97aa",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6b0ae81269b9bf4307e704a9a088e683bf9c97aa/releases/grayseampath/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6b0ae81269b9bf4307e704a9a088e683bf9c97aa/releases/grayseampath/DeepThan0sSnap-grayseampath-v0.1.0.zip",
+  "sha256": "25016a1fa4424e83f0bddbbfa04cbec1d195e551a06858763bf38739f0b33b69",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Stitch two aligned grayscale tiles along a minimum absolute difference seam."
+  ],
+  "archive_bytes": 11976
+}
