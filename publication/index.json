@@ -4569,6 +4569,22 @@
       "verified_workflows": [
         "Minimize effort with backup capacity and live service requirements for selected crop speeds."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "tilechargelossforkheadroom",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "990788ab55aa12d357b9cd43284bae24f92f9bcd",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/990788ab55aa12d357b9cd43284bae24f92f9bcd/releases/tilechargelossforkheadroom/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/990788ab55aa12d357b9cd43284bae24f92f9bcd/releases/tilechargelossforkheadroom/DeepThan0sSnap-tilechargelossforkheadroom-v0.1.0.zip",
+      "sha256": "341d2909480e76528e92888a37efb9993a8dae0fac3c36b7a849da93d2b06eca",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Minimize shared service capacity additions before effort for selected crop speeds."
+      ]
     }
   ]
 }
