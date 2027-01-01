@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.306.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.307.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -641,3 +641,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **GrayFeather v0.1.0**. Blend aligned grayscale tile overlaps with reproducible integer rounding. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/4ffe6f954a5ef71ab05065c3e11e780d8fd68117/releases/grayfeather/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ffe6f954a5ef71ab05065c3e11e780d8fd68117/releases/grayfeather/DeepThan0sSnap-grayfeather-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-grayfeather-v0.1.0.json).
 
 - **GrayStripFit v0.1.0**. Rank candidate horizontal grayscale overlaps and retain every tied minimum. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c16866b3e849f35c4cd486fc5bc0bf4bdc6325b4/releases/graystripfit/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c16866b3e849f35c4cd486fc5bc0bf4bdc6325b4/releases/graystripfit/DeepThan0sSnap-graystripfit-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystripfit-v0.1.0.json).
+
+- **GrayStripBias v0.1.0**. Estimate grayscale overlap and uniform brightness offset together using exact median intervals. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/501042eeb22cfb1a115482c1402d6a3608e82ba0/releases/graystripbias/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/501042eeb22cfb1a115482c1402d6a3608e82ba0/releases/graystripbias/DeepThan0sSnap-graystripbias-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystripbias-v0.1.0.json).

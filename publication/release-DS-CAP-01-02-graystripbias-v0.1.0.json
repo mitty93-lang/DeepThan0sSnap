@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "graystripbias",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "501042eeb22cfb1a115482c1402d6a3608e82ba0",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/501042eeb22cfb1a115482c1402d6a3608e82ba0/releases/graystripbias/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/501042eeb22cfb1a115482c1402d6a3608e82ba0/releases/graystripbias/DeepThan0sSnap-graystripbias-v0.1.0.zip",
+  "sha256": "82d430f5c0af3d79dda0d7c1dd3f9c7acba21644b00e272d1d605413757b6f62",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Estimate grayscale overlap and uniform brightness offset together using exact median intervals."
+  ],
+  "archive_bytes": 11808
+}
