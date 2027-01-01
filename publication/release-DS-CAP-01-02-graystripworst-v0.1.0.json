@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "graystripworst",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "b55eabdaa0e5ad3c0beec64cbb70426727dde5e4",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/b55eabdaa0e5ad3c0beec64cbb70426727dde5e4/releases/graystripworst/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b55eabdaa0e5ad3c0beec64cbb70426727dde5e4/releases/graystripworst/DeepThan0sSnap-graystripworst-v0.1.0.zip",
+  "sha256": "aa75d9ef3ec5511f75e33dca8bdb72a064445e82634aac4730f9165c442051c3",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Minimize the worst grayscale seam discrepancy and break ties by mean absolute error."
+  ],
+  "archive_bytes": 12229
+}
