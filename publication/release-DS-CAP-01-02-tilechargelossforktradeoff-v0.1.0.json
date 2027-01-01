@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "tilechargelossforktradeoff",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "f9458c25a3a3b06ac1d130e2c05109e376e405a7",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/f9458c25a3a3b06ac1d130e2c05109e376e405a7/releases/tilechargelossforktradeoff/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/f9458c25a3a3b06ac1d130e2c05109e376e405a7/releases/tilechargelossforktradeoff/DeepThan0sSnap-tilechargelossforktradeoff-v0.1.0.zip",
+  "sha256": "b5ddb6675b9386dc48bc72bbaabe2131e31f2353746f7d5698bfb323d6c7fbfb",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Compare extra capacity against effort under an expansion budget for selected crop speeds."
+  ],
+  "archive_bytes": 1039798
+}
