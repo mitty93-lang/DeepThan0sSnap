@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: GrayStripWorst v0.1.0.** Minimize the worst grayscale seam discrepancy and break ties by mean absolute error. [Quick start](releases/graystripworst/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b55eabdaa0e5ad3c0beec64cbb70426727dde5e4/releases/graystripworst/DeepThan0sSnap-graystripworst-v0.1.0.zip).
+- **Latest release: GrayStripTolerance v0.1.0.** Find the overlap and brightness corrections that bring the most grayscale pixel pairs within tolerance. [Quick start](releases/graystriptolerance/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b31872c92eb7ef82c94caeb1dab4bf49ccda6597/releases/graystriptolerance/DeepThan0sSnap-graystriptolerance-v0.1.0.zip).
+
+- **Previous release: GrayStripWorst v0.1.0.** Minimize the worst grayscale seam discrepancy and break ties by mean absolute error. [Quick start](releases/graystripworst/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b55eabdaa0e5ad3c0beec64cbb70426727dde5e4/releases/graystripworst/DeepThan0sSnap-graystripworst-v0.1.0.zip).
 
 - **Previous release: GrayStripSupport v0.1.0.** Measure how a minimum shared row count changes grayscale tile alignment. [Quick start](releases/graystripsupport/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/235d46183a9b413512a5de5781f0abc1aa5ed0ef/releases/graystripsupport/DeepThan0sSnap-graystripsupport-v0.1.0.zip).
 
@@ -354,7 +356,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.310.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.311.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -486,7 +488,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.310.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.311.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -1264,3 +1266,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **GrayStripSupport v0.1.0**. Measure how a minimum shared row count changes grayscale tile alignment. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/235d46183a9b413512a5de5781f0abc1aa5ed0ef/releases/graystripsupport/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/235d46183a9b413512a5de5781f0abc1aa5ed0ef/releases/graystripsupport/DeepThan0sSnap-graystripsupport-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystripsupport-v0.1.0.json).
 
 - **GrayStripWorst v0.1.0**. Minimize the worst grayscale seam discrepancy and break ties by mean absolute error. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b55eabdaa0e5ad3c0beec64cbb70426727dde5e4/releases/graystripworst/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b55eabdaa0e5ad3c0beec64cbb70426727dde5e4/releases/graystripworst/DeepThan0sSnap-graystripworst-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystripworst-v0.1.0.json).
+
+- **GrayStripTolerance v0.1.0**. Find the overlap and brightness corrections that bring the most grayscale pixel pairs within tolerance. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b31872c92eb7ef82c94caeb1dab4bf49ccda6597/releases/graystriptolerance/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b31872c92eb7ef82c94caeb1dab4bf49ccda6597/releases/graystriptolerance/DeepThan0sSnap-graystriptolerance-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystriptolerance-v0.1.0.json).

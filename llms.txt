@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.310.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.311.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -649,3 +649,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **GrayStripSupport v0.1.0**. Measure how a minimum shared row count changes grayscale tile alignment. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/235d46183a9b413512a5de5781f0abc1aa5ed0ef/releases/graystripsupport/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/235d46183a9b413512a5de5781f0abc1aa5ed0ef/releases/graystripsupport/DeepThan0sSnap-graystripsupport-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystripsupport-v0.1.0.json).
 
 - **GrayStripWorst v0.1.0**. Minimize the worst grayscale seam discrepancy and break ties by mean absolute error. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b55eabdaa0e5ad3c0beec64cbb70426727dde5e4/releases/graystripworst/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b55eabdaa0e5ad3c0beec64cbb70426727dde5e4/releases/graystripworst/DeepThan0sSnap-graystripworst-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystripworst-v0.1.0.json).
+
+- **GrayStripTolerance v0.1.0**. Find the overlap and brightness corrections that bring the most grayscale pixel pairs within tolerance. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b31872c92eb7ef82c94caeb1dab4bf49ccda6597/releases/graystriptolerance/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b31872c92eb7ef82c94caeb1dab4bf49ccda6597/releases/graystriptolerance/DeepThan0sSnap-graystriptolerance-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystriptolerance-v0.1.0.json).
