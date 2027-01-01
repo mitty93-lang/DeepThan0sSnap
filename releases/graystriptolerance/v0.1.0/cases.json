@@ -1,0 +1,91 @@
+[
+  [
+    {
+      "left": [
+        [
+          0,
+          0,
+          6
+        ]
+      ],
+      "right": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "minimum": 3,
+      "maximum": 3,
+      "shift": 0,
+      "tolerance": 1
+    },
+    {
+      "pixels": 2,
+      "matches": [
+        [
+          3,
+          0,
+          -1,
+          1
+        ]
+      ]
+    }
+  ],
+  [
+    {
+      "left": [
+        [
+          0,
+          255
+        ]
+      ],
+      "right": [
+        [
+          255,
+          0
+        ]
+      ],
+      "minimum": 2,
+      "maximum": 2,
+      "shift": 0,
+      "tolerance": 0
+    },
+    {
+      "pixels": 1,
+      "matches": [
+        [
+          2,
+          0,
+          -255,
+          -255
+        ],
+        [
+          2,
+          0,
+          255,
+          255
+        ]
+      ]
+    }
+  ],
+  [
+    {
+      "left": [
+        [
+          2
+        ]
+      ],
+      "right": [
+        [
+          1
+        ]
+      ],
+      "minimum": 1,
+      "maximum": 1,
+      "shift": 0,
+      "tolerance": -1
+    },
+    null
+  ]
+]
