@@ -4633,6 +4633,22 @@
       "verified_workflows": [
         "Stitch two aligned grayscale tiles along a minimum absolute difference seam."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "grayfeather",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "4ffe6f954a5ef71ab05065c3e11e780d8fd68117",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/4ffe6f954a5ef71ab05065c3e11e780d8fd68117/releases/grayfeather/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ffe6f954a5ef71ab05065c3e11e780d8fd68117/releases/grayfeather/DeepThan0sSnap-grayfeather-v0.1.0.zip",
+      "sha256": "733411a38924ef1f5e4a798306f752a9fbc94c9acfd45709965f5d3a9325fb34",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Blend aligned grayscale tile overlaps with reproducible integer rounding."
+      ]
     }
   ]
 }
