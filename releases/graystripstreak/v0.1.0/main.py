@@ -1,0 +1,75 @@
+# SPDX-License-Identifier: LicenseRef-NULLIFY-Attribution-1.0
+if __name__ == '__main__':
+    import sys
+    print('Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/NULLIFY',file=sys.stderr)
+from fractions import Fraction
+import sys,json
+
+def solve(data):
+    if type(data)!=dict or set(data)!={'left','right','minimum','maximum','shift','tolerance','required'}:raise ValueError()
+    a,b,lo,hi=(data[k] for k in ('left','right','minimum','maximum'))
+    if type(lo)!=int or type(hi)!=int or not 1<=lo<=hi<=128:raise ValueError()
+    for image in (a,b):
+        if type(image)!=list or not 1<=len(image)<=128:raise ValueError()
+        for row in image:
+            if type(row)!=list or not hi<=len(row)<=2048 or len(row)!=len(image[0]) or any(type(x)!=int or not 0<=x<=255 for x in row):raise ValueError()
+    if len(a)!=len(b):raise ValueError()
+    radius=data['shift']
+    if type(radius)!=int or not 0<=radius<=min(8,len(a)-1):raise ValueError()
+    t=data['tolerance']
+    if type(t)!=int or not 0<=t<=255:raise ValueError()
+    required=data["required"]
+    if type(required)!=int or not 1<=required<=lo:raise ValueError()
+    best=0
+    matches=[]
+    for k in range(lo,hi+1):
+        for d in range(-radius,radius+1):
+            change=[0]*512
+            for i in range(len(a)):
+                if 0<=i+d<len(a):
+                    diffs=[x-y for x,y in zip(a[i][-k:],b[i+d][:k])]
+                    from collections import deque
+                    low,high=deque(),deque()
+                    intervals=[]
+                    for q,v in enumerate(diffs):
+                        for queue,sign in ((low,1),(high,-1)):
+                            while queue and queue[0]<=q-required:queue.popleft()
+                            while queue and sign*diffs[queue[-1]]>=sign*v:queue.pop()
+                            queue.append(q)
+                        if q+1>=required:
+                            start=max(0,diffs[high[0]]+255-t)
+                            end=min(510,diffs[low[0]]+255+t)
+                            if start<=end:intervals.append((start,end))
+                    last=-1
+                    for start,end in sorted(intervals):
+                        if end>last:
+                            change[max(last+1,start)]+=1
+                            change[end+1]-=1
+                            last=end
+            total=0
+            for j in range(511):
+                total+=change[j]
+                if total>best:
+                    best=total
+                    matches=[]
+                if total and total==best:
+                    if matches and matches[-1][:2]==[k,d] and matches[-1][3]==j-256:
+                        matches[-1][3]+=1
+                    else:matches.append([k,d,j-255,j-255])
+    return dict(rows=best,matches=matches)
+
+def unique(pairs):
+    if len(dict(pairs))!=len(pairs):
+        raise ValueError
+    return dict(pairs)
+
+if __name__=='__main__':
+    import json
+    try:
+        raw=sys.stdin.buffer.read(8388609)
+        if len(raw)>8388608:
+            raise ValueError
+        print(json.dumps(solve(json.loads(raw.decode('utf8'),object_pairs_hook=unique))))
+    except (ValueError,RecursionError):
+        print('Invalid input. See README.md for allowed values.',file=sys.stderr)
+        sys.exit(2)
