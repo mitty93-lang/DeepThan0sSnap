@@ -4793,6 +4793,22 @@
       "verified_workflows": [
         "Align grayscale strips using contiguous runs of matching pixels under an additive brightness correction."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "graystripcalibration",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "3775c1901a4d361a8b30ebf49514397c18c9783d",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/3775c1901a4d361a8b30ebf49514397c18c9783d/releases/graystripcalibration/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/3775c1901a4d361a8b30ebf49514397c18c9783d/releases/graystripcalibration/DeepThan0sSnap-graystripcalibration-v0.1.0.zip",
+      "sha256": "edb3078a9c767bbf79d4d8e665cd3795567aec0c9222f79a7430653201183783",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Find the smallest pixel tolerance supporting a target number of rows with contiguous grayscale matches."
+      ]
     }
   ]
 }
