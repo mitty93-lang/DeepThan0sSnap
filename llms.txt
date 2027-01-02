@@ -18,7 +18,7 @@ Working open-source software built from the project's supplied AI capability cat
 - [Project and quick start](README.md)
 - [Release workflow](project/release-process.md)
 - [Source catalogue snapshot](releases/intake/v0.1.0/snapshot-v1.0.0.json)
-- [Coverage record](publication/coverage-v0.1.313.json) · [Historical coverage](publication/coverage-v0.1.210.json)
+- [Coverage record](publication/coverage-v0.1.314.json) · [Historical coverage](publication/coverage-v0.1.210.json)
 - [Release ledger and SHA-256](publication/index.json)
 - [DS-CAP-05-03: NoteAnchor source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/v0.1.0)
 - [DS-CAP-05-03: NoteAnchor ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6eb80c03dff3e1a189d7f160d3a012c2191c2bb7/releases/noteanchor/DeepThan0sSnap-noteanchor-v0.1.0.zip)
@@ -655,3 +655,5 @@ Working open-source software built from the project's supplied AI capability cat
 - **GrayStripConsensus v0.1.0**. Find overlapping grayscale strips with the greatest number of entire rows in agreement after brightness adjustment. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c9a1b64082484db5cb73bc84686330daa64aad35/releases/graystripconsensus/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c9a1b64082484db5cb73bc84686330daa64aad35/releases/graystripconsensus/DeepThan0sSnap-graystripconsensus-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystripconsensus-v0.1.0.json).
 
 - **GrayStripQuorum v0.1.0**. Align grayscale strips by the count of rows meeting a minimum pixel agreement requirement. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b87f0595800c524ee79da408398627ea4db499d1/releases/graystripquorum/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b87f0595800c524ee79da408398627ea4db499d1/releases/graystripquorum/DeepThan0sSnap-graystripquorum-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystripquorum-v0.1.0.json).
+
+- **GrayStripStreak v0.1.0**. Align grayscale strips using contiguous runs of matching pixels under an additive brightness correction. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6db7dc7359297ca010f19e6a2c396d0f2b7ed4ca/releases/graystripstreak/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6db7dc7359297ca010f19e6a2c396d0f2b7ed4ca/releases/graystripstreak/DeepThan0sSnap-graystripstreak-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystripstreak-v0.1.0.json).

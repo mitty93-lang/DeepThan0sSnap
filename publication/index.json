@@ -4777,6 +4777,22 @@
       "verified_workflows": [
         "Align grayscale strips by the count of rows meeting a minimum pixel agreement requirement."
       ]
+    },
+    {
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "id": "graystripstreak",
+      "version": "0.1.0",
+      "catalogue_id": "DS-CAP-01-02",
+      "catalogue_title": "Native text and image input",
+      "coverage_state": "additional_functional_coverage",
+      "artifact_commit": "6db7dc7359297ca010f19e6a2c396d0f2b7ed4ca",
+      "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/6db7dc7359297ca010f19e6a2c396d0f2b7ed4ca/releases/graystripstreak/v0.1.0",
+      "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6db7dc7359297ca010f19e6a2c396d0f2b7ed4ca/releases/graystripstreak/DeepThan0sSnap-graystripstreak-v0.1.0.zip",
+      "sha256": "18851993fab5bab0b74e3c677fc36e0f3d4ba96f459538e405afdcb87d6f053a",
+      "tests_passed": 3,
+      "verified_workflows": [
+        "Align grayscale strips using contiguous runs of matching pixels under an additive brightness correction."
+      ]
     }
   ]
 }

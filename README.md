@@ -5,7 +5,9 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 
 ## Start here
 
-- **Latest release: GrayStripQuorum v0.1.0.** Align grayscale strips by the count of rows meeting a minimum pixel agreement requirement. [Quick start](releases/graystripquorum/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b87f0595800c524ee79da408398627ea4db499d1/releases/graystripquorum/DeepThan0sSnap-graystripquorum-v0.1.0.zip).
+- **Latest release: GrayStripStreak v0.1.0.** Align grayscale strips using contiguous runs of matching pixels under an additive brightness correction. [Quick start](releases/graystripstreak/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6db7dc7359297ca010f19e6a2c396d0f2b7ed4ca/releases/graystripstreak/DeepThan0sSnap-graystripstreak-v0.1.0.zip).
+
+- **Previous release: GrayStripQuorum v0.1.0.** Align grayscale strips by the count of rows meeting a minimum pixel agreement requirement. [Quick start](releases/graystripquorum/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b87f0595800c524ee79da408398627ea4db499d1/releases/graystripquorum/DeepThan0sSnap-graystripquorum-v0.1.0.zip).
 
 - **Previous release: GrayStripConsensus v0.1.0.** Find overlapping grayscale strips with the greatest number of entire rows in agreement after brightness adjustment. [Quick start](releases/graystripconsensus/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c9a1b64082484db5cb73bc84686330daa64aad35/releases/graystripconsensus/DeepThan0sSnap-graystripconsensus-v0.1.0.zip).
 
@@ -360,7 +362,7 @@ This is a collection of frontier grade AI offerings - FREE &amp; Open-Source for
 - **Previous release: CiteHarbor v0.1.0.** Ask questions about local labeled facts in TXT, Markdown, HTML or CSV and get exact cited quotations. Conflicting or unsupported facts receive no answer. [Quick start](releases/citeharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/4ead76d79cc38b0027bbc9a51cc61023d3fd4692/releases/citeharbor/DeepThan0sSnap-citeharbor-v0.1.0.zip).
 
 - **Previous release: VisionHarbor v0.1.0.** Ask questions and follow-ups about one active local image in a browser, or answer image questions through a pinned CPU model in the CLI. [Quick start](releases/visionharbor/v0.1.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/d63c286bca1221fb00129135dfe55e184c5efa13/releases/visionharbor/DeepThan0sSnap-visionharbor-v0.1.0.zip).
-- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.313.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
+- **Follow the work.** [Latest capability coverage](publication/coverage-v0.1.314.json) · [Build queue](releases/intake/v0.1.0/snapshot-v1.0.0.json) · [Release history and checksums](publication/index.json) · [What the coverage proves and next integration](project/coverage-guide.md).
 
 ## About
 
@@ -492,7 +494,7 @@ Map saved comparison-sheet answer boxes back to upright source pixels and export
 
 ## Public release history
 
-[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.313.json)
+[Release ledger and checksums](publication/index.json) · [Latest capability coverage](publication/coverage-v0.1.314.json)
 
 <details>
 <summary>Expand all previous capability implementations</summary>
@@ -1276,3 +1278,5 @@ Framework and project direction: **Adam Joseph Rivers, CEO and Founder, Synthics
 - **GrayStripConsensus v0.1.0**. Find overlapping grayscale strips with the greatest number of entire rows in agreement after brightness adjustment. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/c9a1b64082484db5cb73bc84686330daa64aad35/releases/graystripconsensus/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/c9a1b64082484db5cb73bc84686330daa64aad35/releases/graystripconsensus/DeepThan0sSnap-graystripconsensus-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystripconsensus-v0.1.0.json).
 
 - **GrayStripQuorum v0.1.0**. Align grayscale strips by the count of rows meeting a minimum pixel agreement requirement. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/b87f0595800c524ee79da408398627ea4db499d1/releases/graystripquorum/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/b87f0595800c524ee79da408398627ea4db499d1/releases/graystripquorum/DeepThan0sSnap-graystripquorum-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystripquorum-v0.1.0.json).
+
+- **GrayStripStreak v0.1.0**. Align grayscale strips using contiguous runs of matching pixels under an additive brightness correction. [Source](https://github.com/mitty93-lang/DeepThan0sSnap/tree/6db7dc7359297ca010f19e6a2c396d0f2b7ed4ca/releases/graystripstreak/v0.1.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/6db7dc7359297ca010f19e6a2c396d0f2b7ed4ca/releases/graystripstreak/DeepThan0sSnap-graystripstreak-v0.1.0.zip) · [Receipt](publication/release-DS-CAP-01-02-graystripstreak-v0.1.0.json).
