@@ -1,0 +1,17 @@
+{
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "id": "graystripscenariobands",
+  "version": "0.1.0",
+  "catalogue_id": "DS-CAP-01-02",
+  "catalogue_title": "Native text and image input",
+  "coverage_state": "additional_functional_coverage",
+  "artifact_commit": "45b3b5e5651e9246ca1665f2230d48d738ba90df",
+  "source": "https://github.com/mitty93-lang/DeepThan0sSnap/tree/45b3b5e5651e9246ca1665f2230d48d738ba90df/releases/graystripscenariobands/v0.1.0",
+  "zip": "https://raw.githubusercontent.com/mitty93-lang/DeepThan0sSnap/45b3b5e5651e9246ca1665f2230d48d738ba90df/releases/graystripscenariobands/DeepThan0sSnap-graystripscenariobands-v0.1.0.zip",
+  "sha256": "1339035326934c288a2d7db91a1ea82ebdee8c3731b48657ff18441d37455abf",
+  "tests_passed": 3,
+  "verified_workflows": [
+    "Find all integer target ranges covering the most GrayStripCalibration scenarios under individual tolerance caps."
+  ],
+  "archive_bytes": 19949
+}
