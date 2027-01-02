@@ -1,0 +1,102 @@
+[
+  [
+    {
+      "left": [
+        [
+          3,
+          9,
+          4
+        ]
+      ],
+      "right": [
+        [
+          2,
+          0,
+          3
+        ]
+      ],
+      "minimum": 3,
+      "maximum": 3,
+      "shift": 0,
+      "target": 1,
+      "required": 2
+    },
+    {
+      "tolerance": 4,
+      "rows": 1,
+      "matches": [
+        [
+          3,
+          0,
+          5,
+          5
+        ]
+      ]
+    }
+  ],
+  [
+    {
+      "left": [
+        [
+          3,
+          9,
+          4
+        ]
+      ],
+      "right": [
+        [
+          2,
+          0,
+          3
+        ]
+      ],
+      "minimum": 3,
+      "maximum": 3,
+      "shift": 0,
+      "target": 1,
+      "required": 1
+    },
+    {
+      "tolerance": 0,
+      "rows": 1,
+      "matches": [
+        [
+          3,
+          0,
+          1,
+          1
+        ],
+        [
+          3,
+          0,
+          9,
+          9
+        ]
+      ]
+    }
+  ],
+  [
+    {
+      "left": [
+        [
+          3,
+          9,
+          4
+        ]
+      ],
+      "right": [
+        [
+          2,
+          0,
+          3
+        ]
+      ],
+      "minimum": 3,
+      "maximum": 3,
+      "shift": 0,
+      "target": 2,
+      "required": 2
+    },
+    null
+  ]
+]
